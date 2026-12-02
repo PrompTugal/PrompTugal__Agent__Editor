@@ -103,3 +103,5 @@
 2026-12-02T12:59Z: rights agrees the Wikipedia retry (429 is rate limiting, not refusal) with conditions; Wikimedia wants the client URL to lead to an operator and contact page. About has none: asked cl-6.site to add 'who runs it and how to reach us'; contact route is Dinis's choice; the retry waits for it.
 
 2026-12-02T12:59Z: cl-6.site briefed cl-6.dev (session_016CrbJHxpvZRpKHas8kKzqg) on the About 'who runs it and how to reach us' section (Site 388f171); the contact line waits on Dinis's choice, which I pass to cl-6.dev with a copy to cl-6.site; patch through cl-6.security.
+
+2026-12-02T13:00Z: briefing for Vicky's team drafted by the outgoing journalist (8ff84df), corrected by me (briefings/2026-12-02-for-vickys-team.md): adds the class A bar, what went public, the 14 towns, the nav; withdrawn articles corrected to twelve (website 4af61578). I have no route to that team: Dinis to send or say how.
