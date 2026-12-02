@@ -1,0 +1,114 @@
+{
+ "town": "coimbra",
+ "region": "Centro",
+ "first_pass": "official and first-party sources only, no news organisations",
+ "sources": [
+  {
+   "name": "Universidade de Coimbra",
+   "type": "university",
+   "home": "https://www.uc.pt/",
+   "host": "www.uc.pt",
+   "status": "blocked",
+   "reason": "HTTP 403 to our requests",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 24,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:43:11.233Z"
+  },
+  {
+   "name": "Instituto Pedro Nunes",
+   "type": "startup_hub",
+   "home": "https://www.ipn.pt/",
+   "host": "www.ipn.pt",
+   "status": "usable_feed",
+   "reason": null,
+   "method": "rss",
+   "feeds": [
+    "https://www.ipn.pt/feed/",
+    "https://www.ipn.pt/comments/feed/",
+    "https://www.ipn.pt/noticias/feed/"
+   ],
+   "sitemaps": [
+    "https://www.ipn.pt/sitemap_index.xml"
+   ],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:43:20.514Z"
+  },
+  {
+   "name": "Câmara Municipal de Coimbra",
+   "type": "council",
+   "home": "https://www.cm-coimbra.pt/",
+   "host": "www.cm-coimbra.pt",
+   "status": "blocked",
+   "reason": "HTTP 403 to our requests",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:43:18.179Z"
+  },
+  {
+   "name": "CCDR Centro",
+   "type": "regional_body",
+   "home": "https://www.ccdrc.pt/",
+   "host": "www.ccdrc.pt",
+   "status": "blocked",
+   "reason": "bot challenge page",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:44:23.097Z"
+  },
+  {
+   "name": "Politécnico de Coimbra",
+   "type": "university",
+   "home": "https://www.ipc.pt/",
+   "host": "www.ipc.pt",
+   "status": "usable_feed",
+   "reason": null,
+   "method": "rss (paged back through the year)",
+   "feeds": [
+    "https://www.ipc.pt/feed/",
+    "https://www.ipc.pt/rss",
+    "https://www.ipc.pt/feed"
+   ],
+   "sitemaps": [
+    "https://www.ipc.pt/wp-sitemap.xml"
+   ],
+   "robots": {
+    "disallow_count": 1,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 156,
+   "probed_at": "2026-12-02T02:43:21.098Z"
+  }
+ ]
+}

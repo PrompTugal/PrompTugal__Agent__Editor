@@ -1,0 +1,287 @@
+{
+ "town": "lisboa",
+ "week": "2026-W07",
+ "count": 14,
+ "tech": 4,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "d025960e1f936367",
+   "title_held": true,
+   "date": "2026-02-09T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Núcleo de Minas do Instituto Superior Técnico (NUMIST)",
+    "Recursos Espaciais",
+    "Space Resources Academy (SRA)"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6d5d238c7c298753",
+   "title_held": true,
+   "date": "2026-02-09T16:06:12.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "bc90ea3973aa1eb1",
+   "title_held": true,
+   "date": "2026-02-09T23:53:27.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Centro de Investigação e Inovação em Engenharia Civil para a Sustentabilidade (CERIS)",
+    "Engenharia Civil",
+    "Explica-me como se tivesse cinco anos"
+   ],
+   "topics": [
+    "innovation",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "781c73f51d23988f",
+   "title_held": true,
+   "date": "2026-02-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Engenharia Química",
+    "Global Women's Breakfast (GWB)",
+    "International Union of Pure and Applied Chemistry (IUPAC)"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9d5e9d026968f877",
+   "title_held": true,
+   "date": "2026-02-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Da investigação à inovação com impacto",
+    "Fidelidade",
+    "i.Talks Técnico"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a7b0cda5428bcebe",
+   "title_held": true,
+   "date": "2026-02-11T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Dia Internacional das Mulheres e Meninas na Ciência",
+    "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+    "“A Ciência tem género? O que diz a IA?”"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "e381484d3a66740f",
+   "title_held": true,
+   "date": "2026-02-11T11:40:16.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "LFLO",
+    "“Le français une langue d’opportunités”"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1f005ab92722432c",
+   "title_held": true,
+   "date": "2026-02-11T15:02:19.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Programa Regional de Lisboa",
+    "RIS3",
+    "Lisboa 2030",
+    "Área Metropolitana de Lisboa (AML)"
+   ],
+   "topics": [
+    "education",
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1441083b43894c36",
+   "title_held": true,
+   "date": "2026-02-12T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Academia C²TN",
+    "“Aquífero de Zagreb – origem da água e dos nitratos”"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "15dc633f2ee4e84e",
+   "title_held": true,
+   "date": "2026-02-12T11:47:10.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Centro em Território",
+    "Rosário Macário",
+    "Urbanismo e Arquitetura (CiTUA)",
+    "World Conference on Transport Research Society (WCTRS)"
+   ],
+   "topics": [
+    "innovation",
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "024b3a5c6b652e13",
+   "title_held": true,
+   "date": "2026-02-12T16:17:37.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Consórcio",
+    "Instituto de Bioengenharia e Biociências (iBB)",
+    "Programa EIC Pathfinder",
+    "Projetos de Investigação"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "de389029a8305570",
+   "title_held": true,
+   "date": "2026-02-13T11:10:58.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Economia Circular 101",
+    "MOOC Técnico"
+   ],
+   "topics": [
+    "education",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b6aa242feb496413",
+   "title_held": true,
+   "date": "2026-02-13T13:59:33.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Hackathon em telecomunicações",
+    "Telethon",
+    "Telethon 2026"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "65240345b1b1b012",
+   "title_held": true,
+   "date": "2026-02-14T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Música na Universidade",
+    "Universidade de Lisboa",
+    "“Labyrinth”"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  }
+ ]
+}

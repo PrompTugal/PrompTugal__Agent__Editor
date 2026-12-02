@@ -1,0 +1,385 @@
+{
+ "town": "lisboa",
+ "week": "2026-W06",
+ "count": 20,
+ "tech": 4,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "6c878fb327da4689",
+   "title_held": true,
+   "date": "2026-02-02T16:29:51.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "\"Ciência do Quotidiano\"",
+    "MOOC Técnico"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b60894e4eae62a14",
+   "title_held": true,
+   "date": "2026-02-02T17:33:14.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Lisboa 2030",
+    "Inovação e Competitividade",
+    "Competitividade Regional"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f547c5ccd7c6d202",
+   "title_held": true,
+   "date": "2026-02-03T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Comunidade IST Spin-Off",
+    "Rede de Parceiros do Técnico",
+    "Técnico Innovation Summit"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "7be9b8b0778f4e4f",
+   "title_held": true,
+   "date": "2026-02-03T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Lab2Market@Técnico",
+    "Sessão de Lançamento",
+    "Técnico Innovation Summit",
+    "Transferência de Tecnologia"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "73cbda383d0aaf4a",
+   "title_held": true,
+   "date": "2026-02-03T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Jornadas Pedagógicas Inov@U",
+    "Universidade de Lisboa"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "b5cf18cae42ecc4a",
+   "title_held": true,
+   "date": "2026-02-03T11:11:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "MOOC Técnico",
+    "“InclusiveFuture: a whole school approach”"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "3de0b7529fe0b88f",
+   "title_held": true,
+   "date": "2026-02-03T18:28:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Tempestade Kristin",
+    "Calamidades",
+    "Apoios e Incentivos"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f794ff377729bc0d",
+   "title_held": true,
+   "date": "2026-02-04T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Biblioteca do Instituto Superior Técnico (BIST)",
+    "Webinar",
+    "“Citação e bibliografia com o Zotero”"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "a330c15a0299a792",
+   "title_held": true,
+   "date": "2026-02-04T11:24:24.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Dia dos Mestrados",
+    "Dia dos Mestrados do Técnico",
+    "Mestrados (2.º Ciclo)",
+    "Oferta formativa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "35e29690f53acc86",
+   "title_held": true,
+   "date": "2026-02-04T11:38:49.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Núcleos de Estudantes do Técnico",
+    "Semanas das Carreiras do Técnico",
+    "Técnico Career Weeks"
+   ],
+   "topics": [
+    "education",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d4b84c75495498c7",
+   "title_held": true,
+   "date": "2026-02-04T15:36:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Bolsas de Estudo",
+    "Bolsas de Estudo Quadrante",
+    "Engenharia Civil"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7ad481d7bad79756",
+   "title_held": true,
+   "date": "2026-02-05T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Dia Aberto M23",
+    "Universidade de Lisboa"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "4ca64045bb022894",
+   "title_held": true,
+   "date": "2026-02-05T10:17:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0a60fcc2cec20eac",
+   "title_held": true,
+   "date": "2026-02-05T10:35:23.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Comunidade IST Spin-Off",
+    "Rede de Parceiros do Técnico",
+    "Rede Técnico Alumni",
+    "Startups",
+    "Técnico Innovation Summit"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "1aefbbbfd5be3f55",
+   "title_held": true,
+   "date": "2026-02-05T15:38:16.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1b7443ced0321af6",
+   "title_held": true,
+   "date": "2026-02-06T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Camerata de Estudantes do Instituto Superior Técnico",
+    "Concerto de Música de Câmara"
+   ],
+   "topics": [
+    "education",
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "16ebcfbe152e0a84",
+   "title_held": true,
+   "date": "2026-02-06T14:20:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d6daec36b23e452f",
+   "title_held": true,
+   "date": "2026-02-06T15:56:56.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Lab2Market@Técnico",
+    "Lab2Market@Técnico 2026",
+    "Técnico Innovation Summit"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "3165f3cb73734f80",
+   "title_held": true,
+   "date": "2026-02-06T19:03:09.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Cooperação"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2d246bfcd233277d",
+   "title_held": true,
+   "date": "2026-02-07T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Engenharia Eletrotécnica e de Computadores",
+    "hackathon sobre Telecomunicações",
+    "Telethon"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "town": "lisboa",
+ "week": "2026-W21",
+ "count": 22,
+ "tech": 6,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "10f85b07f316e3cb",
+   "title_held": true,
+   "date": "2026-05-18T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Liderança Política e Grandes Desafios Sociais: O papel das competências em Gestão\"",
+    "Centro de Estudos de Gestão do Instituto Superior Técnico (CEGIST)",
+    "Ciclo de Seminários",
+    "Gustavo Cordeiro",
+    "Seminário CEGIST"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "536970313ec594e3",
+   "title_held": true,
+   "date": "2026-05-18T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "C2TN",
+    "Campus Loures",
+    "CeFEMA",
+    "IT",
+    "Training School 2026: AccelMAPs"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "68c777a9ab20a130",
+   "title_held": true,
+   "date": "2026-05-18T11:46:02.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Candidaturas",
+    "Observatório de Boas Práticas do Instituto Superior Técnico",
+    "ObservIST"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7db3e46938b84b9b",
+   "title_held": true,
+   "date": "2026-05-18T15:36:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Competição 3 Minutos de Tese",
+    "Engenharia Civil no Investigação e Inovação em Engenharia Civil para a Sustentabilidade (CERIS)",
+    "Instituto de Bioengenharia e Biociências (iBB)",
+    "Instituto de Sistemas e Robótica (ISR-Lisboa)"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "687c93c8d3ecbe48",
+   "title_held": true,
+   "date": "2026-05-19T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro para a Inovação em Território Urbanismo e Arquitetura (CiTUA)",
+    "Jacopo Tosi",
+    "VitaC",
+    "“GREEN-BIM: BIM-LCA integration workflow for sustainability performance of new construction projects”"
+   ],
+   "topics": [
+    "innovation",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a3b44c85e60c932a",
+   "title_held": true,
+   "date": "2026-05-19T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Comunidade IST Spin-Off",
+    "Pedro Saleiro",
+    "Priberam Machine Learning Lunch Seminar",
+    "“Computer Use: The Last Frontier of LLM Agents”"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "8c881cd623032743",
+   "title_held": true,
+   "date": "2026-05-19T09:20:37.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "BEST Lisboa",
+    "Local Event on Education",
+    "Técnico Innovation Center powered by Fidelidade"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "50356fecbddc6203",
+   "title_held": true,
+   "date": "2026-05-19T15:40:56.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Empreendedorismo",
+    "INESC-ID",
+    "Instituto de Tecnologias Interativas (ITI)",
+    "Red Bull Basement Portugal",
+    "Técnico Innovation Center powered by Fidelidade"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "2f31a8d8b4c1e64c",
+   "title_held": true,
+   "date": "2026-05-20T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Astro",
+    "Centro de Astrofísica e Gravitação (CENTRA)",
+    "Encontros Espaciais",
+    "Núcleo de Física do Instituto Superior Técnico (NFIST)",
+    "Observação Solar"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "074fa8ef98965245",
+   "title_held": true,
+   "date": "2026-05-20T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Biblioteca do Instituto Superior Técnico (BIST)",
+    "Webinar",
+    "“Apresentações orais para estudantes de doutoramento”"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "58d9f81fdda6096f",
+   "title_held": true,
+   "date": "2026-05-20T12:14:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "BreastScreening-AI",
+    "Instituto de Sistemas e Robótica (ISR-Lisboa)",
+    "Inteligência Artificial",
+    "Spin-Off do Técnico"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "health"
+   ],
+   "tech": true
+  },
+  {
+   "id": "4bcc8d351bf694a0",
+   "title_held": true,
+   "date": "2026-05-20T15:11:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "AI4Gov-X",
+    "Cascade Funding Call",
+    "Espaços de Dados (DS - Data Spaces)",
+    "Inteligência Artificial (IA)",
+    "Técnico+ | Formação Avançada",
+    "Transformação da Governação Digital (DGT - Digital Governance Transformation)"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "governance"
+   ],
+   "tech": true
+  },
+  {
+   "id": "44169688a2bc981a",
+   "title_held": true,
+   "date": "2026-05-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Grupo de Teatro do Instituto Superior Técnico - GTIST",
+    "MAUSER"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "fb1c7b61e416ab93",
+   "title_held": true,
+   "date": "2026-05-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Fundo Técnico Alumni",
+    "Gala Técnico Alumni"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "672318f00a4dbdf7",
+   "title_held": true,
+   "date": "2026-05-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Universidade de Lisboa",
+    "“Experimenta o Futuro”"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "b272740f1a0fc771",
+   "title_held": true,
+   "date": "2026-05-21T09:12:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Departamento de Engenharia Civil. Arquitetura e Ambiente (DECivil)",
+    "Lição de jubilação"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f24ece043eb806f2",
+   "title_held": true,
+   "date": "2026-05-21T14:58:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Campus Oeiras",
+    "Dia Aberto do Técnico - Campus Oeiras",
+    "Dia da Família"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4ec1d8432495cd29",
+   "title_held": true,
+   "date": "2026-05-21T17:07:15.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Península de Setubal",
+    "Presidência LVT"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1e8e1eab20b005e0",
+   "title_held": true,
+   "date": "2026-05-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Concertos “à Pala”",
+    "Universidade de Lisboa",
+    "“Experimenta o Futuro”"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "7902f72c3a632b54",
+   "title_held": true,
+   "date": "2026-05-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Dia do Técnico"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5b6f5f83dc08cfa8",
+   "title_held": true,
+   "date": "2026-05-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Instituto de Plasmas e Fusão Nuclear (IPFN)",
+    "Instituto de Telecomunicações - IT",
+    "Quantum Information and Quantum Optics (QIQO) Lab",
+    "“Comunicações Quânticas e o Futuro das Comunicações Seguras em Portugal”"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "3e4c3d0c15d9cf5c",
+   "title_held": true,
+   "date": "2026-05-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Associação dos Estudantes do Instituto Superior Técnico (AEIST)",
+    "Junta de Freguesia do Areeiro",
+    "Serve the City",
+    "Técnico Futebol Clube",
+    "Técnico para Todos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  }
+ ]
+}

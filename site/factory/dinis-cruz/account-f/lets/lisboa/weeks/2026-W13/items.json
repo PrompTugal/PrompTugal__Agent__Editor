@@ -1,0 +1,531 @@
+{
+ "town": "lisboa",
+ "week": "2026-W13",
+ "count": 26,
+ "tech": 4,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "69a048e3f6990239",
+   "title_held": true,
+   "date": "2026-03-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Cerimónia de Tomada de Posse",
+    "Núcleo de Estudantes Africanos do Instituto Superior Técnico (NEAIST)",
+    "órgãos sociais"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "576bc36c9ee14c56",
+   "title_held": true,
+   "date": "2026-03-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "INESC-ID Distinguished Lecture",
+    "Mark Horowitz"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "499b6abf4a8e415e",
+   "title_held": true,
+   "date": "2026-03-23T09:51:47.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Engenharia Eletrotécnica e de Computadores",
+    "Jornadas de Engenharia Electrotécnica e de Computadores (JEEC)",
+    "Semana das Carreiras do Técnico"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "9fde3b3619b649f7",
+   "title_held": true,
+   "date": "2026-03-23T10:46:34.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Campus Alameda",
+    "Career Center",
+    "Career Training Workshops"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4b57ad8dc47e0244",
+   "title_held": true,
+   "date": "2026-03-23T11:20:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Lisboa 2030"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "451a91db7bc2f86e",
+   "title_held": true,
+   "date": "2026-03-23T11:51:39.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Associação de Antigos Alunos do Instituto Superior Técnico (AAAIST)",
+    "Bolsas Alumni Técnico",
+    "Cerimónia de Entrega de Bolsas",
+    "Fundo Solidário Alumni Técnico"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "401343042be43d64",
+   "title_held": true,
+   "date": "2026-03-23T15:08:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Concurso de Projetos de Inovação Pedagógica (PIP)",
+    "Modelo de Ensino e Práticas Pedagógicas"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1830e7c7fa1ee771",
+   "title_held": true,
+   "date": "2026-03-23T18:00:04.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "LVT +Cultura",
+    "Cultura"
+   ],
+   "topics": [
+    "education",
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b06f9994dec51706",
+   "title_held": true,
+   "date": "2026-03-24T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Governança da Transição Fiscal no Transporte Rodoviário\"",
+    "Centro para a Inovação em Território",
+    "Centro para a Inovação em Território. Urbanismo e Arquitetura (CiTUA)",
+    "Urbanismo e Arquitetura (CiTUA)",
+    "VitaC"
+   ],
+   "topics": [
+    "innovation",
+    "mobility",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d28b3ed809cedbef",
+   "title_held": true,
+   "date": "2026-03-24T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"What's in a speech token?\"",
+    "Ben Peters",
+    "Comunidade IST Spin-Off",
+    "Priberam Machine Learning Lunch Seminar"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "0367d5eaea3b66ca",
+   "title_held": true,
+   "date": "2026-03-25T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Gala do 10.º Aniversário",
+    "Núcleo de Estudantes de Engenharia Aeroespacial do Técnico (AeroTéc)"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6ba913ce876c3211",
+   "title_held": true,
+   "date": "2026-03-25T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "redeSAÚDE",
+    "Universidade de Lisboa",
+    "“Neuroses Coletivas: Desligar é assim tão difícil?”"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2f6b7ea472fb2497",
+   "title_held": true,
+   "date": "2026-03-25T00:30:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Programa EIC Pathfinder",
+    "Projetos de Investigação",
+    "segurança quântica"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "61ea07f46b0da194",
+   "title_held": true,
+   "date": "2026-03-25T10:28:31.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Junitec - Júnior Empresa do Instituto Superior Técnico",
+    "TecStorm"
+   ],
+   "topics": [
+    "education",
+    "environment",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "cae3d344a19ae79f",
+   "title_held": true,
+   "date": "2026-03-25T12:26:04.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Planeamento",
+    "Teresa Almeida",
+    "Plano de Recuperação e Resiliência (PRR)",
+    "PROT",
+    "Ordenamento do Território",
+    "Desenvolvimento Regional",
+    "CCDR LVT"
+   ],
+   "topics": [
+    "economy",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1c892e859683556a",
+   "title_held": true,
+   "date": "2026-03-25T12:35:14.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Inovação e Competitividade",
+    "Teresa Almeida",
+    "Lisboa 2030",
+    "Área Metropolitana de Lisboa (AML)",
+    "CCDR LVT",
+    "Região de Lisboa e Vale do Tejo (RLVT)"
+   ],
+   "topics": [
+    "innovation",
+    "mobility",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "fc2eb966b48a9155",
+   "title_held": true,
+   "date": "2026-03-26T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "minifloresta",
+    "Núcleo de Sustentabilidade do Instituto Superior Técnico´"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9414ac74d500d473",
+   "title_held": true,
+   "date": "2026-03-26T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Burnout\"",
+    "Conversas de Sofá",
+    "Programa de Promoção da Saúde Mental e do Bem-Estar",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6b15ec0f8624309b",
+   "title_held": true,
+   "date": "2026-03-26T10:49:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "PROT LOVT",
+    "Ordenamento do Território"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8582069cd6057d24",
+   "title_held": true,
+   "date": "2026-03-26T16:09:09.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Jornadas de Matemática",
+    "Núcleo de Estudantes de Matemática do Técnico (NMath)",
+    "Semanas das Carreiras",
+    "Time2Talk"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1abb69e9a50e4654",
+   "title_held": true,
+   "date": "2026-03-26T16:18:38.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Agricultura",
+    "Instituto de Engenharia Mecânica (IDMEC)",
+    "Projetos de Investigação",
+    "Robotics4Farmers",
+    "SiARA",
+    "Sustentabilidade"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "environment",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "aa47f0ab3cb48578",
+   "title_held": true,
+   "date": "2026-03-27T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Junior Empresa do Instituto Superior Técnico (JUNITEC)",
+    "TecStorm",
+    "TecSummit"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d0cc6f43455d4860",
+   "title_held": true,
+   "date": "2026-03-27T11:46:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Inovação Tecnológica",
+    "Programa Regional de Lisboa",
+    "Lisboa 2030",
+    "Apoios e Incentivos"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7da21b72ec31e18f",
+   "title_held": true,
+   "date": "2026-03-27T16:50:07.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Alumni",
+    "Alumni Talks",
+    "Dia Internacional da Mulher",
+    "Diversidade e Igualdade de Género"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "befe1538493c0931",
+   "title_held": true,
+   "date": "2026-03-27T17:29:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Campus Loures",
+    "Escola Doutoral"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "8cb65cee3859c18b",
+   "title_held": true,
+   "date": "2026-03-28T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Camerata de Estudantes do Técnico",
+    "Coro de Câmara da Universidade de Lisboa",
+    "Música na Universidade",
+    "“BACH ³”"
+   ],
+   "topics": [
+    "education",
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  }
+ ]
+}

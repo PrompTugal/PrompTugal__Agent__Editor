@@ -1,0 +1,393 @@
+{
+ "town": "lisboa",
+ "week": "2026-W08",
+ "count": 21,
+ "tech": 3,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "8b81ed7f9eeff7a7",
+   "title_held": true,
+   "date": "2026-02-16T10:00:27.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Católica Lisbon",
+    "Técnico+ | Formação Avançada",
+    "“Blockchain Web3 e Tokenização”"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "0d41554d066de420",
+   "title_held": true,
+   "date": "2026-02-16T11:49:12.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Unite! Research School",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "c3edd9b625d62872",
+   "title_held": true,
+   "date": "2026-02-16T11:58:18.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Comunidade do Técnico",
+    "Iniciativas solidárias."
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "f4ff1cd8c3ce2552",
+   "title_held": true,
+   "date": "2026-02-17T10:00:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Rede Alumni Técnico",
+    "Técnico Alumni Chapter Toronto"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "173b4b6f8bb503fe",
+   "title_held": true,
+   "date": "2026-02-18T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Aliança Unite!",
+    "“Oportunidades UNITE! – Assume o teu papel”"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "96b62787662a4f9e",
+   "title_held": true,
+   "date": "2026-02-18T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Fórum Mecânica",
+    "Jornadas de Engenharia Mecânica",
+    "MecanIST",
+    "Semana das Carreiras do Técnico"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "af7eca389756633f",
+   "title_held": true,
+   "date": "2026-02-18T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "JEAmbi",
+    "Jornadas de Engenharia do Ambiente",
+    "Núcleo de Estudantes de Engenharia do Ambiente (NEEA)",
+    "Semana das Carreiras do Técnico",
+    "Técnico Career Weeks"
+   ],
+   "topics": [
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0504c3515645204c",
+   "title_held": true,
+   "date": "2026-02-18T10:00:07.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "práticas pedagógicas",
+    "Prémio de Inovação Pedagógica da Universidade de Lisboa",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1b33287cc82ba0f5",
+   "title_held": true,
+   "date": "2026-02-18T11:00:29.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Ciclo de Conferências",
+    "Instituto de Sistemas e Robótica (ISR-Lisboa)",
+    "Inteligência Artificial",
+    "“A Inteligência artificial em interação com o mundo físico”",
+    "“Ética e Responsabilidade Social da IA”"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "74986536b42d200b",
+   "title_held": true,
+   "date": "2026-02-18T13:22:48.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "MOOC Técnico",
+    "“Epigenetics: Foundations & Human Health”"
+   ],
+   "topics": [
+    "health",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1817efc90e1f44f4",
+   "title_held": true,
+   "date": "2026-02-18T18:37:39.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Calamidades",
+    "Presidência LVT"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "32167259d31cfbbf",
+   "title_held": true,
+   "date": "2026-02-19T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Biblioteca do Instituto Superior Técnico (BIST)",
+    "Programa Literacias",
+    "“Workshop de LaTeX”"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "41cf1433363a31d8",
+   "title_held": true,
+   "date": "2026-02-19T18:25:23.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "f535825cb529f3c1",
+   "title_held": true,
+   "date": "2026-02-20T10:51:27.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Lisboa 2030",
+    "Incentivos à Comunicação Social",
+    "Cultura",
+    "Programa Regional de Lisboa",
+    "Apoios e Incentivos"
+   ],
+   "topics": [
+    "culture",
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "08a00b56477c322f",
+   "title_held": true,
+   "date": "2026-02-20T10:52:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e38d0886747ec862",
+   "title_held": true,
+   "date": "2026-02-20T11:11:03.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "75494097234db096",
+   "title_held": true,
+   "date": "2026-02-20T11:42:59.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "0867a4e1c804dd41",
+   "title_held": true,
+   "date": "2026-02-20T11:59:17.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c2e8b2dbfefa3b4a",
+   "title_held": true,
+   "date": "2026-02-20T13:46:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Associação dos Antigos Alunos do Instituto Superior Técnico (AAAIST)",
+    "Cerimónia de Tomada de Posse",
+    "Rede alumni do Técnico"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b605099cad6a8a34",
+   "title_held": true,
+   "date": "2026-02-20T17:40:54.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "JEAmbi",
+    "Jornadas de Engenharia do Ambiente",
+    "Núcleo de Estudantes de Engenharia do Ambiente (NEEA)",
+    "Semana das Carreiras do Técnico"
+   ],
+   "topics": [
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "367cf3b78caebf24",
+   "title_held": true,
+   "date": "2026-02-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Música na Universidade",
+    "Universidade de Lisboa",
+    "“Orquestra ao Vivo e a Cores”"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "town": "braga",
+ "region": "Norte",
+ "first_pass": "official and first-party sources only, no news organisations",
+ "sources": [
+  {
+   "name": "Universidade do Minho",
+   "type": "university",
+   "home": "https://www.uminho.pt/",
+   "host": "www.uminho.pt",
+   "status": "no_feed",
+   "reason": "home page read; no RSS or Atom feed found, no sitemap in robots.txt",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:48:22.188Z"
+  },
+  {
+   "name": "INL International Iberian Nanotechnology Laboratory",
+   "type": "research",
+   "home": "https://inl.int/",
+   "host": "inl.int",
+   "status": "feed_empty",
+   "reason": "feed found but no items parsed",
+   "method": "rss",
+   "feeds": [
+    "https://inl.int/feed/",
+    "https://inl.int/news/feed/"
+   ],
+   "sitemaps": [
+    "https://inl.int/sitemap_index.xml"
+   ],
+   "robots": {
+    "disallow_count": 10,
+    "disallows_all": false,
+    "blocks_all_for": [
+     "semrushbot",
+     "ahrefsbot",
+     "mj12bot",
+     "dotbot",
+     "petalbot",
+     "gptbot",
+     "oai-searchbot",
+     "chatgpt-user",
+     "ccbot",
+     "claudebot",
+     "claude-web",
+     "anthropic-ai",
+     "perplexitybot",
+     "bytespider",
+     "amazonbot",
+     "applebot-extended",
+     "google-extended"
+    ]
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:42:22.745Z"
+  },
+  {
+   "name": "Startup Braga",
+   "type": "startup_hub",
+   "home": "https://www.startupbraga.com/",
+   "host": "www.startupbraga.com",
+   "status": "no_feed",
+   "reason": "home page read; no RSS or Atom feed found, no sitemap in robots.txt",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:42:31.196Z"
+  },
+  {
+   "name": "Câmara Municipal de Braga",
+   "type": "council",
+   "home": "https://www.cm-braga.pt/",
+   "host": "www.cm-braga.pt",
+   "status": "usable_feed",
+   "reason": null,
+   "method": "rss",
+   "feeds": [
+    "https://www.cm-braga.pt/script/feed.php?id=1",
+    "https://www.cm-braga.pt/script/feed.php?id=2"
+   ],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 10,
+   "probed_at": "2026-12-02T02:43:20.956Z"
+  },
+  {
+   "name": "Braga Municipal Investment / InvestBraga",
+   "type": "agency",
+   "home": "https://www.investbraga.com/",
+   "host": "www.investbraga.com",
+   "status": "no_feed",
+   "reason": "home page read; no RSS or Atom feed found, no sitemap in robots.txt",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:42:28.682Z"
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "town": "lisboa",
+ "week": "2026-W44",
+ "count": 19,
+ "tech": 9,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "c347295547fd7770",
+   "title_held": true,
+   "date": "2026-10-26T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "MagiX",
+    "Mês Europeu da Inovação em IA",
+    "Técnico+ | Formação Avançada",
+    "Webinar",
+    "“AI Lifelong Learning and Critical Thinking”"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "4e82dee6bf4211f4",
+   "title_held": true,
+   "date": "2026-10-26T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro para a Inovação em Território. Urbanismo e Arquitetura (CiTUA)",
+    "Cidade dos 15 Minutos",
+    "Driving Urban Transitions (DUT)",
+    "“Construindo a Cidade da Proximidade”"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "11e879dd68645ced",
+   "title_held": true,
+   "date": "2026-10-26T09:52:10.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Centro de Engenharia e Tecnologia Naval e Oceânica (CENTEC)",
+    "International Science and Technology Cooperation Award"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f65673bf753c0146",
+   "title_held": true,
+   "date": "2026-10-26T10:08:38.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Centro de Matemática Computacional e Estocástica (CEMAT)",
+    "Microrganismos",
+    "modelação matemática",
+    "Programa Doutoral em Matemática",
+    "Projetos de Investigação",
+    "Saúde"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "health",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "7f590c1ef89198f6",
+   "title_held": true,
+   "date": "2026-10-26T11:57:09.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Recursos Humanos",
+    "Recrutamento",
+    "avisos"
+   ],
+   "topics": [
+    "education",
+    "culture",
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bd3e84284975e33f",
+   "title_held": true,
+   "date": "2026-10-26T15:55:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Concurso Nacional de Acesso (CNAES)",
+    "Licenciaturas (1.º Ciclo)",
+    "Novos Estudantes",
+    "Oferta formativa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1136ca73922f0ff8",
+   "title_held": true,
+   "date": "2026-10-27T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro de Engenharia e Tecnologia Naval e Oceânica (CENTEC)",
+    "EMship Week",
+    "EMship+ International Master in Advanced Design of Sustainable Ships and Offshore Structures"
+   ],
+   "topics": [
+    "tech",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "ea276d4d65491d95",
+   "title_held": true,
+   "date": "2026-10-27T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro para a Inovação em Território",
+    "Fostering Blind People's Well-Being: Multisensory Sun Shelters in Green and Blue Spaces",
+    "Fundação para a Ciência e a Tecnologia (FCT)",
+    "Projeto SHADE",
+    "Urbanismo e Arquitetura (CiTUA)"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "1fef52fa32a84581",
+   "title_held": true,
+   "date": "2026-10-27T11:23:01.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Departamento de Física",
+    "IST Distinguished Lecture",
+    "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+    "RTBEAMTECH"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "77ceb3db1d53d926",
+   "title_held": true,
+   "date": "2026-10-27T13:52:25.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Alumni",
+    "Países Baixos",
+    "Técnico Alumni Chapter"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "73e64a0f22c9c183",
+   "title_held": true,
+   "date": "2026-10-28T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Sessão de boas-vindas aos novos estudantes de doutoramento",
+    "Técnico Doctoral School"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2533edf2727bbe53",
+   "title_held": true,
+   "date": "2026-10-28T12:12:08.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Associação do Pessoal do Instituto Superior Técnico (APIST)",
+    "Chamada para expositores",
+    "Mercado de Natal"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ab2a51803eaf7279",
+   "title_held": true,
+   "date": "2026-10-28T15:14:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Agência Espacial Europeia (ESA)",
+    "CESAER",
+    "CESAER Annual Meetings"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c4fcc5d30e8b9151",
+   "title_held": true,
+   "date": "2026-10-29T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "minifloresta",
+    "Núcleo de Sustentabilidade do Instituto Superior Técnico´",
+    "Oficina de carpintaria",
+    "Urbem"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "89e3ef8771f64fd6",
+   "title_held": true,
+   "date": "2026-10-29T15:39:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Instituto de Sistemas e Robótica (ISR)",
+    "Instituto de Tecnologias Interativas (ITI)",
+    "Núcleo de Estudantes de Eletrónica (N3E)",
+    "Spin-Offs",
+    "Web Summit"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "3a825f6bb0fde7ff",
+   "title_held": true,
+   "date": "2026-10-29T18:19:38.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Presidência LVT",
+    "Oeste",
+    "Médio Tejo",
+    "Lezíria do Tejo"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "242e3a49ecb9f46b",
+   "title_held": true,
+   "date": "2026-10-30T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "BEST Lisboa",
+    "Board of European Students of Technology (BEST)",
+    "Reunião regional"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "b4e56fc2d1562513",
+   "title_held": true,
+   "date": "2026-10-30T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Concerto da Universidade de Lisboa",
+    "Nordwestdeutsche Philharmonie",
+    "“Europa Sinfónica”"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "7be6c0813305da34",
+   "title_held": true,
+   "date": "2026-10-30T13:24:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "desastres naturais",
+    "Escolha do Público 2026",
+    "Prémios Europeus Regiostars",
+    "projeto AGEO – Plataforma Atlântica para a Gestão do Risco Geológico"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  }
+ ]
+}

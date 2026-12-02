@@ -1,0 +1,42 @@
+{
+ "town": "faro",
+ "week": "2026-W44",
+ "count": 3,
+ "tech": 0,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "c02815b4b71313fc",
+   "title_held": true,
+   "date": "2026-10-26T10:09:02.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-alg.pt",
+   "source_name": "CCDR Algarve",
+   "source_type": "regional_body",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "b8a9ce5f53f6703f",
+   "title_held": true,
+   "date": "2026-10-26T13:55:19.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-alg.pt",
+   "source_name": "CCDR Algarve",
+   "source_type": "regional_body",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "4e5d560daf53fe18",
+   "title_held": true,
+   "date": "2026-10-26T16:23:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-alg.pt",
+   "source_name": "CCDR Algarve",
+   "source_type": "regional_body",
+   "topics": [],
+   "tech": false
+  }
+ ]
+}

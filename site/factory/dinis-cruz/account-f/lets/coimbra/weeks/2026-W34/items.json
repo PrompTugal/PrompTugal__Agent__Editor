@@ -1,0 +1,133 @@
+{
+ "town": "coimbra",
+ "week": "2026-W34",
+ "count": 8,
+ "tech": 0,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "e23927924f7b0c70",
+   "title_held": true,
+   "date": "2026-08-17T15:19:14.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6f985aaeb1384601",
+   "title_held": true,
+   "date": "2026-08-18T12:00:40.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6957313005fa2498",
+   "title_held": true,
+   "date": "2026-08-19T12:59:16.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8524069830773039",
+   "title_held": true,
+   "date": "2026-08-20T14:51:37.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0954a89e33d02281",
+   "title_held": true,
+   "date": "2026-08-21T11:01:39.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c17392e98caf9306",
+   "title_held": true,
+   "date": "2026-08-21T16:00:34.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "29779ddf1e5d67a1",
+   "title_held": true,
+   "date": "2026-08-22T14:20:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d4e4993f44591812",
+   "title_held": true,
+   "date": "2026-08-23T14:22:46.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  }
+ ]
+}

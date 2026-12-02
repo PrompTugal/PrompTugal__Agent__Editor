@@ -1,0 +1,579 @@
+{
+ "town": "lisboa",
+ "week": "2026-W28",
+ "count": 26,
+ "tech": 11,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "c0ce9b3e3cd61ed5",
+   "title_held": true,
+   "date": "2026-07-06T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Engenharia Química",
+    "Estágios de Verão"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "d472f1bc8f5d8ffe",
+   "title_held": true,
+   "date": "2026-07-06T12:10:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Fundos Europeus",
+    "Portugal 2030"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "37a1138b751c1d8c",
+   "title_held": true,
+   "date": "2026-07-06T14:00:03.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Engenharia Civil",
+    "Federação Internacional do Betão Estrutural (fib)",
+    "Instituto de Investigação e Inovação em Engenharia Civil para a Sustentabilidade (CEris)"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "153d0fffde5528e9",
+   "title_held": true,
+   "date": "2026-07-06T15:51:23.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Academia das Ciências de Lisboa"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "64b2ab6327980cf8",
+   "title_held": true,
+   "date": "2026-07-07T11:12:44.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Concurso de Apoio às Atividades Extracurriculares dos Núcleos de Estudantes do Técnico (CA2ECTécnico)",
+    "IP Talks",
+    "Núcleos de Estudantes do Técnico",
+    "Programa Digital+"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "0e54e5903caabe2f",
+   "title_held": true,
+   "date": "2026-07-07T13:38:22.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Axians",
+    "BNP Paribas",
+    "Brisa",
+    "Celfocus",
+    "Deloitte",
+    "Fidelidade",
+    "McKinsey",
+    "NOS",
+    "NTT DATA",
+    "Prémio de Mérito Axians em Otimização e Algoritmos",
+    "Prémio de Mérito BNP Paribas em Introdução à Matemática Financeira",
+    "Prémio de Mérito BNP Paribas para o Mestrado em Engenharia Informática e de Computadores",
+    "Prémio de Mérito Brisa em Estimação e Controlo Preditivo Distribuído",
+    "Prémio de Mérito Celfocus em Aprendizagem Automática",
+    "Prémio de Mérito Celfocus em Engenharia de Software",
+    "Prémio de Mérito Deloitte em Arquitetura de Software",
+    "Prémio de Mérito Deloitte em Ciência de Dados",
+    "Prémio de Mérito Deloitte para o Melhor Estudante de MEEC AP - Telecomunicações",
+    "Prémio de Mérito Fidelidade - FidAward in Engenharia Informática e de Computadores",
+    "Prémio de Mérito Fidelidade - FidAward in Spoken Language Processing",
+    "Prémio de Mérito McKinsey Cálculo Diferencial e Integral III",
+    "Prémio de Mérito NOS em Computação Paralela e Distribuída",
+    "Prémio de Mérito NTT DATA em Aprendizagem",
+    "Prémio de Mérito SKK em Energia e Sustentabilidade",
+    "Prémio de Mérito Tekever em Engenharia Aeroespacial",
+    "Prémio de Mérito Vodafone em Redes Móveis e Internet das Coisas",
+    "Prémios de Mérito",
+    "Rede de Parceiros do Técnico",
+    "SKK",
+    "TEKEVER",
+    "Vodafone"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "environment",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "bdd9c2a2ea70ddfa",
+   "title_held": true,
+   "date": "2026-07-07T15:19:19.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Presidência LVT"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ac15ad01494439d0",
+   "title_held": true,
+   "date": "2026-07-07T15:25:56.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "2.º fase",
+    "Embaixadores da Universidade de Lisboa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d2f7f8313f44f545",
+   "title_held": true,
+   "date": "2026-07-07T16:00:26.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Departamento de Engenharia Eletrotécnica e de Computadores",
+    "ElectroDay",
+    "Formula Student Técnico (FST Lisboa)",
+    "Licenciatura em Engenharia Aeroespacial",
+    "Licenciatura em Engenharia Eletrotécnica e de Computadores",
+    "Projecto de Sustentabilidade Energética Móvel (PSEM)",
+    "Projeto Integrador de 1.º Ciclo (PIC)",
+    "Técnico Innovation Center"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "6369cbca0af2c205",
+   "title_held": true,
+   "date": "2026-07-08T09:00:03.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Empreendedorismo e Inovação",
+    "European Innovation Academy (EIA)",
+    "Rede de Parceiros do Técnico",
+    "Transferência de Tecnologia"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "fa562f00dd71bda2",
+   "title_held": true,
+   "date": "2026-07-08T10:44:44.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "AMALIA (Assistente Multimodal Automático de Linguagem com Inteligência Artificial)",
+    "Escola Doutoral do Técnico",
+    "Unbabel"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "3e871ae500786246",
+   "title_held": true,
+   "date": "2026-07-08T13:02:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Departamento de Engenharia Civil. Arquitetura e Ambiente (DECivil)",
+    "Museu de Engenharia Civil"
+   ],
+   "topics": [
+    "environment",
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "15396a4e32cd90df",
+   "title_held": true,
+   "date": "2026-07-08T15:24:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "f09ee976a24b4803",
+   "title_held": true,
+   "date": "2026-07-08T15:28:45.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "205c9e8564a462a6",
+   "title_held": true,
+   "date": "2026-07-09T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Campus Oeiras",
+    "Jogália 2026",
+    "Laboratório de Apoio à Gestão de Actividades Extracurriculares dos Estudantes (LAGE2)",
+    "NexEra"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "92878950f53b53b9",
+   "title_held": true,
+   "date": "2026-07-09T11:41:42.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Ambiente"
+   ],
+   "topics": [
+    "education",
+    "environment",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e3cc8d70855e85f2",
+   "title_held": true,
+   "date": "2026-07-09T14:57:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Accenture",
+    "Rede de Parceiros do Técnico"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "3953ab1a056b26a0",
+   "title_held": true,
+   "date": "2026-07-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Camerata de Estudantes do Instituto Superior Técnico",
+    "récita \"Uma Flauta Mágica\""
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4e40c28fca44e4fe",
+   "title_held": true,
+   "date": "2026-07-10T08:17:58.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "5G Nanosatellite",
+    "Argus",
+    "Ariane 6",
+    "Campus Oeiras",
+    "Instituto de Engenharia de Sistemas e Computadores – Investigação e Desenvolvimento (INESC-ID)",
+    "Instituto de Engenharia Mecânica (IDMEC)",
+    "Instituto de Sistemas e Robótica (ISR-Lisboa)",
+    "Instituto de Telecomunicações - IT",
+    "IST NanosatLab",
+    "ISTSat-1",
+    "Lisbon Student Satellite Team (LISAT)"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "b27cf300b9b3d60e",
+   "title_held": true,
+   "date": "2026-07-10T08:19:02.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Fórum Mecânica (NEMIST)",
+    "Núcleo de Apoio ao Estudante (NAPE)",
+    "Núcleo de Estudantes de Arquitetura (NucleAR)",
+    "Núcleo de Física do Instituto Superior Técnico (NFIST)",
+    "Núcleos de Estudantes do Técnico",
+    "Verão na ULisboa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a730c83f3c19c38f",
+   "title_held": true,
+   "date": "2026-07-10T09:00:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Dislexia",
+    "Dyscovery",
+    "EdTech",
+    "Inclusão",
+    "Júnior Empresas do Instituto Superior Técnico (Junitec)",
+    "Licenciatura em Engenharia Aeroespacial",
+    "Mestrado de Engenharia e Gestão da Energia",
+    "Mestrado em Engenharia Biomédica",
+    "Mestrado em Engenharia Informática e de Computadores"
+   ],
+   "topics": [
+    "tech",
+    "health",
+    "education",
+    "environment",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "1cc0734daa825782",
+   "title_held": true,
+   "date": "2026-07-10T12:37:02.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Núcleo de Estudantes Africanos do Instituto Superior Técnico (NEAIST)",
+    "“Lusofonia na Era Digital”"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "b3ac61f979e669d5",
+   "title_held": true,
+   "date": "2026-07-10T13:33:03.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Fundos Europeus",
+    "Portugal 2030"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "135da901aa44f793",
+   "title_held": true,
+   "date": "2026-07-11T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Coro Infanto‑Juvenil",
+    "Música na Universidade",
+    "Universidade de Lisboa",
+    "“Chiaro Scuro”"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "fad59a2877423f19",
+   "title_held": true,
+   "date": "2026-07-11T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "INOV – INESC",
+    "Prémio FAQtos",
+    "“As Radiofrequências em Ação”"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a3f757affdd0e64b",
+   "title_held": true,
+   "date": "2026-07-11T09:00:34.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Automação",
+    "Campus Loures",
+    "Centro de Ciências e Tecnologias Nucleares (C2TN)",
+    "Centro de Física e Engenharia de Materiais Avançados (CeFEMA)",
+    "Doutoramento em Engenharia de Materiais do Técnico",
+    "Engenharia de Materiais",
+    "Instituto de Telecomunicações - IT",
+    "Inteligência Artificial",
+    "Training School AccelMAPs"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "environment"
+   ],
+   "tech": true
+  }
+ ]
+}

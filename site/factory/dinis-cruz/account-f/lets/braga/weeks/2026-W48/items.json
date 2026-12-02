@@ -1,0 +1,109 @@
+{
+ "town": "braga",
+ "week": "2026-W48",
+ "count": 8,
+ "tech": 1,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "1809ee222d591325",
+   "title_held": true,
+   "date": "2026-11-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-braga.pt",
+   "source_name": "Câmara Municipal de Braga",
+   "source_type": "council",
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6218d5252bee25a3",
+   "title_held": true,
+   "date": "2026-11-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-braga.pt",
+   "source_name": "Câmara Municipal de Braga",
+   "source_type": "council",
+   "topics": [
+    "tech",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f8e7321c2206607a",
+   "title_held": true,
+   "date": "2026-11-25T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-braga.pt",
+   "source_name": "Câmara Municipal de Braga",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7a269c6f16ad8c8d",
+   "title_held": true,
+   "date": "2026-11-26T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-braga.pt",
+   "source_name": "Câmara Municipal de Braga",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "75e8b9a9b5c612d3",
+   "title_held": true,
+   "date": "2026-11-26T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-braga.pt",
+   "source_name": "Câmara Municipal de Braga",
+   "source_type": "council",
+   "topics": [
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "598719a76bfda35d",
+   "title_held": true,
+   "date": "2026-11-27T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-braga.pt",
+   "source_name": "Câmara Municipal de Braga",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "94d5acef625fdead",
+   "title_held": true,
+   "date": "2026-11-27T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-braga.pt",
+   "source_name": "Câmara Municipal de Braga",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "be887a5f3db5c2ae",
+   "title_held": true,
+   "date": "2026-11-29T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-braga.pt",
+   "source_name": "Câmara Municipal de Braga",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  }
+ ]
+}

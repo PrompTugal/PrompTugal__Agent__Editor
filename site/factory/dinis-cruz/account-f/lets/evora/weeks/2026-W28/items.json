@@ -1,0 +1,189 @@
+{
+ "town": "evora",
+ "week": "2026-W28",
+ "count": 11,
+ "tech": 0,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "6249f5e15a116f95",
+   "title_held": true,
+   "date": "2026-07-07T16:16:14.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c6105dba7458f8a7",
+   "title_held": true,
+   "date": "2026-07-09T11:14:37.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "90a76616f27f61b7",
+   "title_held": true,
+   "date": "2026-07-09T11:30:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "education",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2e30d1f2c8575ca6",
+   "title_held": true,
+   "date": "2026-07-09T12:44:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "985c04afa9f147cb",
+   "title_held": true,
+   "date": "2026-07-09T14:00:10.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a5e5de837f7ab0ab",
+   "title_held": true,
+   "date": "2026-07-09T15:44:07.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "50f33395e5ce362b",
+   "title_held": true,
+   "date": "2026-07-10T10:08:36.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c2650eaf64e0331f",
+   "title_held": true,
+   "date": "2026-07-10T11:42:38.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6d8996371de221bb",
+   "title_held": true,
+   "date": "2026-07-10T13:02:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "health",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b7116f17337c3a87",
+   "title_held": true,
+   "date": "2026-07-10T14:53:51.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d2066bc6d1457986",
+   "title_held": true,
+   "date": "2026-07-10T16:03:59.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  }
+ ]
+}

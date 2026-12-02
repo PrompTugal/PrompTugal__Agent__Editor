@@ -1,0 +1,481 @@
+{
+ "town": "lisboa",
+ "week": "2026-W04",
+ "count": 24,
+ "tech": 5,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "9d8e08f8ef40bc37",
+   "title_held": true,
+   "date": "2026-01-19T10:30:46.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Departamento de Física",
+    "Eric Mazur",
+    "Física Experimental"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "09e8180c04296b00",
+   "title_held": true,
+   "date": "2026-01-20T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro de Ciências e Tecnologias Nucleares (C²TN)",
+    "Seminário da Academia C²TN",
+    "“To Each Metal Its Chelator"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "health"
+   ],
+   "tech": true
+  },
+  {
+   "id": "3f12fa2de87eca0e",
+   "title_held": true,
+   "date": "2026-01-20T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro para a Inovação em Território Urbanismo e Arquitetura (CiTUA)",
+    "“The Paradox of Expected Transformations\""
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "aa050e0d63c73a2c",
+   "title_held": true,
+   "date": "2026-01-20T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro para a Inovação em Território",
+    "Urbanismo e Arquitetura (CiTUA)",
+    "VitaC"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5ee90ec7ce3b1654",
+   "title_held": true,
+   "date": "2026-01-20T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "GALP",
+    "Técnico ProtoLab powered by Galp"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "2dc08ac4641b6725",
+   "title_held": true,
+   "date": "2026-01-20T12:02:03.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Acolhimento",
+    "Candidaturas",
+    "Núcleo de Apoio ao Estudante (NAPE)",
+    "Programa Mentorado"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "75b1a3cb0d86bd68",
+   "title_held": true,
+   "date": "2026-01-20T16:17:04.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Aprendizagem ativa",
+    "Eric Mazur",
+    "Física Experimental",
+    "Peer Instruction",
+    "Técnico Innovation Center powered by Fidelidade"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ac128ffb9e0f230b",
+   "title_held": true,
+   "date": "2026-01-21T10:00:58.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Boas Práticas",
+    "ObservIST"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8b0b88181fb6e653",
+   "title_held": true,
+   "date": "2026-01-21T12:09:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Formação Pedagógica",
+    "Observação de aulas",
+    "projeto “Observar e Aprender”",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f78776b622f2b367",
+   "title_held": true,
+   "date": "2026-01-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5cd5e8e0af4dcc6a",
+   "title_held": true,
+   "date": "2026-01-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro de Recursos Naturais e Ambiente (CERENA)",
+    "PhD Day CERENA"
+   ],
+   "topics": [
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "acbb6dac1fb178fc",
+   "title_held": true,
+   "date": "2026-01-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "GALP",
+    "i.Talks Técnico",
+    "Inovação e Futuro no Retail Lab"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5d3a0621e0581d44",
+   "title_held": true,
+   "date": "2026-01-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "redeAGRO",
+    "Universidade de Lisboa",
+    "“Technological advances in agriculture and animal production: A look into the future”"
+   ],
+   "topics": [
+    "tech",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "5d1675f2d051f905",
+   "title_held": true,
+   "date": "2026-01-22T09:52:45.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "BEST Entrepreneurship Experience (BEE)",
+    "BEST Lisboa",
+    "Empreendedorismo"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "567e0b83bf8a1fd2",
+   "title_held": true,
+   "date": "2026-01-22T10:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Agência Espacial Europeia (ESA)",
+    "ESTHER",
+    "Instituto de Plasmas e Fusão Nuclear (IPFN)",
+    "Projetos de Investigação"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d3cb2ec881b95843",
+   "title_held": true,
+   "date": "2026-01-22T14:53:58.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "GALP",
+    "Núcleos de Estudantes",
+    "Prototipagem",
+    "Técnico ProtoLab by Galp"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "abd6b1e9fecefe07",
+   "title_held": true,
+   "date": "2026-01-22T15:27:10.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Lab2Market @Técnico",
+    "Transferência de Tecnologia"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "bc1bae9b556dda64",
+   "title_held": true,
+   "date": "2026-01-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Arte",
+    "Instituto de Sistemas e Robótica (ISR-Lisboa)",
+    "Neurociência",
+    "“A Inteligência artificial em interação no mundo físico”"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "health",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "784122550745f692",
+   "title_held": true,
+   "date": "2026-01-23T09:01:08.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Biblioteca do Instituto Superior Técnico",
+    "IST Press",
+    "Prémio Literário “Who owns our knowledge?\""
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ee18c125c045df41",
+   "title_held": true,
+   "date": "2026-01-23T09:08:36.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "IP Talks",
+    "Patentes",
+    "Propriedade Inteletual"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c29ad79a0742a518",
+   "title_held": true,
+   "date": "2026-01-23T11:09:56.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Ranking THE by subject",
+    "Times Higher Education"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "465307104c40394b",
+   "title_held": true,
+   "date": "2026-01-23T16:31:19.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "cb5dca72b0ffc695",
+   "title_held": true,
+   "date": "2026-01-23T16:35:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "3 Minutos de Tese (3MT)",
+    "Competição 3 Minutos de Tese",
+    "Estudantes de doutoramento",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "943086a1f89925d4",
+   "title_held": true,
+   "date": "2026-01-24T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Música na Universidade",
+    "Universidade de Lisboa",
+    "“In Noctem”"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  }
+ ]
+}

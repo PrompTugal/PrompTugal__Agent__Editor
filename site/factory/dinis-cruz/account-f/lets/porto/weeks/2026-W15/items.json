@@ -1,0 +1,1303 @@
+{
+ "town": "porto",
+ "week": "2026-W15",
+ "count": 76,
+ "tech": 4,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "649a3e2d75b13d06",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-06T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e4cf801fafed899d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-06T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "environment",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1735a509bb02b58c",
+   "title_held": true,
+   "date": "2026-04-06T23:19:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Ciência e Inovação",
+    "Destaques",
+    "Destaques site U.Porto",
+    "Notícias",
+    "cancro",
+    "ciência",
+    "efemérides",
+    "i3S",
+    "inovação",
+    "saúde"
+   ],
+   "topics": [
+    "innovation",
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e2eea5032aa222b0",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-07T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "1327096caf010709",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-07T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "9933c652e6298858",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-07T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "e9945ca46004db28",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-07T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5f365d39d0e81a3a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-07T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4840cbab9283c5a1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-07T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "3a1fc0996e47ee1f",
+   "title_held": true,
+   "date": "2026-04-07T00:29:15.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Destaques",
+    "Notícias",
+    "efemérides",
+    "FPCEUP"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bb1168c4c8cbbbb8",
+   "title_held": true,
+   "date": "2026-04-07T07:00:33.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Cultura",
+    "Notícias",
+    "artes",
+    "Casa Comum",
+    "desenho",
+    "exposições"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "8bef866ed23f4fc9",
+   "title_held": true,
+   "date": "2026-04-07T07:08:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Mérito",
+    "Notícias",
+    "Dia da Universidade",
+    "Dia da Universidade 2026",
+    "FCUP",
+    "Inteligência Artificial e Ciência de Dados",
+    "Prémio Incentivo",
+    "Prémio Incentivo 2026",
+    "prémios"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "69512e15227c2300",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ee80b16a3703110d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4347af3d1be3e7a1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "innovation",
+    "education",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "75599571e9501b06",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "fbb03c468a769165",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bd0ae98b278e39a0",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "96e5b00fc7382346",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ef68a8e8b256c29f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "aecef68ed8fee8d1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "innovation",
+    "health",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "acc1e33afbb8abcb",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1090626aaab626db",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-08T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "13dfd0b84282a83e",
+   "title_held": true,
+   "date": "2026-04-08T11:24:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "CDUP-UP",
+    "efemérides",
+    "internacionalização",
+    "SASUP"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f1d85b51c94fd810",
+   "title_held": true,
+   "date": "2026-04-08T11:51:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "No Mundo",
+    "Notícias",
+    "agricultura",
+    "ambiente",
+    "BIOPOLIS",
+    "CIBIO",
+    "FCUP",
+    "investigação"
+   ],
+   "topics": [
+    "innovation",
+    "environment",
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "fca4b63d48c8daf9",
+   "title_held": true,
+   "date": "2026-04-08T13:39:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "No Mundo",
+    "Notícias",
+    "drogas",
+    "FPCEUP",
+    "investigação",
+    "políticas públicas"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6a715d44e60cc032",
+   "title_held": true,
+   "date": "2026-04-08T15:00:38.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "Notícias",
+    "envelhecimento",
+    "FMUP",
+    "idosos",
+    "investigação",
+    "medicina",
+    "saúde",
+    "saúde pública"
+   ],
+   "topics": [
+    "innovation",
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "fa8eff3b609584fb",
+   "title_held": true,
+   "date": "2026-04-08T15:48:58.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Mérito",
+    "Notícias",
+    "artes",
+    "design",
+    "FBAUP",
+    "prémios"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "8a59e2c709234020",
+   "title_held": true,
+   "date": "2026-04-08T15:54:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Ciência e Inovação",
+    "Notícias",
+    "Comunicação",
+    "ISPUP",
+    "livros",
+    "saúde",
+    "saúde pública",
+    "Tuberculose"
+   ],
+   "topics": [
+    "innovation",
+    "health",
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c791671c1cc5544a",
+   "title_held": true,
+   "date": "2026-04-08T16:56:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Mérito",
+    "Notícias",
+    "ciências farmacêuticas",
+    "Dia da Universidade",
+    "Dia da Universidade 2026",
+    "FFUP",
+    "Prémio Incentivo",
+    "Prémio Incentivo 2026",
+    "prémios"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4c19a6909ba0cf66",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "d4dcb3de97f7bb25",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7deac79e3388e21b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "3025327ec28acf8f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0346e54fee22edfa",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1fb0082030399c76",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "3921a52d0fb3ab2e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "economy",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f123e56fb3f0794c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "646f1a2fb3fc60aa",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "a6af2b51ea295d4d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bc2d50026b0b0104",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-09T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "211409d8fed00e7f",
+   "title_held": true,
+   "date": "2026-04-09T01:12:36.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Destaques",
+    "Destaques site U.Porto",
+    "Notícias",
+    "Centro de Conferências U.Porto",
+    "empresas"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "af00b71e61e87dd1",
+   "title_held": true,
+   "date": "2026-04-09T01:13:27.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "ciência",
+    "ciências biomédicas",
+    "estudantes",
+    "FMUP",
+    "medicina",
+    "Yes Talk"
+   ],
+   "topics": [
+    "innovation",
+    "health",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "728ce5c6ee4c6104",
+   "title_held": true,
+   "date": "2026-04-09T01:32:51.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "Notícias",
+    "economia circular",
+    "empresas",
+    "engenharia",
+    "engenharia mecânica",
+    "FEUP",
+    "indústria",
+    "inovação",
+    "investigação"
+   ],
+   "topics": [
+    "innovation",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "16b714efe0f7229a",
+   "title_held": true,
+   "date": "2026-04-09T08:00:12.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Mérito",
+    "Notícias",
+    "ciências farmacêuticas",
+    "FFUP",
+    "prémios",
+    "saúde"
+   ],
+   "topics": [
+    "innovation",
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "3d1baa7a55c75ae8",
+   "title_held": true,
+   "date": "2026-04-09T08:28:35.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Notícias",
+    "ambiente",
+    "ciências marinhas",
+    "CIIMAR",
+    "investigação"
+   ],
+   "topics": [
+    "innovation",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c8b3cbaf567fd913",
+   "title_held": true,
+   "date": "2026-04-09T11:42:51.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Mérito",
+    "Notícias",
+    "Dia da Universidade 2026",
+    "direito",
+    "FDUP",
+    "Prémio Incentivo 2026",
+    "prémios",
+    "Prémios Incentivo"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "44603ee8f634bd74",
+   "title_held": true,
+   "date": "2026-04-09T15:00:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Mérito",
+    "No Mundo",
+    "Notícias",
+    "angiologia",
+    "Armando Mansilha",
+    "Centro Hospitalar de São João",
+    "FMUP"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "aa1bf4d553be22df",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "0966d6f6c48fa767",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "e48f93dddc1b7057",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a12c68ece0265d53",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "ae3a586dd7914c0e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "7d3c5bb513a8cca5",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bc8762c8c3cc72bb",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "e891cbd047b79d7a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ad0662eaa32c306c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "891781e8260ea7bd",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "37090cc4488efd10",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8ca2eba9bb52bf64",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "826477fc1b4b19c6",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "58694a12ae587b7f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-10T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7980155631bd079c",
+   "title_held": true,
+   "date": "2026-04-10T07:00:52.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Ciência e Inovação",
+    "Destaques",
+    "Notícias",
+    "empreendedorismo",
+    "inovação",
+    "iUP25k",
+    "U.Porto Inovação",
+    "UPTEC"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "8036be6ce7a3dcaf",
+   "title_held": true,
+   "date": "2026-04-10T08:00:14.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Cultura",
+    "Notícias",
+    "Casa Comum",
+    "exposições",
+    "ilustração",
+    "literatura"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a65de8ba7d282fe1",
+   "title_held": true,
+   "date": "2026-04-10T09:00:52.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Ciência e Inovação",
+    "Notícias",
+    "ambiente",
+    "ClimateLaunchpad",
+    "empreendedorismo",
+    "empresas",
+    "tecnologia",
+    "UPTEC"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "environment",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "a0edf0bf3ed9f0b1",
+   "title_held": true,
+   "date": "2026-04-10T10:24:26.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "No Mundo",
+    "Notícias",
+    "Atividade física",
+    "crianças",
+    "FADEUP",
+    "investigação"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f91351783632fb08",
+   "title_held": true,
+   "date": "2026-04-10T10:34:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Mérito",
+    "Notícias",
+    "Dia da Universidade",
+    "Dia da Universidade 2026",
+    "Engenharia Informática e Computação",
+    "FCUP",
+    "FEUP",
+    "Prémio Incentivo",
+    "Prémio Incentivo 2026",
+    "prémios"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "18949675e6e00586",
+   "title_held": true,
+   "date": "2026-04-10T12:42:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Desporto",
+    "Destaques",
+    "Mérito",
+    "Notícias",
+    "desporto",
+    "ICBAS",
+    "medicina",
+    "Xadrez"
+   ],
+   "topics": [
+    "health",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "cb587254ef3e3d9e",
+   "title_held": true,
+   "date": "2026-04-10T13:00:22.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Destaques",
+    "Mérito",
+    "Notícias",
+    "alumni",
+    "energia",
+    "FEUP",
+    "Prémio Carreira FEUP",
+    "prémios"
+   ],
+   "topics": [
+    "innovation",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d479365e3cca3563",
+   "title_held": true,
+   "date": "2026-04-10T13:11:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "dia aberto",
+    "ICBAS",
+    "medicina"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "82ac2f9e93d960b4",
+   "title_held": true,
+   "date": "2026-04-10T15:23:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Ciência e Inovação",
+    "Notícias",
+    "AEFCNAUP",
+    "alimentação",
+    "FCNAUP",
+    "nutrição"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "22837cd4535975ef",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-11T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "4c2dd4138ad55053",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-11T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "a552ff65cc02bd81",
+   "title_held": true,
+   "date": "2026-04-11T09:00:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "escolas",
+    "FCUP",
+    "paleontologia"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "b0f00caa0a45a5ab",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-04-12T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "3afa8f7124b4e7ed",
+   "title_held": true,
+   "date": "2026-04-12T08:00:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "Notícias",
+    "FCUP",
+    "física",
+    "investigação"
+   ],
+   "topics": [
+    "innovation",
+    "culture"
+   ],
+   "tech": false
+  }
+ ]
+}

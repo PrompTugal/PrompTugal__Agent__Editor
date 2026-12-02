@@ -1,0 +1,23 @@
+{
+ "town": "faro",
+ "week": "2026-W46",
+ "count": 1,
+ "tech": 1,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "4933bdadd6a8db1b",
+   "title_held": true,
+   "date": "2026-11-11T15:59:45.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-alg.pt",
+   "source_name": "CCDR Algarve",
+   "source_type": "regional_body",
+   "topics": [
+    "tech",
+    "environment"
+   ],
+   "tech": true
+  }
+ ]
+}

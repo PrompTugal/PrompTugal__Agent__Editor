@@ -1,0 +1,171 @@
+{
+ "town": "evora",
+ "week": "2026-W47",
+ "count": 10,
+ "tech": 1,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "7681bb751b1bbd88",
+   "title_held": true,
+   "date": "2026-11-17T11:16:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "health",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "00da6dacdcd7e7af",
+   "title_held": true,
+   "date": "2026-11-17T14:17:03.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "39ddc3af4ecf23af",
+   "title_held": true,
+   "date": "2026-11-17T16:09:56.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9cb6d7e88452fba2",
+   "title_held": true,
+   "date": "2026-11-18T08:59:39.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "44cdd300c47227e5",
+   "title_held": true,
+   "date": "2026-11-18T10:05:13.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5db295803c139a84",
+   "title_held": true,
+   "date": "2026-11-18T11:02:26.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "860e374506b2032a",
+   "title_held": true,
+   "date": "2026-11-18T16:49:26.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "34f270098fb4c2b6",
+   "title_held": true,
+   "date": "2026-11-18T17:03:44.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2f3cd8e9568cc4d9",
+   "title_held": true,
+   "date": "2026-11-19T11:07:57.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "tech",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "5c4a4c2745a6df6f",
+   "title_held": true,
+   "date": "2026-11-21T12:16:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  }
+ ]
+}

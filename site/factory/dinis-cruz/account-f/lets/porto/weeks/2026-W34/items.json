@@ -1,0 +1,2983 @@
+{
+ "town": "porto",
+ "week": "2026-W34",
+ "count": 214,
+ "tech": 64,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "5ead936bb3fbb693",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a16588fe799f445d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6c2d8fdada76acd2",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "17e5ec96cdd047b8",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "3d97916e25b3f4b2",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "9843693dd980fdd2",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T12:59:18.864Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "d33bc5cfb823b21a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:10:02.184Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "d22189de3f91c187",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:17:49.770Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "7041bc750829431d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:22:06.746Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "0eae1a8fdfce3c48",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:26:44.305Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "433d2c7dd69b855e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:30:54.481Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "94fcd95e9aadc594",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:34:20.053Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "4073a305c785a273",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:38:41.337Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "19ce9e207b51d876",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:44:24.974Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "f63784991aa003d8",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:50:12.183Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "bb6fd9a92ea8d1ef",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:53:50.206Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "80abb6c7ce7d2402",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T13:57:38.984Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "ed0f814e076fd9be",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T14:01:21.241Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "d531ccce5390eb77",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-17T14:04:49.723Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5325defa692bc781",
+   "title_held": true,
+   "date": "2026-08-17T15:18:21.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "Mérito",
+    "Notícias",
+    "Engenharia e Gestão Industrial",
+    "Engenharia Eletrotécnica",
+    "Engenharia Informática e Computação",
+    "engenharia mecânica",
+    "FEUP",
+    "Formula Student"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "7ba045ba7359d7f9",
+   "title_held": true,
+   "date": "2026-08-17T15:34:42.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Destaques",
+    "Destaques site U.Porto",
+    "Multimédia",
+    "Notícias",
+    "Vídeo",
+    "EIA",
+    "empreendedorismo",
+    "European Innovation Academy",
+    "inovação"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4972aec81a85fd61",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "66df0c31230f1e29",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "7d24ca911c79028a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "804f0f807580d30f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "fc3254bb1dd568f3",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5a70a0dd274becc4",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T08:50:58.177Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "1fca18d199195e37",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T08:55:24.158Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "6e11f6b57e398379",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T08:59:22.287Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "16a11e837c70e44d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T09:05:23.186Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "environment",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "ce3f63efadf6b790",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T09:09:55.551Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "80d72cfe0ec8b64c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T09:17:15.941Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "588aade7d0638a5a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T09:28:55.405Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "947bd6d3627cb65c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T09:36:59.123Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "de457046f3fd5e0f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T09:47:12.925Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "705c39ec8232f8d3",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T09:53:40.844Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "bd357befded1f902",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T09:59:01.617Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "94a229282b7bb57c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:05:29.015Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bd4a591c5726a81d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:13:02.856Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "75535f2b915151b3",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:16:18.410Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "8ffaeca4ef5a6aca",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:21:48.255Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1182cd03c3502775",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:25:12.627Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a7aa8b072f671609",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:28:14.112Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e87729f5afb417e2",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:39:03.677Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "66eb7eba98ae33a2",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:44:59.114Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "44576655ae100764",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:47:54.224Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9a61b589c1d42de8",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:54:05.435Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "governance"
+   ],
+   "tech": true
+  },
+  {
+   "id": "e2387740f7775e26",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:57:58.707Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "86bbc025d5b74b47",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T10:59:36.563Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "43f47b8fc598e6f1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:02:12.118Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "9e5dd737af7d0db7",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:04:52.844Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "0a67091e61a423b9",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:08:33.330Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "3d305d6862ff655e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:20:01.798Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "health",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "138638b6fb56ddf7",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:33:06.162Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "8f440349ddb2ddde",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:33:19.674Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "567296dcf9c6237a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:47:41.135Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bcb5ed81ea4b4540",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:50:52.715Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b80312cee1f29d6b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:53:11.807Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "b241c1b6f13d63f2",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:54:59.756Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "387424e67541ea70",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:57:22.165Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "9c043eca53d005b1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T11:59:29.094Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "90adc793143ab651",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T12:01:56.718Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c015d9c1840ed5bb",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T12:05:03.654Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "effa2665f21b4279",
+   "title_held": true,
+   "date": "2026-08-18T13:24:10.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "Destaques",
+    "Destaques site U.Porto",
+    "No Mundo",
+    "Notícias",
+    "biodiversidade",
+    "BIOPOLIS",
+    "CIBIO",
+    "internacionalização",
+    "investigação"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "eea294d502cdb8ac",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T13:47:29.927Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1bffd26b57770ea8",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T13:53:32.754Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2eb9cc750625c4e4",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T13:56:36.899Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "culture",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "576a8d0abb372bfa",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T13:59:56.379Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "ec9ef0262e289492",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:01:55.400Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "health"
+   ],
+   "tech": true
+  },
+  {
+   "id": "478bb819ac6b7b1e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:05:37.496Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "ea760bb4b8374ba4",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:07:14.436Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "54f9a57a1a625e99",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:10:29.569Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6731ecca3b58a50e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:18:03.847Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "health"
+   ],
+   "tech": true
+  },
+  {
+   "id": "df6d9de481617780",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:18:34.969Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "422ced0d499f1812",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:21:13.456Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "eaa8c04c276166e7",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:23:49.961Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bc980113509c4b1c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:29:57.011Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "069229bb1e08cc68",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:32:52.936Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "8c633c8041f7b7ff",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:35:03.293Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "ae6d5710d7a8ba91",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:38:01.846Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "45b263893cd63c99",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:40:42.759Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "e161c1805b6309fe",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:42:31.999Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "80eae37c66314671",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:46:36.130Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "734a2900a5db781d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:52:12.054Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c19242b93ea6a24a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:54:15.749Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e151aeca21da37e1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T14:59:18.590Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "f6c2b162440105a0",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:02:22.011Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "dd18e155e119f770",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:04:46.189Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "358e1b33e3974449",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:07:36.052Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "e3979d8ef5ea6776",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:09:34.444Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "bd323a1d01f08ceb",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:40:13.138Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "education",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a1310669123eab8f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:42:36.880Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "eadbcfe25b184cba",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:44:12.796Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "191b1aecf9bc9cfe",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:46:23.773Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "25aa37ae04ec5bcb",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:50:32.510Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "4584c778b2df0e27",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:53:24.707Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "5165100839736736",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:55:02.264Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "60ac4a08c0fa4ebf",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T15:58:11.644Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b1c26ac4712b3759",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:00:33.721Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bdcd0ff77396d21e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:02:23.826Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "f57c599f1d45a52d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:05:00.046Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "86536064d547b2d8",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:06:30.546Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "301b17a7ee26a4aa",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:08:39.137Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c76a88b45f4fb22e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:11:36.402Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c55e38f84772f62e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:13:41.628Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "37b591045f8843f1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:15:24.693Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "1bd81807b9c5cfca",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:17:36.705Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2fc517464df23026",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:19:21.691Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "83b6379cecda4797",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:21:02.788Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "a1d2035701f0697a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:22:37.952Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4476242baf5547a2",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:24:21.566Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "80766436e3f52037",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:26:10.432Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "cb173d09acce25d5",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:28:01.814Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "154675912ec1c28f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:29:36.340Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "1863057a73739116",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:31:29.010Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bf79c09406f1f56c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:33:49.116Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5291f3d258c7d86e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:36:25.421Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation",
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "83960e34c879e877",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:38:07.518Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "499729a3178b1f3e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:40:00.729Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "53be7ac2289b2078",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:42:50.311Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0c04e1af158f122c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:45:23.886Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "4a00373e4e3559d9",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:46:41.791Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c1f460f68371e288",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:48:12.658Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "72e71ec220eb947b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:49:57.800Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b1f15e6e90c0194f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-18T16:52:50.433Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "81271e1a0c913bf3",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "badcfd996f61a107",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "dabac2e4700e6d0e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e218dfeb5821f728",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "4878ff6284fae8a1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2d941b99294bd4fa",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T08:55:31.953Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "293f009808e7e215",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T08:58:03.010Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "43d98f9b8157b5ee",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T09:02:49.370Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f65edcd529c8b538",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T09:07:15.189Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "92e598a672fb4758",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T09:10:15.996Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c31b2aaeac603b42",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T09:12:05.879Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "9d0008a576528a27",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T09:57:53.796Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4640d83ae0531d2e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T10:33:39.247Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f1f6a62f7136f6ee",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T10:45:30.644Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "environment",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0ec253e4d594ae66",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T10:47:30.147Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "356da11b87085789",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T10:52:05.039Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ca12dcd9d97ef5b5",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T10:58:38.249Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "274494d02d8ab179",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T11:10:42.182Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c09f77dd0d07b07b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T11:13:18.864Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "cbdde36ee69ac7af",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T11:21:47.014Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "179b68de58efa2c7",
+   "title_held": true,
+   "date": "2026-08-19T11:27:59.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "Notícias"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "08ac0628b9e3434e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T11:51:44.541Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bd131d9fcc07bf21",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T13:32:11.811Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "health"
+   ],
+   "tech": true
+  },
+  {
+   "id": "5007ea496929dacb",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T13:36:39.626Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f8be85891ca9452b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T14:38:06.674Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e2da6ea79999b864",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T14:40:30.346Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4569123f9a0484eb",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T14:44:12.631Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "17fc43992d58c0bb",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T14:46:22.123Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "education",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7b11b70f964113ae",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T14:52:54.907Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "1b16b770b425c968",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T15:14:40.886Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "41c7eafbfb8a2fd0",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-19T15:21:24.187Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2e0476fd6d4b0e73",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-20T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d9fedc8e42ef7d00",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-20T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "425fc710acfa5432",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-20T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "77c6d0829ff566dc",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-20T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "005eda77b94e0926",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-20T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "3125dc1fcd8d0994",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-20T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b80e2a1a02c30873",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-20T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "626d2bb06bfb9050",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "tech",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "0cc125e8f528b4ab",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "56a6390a4a4ca7d3",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "202333a6d00c91bd",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T08:38:46.015Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bce725ace351b186",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T11:29:45.083Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "44b8027db9f22a14",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T13:56:19.263Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1d295f4aa8af0b35",
+   "title_held": true,
+   "date": "2026-08-21T13:57:29.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Cultura",
+    "Destaques",
+    "Destaques site U.Porto",
+    "Notícias",
+    "conhecimento",
+    "cultura",
+    "livros",
+    "Palácio de Cristal",
+    "Porto",
+    "U.Porto",
+    "U.Porto Press. Feira do Livro do Porto"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b68be81818c47562",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T13:58:39.584Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "81e3be2487b9d980",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T14:31:04.976Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8dc13d3def793784",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T15:00:55.548Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "606bf915b0d4fa2d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-21T16:13:27.686Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6603130ef02d25f0",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "ab77fbe853d06bad",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b70e5c98d4dbad54",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5c4376bce0f45c5a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:17:37.430Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f6e76bd71a2e4e8f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:21:38.747Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7b375ac9df62c325",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:25:25.407Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "education",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1f62a7f3eae58e47",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:27:21.351Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "mobility",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "22bbf653cd9b5111",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:32:20.544Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "ea9b0f0005353b51",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:38:07.725Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0e287febcc9d3b11",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:39:41.363Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "996ac354850a5f89",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:43:03.953Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "31e96183bcf80ca3",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:48:18.022Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "0c72c1dfaabd0550",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:50:56.725Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "eb844eacefde4002",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:56:02.493Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "environment",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "55d1d0ac7a2aa244",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T09:58:16.553Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "mobility"
+   ],
+   "tech": true
+  },
+  {
+   "id": "035192b4fa6587b1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:08:29.319Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "ebbb932dd5ef894a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:12:05.284Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "71eb0d46585b4bee",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:19:22.585Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "efc2ba49a4da94eb",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:25:43.713Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "35e4b9078d4abc02",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:27:28.676Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ea2d464c6b395aba",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:39:52.297Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "2be7bfb704227aff",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:41:16.760Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "b8664869b7caf18c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:44:24.731Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "ea878b8dd5e6112c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:46:20.498Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "31aef2f1f0d833ef",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T10:49:51.254Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "35b096776390ae65",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T11:14:25.098Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6f6ca316bc32031c",
+   "title_held": true,
+   "date": "2026-08-22T12:30:36.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Destaques",
+    "Destaques site U.Porto",
+    "Notícias",
+    "Acesso ao Ensino Superior"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "eea2028178c7760f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:47:20.859Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "865f2de5e269db56",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:48:16.316Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5d0ec37805f231da",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:48:39.824Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "7f3f8d2e81cc9c37",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:49:00.446Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "e82f1cfbe321ed29",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:49:14.058Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "3d6a16a5b617e717",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:49:28.864Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6df7b4eba57c2e37",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:49:42.049Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "db1dd29c1d496e44",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:50:39.473Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1396bae62c48a051",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:50:57.270Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "64b730dbb638051b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:51:13.839Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1de22b3d11f832b4",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T19:51:41.744Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "56f1764bddd279a9",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-22T20:10:03.461Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c58bc96126aadfd3",
+   "title_held": true,
+   "date": "2026-08-23T15:30:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Destaques",
+    "Notícias",
+    "Acesso ao Ensino Superior",
+    "novos estudantes"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  }
+ ]
+}

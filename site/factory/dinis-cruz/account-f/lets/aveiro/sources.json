@@ -1,0 +1,106 @@
+{
+ "town": "aveiro",
+ "region": "Centro",
+ "first_pass": "official and first-party sources only, no news organisations",
+ "sources": [
+  {
+   "name": "Universidade de Aveiro",
+   "type": "university",
+   "home": "https://www.ua.pt/",
+   "host": "www.ua.pt",
+   "status": "sitemap_only",
+   "reason": "no feed; sitemap named in robots.txt",
+   "method": "sitemap",
+   "feeds": [],
+   "sitemaps": [
+    "http://www.ua.pt/sitemap.xml"
+   ],
+   "robots": {
+    "disallow_count": 1,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:43:00.137Z"
+  },
+  {
+   "name": "Instituto de Telecomunicações",
+   "type": "research",
+   "home": "https://www.it.pt/",
+   "host": "www.it.pt",
+   "status": "sitemap_dates_unusable",
+   "reason": "every URL has the same lastmod (2026-12-01): the sitemap regeneration date, not a publication date",
+   "method": "sitemap",
+   "feeds": [],
+   "sitemaps": [
+    "https://www.it.pt/sitemap.xml"
+   ],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:42:57.843Z"
+  },
+  {
+   "name": "Câmara Municipal de Aveiro",
+   "type": "council",
+   "home": "https://www.cm-aveiro.pt/",
+   "host": "www.cm-aveiro.pt",
+   "status": "no_feed",
+   "reason": "home page read; no RSS or Atom feed found, no sitemap in robots.txt",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 3,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:43:07.200Z"
+  },
+  {
+   "name": "Parque de Ciência e Inovação",
+   "type": "startup_hub",
+   "home": "https://www.pci.pt/",
+   "host": "www.pci.pt",
+   "status": "no_feed",
+   "reason": "home page read; no RSS or Atom feed found, no sitemap in robots.txt",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:43:06.259Z"
+  },
+  {
+   "name": "Aveiro Tech City Living Lab",
+   "type": "agency",
+   "home": "https://www.aveirotechcity.pt/",
+   "host": "www.aveirotechcity.pt",
+   "status": "unreachable",
+   "reason": "curl_52",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:48:21.941Z"
+  }
+ ]
+}

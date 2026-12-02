@@ -1,0 +1,73 @@
+{
+ "town": "coimbra",
+ "week": "2026-W36",
+ "count": 4,
+ "tech": 0,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "2f0e9899094d1feb",
+   "title_held": true,
+   "date": "2026-08-31T11:25:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4d1aa01d2ad73fe1",
+   "title_held": true,
+   "date": "2026-09-01T08:23:02.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6c92693866fc3516",
+   "title_held": true,
+   "date": "2026-09-02T13:44:19.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f870ed0e5c06c84c",
+   "title_held": true,
+   "date": "2026-09-05T12:32:31.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ipc.pt",
+   "source_name": "Politécnico de Coimbra",
+   "source_type": "university",
+   "categories": [
+    "Artigos"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  }
+ ]
+}

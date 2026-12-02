@@ -1,0 +1,204 @@
+{
+ "town": "evora",
+ "week": "2026-W12",
+ "count": 13,
+ "tech": 0,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "1094d60fc290063d",
+   "title_held": true,
+   "date": "2026-03-16T09:51:17.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f4ac467007672538",
+   "title_held": true,
+   "date": "2026-03-16T12:44:10.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8c9610f76293aa51",
+   "title_held": true,
+   "date": "2026-03-16T14:34:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9880b8ec93f2bcdb",
+   "title_held": true,
+   "date": "2026-03-16T18:00:07.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "ad58f7ecead06cd3",
+   "title_held": true,
+   "date": "2026-03-17T08:18:08.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "56a610e812f5de56",
+   "title_held": true,
+   "date": "2026-03-17T08:52:44.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6b6a6dd70c58fd23",
+   "title_held": true,
+   "date": "2026-03-18T10:48:33.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "de8a43a884da388e",
+   "title_held": true,
+   "date": "2026-03-18T12:43:14.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "288764e8d4777ebe",
+   "title_held": true,
+   "date": "2026-03-18T13:23:57.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "433f05b29791310d",
+   "title_held": true,
+   "date": "2026-03-19T12:30:34.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "f5b6a6000cb16a5c",
+   "title_held": true,
+   "date": "2026-03-19T20:15:09.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "34a63229157df452",
+   "title_held": true,
+   "date": "2026-03-20T14:42:56.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6492a9e470bb09df",
+   "title_held": true,
+   "date": "2026-03-20T15:15:31.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  }
+ ]
+}

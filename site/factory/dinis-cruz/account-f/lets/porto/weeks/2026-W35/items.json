@@ -1,0 +1,861 @@
+{
+ "town": "porto",
+ "week": "2026-W35",
+ "count": 62,
+ "tech": 3,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "75a3ab09057afb4a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "df9974bba519a20d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "23137f318ad2ffa4",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "21b82d6e645f9c72",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9197969f664afbd8",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "e5dfd701a997314d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bd362da723ab9119",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "ef03b7ebb305478c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2138ff6cd7223f29",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "47397a666bb0fe17",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "628528be34f96d9b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "10686f00e6c95949",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "education",
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6d5a14b74d4c9ddd",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T08:26:20.364Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "7c57b4c6ec4e221b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T08:42:08.584Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "86ae10754c0f8983",
+   "title_held": true,
+   "date": "2026-08-24T09:00:04.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Destaques",
+    "Destaques site U.Porto",
+    "No Mundo",
+    "Notícias",
+    "ARWU",
+    "investigação",
+    "rankings"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "923bade7d650a4b6",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T09:31:19.742Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "744154b6ac41a209",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T09:52:49.315Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "ff8fc9ec107bea3e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T10:28:10.169Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "46af191f3b7de194",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T10:44:50.927Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "7f5e1373093cc6f1",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T10:48:52.774Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "b2115ccd6dd39d11",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T11:26:08.788Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bf3f3a244bf7aad0",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T13:55:55.710Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "86878da3914f6549",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T14:58:11.535Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1a3b4afbae1e9c66",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T15:28:32.744Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "69f1b09145769204",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T15:59:14.810Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "81992cb7ed32759c",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T16:37:40.459Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "eda0636050540f7e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T18:10:26.019Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "64b13d5ecd91c32f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T18:34:49.214Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "fcf8e4e891a14f60",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T18:37:14.127Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "49a1b3d5a3c8a2d5",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-24T18:48:12.678Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "4e8b6797750e799f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-25T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "71ecc090c0788027",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-25T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "fd6a871e25bdfbbc",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-25T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0fb84bfc79d580b7",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-25T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "95071a6ebc49e6d6",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-25T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7cf718448780832d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-25T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4530611dec83018e",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-25T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "68e33094b6442d1a",
+   "title_held": true,
+   "date": "2026-08-25T09:57:45.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "No Mundo",
+    "Notícias",
+    "CEGOT",
+    "FLUP",
+    "geografia",
+    "investigação"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1f67dd07bd5a5bfd",
+   "title_held": true,
+   "date": "2026-08-25T12:49:18.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Inovação",
+    "Notícias",
+    "Alzheimer",
+    "doenças neurológicas",
+    "FMUP",
+    "investigação",
+    "RISE-Health",
+    "saúde",
+    "saúde mental"
+   ],
+   "topics": [
+    "innovation",
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "02ff65b2dbca6d25",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-26T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5637e405dfe82f85",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-26T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "429f2b7ccb3603ad",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-26T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1f330a5185ea922f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-26T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "environment",
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9d8d5d01d375b63f",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-26T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "85905760bb5d9773",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-26T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "tech",
+    "governance"
+   ],
+   "tech": true
+  },
+  {
+   "id": "45456704c0bf40a8",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-26T09:20:15.378Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "uptec.up.pt",
+   "source_name": "UPTEC",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "b8901b99f175e19b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-27T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "838928e9d8317aff",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-27T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5a7c76baddedc4ed",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-27T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "cd026b05222adb7d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-27T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8963b93a32c20146",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-27T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "3cbffbe7708a3021",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-27T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "0a1ecb8961893071",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-27T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2595269d086fe340",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-28T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1d2dd2edde03392b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-28T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "583a4eec6aaa6fb5",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-28T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2bfb8f92aaaca0e3",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-28T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7a87a7fab1d80ec3",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-28T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "a0555ddefd91f3ff",
+   "title_held": true,
+   "date": "2026-08-28T08:15:57.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "noticias.up.pt",
+   "source_name": "Notícias U.Porto",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Ciência e Inovação",
+    "Notícias",
+    "ciência",
+    "engenharia",
+    "ensino",
+    "Ensino Secundário",
+    "i3S",
+    "investigação",
+    "neurociências",
+    "Parkinson",
+    "prémios",
+    "Raquel Seruca",
+    "saúde"
+   ],
+   "topics": [
+    "innovation",
+    "health",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5ae5fb19c98bf02b",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-29T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "75966c4c33993b58",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-29T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [
+    "tech",
+    "mobility"
+   ],
+   "tech": true
+  },
+  {
+   "id": "b74f4aa27e0c6cc0",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-08-30T00:00:00.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "www.porto.pt",
+   "source_name": "Câmara Municipal do Porto",
+   "source_type": "council",
+   "topics": [],
+   "tech": false
+  }
+ ]
+}

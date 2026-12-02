@@ -1,0 +1,638 @@
+{
+ "town": "porto",
+ "source": "Wikidata (CC0), organisations with a declared industry (P452) and headquarters (P159) in the municipality; tech tagged by industry label; Wikidata coverage of Portuguese tech companies is thin, so this is a seed only",
+ "query_area": "Q36433",
+ "count": 42,
+ "tech_count": 4,
+ "orgs": [
+  {
+   "wikidata": "Q141738370",
+   "name": "Arg Software",
+   "hq": "Porto",
+   "instance_of": [
+    "software company"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "https://arg.software",
+   "founded": "2020",
+   "tech": true
+  },
+  {
+   "wikidata": "Q9645118",
+   "name": "Banco Carregosa",
+   "hq": "Porto",
+   "instance_of": [
+    "private banking",
+    "commercial bank"
+   ],
+   "industry": [
+    "Banking"
+   ],
+   "website": "http://www.bancocarregosa.com/",
+   "founded": "1833",
+   "tech": false
+  },
+  {
+   "wikidata": "Q130254168",
+   "name": "Associação dos Industriais de Calçado (Porto)",
+   "hq": "Porto",
+   "instance_of": [
+    "chamber of commerce and industry",
+    "trade association"
+   ],
+   "industry": [
+    "business and professional associations, unions",
+    "footwear industry"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q107110423",
+   "name": "Associação dos Industriais de Cordoaria e Redes",
+   "hq": "Porto",
+   "instance_of": [
+    "chamber of commerce and industry",
+    "trade association",
+    "nonprofit organization"
+   ],
+   "industry": [
+    "business and professional associations, unions",
+    "netting",
+    "ropemaking"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q444971",
+   "name": "Altri",
+   "hq": "Porto",
+   "instance_of": [
+    "public company",
+    "business",
+    "company"
+   ],
+   "industry": [
+    "pulp and paper industry"
+   ],
+   "website": "https://altri.pt",
+   "founded": "2005",
+   "tech": false
+  },
+  {
+   "wikidata": "Q537886",
+   "name": "Banco Português de Investimento",
+   "hq": "Porto",
+   "instance_of": [
+    "public company",
+    "universal bank",
+    "credit institution",
+    "business"
+   ],
+   "industry": [
+    "economics of banking"
+   ],
+   "website": "https://www.bancobpi.pt",
+   "founded": "1981",
+   "tech": false
+  },
+  {
+   "wikidata": "Q118581",
+   "name": "Banco Comercial Português",
+   "hq": "Porto",
+   "instance_of": [
+    "universal bank",
+    "credit institution",
+    "business"
+   ],
+   "industry": [
+    "financial sector",
+    "financial services",
+    "economics of banking"
+   ],
+   "website": "http://www.millenniumbcp.pt",
+   "founded": "1985",
+   "tech": false
+  },
+  {
+   "wikidata": "Q133805851",
+   "name": "Cooperativa O Problema da Habitação",
+   "hq": "Porto",
+   "instance_of": [
+    "housing cooperative",
+    "cooperative"
+   ],
+   "industry": [
+    "construction",
+    "housing",
+    "real estate development"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q18465609",
+   "name": "CH Carvalhos",
+   "hq": "Porto",
+   "instance_of": [
+    "roller hockey team (quad)",
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q29621582",
+   "name": "Sport Club do Porto",
+   "hq": "Porto",
+   "instance_of": [
+    "multi-sports club",
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "https://www.sportclubdoporto.com/",
+   "founded": "1904",
+   "tech": false
+  },
+  {
+   "wikidata": "Q18477906",
+   "name": "Companhia Seiva Trupe",
+   "hq": "Porto",
+   "instance_of": [
+    "theatre company",
+    "theatre troupe"
+   ],
+   "industry": [
+    "creative industries"
+   ],
+   "website": "http://www.seivatrupe.pt",
+   "founded": "1973",
+   "tech": false
+  },
+  {
+   "wikidata": "Q260669",
+   "name": "Medialivre",
+   "hq": "Porto",
+   "instance_of": [
+    "conglomerate"
+   ],
+   "industry": [
+    "media industry"
+   ],
+   "website": "http://www.cofina.pt/",
+   "founded": "1995",
+   "tech": false
+  },
+  {
+   "wikidata": "Q337429",
+   "name": "Académico Futebol Clube",
+   "hq": "Porto",
+   "instance_of": [
+    "sports club",
+    "association football club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "https://www.academicofc.pt/",
+   "founded": "1911",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1754163",
+   "name": "Sport Comércio e Salgueiros",
+   "hq": "Paranhos",
+   "instance_of": [
+    "sports club",
+    "association football club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "http://www.scsalgueiros.pt/",
+   "founded": "1911",
+   "tech": false
+  },
+  {
+   "wikidata": "Q20053390",
+   "name": "Clube Infante de Sagres",
+   "hq": "Porto",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": "1936",
+   "tech": false
+  },
+  {
+   "wikidata": "Q67667200",
+   "name": "Estrela e Vigorosa Sport",
+   "hq": "Porto",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q122950710",
+   "name": "HC Porto",
+   "hq": "Porto",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": "2023",
+   "tech": false
+  },
+  {
+   "wikidata": "Q125471057",
+   "name": "Fala Atelier",
+   "hq": "Porto",
+   "instance_of": [
+    "enterprise",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://falaatelier.com/",
+   "founded": "2013",
+   "tech": false
+  },
+  {
+   "wikidata": "Q130303044",
+   "name": "Menos é Mais",
+   "hq": "Porto",
+   "instance_of": [
+    "architectural firm",
+    "business"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "http://menosemais.com",
+   "founded": "1994",
+   "tech": false
+  },
+  {
+   "wikidata": "Q133874218",
+   "name": "Diogo Aguiar Studio",
+   "hq": "Porto",
+   "instance_of": [
+    "architectural firm",
+    "business"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.diogoaguiarstudio.com/",
+   "founded": "2016",
+   "tech": false
+  },
+  {
+   "wikidata": "Q133874383",
+   "name": "Gabinete de Arquitectura Loureiro Pádua",
+   "hq": "Porto",
+   "instance_of": [
+    "architectural firm",
+    "business"
+   ],
+   "industry": [
+    "urban design",
+    "architecture"
+   ],
+   "website": "https://galparquitectura.com/",
+   "founded": "1976",
+   "tech": false
+  },
+  {
+   "wikidata": "Q133889923",
+   "name": "AAB Arquitectura",
+   "hq": "Porto",
+   "instance_of": [
+    "architectural firm",
+    "business"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://aabarquitectura.pt/",
+   "founded": "1995",
+   "tech": false
+  },
+  {
+   "wikidata": "Q138457735",
+   "name": "Correia Ragazzi Arquitectos",
+   "hq": "Porto",
+   "instance_of": [
+    "architectural firm",
+    "business"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.correiaragazzi.com/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q127386470",
+   "name": "MJARC Arquitectos",
+   "hq": "Porto",
+   "instance_of": [
+    "architectural firm",
+    "business"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://mjarc.com/",
+   "founded": "2006",
+   "tech": false
+  },
+  {
+   "wikidata": "Q142304881",
+   "name": "Neva Agency",
+   "hq": "Porto",
+   "instance_of": [
+    "video production company"
+   ],
+   "industry": [
+    "video production"
+   ],
+   "website": "https://www.nevaagency.com",
+   "founded": "2016",
+   "tech": false
+  },
+  {
+   "wikidata": "Q7136948",
+   "name": "Parfois",
+   "hq": "Porto",
+   "instance_of": [
+    "brand",
+    "business"
+   ],
+   "industry": [
+    "fashion"
+   ],
+   "website": "https://www.parfois.com/fr/fr/home/",
+   "founded": "1994",
+   "tech": false
+  },
+  {
+   "wikidata": "Q130249318",
+   "name": "Associação dos Industriais de Ourivesaria e Relojoaria do Norte",
+   "hq": "Porto",
+   "instance_of": [
+    "trade association",
+    "nonprofit organization"
+   ],
+   "industry": [
+    "jewelry industry",
+    "manufacture of watches and clocks",
+    "business and professional associations, unions"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q130249476",
+   "name": "Associação dos Industriais Metalúrgicos e Metalomecânicos do Norte",
+   "hq": "Porto",
+   "instance_of": [
+    "trade association",
+    "nonprofit organization"
+   ],
+   "industry": [
+    "business and professional associations, unions",
+    "metal industry"
+   ],
+   "website": null,
+   "founded": "1975",
+   "tech": false
+  },
+  {
+   "wikidata": "Q135659592",
+   "name": "Evil Martians",
+   "hq": "Porto",
+   "instance_of": [
+    "consulting company"
+   ],
+   "industry": [
+    "consulting",
+    "technology"
+   ],
+   "website": "https://evilmartians.com/",
+   "founded": "2006",
+   "tech": true
+  },
+  {
+   "wikidata": "Q137691265",
+   "name": "Maxmat",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "construction materials industry"
+   ],
+   "website": "https://www.maxmat.pt/",
+   "founded": "1994",
+   "tech": false
+  },
+  {
+   "wikidata": "Q138970390",
+   "name": "Riera Alta",
+   "hq": "Porto",
+   "instance_of": [
+    "business",
+    "shop"
+   ],
+   "industry": [
+    "textile industry",
+    "haberdashery maker"
+   ],
+   "website": "https://rieraalta.com/",
+   "founded": "2009",
+   "tech": false
+  },
+  {
+   "wikidata": "Q139090988",
+   "name": "LGDO",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "leather goods"
+   ],
+   "website": "https://lgdo.eu",
+   "founded": "2024",
+   "tech": false
+  },
+  {
+   "wikidata": "Q139916751",
+   "name": "Mary Me Portugal Weddings",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "event planning"
+   ],
+   "website": "https://marymeweddings.pt",
+   "founded": "2013",
+   "tech": false
+  },
+  {
+   "wikidata": "Q142223290",
+   "name": "Urbanis",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "real estate industry"
+   ],
+   "website": "https://urbanispt.com/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q1354852",
+   "name": "Lactogal",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "dairy"
+   ],
+   "website": "http://www.lactogal.pt",
+   "founded": "1996",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1949595",
+   "name": "Mota-Engil",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "conglomerate"
+   ],
+   "website": "http://www.mota-engil.pt",
+   "founded": "1946",
+   "tech": false
+  },
+  {
+   "wikidata": "Q5038757",
+   "name": "Cardmobili",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "cloud computing"
+   ],
+   "website": "http://www.CardMobili.com",
+   "founded": "2009",
+   "tech": true
+  },
+  {
+   "wikidata": "Q5553697",
+   "name": "GestiFute",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "sports agent"
+   ],
+   "website": "http://www.gestifute.com/",
+   "founded": "1996",
+   "tech": false
+  },
+  {
+   "wikidata": "Q7924457",
+   "name": "Viagens Abreu",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "travel agency"
+   ],
+   "website": "http://www.abreu.pt/",
+   "founded": "1840",
+   "tech": false
+  },
+  {
+   "wikidata": "Q107278630",
+   "name": "Companhia Real dos Caminhos de Ferro",
+   "hq": "Porto",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "rail transport"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q130257771",
+   "name": "Associação de Indústria Fabril Portuense",
+   "hq": "Porto",
+   "instance_of": [
+    "joint-stock company"
+   ],
+   "industry": [
+    "manufacturing industry"
+   ],
+   "website": null,
+   "founded": "1836",
+   "tech": false
+  },
+  {
+   "wikidata": "Q2469781",
+   "name": "Saber Interactive",
+   "hq": "Porto",
+   "instance_of": [
+    "video game developer"
+   ],
+   "industry": [
+    "video game industry"
+   ],
+   "website": "http://www.saber3d.com/",
+   "founded": "2001",
+   "tech": true
+  }
+ ]
+}

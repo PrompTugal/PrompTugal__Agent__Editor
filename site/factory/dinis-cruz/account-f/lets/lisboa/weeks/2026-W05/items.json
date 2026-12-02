@@ -1,0 +1,274 @@
+{
+ "town": "lisboa",
+ "week": "2026-W05",
+ "count": 13,
+ "tech": 4,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "012c14390966ca0e",
+   "title_held": true,
+   "date": "2026-01-27T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Doutoramentos em ambiente empresarial\"",
+    "COTEC Portugal",
+    "Escola Doutoral",
+    "Sessão D100–E100"
+   ],
+   "topics": [
+    "education",
+    "environment",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2942dbaa0057ad10",
+   "title_held": true,
+   "date": "2026-01-27T10:13:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Ciclo de Conferências",
+    "Instituto de Sistemas e Robótica (ISR-Lisboa)",
+    "Inteligência Artificial",
+    "Inteligência Artificial na Saúde",
+    "“A Inteligência artificial em interação com o mundo físico”"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "health"
+   ],
+   "tech": true
+  },
+  {
+   "id": "27e07f31e1c48c00",
+   "title_held": true,
+   "date": "2026-01-27T11:00:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "European Research Council (ERC)",
+    "Instituto de Engenharia de Sistemas e Computadores – Microsistemas e Nanotecnologias (INESC MN)",
+    "Nanofotónica",
+    "Projetos de Investigação"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "governance"
+   ],
+   "tech": true
+  },
+  {
+   "id": "53ccd429f7474be8",
+   "title_held": true,
+   "date": "2026-01-28T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "MARETEC",
+    "Plano de Recuperação e Resiliência (PRR)",
+    "Projeto \"No. AgroClima\""
+   ],
+   "topics": [
+    "environment",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7aa7fa5386e62038",
+   "title_held": true,
+   "date": "2026-01-28T14:12:13.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Departamento de Engenharia Civil. Arquitetura e Ambiente (DECivil)",
+    "Prémios DECivil"
+   ],
+   "topics": [
+    "innovation",
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0288833098e67feb",
+   "title_held": true,
+   "date": "2026-01-29T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Apresentação Pública",
+    "ULisboa Startup Impact Report"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f144008b4754a961",
+   "title_held": true,
+   "date": "2026-01-29T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Associação do Pessoal do Instituto Superior Técnico (APIST)",
+    "Descobrir o Técnico",
+    "Laboratório de Análises do Instituto Superior Técnico (LAIST)"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6075a1659adede4a",
+   "title_held": true,
+   "date": "2026-01-29T11:22:58.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "education",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f4b7ef9317e0b21f",
+   "title_held": true,
+   "date": "2026-01-29T17:52:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Tempestade Kristin",
+    "Calamidades",
+    "Agricultura e Pescas",
+    "Apoios e Incentivos"
+   ],
+   "topics": [
+    "tech",
+    "culture",
+    "governance"
+   ],
+   "tech": true
+  },
+  {
+   "id": "468a2f818314293b",
+   "title_held": true,
+   "date": "2026-01-30T09:48:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "\"Doutoramentos em ambiente empresarial\"",
+    "Escola Doutoral",
+    "Rede de Parceiros do Técnico"
+   ],
+   "topics": [
+    "education",
+    "environment",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "52303ccaf4dcc8b9",
+   "title_held": true,
+   "date": "2026-01-30T12:19:37.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Diplomados",
+    "Observatório de Empregabilidade do Técnico"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c7494c944ada301b",
+   "title_held": true,
+   "date": "2026-01-30T15:48:09.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Associação de Antigos Alunos da Universidade de Lisboa (Alumni ULisboa)",
+    "Bolsas Alumni Solidárias",
+    "estudantes do 1.º ciclo",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5117d8a1a4ca6c17",
+   "title_held": true,
+   "date": "2026-01-30T17:05:44.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "GALP",
+    "iTalks Técnico",
+    "Retail Lab powered by Galp"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  }
+ ]
+}

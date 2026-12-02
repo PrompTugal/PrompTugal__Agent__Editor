@@ -1,0 +1,91 @@
+{
+ "town": "evora",
+ "week": "2026-W31",
+ "count": 5,
+ "tech": 0,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "32862a5c97794597",
+   "title_held": true,
+   "date": "2026-07-29T12:25:17.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2e679933210d00ba",
+   "title_held": true,
+   "date": "2026-07-29T14:33:17.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "CCDR Alentejo",
+    "Destaques"
+   ],
+   "topics": [
+    "education",
+    "environment",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ee77afeec24b9487",
+   "title_held": true,
+   "date": "2026-07-29T14:36:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.cm-evora.pt",
+   "source_name": "Câmara Municipal de Évora",
+   "source_type": "council",
+   "categories": [
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8ed2ec24bcd437ec",
+   "title_held": true,
+   "date": "2026-07-29T16:12:30.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "96500fcf96ef9f2f",
+   "title_held": true,
+   "date": "2026-07-31T16:07:31.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-a.gov.pt",
+   "source_name": "CCDR Alentejo",
+   "source_type": "regional_body",
+   "categories": [
+    "Destaques",
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  }
+ ]
+}

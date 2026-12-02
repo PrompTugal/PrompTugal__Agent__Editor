@@ -1,0 +1,453 @@
+{
+ "town": "lisboa",
+ "week": "2026-W25",
+ "count": 22,
+ "tech": 8,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "f1b471111494a22c",
+   "title_held": true,
+   "date": "2026-06-15T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Congresso da Federação Internacional do Betão Estrutural",
+    "GPBE – Grupo Português de Betão Estrutural (fib Portugal)"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1aa93dde7ae00170",
+   "title_held": true,
+   "date": "2026-06-15T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Skilled Physicians and Insured Patients: The Differential Impact of a New Medical Technology Adoption\"",
+    "Centro de Estudos de Gestão do Instituto Superior Técnico (CEGIST)",
+    "Revathy Surya Narayana",
+    "Seminário CEGIST"
+   ],
+   "topics": [
+    "tech",
+    "health"
+   ],
+   "tech": true
+  },
+  {
+   "id": "924116bf08e2fc7b",
+   "title_held": true,
+   "date": "2026-06-15T08:44:13.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Cultura e Desporto",
+    "Editora IST Press",
+    "Feira do Livro de Lisboa"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "29b233c902a67c58",
+   "title_held": true,
+   "date": "2026-06-15T10:10:18.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Cultura",
+    "Comissão Europeia",
+    "Programa Regional de Lisboa",
+    "Fundos Europeus",
+    "Lisboa 2030"
+   ],
+   "topics": [
+    "culture",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0f9c826f1873c855",
+   "title_held": true,
+   "date": "2026-06-15T13:11:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Formula Student Lisboa (FST Lisboa)",
+    "FST15",
+    "Licenciatura em Engenharia Aeroespacial",
+    "Licenciatura em Engenharia e Gestão Industrial",
+    "Licenciatura em Engenharia Eletrotécnica e de Computadores",
+    "Licenciatura em Engenharia Informática",
+    "Licenciatura em Engenharia Mecânica",
+    "Licenciaturas (1.º Ciclo)",
+    "Núcleos de Estudantes do Técnico"
+   ],
+   "topics": [
+    "tech",
+    "education",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "af6300d8ffa3ba31",
+   "title_held": true,
+   "date": "2026-06-16T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Cooperação Científica num Mundo em Mudança\"",
+    "Jornadas Científicas da Universidade de Lisboa"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "b3817c388408663a",
+   "title_held": true,
+   "date": "2026-06-16T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Cerimónia de entrega de prémios",
+    "Prémios Científicos Universidade de Lisboa / Caixa Geral de Depósitos"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "718f1b9d720874de",
+   "title_held": true,
+   "date": "2026-06-16T09:17:27.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Lisboa 2020",
+    "Lisboa 2030"
+   ],
+   "topics": [
+    "innovation",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9813138e1a125cf0",
+   "title_held": true,
+   "date": "2026-06-16T09:53:49.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Agricultura e Pescas"
+   ],
+   "topics": [
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4e4ead639f70dc03",
+   "title_held": true,
+   "date": "2026-06-17T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"An Anthropometric History of Portugal: State of the Art and Future Research Directions\"",
+    "Centro de Ciência e Tecnologia do Ambiente e do Mar do Instituto Superior Técnico (MARETEC)",
+    "MARETEC Talks"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "environment",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "d91e994fb038256a",
+   "title_held": true,
+   "date": "2026-06-17T10:12:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Departamento de Engenharia de Recursos Minerais e Energéticos (DER)",
+    "Summer School avançada em Well-Logging e Formação de Reservatórios"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "cf2984e4ab7d36cb",
+   "title_held": true,
+   "date": "2026-06-17T10:16:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Cerimónia de entrega de prémios",
+    "Prémios Científicos Universidade de Lisboa / Caixa Geral de Depósitos",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "3c9b54c9b735e8fd",
+   "title_held": true,
+   "date": "2026-06-17T11:16:09.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Bolsa TagEnergy | Women in Energy | MSc"
+   ],
+   "topics": [
+    "innovation",
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "eeaff18ba48bd43b",
+   "title_held": true,
+   "date": "2026-06-17T14:09:15.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Conselho Científico",
+    "Conselho de Gestão",
+    "Conselho Pedagógico",
+    "Departamento de Bioengenharia (DBE)",
+    "Departamento de Engenharia de Recursos Minerais e Energéticos (DER)",
+    "Departamento de Engenharia e Gestão (DEG)",
+    "Departamento de Engenharia Eletrotécnica e de Computadores (DEEC",
+    "Departamento de Engenharia Informática (DEI)",
+    "Departamento de Engenharia Mecânica (DEM)",
+    "Departamento de Física (DF)",
+    "Projetos de Inovação Pedagógica- PIP"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "00cfb88292220ed4",
+   "title_held": true,
+   "date": "2026-06-17T15:44:44.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "health",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d6fd538cc6a35e01",
+   "title_held": true,
+   "date": "2026-06-18T09:34:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8ebfd268b80bf98a",
+   "title_held": true,
+   "date": "2026-06-18T10:30:13.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Cibersegurança",
+    "Departamento de Engenharia Informática",
+    "Europa",
+    "International Cybersecurity Challenge"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "8fb05a497aba8206",
+   "title_held": true,
+   "date": "2026-06-18T13:42:56.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Conselho Pedagógico",
+    "Helianto",
+    "ISTrain",
+    "Núcleos de Estudantes do Técnico",
+    "projetos Capstone"
+   ],
+   "topics": [
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5f4fc4342a2753d6",
+   "title_held": true,
+   "date": "2026-06-18T13:43:40.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Técnico+ | Formação Avançada",
+    "“Bootcamp in AI Agents”"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "aeb38074d2e136ff",
+   "title_held": true,
+   "date": "2026-06-19T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Amílcar Soares",
+    "Departamento de Engenharia de Recursos Minerais e Energéticos (DER)",
+    "Professor Emérito da Universidade de Lisboa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ecf9af10e98db380",
+   "title_held": true,
+   "date": "2026-06-19T09:30:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Alumni",
+    "Fundo Solidário Técnico Alumni",
+    "Plataforma Técnico Alumni",
+    "Técnico Alumni Mentoring"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "7481cadbb90b82e9",
+   "title_held": true,
+   "date": "2026-06-19T10:23:31.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "2.ª Fase de Candidaturas",
+    "Candidaturas a mestrados",
+    "Mestrados (2.º Ciclo)"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "town": "lisboa",
+ "week": "2026-W11",
+ "count": 23,
+ "tech": 7,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "945348bd5e80cae5",
+   "title_held": true,
+   "date": "2026-03-09T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Alumni Talks - Women Edition",
+    "Career Center",
+    "Dia da Mulher"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bc52c3aeff8e32b0",
+   "title_held": true,
+   "date": "2026-03-09T12:33:23.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Dia dos Mestrados do Técnico",
+    "Mestrados (2.º Ciclo)",
+    "Oferta formativa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bb1f463eb17d69b9",
+   "title_held": true,
+   "date": "2026-03-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Campus Oeiras",
+    "Mestrados 360º"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "afa6eaa5152b5409",
+   "title_held": true,
+   "date": "2026-03-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Clube de Estudantes de Engenharia em Gestão da Inovação e do Empreendedorismo (SENTINNOV)",
+    "Dia Internacional da Mulher",
+    "Female Founders Breakfast",
+    "Mestrado em Engenharia e Gestão da Inovação e Empreendedorismo"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "db087e893db3cc61",
+   "title_held": true,
+   "date": "2026-03-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Reitoria Aberta",
+    "Universidade de Lisboa"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "0c376d51ae7ecebc",
+   "title_held": true,
+   "date": "2026-03-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Cost-Sensitive Learning to Defer to Multiple Experts\"",
+    "Comunidade IST Spin-Off",
+    "Jean Alves",
+    "Priberam Machine Learning Lunch Seminars"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "58f4f76ffab33d10",
+   "title_held": true,
+   "date": "2026-03-10T10:52:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "EIA",
+    "Empreendedorismo e Inovação",
+    "European Innovation Academy",
+    "Transferência de Tecnologia"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "aa70578cc5076286",
+   "title_held": true,
+   "date": "2026-03-10T12:28:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "avisos",
+    "Recursos Humanos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "30f045a7274faa3f",
+   "title_held": true,
+   "date": "2026-03-10T12:46:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "i.Talks@Técnico",
+    "Programa Capstone",
+    "Rede de Parceiros do Técnico"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "24965c873d77b96a",
+   "title_held": true,
+   "date": "2026-03-10T12:58:29.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Engenharia Naval e Oceânica",
+    "Semanas da Carreiras",
+    "XIII Conferência de Engenharia Naval"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1259e5ed698e3aa2",
+   "title_held": true,
+   "date": "2026-03-11T08:32:11.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Bolsa de Estudo Junitec",
+    "Bolsas de Estudo",
+    "Junitec - Júnior Empresa do Instituto Superior Técnico"
+   ],
+   "topics": [
+    "innovation",
+    "education",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9e6cd06ed33a03b9",
+   "title_held": true,
+   "date": "2026-03-11T14:25:16.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "avisos",
+    "Recursos Humanos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "07ca32011e5d6a2d",
+   "title_held": true,
+   "date": "2026-03-11T16:44:27.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Agricultura e Pescas"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "33393eaaff69abc6",
+   "title_held": true,
+   "date": "2026-03-11T17:33:47.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "BEST - Board of European Students of Technology",
+    "BEST Courses in Summer",
+    "BEST Lisboa"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "5a952a9060c25158",
+   "title_held": true,
+   "date": "2026-03-12T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Academia C²TN",
+    "C²TN - Centro de Ciências e Tecnologias Nucleares",
+    "“Explorando a Matéria com Raios X de Sincrotrão: Uma Visão Geral do ESRF”"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "85762617bfd716de",
+   "title_held": true,
+   "date": "2026-03-12T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro de Estatística e Aplicações (CEAUL)",
+    "Centro de Matemática Computacional e Estocástica (CEMAT)",
+    "Departamento de Matemática (DM)",
+    "Seminários de Probabilidades e Estatística"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "02559520a24c76a2",
+   "title_held": true,
+   "date": "2026-03-12T09:57:21.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Ensino Secundário",
+    "Futurália",
+    "Licenciaturas",
+    "Oferta formativa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a8b6029c219a4722",
+   "title_held": true,
+   "date": "2026-03-12T14:58:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Jornadas de Engenharia Química (JEQ)",
+    "Núcleo de Engenharia Química do Instituto Superior Técnico (NEQIST)",
+    "Semanas das Carreiras do Técnico"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "542a5fa9b02d25d0",
+   "title_held": true,
+   "date": "2026-03-13T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Matemática",
+    "Náboj",
+    "TreeTree2"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "7a2050d582be8c50",
+   "title_held": true,
+   "date": "2026-03-13T10:00:38.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "células tumorais",
+    "Instituto de Bioengenharia e Biociências (iBB)",
+    "Projeto RAPID-CTCs"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "270d70ca1eda7c46",
+   "title_held": true,
+   "date": "2026-03-13T14:00:12.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Jornadas da Engenharia Física",
+    "Núcleo de Física do Instituto Superior Técnico (NFIST)",
+    "Semana das Carreiras do Técnico"
+   ],
+   "topics": [
+    "innovation",
+    "education",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "dd162a8376dc3d57",
+   "title_held": true,
+   "date": "2026-03-14T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Engenharia Química (DEQ) - IST",
+    "Olimpíadas + da Química",
+    "Semifinal",
+    "Sociedade Portuguesa de Química (SPQ)"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "a2a94d3116e913a4",
+   "title_held": true,
+   "date": "2026-03-14T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Associação do Pessoal do Instituto Superior Técnico (APIST)",
+    "Caminhada da APIST",
+    "Trilhos e Miradouros de Monsanto"
+   ],
+   "topics": [],
+   "tech": false
+  }
+ ]
+}

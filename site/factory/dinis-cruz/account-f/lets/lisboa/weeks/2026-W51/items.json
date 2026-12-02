@@ -1,0 +1,70 @@
+{
+ "town": "lisboa",
+ "week": "2026-W51",
+ "count": 3,
+ "tech": 1,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "04a82cc2e27ef6af",
+   "title_held": true,
+   "date": "2026-12-16T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro de Ciência e Tecnologia do Ambiente e do Mar (MARETEC)",
+    "MARETEC Talks"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "environment"
+   ],
+   "tech": true,
+   "upcoming": true
+  },
+  {
+   "id": "c46c08f7fa0a5dca",
+   "title_held": true,
+   "date": "2026-12-16T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Conferência Anual da redeSAÚDE",
+    "“Citizen Science in Health: from Individual Participation to Societal Impact”"
+   ],
+   "topics": [
+    "innovation",
+    "health"
+   ],
+   "tech": false,
+   "upcoming": true
+  },
+  {
+   "id": "372c83a2953ae451",
+   "title_held": true,
+   "date": "2026-12-17T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "estudantes internacionais",
+    "Universidade de Lisboa",
+    "Xmas Meetup"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false,
+   "upcoming": true
+  }
+ ]
+}

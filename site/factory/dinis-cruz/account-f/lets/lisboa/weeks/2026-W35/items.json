@@ -1,0 +1,76 @@
+{
+ "town": "lisboa",
+ "week": "2026-W35",
+ "count": 3,
+ "tech": 0,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "b4b19a6c2d31bd15",
+   "title_held": true,
+   "date": "2026-08-26T10:01:18.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Concurso Nacional de Acesso ao Ensino Superior (CNAES)",
+    "Licenciaturas (1.º Ciclo)",
+    "Novos Estudantes",
+    "Oferta formativa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a212259b4d4da864",
+   "title_held": true,
+   "date": "2026-08-27T12:01:31.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Apoio social",
+    "Bolsas de Estudo",
+    "Bolsas de Mecenato",
+    "Concurso Nacional de Acesso ao Ensino Superior (CNAES)",
+    "Licenciaturas (1.º Ciclo)",
+    "Novos Estudantes",
+    "Oferta formativa",
+    "Primeiros Passos",
+    "Programa Recursos+"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5992561d8d15ed38",
+   "title_held": true,
+   "date": "2026-08-27T13:55:45.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "avisos",
+    "recruramento",
+    "Recursos Humanos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "town": "coimbra",
+ "source": "Wikidata (CC0), organisations with a declared industry (P452) and headquarters (P159) in the municipality; tech tagged by industry label; Wikidata coverage of Portuguese tech companies is thin, so this is a seed only",
+ "query_area": "Q45412",
+ "count": 9,
+ "tech_count": 5,
+ "orgs": [
+  {
+   "wikidata": "Q139936313",
+   "name": "Host TugaTech",
+   "hq": "Coimbra",
+   "instance_of": [
+    "web hosting service",
+    "business"
+   ],
+   "industry": [
+    "web hosting service"
+   ],
+   "website": "https://host.tugatech.com.pt/",
+   "founded": "2010",
+   "tech": false
+  },
+  {
+   "wikidata": "Q4677531",
+   "name": "Active Space Technologies",
+   "hq": "Coimbra",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "aerospace industry"
+   ],
+   "website": "http://www.activespacetech.com/",
+   "founded": "2004",
+   "tech": true
+  },
+  {
+   "wikidata": "Q5186680",
+   "name": "Critical Software",
+   "hq": "Coimbra",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "http://www.criticalsoftware.com/",
+   "founded": "1998",
+   "tech": true
+  },
+  {
+   "wikidata": "Q141306528",
+   "name": "iOutlet",
+   "hq": "Coimbra",
+   "instance_of": [
+    "business",
+    "online shop"
+   ],
+   "industry": [
+    "electronics refurbishment",
+    "retail"
+   ],
+   "website": "https://ioutlet.pt/",
+   "founded": "2017",
+   "tech": true
+  },
+  {
+   "wikidata": "Q141474266",
+   "name": "BAD Digital Marketing",
+   "hq": "Coimbra",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "https://www.bdm.pt/",
+   "founded": "2019",
+   "tech": true
+  },
+  {
+   "wikidata": "Q141704060",
+   "name": "Smart City Concierge",
+   "hq": "Coimbra",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "tourism industry",
+    "Travel technology"
+   ],
+   "website": "https://smartcityconcierge.com/",
+   "founded": null,
+   "tech": true
+  },
+  {
+   "wikidata": "Q140166435",
+   "name": "ReviraVolta",
+   "hq": "Coimbra",
+   "instance_of": [
+    "privately held company"
+   ],
+   "industry": [
+    "maid service"
+   ],
+   "website": "https://reviravolta.pt",
+   "founded": "2026",
+   "tech": false
+  },
+  {
+   "wikidata": "Q12383888",
+   "name": "Associação Académica de Coimbra hóckey a patíns",
+   "hq": "Coimbra",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "https://academica.pt/orgaos/seccoes-desportivas/seccao-de-patinagem/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q135238263",
+   "name": "Livraria Almedina",
+   "hq": "Coimbra",
+   "instance_of": [
+    "retail chain",
+    "book vendor"
+   ],
+   "industry": [
+    "trade"
+   ],
+   "website": "https://www.almedina.net/",
+   "founded": "1955",
+   "tech": false
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "town": "evora",
+ "source": "Wikidata (CC0), organisations with a declared industry (P452) and headquarters (P159) in the municipality; tech tagged by industry label; Wikidata coverage of Portuguese tech companies is thin, so this is a seed only",
+ "query_area": "Q179948",
+ "count": 1,
+ "tech_count": 0,
+ "orgs": [
+  {
+   "wikidata": "Q130243812",
+   "name": "Associação Industrial Eborense",
+   "hq": "Évora",
+   "instance_of": [
+    "trade association"
+   ],
+   "industry": [
+    "business and professional associations, unions"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  }
+ ]
+}

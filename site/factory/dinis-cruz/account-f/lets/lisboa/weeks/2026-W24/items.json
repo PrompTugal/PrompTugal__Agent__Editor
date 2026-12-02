@@ -1,0 +1,380 @@
+{
+ "town": "lisboa",
+ "week": "2026-W24",
+ "count": 19,
+ "tech": 3,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "0510009a3828470c",
+   "title_held": true,
+   "date": "2026-06-08T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "21 Day Challenge",
+    "Aliança Unite!",
+    "Diversity and Inclusion (GEDI)",
+    "Equity",
+    "Gender"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "7b7816c7777b5373",
+   "title_held": true,
+   "date": "2026-06-08T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Laboratório de Jogos do Instituto Superior Técnico",
+    "MOJO",
+    "Montra de Jogos"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "d57315db7914c181",
+   "title_held": true,
+   "date": "2026-06-08T14:28:24.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Departamento de Engenharia Electrotécnica e de Computadores (DEEC)",
+    "Mestrado em Engenharia Electrotécnica e de Computadores",
+    "Mestrado em Engenharia Física Tecnológica",
+    "Prémio de Mérito Celfocus em Aprendizagem Automática",
+    "Unidade Curricular de Aprendizagem Automática"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "a151e4f2f811ade0",
+   "title_held": true,
+   "date": "2026-06-08T14:34:42.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Prémio de Inovação Pedagógica da ULisboa",
+    "programa Inov@U"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b7380136bc999419",
+   "title_held": true,
+   "date": "2026-06-09T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "40.º Board do BEST Lisboa",
+    "BEST Lisboa",
+    "Tomada de Posse"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "df985cfa195a3930",
+   "title_held": true,
+   "date": "2026-06-09T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Individual Sensing and Modelling of Activity",
+    "Carlos Azevedo",
+    "Centro de Estudos de Gestão do Instituto Superior Técnico (CEGIST)",
+    "Mobility and Emotional Patterns\"",
+    "Seminário CEGIST"
+   ],
+   "topics": [
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "70ea920d1bb3eded",
+   "title_held": true,
+   "date": "2026-06-09T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "BioPic Day",
+    "Departamento de Bioengenharia (DBE)",
+    "Licenciatura em Engenharia Biológica",
+    "Licenciatura em Engenharia Biomédica",
+    "Projetos Integradores de Curso de 1.º ciclo (PICs)"
+   ],
+   "topics": [
+    "health",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "84202c60a32ba532",
+   "title_held": true,
+   "date": "2026-06-09T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Formula Student",
+    "FST Lisboa",
+    "FST15",
+    "Rollout"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b18283cffb855703",
+   "title_held": true,
+   "date": "2026-06-09T09:27:13.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Bolsas MSCA Postdoctoral Fellowships",
+    "Oportunidades de supervisão"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1367748fcd1af6f6",
+   "title_held": true,
+   "date": "2026-06-09T13:33:35.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Comunidade IST Spin-Off",
+    "Lampsy Health",
+    "Prémios Empreende XXI",
+    "Startups"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "health"
+   ],
+   "tech": true
+  },
+  {
+   "id": "7e723bb75374d018",
+   "title_held": true,
+   "date": "2026-06-11T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "indústrias de semicondutores",
+    "Instituto de Engenharia de Sistemas e Computadores – Microsistemas e Nanotecnologias (INESC MN)",
+    "Tecnologias Quânticas"
+   ],
+   "topics": [
+    "tech",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "8908d92bc56ff82c",
+   "title_held": true,
+   "date": "2026-06-11T08:51:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "avisos",
+    "Recrutamento",
+    "Recursos Humanos"
+   ],
+   "topics": [
+    "education",
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "8d1d76b76c435bd3",
+   "title_held": true,
+   "date": "2026-06-11T10:29:23.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "avisos",
+    "Recrutamento",
+    "Recursos Humanos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1aad7d5dd5180483",
+   "title_held": true,
+   "date": "2026-06-11T11:50:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Lisboa 2030",
+    "Presidência LVT"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "d5c6a5b81b0f6e7a",
+   "title_held": true,
+   "date": "2026-06-11T11:52:15.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Região de Lisboa e Vale do Tejo (RLVT)",
+    "Presidência LVT"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "21843b5401870145",
+   "title_held": true,
+   "date": "2026-06-11T17:13:57.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Cultura",
+    "Cooperação"
+   ],
+   "topics": [
+    "innovation",
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b946b127604c1a6e",
+   "title_held": true,
+   "date": "2026-06-12T10:19:02.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Cultura e Desporto",
+    "Desporto adaptado",
+    "Técnico Futebol Clube"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e16e187d96b597cf",
+   "title_held": true,
+   "date": "2026-06-13T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Augusto Alves da Silva",
+    "Feira do Livro de Lisboa",
+    "IST Press",
+    "Sessão de homenagem"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "857e2c5531d2c035",
+   "title_held": true,
+   "date": "2026-06-14T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Conversa a quatro vozes sobre o papel da ciência e da engenharia na sociedade e na política no feminino",
+    "Feira do Livro de Lisboa",
+    "IST Press"
+   ],
+   "topics": [
+    "innovation",
+    "culture"
+   ],
+   "tech": false
+  }
+ ]
+}

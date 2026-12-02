@@ -1,0 +1,91 @@
+{
+ "town": "loule",
+ "week": "2026-W46",
+ "count": 5,
+ "tech": 2,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "e6aec608a02dbae5",
+   "title_held": true,
+   "date": "2026-11-09T13:34:31.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.nera.pt",
+   "source_name": "NERA Associação Empresarial da Região do Algarve",
+   "source_type": "business_association",
+   "categories": [
+    "Nera",
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "1fba3f8ca6fcba6c",
+   "title_held": true,
+   "date": "2026-11-10T16:32:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.nera.pt",
+   "source_name": "NERA Associação Empresarial da Região do Algarve",
+   "source_type": "business_association",
+   "categories": [
+    "Nera",
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "92b172f81b9c9916",
+   "title_held": true,
+   "date": "2026-11-11T09:49:57.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.nera.pt",
+   "source_name": "NERA Associação Empresarial da Região do Algarve",
+   "source_type": "business_association",
+   "categories": [
+    "Nera",
+    "Notícias"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "df46227f550a6cc0",
+   "title_held": true,
+   "date": "2026-11-11T14:03:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.nera.pt",
+   "source_name": "NERA Associação Empresarial da Região do Algarve",
+   "source_type": "business_association",
+   "categories": [
+    "Nera",
+    "Notícias"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "11997c91fa993759",
+   "title_held": true,
+   "date": "2026-11-13T17:51:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.nera.pt",
+   "source_name": "NERA Associação Empresarial da Região do Algarve",
+   "source_type": "business_association",
+   "categories": [
+    "Nera",
+    "Notícias"
+   ],
+   "topics": [
+    "education",
+    "economy"
+   ],
+   "tech": false
+  }
+ ]
+}

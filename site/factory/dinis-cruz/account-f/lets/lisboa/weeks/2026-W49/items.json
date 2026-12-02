@@ -1,0 +1,341 @@
+{
+ "town": "lisboa",
+ "week": "2026-W49",
+ "count": 18,
+ "tech": 2,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "36c5752e1ada4893",
+   "title_held": true,
+   "date": "2026-11-30T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "fdf3b8a7a84fe650",
+   "title_held": true,
+   "date": "2026-11-30T10:40:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Alumni",
+    "Empreendedorismo",
+    "European Innovation Academy (EIA)",
+    "Lab2Market"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2150956e070d6157",
+   "title_held": true,
+   "date": "2026-11-30T11:03:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Centro de Engenharia e Tecnologia Naval e Oceânica (CENTEC)",
+    "Centro de Recursos Naturais e Ambiente (CERENA)",
+    "Instituto de Telecomunicações - IT",
+    "Ordem dos Engenheiros",
+    "Prémios Nacionais de Engenharia"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "7af2a5a95711f4f0",
+   "title_held": true,
+   "date": "2026-11-30T12:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ulisboa.pt",
+   "source_name": "Universidade de Lisboa",
+   "source_type": "university",
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "96acc5c1533d7617",
+   "title_held": true,
+   "date": "2026-11-30T12:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ulisboa.pt",
+   "source_name": "Universidade de Lisboa",
+   "source_type": "university",
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "108d87108f36c965",
+   "title_held": true,
+   "date": "2026-11-30T12:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ulisboa.pt",
+   "source_name": "Universidade de Lisboa",
+   "source_type": "university",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ea11d3ff3f484b08",
+   "title_held": true,
+   "date": "2026-11-30T12:25:45.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Cultura e Desporto",
+    "Notícias",
+    "Desporto",
+    "Engenharia Aeroespacial",
+    "Natação Adaptada",
+    "Núcleo de Estudantes de Engenharia Aeroespacial do Instituto Superior Técnico (Aerotec)"
+   ],
+   "topics": [
+    "education",
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1827cce27accc861",
+   "title_held": true,
+   "date": "2026-11-30T12:28:45.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Bolsa Martim Lancastre",
+    "Bolsas de Estudo",
+    "Engenharia e Gestão Industrial",
+    "Engenharia Mecânica"
+   ],
+   "topics": [
+    "innovation",
+    "education",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "49bf305eaca77525",
+   "title_held": true,
+   "date": "2026-11-30T13:06:25.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Universidade de Lisboa (ULisboa)"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c692b4e068e0e15d",
+   "title_held": true,
+   "date": "2026-11-30T14:44:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Comunidade Técnico Spin-Off",
+    "Inovação",
+    "Técnico Spin-Off",
+    "Técnico Venture Lab",
+    "unicórnio”"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "c471b8e1d90fc1dd",
+   "title_held": true,
+   "date": "2026-11-30T18:41:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Presidência LVT"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5b5faa61bd14704b",
+   "title_held": true,
+   "date": "2026-12-01T10:41:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "LVT +Música",
+    "Cultura"
+   ],
+   "topics": [
+    "education",
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "57667e4c5da1a40d",
+   "title_held": true,
+   "date": "2026-12-03T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false,
+   "upcoming": true
+  },
+  {
+   "id": "ad16b8829b8a44b6",
+   "title_held": true,
+   "date": "2026-12-03T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false,
+   "upcoming": true
+  },
+  {
+   "id": "a21515711b43641e",
+   "title_held": true,
+   "date": "2026-12-04T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false,
+   "upcoming": true
+  },
+  {
+   "id": "28a56ea5aee1d692",
+   "title_held": true,
+   "date": "2026-12-05T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Engenharia de Recursos Minerais e Energéticos (DER)",
+    "Feira Internacional de Minerais Gemas e Fósseis de Lisboa",
+    "Museu de Geociências"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false,
+   "upcoming": true
+  },
+  {
+   "id": "3cdfed2d0c4ca0fc",
+   "title_held": true,
+   "date": "2026-12-05T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Coro de Câmara da Universidade de Lisboa",
+    "Coro do Instituto Gregoriano de Lisboa",
+    "Festival de Zarzuelas",
+    "Gala de Ópera ULisboa",
+    "Orquestra Sinfónica Juvenil"
+   ],
+   "topics": [
+    "culture",
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": true
+  },
+  {
+   "id": "58ede84a29732f67",
+   "title_held": true,
+   "date": "2026-12-05T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "ROB9-16",
+    "Zona X: Vaso Inteligente"
+   ],
+   "topics": [],
+   "tech": false,
+   "upcoming": true
+  }
+ ]
+}

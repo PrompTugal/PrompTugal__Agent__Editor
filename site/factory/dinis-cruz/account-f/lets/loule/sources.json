@@ -1,0 +1,70 @@
+{
+ "town": "loule",
+ "region": "Algarve",
+ "first_pass": "official and first-party sources only, no news organisations",
+ "sources": [
+  {
+   "name": "Câmara Municipal de Loulé",
+   "type": "council",
+   "home": "https://www.cm-loule.pt/",
+   "host": "www.cm-loule.pt",
+   "status": "unreachable",
+   "reason": "tls_reset_or_handshake_fail",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:53:21.324Z"
+  },
+  {
+   "name": "NERA Associação Empresarial da Região do Algarve",
+   "type": "business_association",
+   "home": "https://www.nera.pt/",
+   "host": "www.nera.pt",
+   "status": "usable_feed",
+   "reason": null,
+   "method": "rss (paged back through the year)",
+   "feeds": [
+    "https://nera.pt/feed",
+    "https://nera.pt/comments/feed",
+    "https://www.nera.pt/noticias/feed/"
+   ],
+   "sitemaps": [
+    "https://nera.pt/sitemap_index.xml"
+   ],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 19,
+   "probed_at": "2026-12-02T02:44:11.125Z"
+  },
+  {
+   "name": "Loulé Business / Loulé Concelho Global",
+   "type": "agency",
+   "home": "https://www.louleconcelhoglobal.pt/",
+   "host": "www.louleconcelhoglobal.pt",
+   "status": "unreachable",
+   "reason": "recv_reset",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:53:16.949Z"
+  }
+ ]
+}

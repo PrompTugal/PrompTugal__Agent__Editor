@@ -1,0 +1,37 @@
+{
+ "town": "loule",
+ "source": "Wikidata (CC0), organisations with a declared industry (P452) and headquarters (P159) in the municipality; tech tagged by industry label; Wikidata coverage of Portuguese tech companies is thin, so this is a seed only",
+ "query_area": "Q586722",
+ "count": 2,
+ "tech_count": 0,
+ "orgs": [
+  {
+   "wikidata": "Q140464201",
+   "name": "Waratah Properties Portugal",
+   "hq": "Almancil",
+   "instance_of": [
+    "company"
+   ],
+   "industry": [
+    "real estate agent"
+   ],
+   "website": "https://waratahproperties.com/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q140069370",
+   "name": "GT Traduções",
+   "hq": "Loulé",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "language industry"
+   ],
+   "website": "https://gt-traducoes.pt",
+   "founded": "1986",
+   "tech": false
+  }
+ ]
+}

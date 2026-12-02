@@ -1,0 +1,371 @@
+{
+ "town": "lisboa",
+ "week": "2026-W30",
+ "count": 18,
+ "tech": 6,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "fbf1651efa6ce65d",
+   "title_held": true,
+   "date": "2026-07-20T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Instituto de Engenharia de Sistemas e Computadores",
+    "Instituto de Telecomunicações - IT",
+    "Investigação e Desenvolvimento (INESC-ID)",
+    "Lisbon Machine Learning School",
+    "LxMLS"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "bb2004c4dd7ad5cb",
+   "title_held": true,
+   "date": "2026-07-20T09:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Campus Oeiras",
+    "Experimenta o Técnico"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "31b3d29d0abbb405",
+   "title_held": true,
+   "date": "2026-07-20T11:47:58.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "INTERREG SUDOE"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9693f79d68f37ad8",
+   "title_held": true,
+   "date": "2026-07-20T12:34:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Departamento de Engenharia Informática (DEI)",
+    "Olimpíadas Nacionais de Inteligência Artificial (ONIA)."
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "e87e8c5543ab2112",
+   "title_held": true,
+   "date": "2026-07-20T13:05:02.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "BPI",
+    "Cátedra",
+    "Cátedra BPI | Fundação \"la Caixa\" em “Florestas e Gestão do Fogo”",
+    "Centro de Estudos em Inovação Tecnologia e Políticas de Desenvolvimento (IN+)",
+    "Departamento de Engenharia Mecânica (DEM)",
+    "Fundação \"la Caixa\"",
+    "Incêndios"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "d666ffe3d14dd7bd",
+   "title_held": true,
+   "date": "2026-07-21T12:07:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "eddc18b2fb5c8735",
+   "title_held": true,
+   "date": "2026-07-21T14:34:45.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Conselho Pedagógico (CP)",
+    "Inteligência Artificial",
+    "Large Language Model (LLM)",
+    "MOOC",
+    "Núcleo de Desenvolvimento Académico (NDA)"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "71a9fa69b469ec8e",
+   "title_held": true,
+   "date": "2026-07-21T14:36:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Diversidade e Igualdade de Género",
+    "Prémio Maria de Lourdes Pintasilgo"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b84707f4d28e2974",
+   "title_held": true,
+   "date": "2026-07-21T15:05:23.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Biomed Summer Camp",
+    "Engenharia Biomédica",
+    "Escola Doutoral",
+    "Núcleo de Estudantes de Engenharia Biomédica"
+   ],
+   "topics": [
+    "health",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "18974e876a240c7c",
+   "title_held": true,
+   "date": "2026-07-22T10:01:08.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Aliança Unite!",
+    "Summer School",
+    "Unite! Widening",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "53ed51619c89789f",
+   "title_held": true,
+   "date": "2026-07-22T14:50:46.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Centro de Recursos Naturais e Ambiente (CERENA)",
+    "Centro em Território Urbanismo e Arquitetura (CiTUA)",
+    "Instituto de Tecnologias Interativas (ITI)",
+    "Rock in Rio",
+    "Trash4Goods",
+    "Windcredible"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "b999715d21e74c74",
+   "title_held": true,
+   "date": "2026-07-23T09:31:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "40e65b10cd9445c6",
+   "title_held": true,
+   "date": "2026-07-23T09:37:25.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Agricultura e Pescas"
+   ],
+   "topics": [
+    "education",
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5388762f7ca4cb55",
+   "title_held": true,
+   "date": "2026-07-23T11:25:57.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Recrutamento"
+   ],
+   "topics": [
+    "culture",
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ebf553a457c273c7",
+   "title_held": true,
+   "date": "2026-07-24T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Dos Tokens ao Pensamento: A Evolução do Papel da Linguagem e da Aprendizagem\"",
+    "Lisbon Machine Learning School - LxMLS"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "e081b3dcfe0bf3eb",
+   "title_held": true,
+   "date": "2026-07-24T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro de Estudos de Gestão do Instituto Superior Técnico (CEGIST)",
+    "Sessão Comemorativa do 30.º Aniversário"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8af90d66cd537341",
+   "title_held": true,
+   "date": "2026-07-24T11:32:30.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Física de Plasmas",
+    "Fusão Nuclear",
+    "Instituto de Plasmas e Fusão Nuclear (IPFN)",
+    "Lasers",
+    "PlasmaSurf"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "cf838808df1a02ac",
+   "title_held": true,
+   "date": "2026-07-24T15:27:42.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "1.º ciclo",
+    "Concurso Nacional de Acesso ao Ensino Superior (CNAES)",
+    "Inscrições",
+    "Licenciaturas",
+    "Matrículas",
+    "Semana de Acolhimento"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  }
+ ]
+}

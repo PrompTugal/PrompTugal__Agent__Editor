@@ -1,0 +1,2606 @@
+{
+ "town": "lisboa",
+ "source": "Wikidata (CC0), organisations with a declared industry (P452) and headquarters (P159) in the municipality; tech tagged by industry label; Wikidata coverage of Portuguese tech companies is thin, so this is a seed only",
+ "query_area": "Q597",
+ "count": 175,
+ "tech_count": 33,
+ "orgs": [
+  {
+   "wikidata": "Q164726",
+   "name": "União Metalo-Mecânica",
+   "hq": "Lisboa",
+   "instance_of": [
+    "car brand",
+    "automobile manufacturer"
+   ],
+   "industry": [
+    "automotive industry"
+   ],
+   "website": "http://www.umm.pt",
+   "founded": "1977",
+   "tech": false
+  },
+  {
+   "wikidata": "Q118430014",
+   "name": "Teatro Nacional D. Maria II, E.P.E.",
+   "hq": "Teatro Nacional D. Maria II",
+   "instance_of": [
+    "public corporation",
+    "theatre company"
+   ],
+   "industry": [
+    "creative industries"
+   ],
+   "website": "http://www.teatro-dmaria.pt/pt/",
+   "founded": "1846",
+   "tech": false
+  },
+  {
+   "wikidata": "Q249850",
+   "name": "Águas de Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business"
+   ],
+   "industry": [
+    "water supply"
+   ],
+   "website": "http://www.adp.pt",
+   "founded": "1993",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1143588",
+   "name": "Lusa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business",
+    "news agency"
+   ],
+   "industry": [
+    "news agency"
+   ],
+   "website": "https://www.lusa.pt",
+   "founded": "1986",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1365938",
+   "name": "MEO",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business"
+   ],
+   "industry": [
+    "telecommunications industry"
+   ],
+   "website": "https://www.meo.pt/",
+   "founded": "1991",
+   "tech": true
+  },
+  {
+   "wikidata": "Q1492739",
+   "name": "Galp",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business",
+    "gas station chain",
+    "public company"
+   ],
+   "industry": [
+    "petroleum industry"
+   ],
+   "website": "https://www.galp.com/",
+   "founded": "1999",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1862842",
+   "name": "Redes Energéticas Nacionais",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business",
+    "public company",
+    "transmission system operator for electricity"
+   ],
+   "industry": [
+    "electric power industry"
+   ],
+   "website": "http://www.ren.pt",
+   "founded": "1994",
+   "tech": true
+  },
+  {
+   "wikidata": "Q106546913",
+   "name": "NOS Comunicações",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business"
+   ],
+   "industry": [
+    "mobile phone industry",
+    "telecommunications company"
+   ],
+   "website": "http://www.nos.pt/",
+   "founded": "1994",
+   "tech": true
+  },
+  {
+   "wikidata": "Q111843687",
+   "name": "E-REDES",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business",
+    "public company",
+    "distribution network operator for electricity",
+    "transmission system operator for electricity"
+   ],
+   "industry": [
+    "electric power industry"
+   ],
+   "website": "https://www.e-redes.pt",
+   "founded": "2021",
+   "tech": true
+  },
+  {
+   "wikidata": "Q113283532",
+   "name": "Criptoloja",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise"
+   ],
+   "industry": [
+    "cryptocurrency"
+   ],
+   "website": "https://criptoloja.com/",
+   "founded": "2019",
+   "tech": false
+  },
+  {
+   "wikidata": "Q136331",
+   "name": "NOS",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "internet service provider"
+   ],
+   "industry": [
+    "telecommunications industry",
+    "mass media"
+   ],
+   "website": "https://www.nos.pt/",
+   "founded": "2014",
+   "tech": true
+  },
+  {
+   "wikidata": "Q284147",
+   "name": "SAPO",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "subsidiary company",
+    "brand"
+   ],
+   "industry": [
+    "Internet"
+   ],
+   "website": "https://www.sapo.pt",
+   "founded": "1995",
+   "tech": true
+  },
+  {
+   "wikidata": "Q295619",
+   "name": "ANA Aeroportos de Portugal S.A.",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "airport authority",
+    "fixed-base operator"
+   ],
+   "industry": [
+    "fixed-base operator"
+   ],
+   "website": "http://www.ana.pt/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q782858",
+   "name": "Jumbo",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "retail"
+   ],
+   "website": "http://www.auchan.pt",
+   "founded": "1969",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1024518",
+   "name": "CTT Correios de Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "postal service",
+    "public company",
+    "information"
+   ],
+   "industry": [
+    "mail"
+   ],
+   "website": "https://www.ctt.pt",
+   "founded": "1520",
+   "tech": true
+  },
+  {
+   "wikidata": "Q1092194",
+   "name": "Cimpor",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "building material"
+   ],
+   "website": "https://www.cimpor.pt/",
+   "founded": "1976",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1129197",
+   "name": "Global Media Group",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "mass media"
+   ],
+   "industry": [
+    "radio"
+   ],
+   "website": "https://www.globalmediagroup.pt/",
+   "founded": "2005",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1208530",
+   "name": "Diamang",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "colonial society"
+   ],
+   "industry": [
+    "other mining and quarrying"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q1341222",
+   "name": "Energias de Portugal",
+   "hq": "Edifício-sede da EDP",
+   "instance_of": [
+    "business",
+    "public company"
+   ],
+   "industry": [
+    "electricity supply company"
+   ],
+   "website": "https://www.edp.pt",
+   "founded": "1976",
+   "tech": true
+  },
+  {
+   "wikidata": "Q1688026",
+   "name": "Grupo Jerónimo Martins",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "food distribution",
+    "retail"
+   ],
+   "website": "http://www.jeronimomartins.pt/?lang=en",
+   "founded": "1792",
+   "tech": false
+  },
+  {
+   "wikidata": "Q2105426",
+   "name": "Altice Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "public company"
+   ],
+   "industry": [
+    "telecommunications industry"
+   ],
+   "website": "http://www.altice.pt",
+   "founded": "1994",
+   "tech": true
+  },
+  {
+   "wikidata": "Q2828714",
+   "name": "Aires Mateus",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.airesmateus.com/",
+   "founded": "1988",
+   "tech": false
+  },
+  {
+   "wikidata": "Q2933390",
+   "name": "Caixa Mágica Software",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "https://caixamagica.pt",
+   "founded": "2004",
+   "tech": true
+  },
+  {
+   "wikidata": "Q7538038",
+   "name": "Skysoft",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "http://www.skysoft.pt/",
+   "founded": "1990",
+   "tech": true
+  },
+  {
+   "wikidata": "Q7833457",
+   "name": "Generali Tranquilidade",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "insurance"
+   ],
+   "website": "https://www.tranquilidade.pt",
+   "founded": "1871",
+   "tech": false
+  },
+  {
+   "wikidata": "Q7876183",
+   "name": "Uzo (telecomunicações)",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "mobile phone industry",
+    "telecommunications industry"
+   ],
+   "website": null,
+   "founded": "2005",
+   "tech": true
+  },
+  {
+   "wikidata": "Q8063259",
+   "name": "Cinemas NOS",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "cinema chain",
+    "media company",
+    "film distributor"
+   ],
+   "industry": [
+    "film distribution"
+   ],
+   "website": "https://cinemas.nos.pt/",
+   "founded": "1953",
+   "tech": false
+  },
+  {
+   "wikidata": "Q9581725",
+   "name": "ActivoBank",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "private bank"
+   ],
+   "industry": [
+    "financial sector",
+    "financial services",
+    "economics of banking"
+   ],
+   "website": "http://www.activobank.pt/",
+   "founded": "1994",
+   "tech": false
+  },
+  {
+   "wikidata": "Q9830994",
+   "name": "Companhia da Zambézia",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "international trade"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q10262017",
+   "name": "Crédito Agrícola",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "financial institution",
+    "credit institution",
+    "bank"
+   ],
+   "industry": [
+    "financial sector",
+    "financial services",
+    "economics of banking"
+   ],
+   "website": "https://www.creditoagricola.pt/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q10314989",
+   "name": "LPM Comunicação",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "public relations"
+   ],
+   "website": "http://www.lpmcom.pt",
+   "founded": "1986",
+   "tech": false
+  },
+  {
+   "wikidata": "Q15089224",
+   "name": "BeAnywhere",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "http://www.mspanywhere.com",
+   "founded": "1996",
+   "tech": true
+  },
+  {
+   "wikidata": "Q107278632",
+   "name": "Banco de Angola",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "bank"
+   ],
+   "industry": [
+    "financial service activities, except insurance and pension funding"
+   ],
+   "website": null,
+   "founded": "1926",
+   "tech": false
+  },
+  {
+   "wikidata": "Q107278635",
+   "name": "Companhia Colonial do Buzi",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "crop production"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q107361260",
+   "name": "Companhia de Namuli e Angoche",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "colonial society"
+   ],
+   "industry": [
+    "international trade"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q108195506",
+   "name": "Fidelidade Mundial",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "insurance company"
+   ],
+   "industry": [
+    "insurance"
+   ],
+   "website": "https://www.fidelidade.pt",
+   "founded": "2004",
+   "tech": false
+  },
+  {
+   "wikidata": "Q110305150",
+   "name": "Joalharia do Carmo",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "jewelry shop"
+   ],
+   "industry": [
+    "jewelry"
+   ],
+   "website": "https://www.joalhariadocarmo.pt/",
+   "founded": "1924",
+   "tech": false
+  },
+  {
+   "wikidata": "Q114102189",
+   "name": "Celeiro",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "supermarket chain"
+   ],
+   "website": "https://www.celeiro.pt",
+   "founded": "1974",
+   "tech": false
+  },
+  {
+   "wikidata": "Q116974395",
+   "name": "ARX Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.arx.pt/",
+   "founded": "1991",
+   "tech": false
+  },
+  {
+   "wikidata": "Q118512530",
+   "name": "OZ Energia",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "company"
+   ],
+   "industry": [
+    "energy industry"
+   ],
+   "website": "https://www.ozenergia.pt/",
+   "founded": "2009",
+   "tech": false
+  },
+  {
+   "wikidata": "Q126659780",
+   "name": "Farmácias Portuguesas",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "pharmacy"
+   ],
+   "website": "https://www.farmaciasportuguesas.pt/",
+   "founded": "2008",
+   "tech": false
+  },
+  {
+   "wikidata": "Q126963672",
+   "name": "Atelier dos Remédios",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://atrem.eu/",
+   "founded": "1997",
+   "tech": false
+  },
+  {
+   "wikidata": "Q126983827",
+   "name": "Bak Gordon Arquitectos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.bakgordon.com/",
+   "founded": "2002",
+   "tech": false
+  },
+  {
+   "wikidata": "Q127293908",
+   "name": "Contemporânea",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.contemporanea.com.pt/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q127386470",
+   "name": "MJARC Arquitectos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://mjarc.com/",
+   "founded": "2006",
+   "tech": false
+  },
+  {
+   "wikidata": "Q127425554",
+   "name": "Pardal Monteiro Arquitectos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://pardalmonteiro.com/",
+   "founded": "1986",
+   "tech": false
+  },
+  {
+   "wikidata": "Q127869878",
+   "name": "Barbas Lopes Arquitectos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "http://barbaslopes.com/",
+   "founded": "2006",
+   "tech": false
+  },
+  {
+   "wikidata": "Q127869925",
+   "name": "ateliermob",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.ateliermob.com/",
+   "founded": "2005",
+   "tech": false
+  },
+  {
+   "wikidata": "Q130242708",
+   "name": "Associação Lisbonense dos Amadores de Bilhar",
+   "hq": "Lisboa",
+   "instance_of": [
+    "sports organization"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": "1936",
+   "tech": false
+  },
+  {
+   "wikidata": "Q2841675",
+   "name": "Embaixada da França em Lisboa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "embassy"
+   ],
+   "industry": [
+    "foreign affairs"
+   ],
+   "website": "http://www.ambafrance-pt.org/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q9631526",
+   "name": "Artistas Unidos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "theatre troupe",
+    "theatre company"
+   ],
+   "industry": [
+    "creative industries"
+   ],
+   "website": "https://artistasunidos.pt/",
+   "founded": "1995",
+   "tech": false
+  },
+  {
+   "wikidata": "Q3290445",
+   "name": "Marfilmes",
+   "hq": "Lisboa",
+   "instance_of": [
+    "film organization",
+    "film distributor"
+   ],
+   "industry": [
+    "film distribution"
+   ],
+   "website": "http://www.marfilmes.com",
+   "founded": "2000",
+   "tech": false
+  },
+  {
+   "wikidata": "Q3321835",
+   "name": "Hóquei em patins do Sport Lisboa e Benfica",
+   "hq": "Lisboa",
+   "instance_of": [
+    "roller hockey team (quad)",
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "https://www.slbenfica.pt/pt-pt/modalidades/hoquei",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q130243736",
+   "name": "Associação Industrial dos Lojistas de Calçado",
+   "hq": "Lisboa",
+   "instance_of": [
+    "trade association"
+   ],
+   "industry": [
+    "footwear industry",
+    "business and professional associations, unions"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q130249046",
+   "name": "Associação dos Industriais de Panificação de Lisboa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "trade association"
+   ],
+   "industry": [
+    "business and professional associations, unions",
+    "bakery industry"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q130249096",
+   "name": "Associação Portuguesa da Indústria de Ourivesaria",
+   "hq": "Lisboa",
+   "instance_of": [
+    "trade association",
+    "nonprofit organization"
+   ],
+   "industry": [
+    "jewelry industry",
+    "business and professional associations, unions"
+   ],
+   "website": "https://www.apio.pt/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q130249382",
+   "name": "Associação dos Industriais Metalúrgicos e Metalomecânicos do Sul",
+   "hq": "Lisboa",
+   "instance_of": [
+    "trade association",
+    "nonprofit organization"
+   ],
+   "industry": [
+    "business and professional associations, unions",
+    "metal industry"
+   ],
+   "website": null,
+   "founded": "1975",
+   "tech": false
+  },
+  {
+   "wikidata": "Q130253170",
+   "name": "Associação dos Industriais de Massas Alimentícias, Bolachas e Chocolates",
+   "hq": "Lisboa",
+   "instance_of": [
+    "trade association",
+    "nonprofit organization"
+   ],
+   "industry": [
+    "pasta industry",
+    "business and professional associations, unions",
+    "food industry"
+   ],
+   "website": null,
+   "founded": "1975",
+   "tech": false
+  },
+  {
+   "wikidata": "Q10290149",
+   "name": "Globo Now",
+   "hq": "Lisboa",
+   "instance_of": [
+    "subsidiary company"
+   ],
+   "industry": [
+    "television"
+   ],
+   "website": "http://tvglobointernacional.globo.com/index.aspx",
+   "founded": "2011",
+   "tech": false
+  },
+  {
+   "wikidata": "Q2105452",
+   "name": "Cruz Vermelha Portuguesa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "National Red Cross and Red Crescent society"
+   ],
+   "industry": [
+    "emergency and relief"
+   ],
+   "website": "https://www.cruzvermelha.pt/",
+   "founded": "1865",
+   "tech": false
+  },
+  {
+   "wikidata": "Q113951278",
+   "name": "A Padaria Portuguesa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "bakery chain"
+   ],
+   "industry": [
+    "bakery industry"
+   ],
+   "website": "https://apadariaportuguesa.pt/",
+   "founded": "2010",
+   "tech": false
+  },
+  {
+   "wikidata": "Q127165175",
+   "name": "Leitão & Irmão Joalheiros",
+   "hq": "Lisboa",
+   "instance_of": [
+    "jewelry shop"
+   ],
+   "industry": [
+    "jewelry"
+   ],
+   "website": "https://www.leitao-irmao.com/",
+   "founded": "1822",
+   "tech": false
+  },
+  {
+   "wikidata": "Q10272520",
+   "name": "Companhia Nacional de Navegação",
+   "hq": "Lisboa",
+   "instance_of": [
+    "shipping line"
+   ],
+   "industry": [
+    "water transport"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q110269609",
+   "name": "Alpac Capital",
+   "hq": "Lisboa",
+   "instance_of": [
+    "investment company"
+   ],
+   "industry": [
+    "financial services"
+   ],
+   "website": "https://alpaccapital.com/",
+   "founded": "2013",
+   "tech": false
+  },
+  {
+   "wikidata": "Q107283479",
+   "name": "Companhia Industrial de Portugal e Colónias",
+   "hq": "Lisboa",
+   "instance_of": [
+    "colonial society",
+    "cartel"
+   ],
+   "industry": [
+    "food and tobacco industry",
+    "manufacture of bakery and farinaceous products"
+   ],
+   "website": null,
+   "founded": "1919",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1026044",
+   "name": "Caixa Geral de Depósitos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "financial institution",
+    "state-owned enterprise",
+    "bank"
+   ],
+   "industry": [
+    "financial sector",
+    "financial service activities, except insurance and pension funding",
+    "financial services",
+    "economics of banking"
+   ],
+   "website": "https://www.cgd.pt",
+   "founded": "1876",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1575057",
+   "name": "Pingo Doce",
+   "hq": "Lisboa",
+   "instance_of": [
+    "supermarket chain"
+   ],
+   "industry": [
+    "retail"
+   ],
+   "website": "https://www.pingodoce.pt/",
+   "founded": "1980",
+   "tech": false
+  },
+  {
+   "wikidata": "Q2946149",
+   "name": "Centro Desportivo Universitário de Lisboa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "rugby union team",
+    "association football club",
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "http://cdul.blogspot.com/",
+   "founded": "1952",
+   "tech": false
+  },
+  {
+   "wikidata": "Q10341335",
+   "name": "Ordem dos Arquitectos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "professional association",
+    "regulatory college",
+    "organization"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.ordemdosarquitectos.org/",
+   "founded": "1978",
+   "tech": false
+  },
+  {
+   "wikidata": "Q3459586",
+   "name": "SIC Notícias",
+   "hq": "Lisboa",
+   "instance_of": [
+    "specialty channel"
+   ],
+   "industry": [
+    "journalism"
+   ],
+   "website": "http://sic.sapo.pt/online/noticias",
+   "founded": "1999",
+   "tech": false
+  },
+  {
+   "wikidata": "Q3415778",
+   "name": "RTP Notícias",
+   "hq": "Lisboa",
+   "instance_of": [
+    "television station"
+   ],
+   "industry": [
+    "journalism"
+   ],
+   "website": "https://www.rtp.pt/noticias/",
+   "founded": "2001",
+   "tech": false
+  },
+  {
+   "wikidata": "Q649618",
+   "name": "Rádio e Televisão de Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "public broadcaster"
+   ],
+   "industry": [
+    "mass media"
+   ],
+   "website": "http://www.rtp.pt",
+   "founded": "1935",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1046497",
+   "name": "Casa da Índia",
+   "hq": "Lisboa",
+   "instance_of": [
+    "company"
+   ],
+   "industry": [
+    "international trade"
+   ],
+   "website": null,
+   "founded": "1500",
+   "tech": false
+  },
+  {
+   "wikidata": "Q81123",
+   "name": "Comboios de Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "transport company"
+   ],
+   "industry": [
+    "rail transport"
+   ],
+   "website": "https://www.cp.pt/",
+   "founded": "1997",
+   "tech": false
+  },
+  {
+   "wikidata": "Q116474794",
+   "name": "Agência de Notícias e Informação",
+   "hq": "Lisboa",
+   "instance_of": [
+    "news agency"
+   ],
+   "industry": [
+    "news agency",
+    "propaganda"
+   ],
+   "website": null,
+   "founded": "1947",
+   "tech": false
+  },
+  {
+   "wikidata": "Q10302729",
+   "name": "Instituto da Habitação e Reabilitação Urbana",
+   "hq": "Lisboa",
+   "instance_of": [
+    "government agency"
+   ],
+   "industry": [
+    "housing",
+    "cultural heritage management"
+   ],
+   "website": null,
+   "founded": "2007",
+   "tech": false
+  },
+  {
+   "wikidata": "Q127164495",
+   "name": "Turismo de Lisboa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "government agency"
+   ],
+   "industry": [
+    "tourism industry"
+   ],
+   "website": "https://www.visitlisboa.com/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q16494970",
+   "name": "Associação Portuguesa de Editores e Livreiros",
+   "hq": "Lisboa",
+   "instance_of": [
+    "organization",
+    "trade association"
+   ],
+   "industry": [
+    "business and professional associations, unions",
+    "bookselling"
+   ],
+   "website": "http://www.apel.pt",
+   "founded": "1975",
+   "tech": false
+  },
+  {
+   "wikidata": "Q378372",
+   "name": "Banco de Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "central bank"
+   ],
+   "industry": [
+    "financial service activities, except insurance and pension funding"
+   ],
+   "website": "https://www.bportugal.pt",
+   "founded": "1846",
+   "tech": false
+  },
+  {
+   "wikidata": "Q10272701",
+   "name": "Enchufada",
+   "hq": "Lisboa",
+   "instance_of": [
+    "record label"
+   ],
+   "industry": [
+    "record label"
+   ],
+   "website": "https://www.enchufada.com/",
+   "founded": "2006",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141522386",
+   "name": "Ondas de Angelo",
+   "hq": "Lisboa",
+   "instance_of": [
+    "boat tour agency",
+    "travel company",
+    "business",
+    "company"
+   ],
+   "industry": [
+    "travel industry"
+   ],
+   "website": "https://ondasdeangelo.com/",
+   "founded": "2022",
+   "tech": false
+  },
+  {
+   "wikidata": "Q140635352",
+   "name": "ORDERNAU LDA",
+   "hq": "Lisboa",
+   "instance_of": [
+    "private limited company"
+   ],
+   "industry": [
+    "logistics"
+   ],
+   "website": "https://www.ordernau.eu",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q18474649",
+   "name": "Agência de Avaliação e Acreditação do Ensino Superior",
+   "hq": "Lisboa",
+   "instance_of": [
+    "accrediting body"
+   ],
+   "industry": [
+    "educational accreditation"
+   ],
+   "website": "https://www.a3es.pt/",
+   "founded": "2007",
+   "tech": false
+  },
+  {
+   "wikidata": "Q3681690",
+   "name": "Andebol do Clube de Futebol \"Os Belenenses\"",
+   "hq": "Lisboa",
+   "instance_of": [
+    "handball team",
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": "1919",
+   "tech": false
+  },
+  {
+   "wikidata": "Q4810268",
+   "name": "Associação Naval de Lisboa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "rowing club",
+    "sports club",
+    "cultural heritage",
+    "building"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "https://anl.pt/",
+   "founded": "1855",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141966064",
+   "name": "IQFluence",
+   "hq": "Lisboa",
+   "instance_of": [
+    "online service",
+    "business"
+   ],
+   "industry": [
+    "influencer marketing"
+   ],
+   "website": "https://iqfluence.io",
+   "founded": "2023",
+   "tech": false
+  },
+  {
+   "wikidata": "Q38791351",
+   "name": "Grupo Lusófona",
+   "hq": "Lisboa",
+   "instance_of": [
+    "group of companies",
+    "conglomerate",
+    "multinational corporation"
+   ],
+   "industry": [
+    "education"
+   ],
+   "website": "http://www.grupolusofona.pt/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q64239297",
+   "name": "Basquetebol do Sporting Clube de Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "basketball team"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "https://www.sporting.pt",
+   "founded": "1927",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141783648",
+   "name": "The Dor Brothers",
+   "hq": "Lisboa",
+   "instance_of": [
+    "film production company",
+    "video production company"
+   ],
+   "industry": [
+    "film industry"
+   ],
+   "website": "https://thedorbrothers.com/",
+   "founded": "2022",
+   "tech": false
+  },
+  {
+   "wikidata": "Q115651298",
+   "name": "Inquisição de Lisboa",
+   "hq": "Palácio dos Estaus",
+   "instance_of": [
+    "religious organization"
+   ],
+   "industry": [
+    "religious congregations and associations"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q3562042",
+   "name": "Vodafone Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business"
+   ],
+   "industry": [
+    "mobile phone industry",
+    "telecommunications industry"
+   ],
+   "website": "https://www.vodafone.pt/",
+   "founded": "1992",
+   "tech": true
+  },
+  {
+   "wikidata": "Q5140870",
+   "name": "Cofaco",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise"
+   ],
+   "industry": [
+    "fish processing"
+   ],
+   "website": "https://cofaco.pt/",
+   "founded": "1961",
+   "tech": false
+  },
+  {
+   "wikidata": "Q6537965",
+   "name": "LeYa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "publishing house",
+    "book publisher",
+    "business"
+   ],
+   "industry": [
+    "book publishing"
+   ],
+   "website": "http://www.leya.com/pt/",
+   "founded": "2008",
+   "tech": false
+  },
+  {
+   "wikidata": "Q130863237",
+   "name": "Digi Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business"
+   ],
+   "industry": [
+    "telecommunications industry"
+   ],
+   "website": "https://www.digi.pt/",
+   "founded": "2021",
+   "tech": true
+  },
+  {
+   "wikidata": "Q140756567",
+   "name": "HeraPrime",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise"
+   ],
+   "industry": [
+    "information technology consulting"
+   ],
+   "website": "https://www.heraprime.com/",
+   "founded": null,
+   "tech": true
+  },
+  {
+   "wikidata": "Q141247100",
+   "name": "EOS Financial Solutions Portugal S.A.",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise"
+   ],
+   "industry": [
+    "debt collection",
+    "financial services"
+   ],
+   "website": "https://pt.eos-solutions.com/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q1862723",
+   "name": "Semapa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "business"
+   ],
+   "industry": [
+    "investment company"
+   ],
+   "website": "https://www.semapa.pt",
+   "founded": "1991",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141680677",
+   "name": "CAIS AI",
+   "hq": "Lisboa",
+   "instance_of": [
+    "enterprise",
+    "software company"
+   ],
+   "industry": [
+    "artificial intelligence",
+    "software industry"
+   ],
+   "website": "https://caisai.tech",
+   "founded": "2026",
+   "tech": true
+  },
+  {
+   "wikidata": "Q130263266",
+   "name": "Associação dos Marceneiros Lisbonenses",
+   "hq": "Lisboa",
+   "instance_of": [
+    "friendly society"
+   ],
+   "industry": [
+    "business and professional associations, unions",
+    "wood industry"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q141542676",
+   "name": "TIME&SPACE",
+   "hq": "Lisboa",
+   "instance_of": [
+    "software company",
+    "business"
+   ],
+   "industry": [
+    "event management",
+    "photography"
+   ],
+   "website": "https://timeandspace.app/",
+   "founded": "2024",
+   "tech": true
+  },
+  {
+   "wikidata": "Q141592663",
+   "name": "Waymotion",
+   "hq": "Lisboa",
+   "instance_of": [
+    "software company",
+    "business"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "https://www.waymotion.com",
+   "founded": "2014",
+   "tech": true
+  },
+  {
+   "wikidata": "Q141952454",
+   "name": "Twistag",
+   "hq": "Lisboa",
+   "instance_of": [
+    "software company",
+    "business"
+   ],
+   "industry": [
+    "artificial intelligence"
+   ],
+   "website": "https://twistag.com",
+   "founded": "2016",
+   "tech": true
+  },
+  {
+   "wikidata": "Q139815134",
+   "name": "Saphly",
+   "hq": "Lisboa",
+   "instance_of": [
+    "publishing platform",
+    "business"
+   ],
+   "industry": [
+    "online publishing",
+    "publishing"
+   ],
+   "website": "https://saphly.com/",
+   "founded": "2024",
+   "tech": false
+  },
+  {
+   "wikidata": "Q3507471",
+   "name": "Sociedade de Geografia de Lisboa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "geographical society"
+   ],
+   "industry": [
+    "higher education"
+   ],
+   "website": "http://www.socgeografialisboa.pt/",
+   "founded": "1875",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141970257",
+   "name": "Hoti Hotéis",
+   "hq": "Lisboa",
+   "instance_of": [
+    "hotel group"
+   ],
+   "industry": [
+    "hospitality industry"
+   ],
+   "website": "https://www.hotihoteis.com/",
+   "founded": "1978",
+   "tech": false
+  },
+  {
+   "wikidata": "Q3517434",
+   "name": "Temahome",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "industrial manufacturing"
+   ],
+   "website": "http://www.temahome.com",
+   "founded": "1981",
+   "tech": false
+  },
+  {
+   "wikidata": "Q4669520",
+   "name": "Abreu Carga",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "transport"
+   ],
+   "website": "http://www.abreucarga.pt/",
+   "founded": "1995",
+   "tech": false
+  },
+  {
+   "wikidata": "Q4854116",
+   "name": "Banco Santander (Portugal)",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "financial institution",
+    "bank"
+   ],
+   "industry": [
+    "financial services"
+   ],
+   "website": "https://www.santander.pt",
+   "founded": "1988",
+   "tech": false
+  },
+  {
+   "wikidata": "Q5476759",
+   "name": "Fox International Channels Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "television"
+   ],
+   "website": "http://www.canais-fox.pt/",
+   "founded": "2003",
+   "tech": false
+  },
+  {
+   "wikidata": "Q5569766",
+   "name": "Glintt Glonal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "http://www.glinttglobal.com/",
+   "founded": "2008",
+   "tech": true
+  },
+  {
+   "wikidata": "Q6703614",
+   "name": "Lunacloud",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "cloud computing"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": true
+  },
+  {
+   "wikidata": "Q7064377",
+   "name": "Novabase",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "public company"
+   ],
+   "industry": [
+    "IT service management",
+    "information technology"
+   ],
+   "website": "http://www.novabase.pt/",
+   "founded": "1989",
+   "tech": true
+  },
+  {
+   "wikidata": "Q7093875",
+   "name": "Oni Communications",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "information and communications technology"
+   ],
+   "website": "http://www.oni.pt/",
+   "founded": "1998",
+   "tech": true
+  },
+  {
+   "wikidata": "Q7140205",
+   "name": "Partex",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "holding company"
+   ],
+   "industry": [
+    "petroleum industry"
+   ],
+   "website": null,
+   "founded": "1938",
+   "tech": false
+  },
+  {
+   "wikidata": "Q7232110",
+   "name": "Portline",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "water transport"
+   ],
+   "website": "http://www.portline.pt",
+   "founded": "1984",
+   "tech": false
+  },
+  {
+   "wikidata": "Q7271812",
+   "name": "Quidgest",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "rapid application development"
+   ],
+   "website": "http://www.quidgest.com/",
+   "founded": "1988",
+   "tech": false
+  },
+  {
+   "wikidata": "Q7302409",
+   "name": "Recheio",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "retail"
+   ],
+   "website": "http://www.recheio.pt",
+   "founded": "1972",
+   "tech": false
+  },
+  {
+   "wikidata": "Q17488861",
+   "name": "Novo Banco",
+   "hq": "Avenida da Liberdade, 195",
+   "instance_of": [
+    "business",
+    "credit institution",
+    "bank"
+   ],
+   "industry": [
+    "economics of banking",
+    "financial sector",
+    "financial services"
+   ],
+   "website": "http://www.novobanco.pt",
+   "founded": "2014",
+   "tech": false
+  },
+  {
+   "wikidata": "Q132247398",
+   "name": "Saraiva+Associados",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.saraivaeassociados.com/",
+   "founded": "1996",
+   "tech": false
+  },
+  {
+   "wikidata": "Q132251618",
+   "name": "Pedro Domingos Arquitectos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.pdarq.com/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q132530748",
+   "name": "LOA-D",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://loa-d.com/",
+   "founded": "2021",
+   "tech": false
+  },
+  {
+   "wikidata": "Q132733155",
+   "name": "Arte Tectónica",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://artetectonica.com/",
+   "founded": "1994",
+   "tech": false
+  },
+  {
+   "wikidata": "Q133734263",
+   "name": "site specific arquitectura",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.sitespecific.pt/info/sobre/www.sitespecific.pt",
+   "founded": "2011",
+   "tech": false
+  },
+  {
+   "wikidata": "Q133820985",
+   "name": "Oficina de Arquitectura",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": null,
+   "founded": "1980",
+   "tech": false
+  },
+  {
+   "wikidata": "Q133874255",
+   "name": "Inês Lobo Arquitectos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "http://www.ilobo.pt/",
+   "founded": "2002",
+   "tech": false
+  },
+  {
+   "wikidata": "Q134271555",
+   "name": "Joaquim Chaves Saúde",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "health care industry"
+   ],
+   "website": "https://www.jcs.pt",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q136697583",
+   "name": "escola de condução segurança máxima",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "driving school activities"
+   ],
+   "website": "https://www.segurancamaxima.pt",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q137589247",
+   "name": "Get Golden Visa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "financial services"
+   ],
+   "website": "https://getgoldenvisa.com/",
+   "founded": "2014",
+   "tech": false
+  },
+  {
+   "wikidata": "Q137611439",
+   "name": "Get Properties",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "real property"
+   ],
+   "website": "https://www.getproperties.com/",
+   "founded": "2014",
+   "tech": false
+  },
+  {
+   "wikidata": "Q138450632",
+   "name": "HomoDeus AI",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "artificial intelligence"
+   ],
+   "website": "https://homodeus-ai.com",
+   "founded": "2024",
+   "tech": true
+  },
+  {
+   "wikidata": "Q138457839",
+   "name": "Cria+ Arquitectos",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://criamais.com/",
+   "founded": "2007",
+   "tech": false
+  },
+  {
+   "wikidata": "Q138568347",
+   "name": "Advisors Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "professional services industry"
+   ],
+   "website": "https://advisorsportugal.com",
+   "founded": "2019",
+   "tech": false
+  },
+  {
+   "wikidata": "Q138774480",
+   "name": "Beyond Focus",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "film"
+   ],
+   "website": "https://beyondfocus.pt",
+   "founded": "2023",
+   "tech": false
+  },
+  {
+   "wikidata": "Q138827189",
+   "name": "Mindalizer",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "management consulting industry"
+   ],
+   "website": "https://www.mindalizer.com",
+   "founded": "2014",
+   "tech": false
+  },
+  {
+   "wikidata": "Q139309546",
+   "name": "Locallista",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "website"
+   ],
+   "industry": [
+    "online marketplace"
+   ],
+   "website": "https://community.locallista.com",
+   "founded": "2023",
+   "tech": false
+  },
+  {
+   "wikidata": "Q139540144",
+   "name": "AIZ Business Consulta",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "business and other management consultancy activities"
+   ],
+   "website": "https://aizconsulta.com/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q139596770",
+   "name": "TandheM Neurocosmetics",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "cosmetics industry"
+   ],
+   "website": "https://tandhemneurocosmetics.com",
+   "founded": "2024",
+   "tech": false
+  },
+  {
+   "wikidata": "Q140386933",
+   "name": "Advisors Greece",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "professional services industry"
+   ],
+   "website": "https://advisorsgreece.com",
+   "founded": "2022",
+   "tech": false
+  },
+  {
+   "wikidata": "Q140773564",
+   "name": "HoneCraft",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "artificial intelligence"
+   ],
+   "website": "https://honecraft.pt",
+   "founded": "2026",
+   "tech": true
+  },
+  {
+   "wikidata": "Q17102174",
+   "name": "WeDo Technologies",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "enterprise software"
+   ],
+   "website": "http://www.mobileum.com",
+   "founded": "2001",
+   "tech": true
+  },
+  {
+   "wikidata": "Q18393209",
+   "name": "RecordTV Europa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "television"
+   ],
+   "website": "http://www.recordeuropa.com/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q18477722",
+   "name": "Companhia do Boror",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "crop production"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q18672490",
+   "name": "Primeira Idade",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "film production"
+   ],
+   "website": "http://www.primeira-idade.pt",
+   "founded": "2014",
+   "tech": false
+  },
+  {
+   "wikidata": "Q25443899",
+   "name": "Gallo Worldwide",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "company"
+   ],
+   "industry": [
+    "food industry"
+   ],
+   "website": "https://www.galloportugal.com/",
+   "founded": "1919",
+   "tech": false
+  },
+  {
+   "wikidata": "Q30256004",
+   "name": "Altakitin (Portugal)",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "manufacturing industry"
+   ],
+   "website": "https://pitchbook.com/profiles/company/61171-66",
+   "founded": "2010",
+   "tech": false
+  },
+  {
+   "wikidata": "Q30256010",
+   "name": "Deimos Engenharia",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "engineering industry"
+   ],
+   "website": "https://smartdefence.pt/en/entities/deimos-engenharia-sa/",
+   "founded": "2002",
+   "tech": true
+  },
+  {
+   "wikidata": "Q133571703",
+   "name": "Atelier RUA",
+   "hq": "Marvila",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.atelierrua.com",
+   "founded": "2006",
+   "tech": false
+  },
+  {
+   "wikidata": "Q133573278",
+   "name": "Aripa Arquitectos",
+   "hq": "Avenidas Novas",
+   "instance_of": [
+    "business",
+    "architectural firm"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "http://www.aripa.pt/",
+   "founded": "1979",
+   "tech": false
+  },
+  {
+   "wikidata": "Q1688482",
+   "name": "Jet Republic",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "airline"
+   ],
+   "website": "http://www.jetrepublic.com/",
+   "founded": "2008",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141584613",
+   "name": "Celfocus",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "information technology"
+   ],
+   "website": "https://www.celfocus.com/",
+   "founded": "2000",
+   "tech": true
+  },
+  {
+   "wikidata": "Q141624334",
+   "name": "BridgeLK Learning Technologies",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "e-learning"
+   ],
+   "website": "https://bridgelk.com/",
+   "founded": "2017",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141740383",
+   "name": "Allstorage",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "self storage"
+   ],
+   "website": "https://allstorage.pt/",
+   "founded": "2015",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141970585",
+   "name": "Vogue Homes",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "real estate development"
+   ],
+   "website": "https://vogue-homes.com",
+   "founded": "2002",
+   "tech": false
+  },
+  {
+   "wikidata": "Q65161642",
+   "name": "Banco CTT",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business",
+    "bank"
+   ],
+   "industry": [
+    "economics of banking",
+    "financial sector",
+    "financial services"
+   ],
+   "website": "https://www.bancoctt.pt",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q85794680",
+   "name": "idD - Portugal Defence",
+   "hq": "Lisboa",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "arms industry"
+   ],
+   "website": "http://www.iddportugal.pt",
+   "founded": "2020",
+   "tech": false
+  },
+  {
+   "wikidata": "Q140266977",
+   "name": "WALLNUT",
+   "hq": "Lisboa",
+   "instance_of": [
+    "architectural firm",
+    "construction company"
+   ],
+   "industry": [
+    "architecture"
+   ],
+   "website": "https://www.wallnut.pt",
+   "founded": "2016",
+   "tech": false
+  },
+  {
+   "wikidata": "Q130263228",
+   "name": "Associação Livre dos Industriais pelo Frio",
+   "hq": "Lisboa",
+   "instance_of": [
+    "trade association"
+   ],
+   "industry": [
+    "refrigeration",
+    "business and professional associations, unions"
+   ],
+   "website": "https://alif.pt/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q136760264",
+   "name": "Sociedade Portuguesa de Estudos da História da Construção",
+   "hq": "Lisboa",
+   "instance_of": [
+    "learned society"
+   ],
+   "industry": [
+    "scientific research"
+   ],
+   "website": "https://www.spehc.pt/",
+   "founded": "2015",
+   "tech": true
+  },
+  {
+   "wikidata": "Q136760264",
+   "name": "Sociedade Portuguesa de Estudos da História da Construção",
+   "hq": "Instituto Superior Técnico",
+   "instance_of": [
+    "learned society"
+   ],
+   "industry": [
+    "scientific research"
+   ],
+   "website": "https://www.spehc.pt/",
+   "founded": "2015",
+   "tech": true
+  },
+  {
+   "wikidata": "Q3494110",
+   "name": "Ténis de Mesa do Sporting Clube de Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "https://www.sporting.pt/pt/modalidades/tenis-de-mesa/equipa-principal/plantel",
+   "founded": "1906",
+   "tech": false
+  },
+  {
+   "wikidata": "Q5136266",
+   "name": "CIF",
+   "hq": "Lisboa",
+   "instance_of": [
+    "sports club",
+    "association football club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "http://www.cif.org.pt/",
+   "founded": "1902",
+   "tech": false
+  },
+  {
+   "wikidata": "Q18472110",
+   "name": "Clube Naval de Lisboa",
+   "hq": "Lisboa",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "http://clubenavaldelisboa.pt/",
+   "founded": "1892",
+   "tech": false
+  },
+  {
+   "wikidata": "Q20053391",
+   "name": "Clube Nacional de Natação",
+   "hq": "Lisboa",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": "https://www.cnnatacao.pt/",
+   "founded": "1919",
+   "tech": false
+  },
+  {
+   "wikidata": "Q67666183",
+   "name": "Badminton Clube de Portugal",
+   "hq": "Lisboa",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q67666345",
+   "name": "Centro Português de Badminton",
+   "hq": "Lisboa",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q67666502",
+   "name": "Centro Recreativo Estrelas da Avenida",
+   "hq": "Lisboa",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q67705521",
+   "name": "Centro Recreio Popular Encarnação",
+   "hq": "Lisboa",
+   "instance_of": [
+    "sports club"
+   ],
+   "industry": [
+    "sporting activities"
+   ],
+   "website": null,
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q141542794",
+   "name": "Innovagency",
+   "hq": "Lisboa",
+   "instance_of": [
+    "digital agency"
+   ],
+   "industry": [
+    "digital marketing",
+    "software industry",
+    "information technology consulting"
+   ],
+   "website": "https://innovagency.com/",
+   "founded": "1996",
+   "tech": true
+  },
+  {
+   "wikidata": "Q18352600",
+   "name": "Dreamia",
+   "hq": "Lisboa",
+   "instance_of": [
+    "media company"
+   ],
+   "industry": [
+    "television"
+   ],
+   "website": "http://dreamia.pt/",
+   "founded": "2009",
+   "tech": false
+  },
+  {
+   "wikidata": "Q29572173",
+   "name": "Património Cultural, I.P.",
+   "hq": "Ajuda",
+   "instance_of": [
+    "government agency"
+   ],
+   "industry": [
+    "cultural heritage management"
+   ],
+   "website": "http://www.patrimoniocultural.gov.pt",
+   "founded": "2011",
+   "tech": false
+  },
+  {
+   "wikidata": "Q139412771",
+   "name": "Electrão",
+   "hq": "Lisboa",
+   "instance_of": [
+    "company"
+   ],
+   "industry": [
+    "waste management"
+   ],
+   "website": "https://electrao.pt/",
+   "founded": "2005",
+   "tech": false
+  },
+  {
+   "wikidata": "Q142341231",
+   "name": "PVW Tinsa – Avaliações Imobiliárias, Lda.",
+   "hq": "Lisboa",
+   "instance_of": [
+    "company"
+   ],
+   "industry": [
+    "valuation",
+    "consulting",
+    "real estate industry"
+   ],
+   "website": "https://www.pvwtinsa.pt/",
+   "founded": "2003",
+   "tech": false
+  },
+  {
+   "wikidata": "Q28605484",
+   "name": "Dynamic Yield",
+   "hq": "Lisboa",
+   "instance_of": [
+    "public company"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "https://www.dynamicyield.com/",
+   "founded": "2011",
+   "tech": true
+  },
+  {
+   "wikidata": "Q138660196",
+   "name": "Vip on Wheels, Luxury Tours & Transports",
+   "hq": "Lisboa",
+   "instance_of": [
+    "transport company",
+    "tour operator"
+   ],
+   "industry": [
+    "land transport",
+    "passenger transport",
+    "tourism"
+   ],
+   "website": "https://www.joytransfer.com/",
+   "founded": null,
+   "tech": false
+  },
+  {
+   "wikidata": "Q130263391",
+   "name": "Portugal Peculiar",
+   "hq": "Lisboa",
+   "instance_of": [
+    "brand"
+   ],
+   "industry": [
+    "content creation"
+   ],
+   "website": null,
+   "founded": "2022",
+   "tech": false
+  }
+ ]
+}

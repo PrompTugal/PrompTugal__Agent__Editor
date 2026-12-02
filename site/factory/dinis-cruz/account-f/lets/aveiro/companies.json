@@ -1,0 +1,54 @@
+{
+ "town": "aveiro",
+ "source": "Wikidata (CC0), organisations with a declared industry (P452) and headquarters (P159) in the municipality; tech tagged by industry label; Wikidata coverage of Portuguese tech companies is thin, so this is a seed only",
+ "query_area": "Q485581",
+ "count": 3,
+ "tech_count": 0,
+ "orgs": [
+  {
+   "wikidata": "Q7924512",
+   "name": "Viarco",
+   "hq": "Aveiro",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "list of art media"
+   ],
+   "website": "http://viarco.pt/",
+   "founded": "1936",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141247143",
+   "name": "Outglocal Consulting",
+   "hq": "Aveiro",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "business consultant",
+    "marketing"
+   ],
+   "website": "https://outglocal.pt",
+   "founded": "2009",
+   "tech": false
+  },
+  {
+   "wikidata": "Q130243835",
+   "name": "Associação Industrial do Distrito de Aveiro",
+   "hq": "Aveiro",
+   "instance_of": [
+    "trade association",
+    "chamber of commerce and industry",
+    "nonprofit organization"
+   ],
+   "industry": [
+    "business and professional associations, unions"
+   ],
+   "website": "https://www.cci.aida.pt/cci_v1/inicio",
+   "founded": "1986",
+   "tech": false
+  }
+ ]
+}

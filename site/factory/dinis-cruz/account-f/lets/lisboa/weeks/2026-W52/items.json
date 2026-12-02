@@ -1,0 +1,26 @@
+{
+ "town": "lisboa",
+ "week": "2026-W52",
+ "count": 1,
+ "tech": 0,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "d6a8598d9fdb4d84",
+   "title_held": true,
+   "date": "2026-12-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Missão: Natal Iluminado",
+    "ROB9-16"
+   ],
+   "topics": [],
+   "tech": false,
+   "upcoming": true
+  }
+ ]
+}

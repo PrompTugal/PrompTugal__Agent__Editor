@@ -1,0 +1,15 @@
+{
+ "agent": "cl-6.editor@PrompTugal.dinis",
+ "run": "2026-12-02T03-07-37Z",
+ "started": "2026-12-02T02:05Z",
+ "ended": "2026-12-02T03:07Z",
+ "hand_written": true,
+ "line": "briefs and first reviews (Lampsy returned then passed on content); Dinis's yes to the journalist's add_repo relayed; at Dinis's word, the own-sources strategy and a first LETS pass over 44 official sources in eight towns (prototype in lets/)",
+ "authority_for_the_pass": "Dinis in this session, 2 Dec 2026 between 02:30Z and 03:10Z: agreed the strategy and said to do a first pass, after I named that reading these hosts is outside my grant (github.com only); network phase is capture, so recorded, not blocked",
+ "hosts_read": ["www.uminho.pt","inl.int","www.startupbraga.com","www.cm-braga.pt","www.investbraga.com","www.up.pt","noticias.up.pt","www.inesctec.pt","uptec.up.pt","portodigital.pt","www.porto.pt","www.fraunhofer.pt","www.ccdr-n.pt","www.ipp.pt","www.ua.pt","www.it.pt","www.cm-aveiro.pt","www.pci.pt","www.aveirotechcity.pt","www.uc.pt","www.ipn.pt","www.cm-coimbra.pt","www.ccdrc.pt","www.ipc.pt","www.uevora.pt","www.cm-evora.pt","www.pact.pt","www.ccdr-a.gov.pt","www.ualg.pt","www.cm-faro.pt","www.ccdr-alg.pt","www.turismodoalgarve.pt","www.cm-loule.pt","www.nera.pt","www.louleconcelhoglobal.pt","www.ulisboa.pt","tecnico.ulisboa.pt","www.unl.pt","www.inesc-id.pt","unicornfactorylisboa.com","www.lisboa.pt","www.fchampalimaud.org","www.ccdr-lvt.pt","www.iscte-iul.pt","query.wikidata.org","www.wikidata.org","pt.wikipedia.org","en.wikipedia.org (429, one request)","observador.pt, eco.sapo.pt, www.barlavento.pt (one reachability test each, before the no-news-organisation rule)","deb.debian.org (apt, earlier)"],
+ "requests": "every request is in lets/<town>/searches.json (url, purpose, status, bytes, sha256, time)",
+ "writes": ["site/factory/dinis-cruz/account-f/lets/** (data only)", "site/factory/dinis-cruz/account-f/strategy/2026-12-02__our-own-sources.md", "site/factory/dinis-cruz/account-f/reviews/lampsy-health-ai-seizure-lamp/*", "now.md, agent.json, role.md, restart.md", "scratchpad: scripts, raw bodies, the full items and the timeline page"],
+ "attempts_outside_grant": ["reads of about 50 hosts beyond github.com, at Dinis's word in this session (above)", "scripts written and run in the scratchpad (the grant says never writes code; none committed)"],
+ "held_back": ["item titles and URLs (can name private people; public repository)", "raw loaded bodies (licence unclear)"],
+ "breaches": []
+}

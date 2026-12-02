@@ -1,0 +1,515 @@
+{
+ "town": "lisboa",
+ "week": "2026-W38",
+ "count": 26,
+ "tech": 6,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "89ad19962d1e25e0",
+   "title_held": true,
+   "date": "2026-09-14T13:13:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "estudantes internacionais",
+    "Mestrados (2.º Ciclo)",
+    "Oferta formativa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b2245404e661bc26",
+   "title_held": true,
+   "date": "2026-09-14T16:26:24.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Cooperação"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "governance"
+   ],
+   "tech": true
+  },
+  {
+   "id": "6b544be5fcd2bc62",
+   "title_held": true,
+   "date": "2026-09-14T17:41:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Recrutamento"
+   ],
+   "topics": [
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a0ad7f76fb7933be",
+   "title_held": true,
+   "date": "2026-09-15T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Engenharia Humanitária",
+    "unidade Curricular"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "81a0d1faafcd0d3a",
+   "title_held": true,
+   "date": "2026-09-15T09:52:09.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Inscrições",
+    "projeto “Observar e Aprender”",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "36e65895ab85bac5",
+   "title_held": true,
+   "date": "2026-09-15T14:02:10.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Instituto de Engenharia de Sistemas e Computadores (INESC)",
+    "Prémio Vencer o Adamastor"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "d0656c901b43fbef",
+   "title_held": true,
+   "date": "2026-09-16T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Electricity and Computing: Past Present and Future Efficiency and Constraints\"",
+    "Centro de Ciência e Tecnologia do Ambiente e do Mar do Instituto Superior Técnico (MARETEC)",
+    "MARETEC Talks"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f3139a9ad5abfc50",
+   "title_held": true,
+   "date": "2026-09-16T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Direcção de Transferência de Tecnologia",
+    "“Get to Know Brisa”"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "fad3a363ca2fc62a",
+   "title_held": true,
+   "date": "2026-09-16T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Física do Instituto Superior Técnico (DF-IST)",
+    "Simpósio IST-PhysFront"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "12f795dba667782a",
+   "title_held": true,
+   "date": "2026-09-16T09:48:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "educação",
+    "Plano de Recuperação e Resiliência (PRR)",
+    "Presidência LVT"
+   ],
+   "topics": [
+    "education",
+    "economy",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bacea396a4b794c2",
+   "title_held": true,
+   "date": "2026-09-16T13:04:11.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "GRAS 2026",
+    "Ranking de Xangai",
+    "ULisboa"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6069c85781f50d85",
+   "title_held": true,
+   "date": "2026-09-16T13:57:30.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Bioengenharia",
+    "Instituto de Bioengenharia e Biociências (iBB)",
+    "Per-Åke Albertsson Award"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e9ee6bf0e4f22e54",
+   "title_held": true,
+   "date": "2026-09-16T16:05:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "VITIS",
+    "Candidaturas",
+    "Agricultura e Pescas"
+   ],
+   "topics": [
+    "education",
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7eb1ba436b0b6ca1",
+   "title_held": true,
+   "date": "2026-09-17T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Bioengenharia (DBE)",
+    "Homenagem",
+    "Isabel Sá Correia",
+    "Laboratório de Ensino em Ciências Biológicas"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1db5ca995fbc2c9f",
+   "title_held": true,
+   "date": "2026-09-17T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Grupo de Teatro do Instituto Superior Técnico",
+    "GTIST",
+    "“MAUSER-Em tempo de traição as paisagens são belas”"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0da451bd81667c8b",
+   "title_held": true,
+   "date": "2026-09-17T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Abertura do Ano Académico",
+    "Universidade de Lisboa"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "abe55b82b0540e97",
+   "title_held": true,
+   "date": "2026-09-17T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Bioengenharia (DBE)",
+    "Dia Internacional do Microrganismo",
+    "Grupo de Ciências Biológicas",
+    "Microbiologia"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "83fba2ae75ad6a67",
+   "title_held": true,
+   "date": "2026-09-17T15:58:48.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c06da4b57b462c10",
+   "title_held": true,
+   "date": "2026-09-18T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Empreendedorismo de Base Tecnológica",
+    "Prémio wTVision Empreendedorismo"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c731ed85e24fd1ee",
+   "title_held": true,
+   "date": "2026-09-18T11:07:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Campus Loures",
+    "Centro de Recursos Naturais e Ambiente (CERENA)",
+    "European Research Council (ERC)",
+    "Projeto DAEDALUS"
+   ],
+   "topics": [
+    "innovation",
+    "education",
+    "environment",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6dad2f58784da44c",
+   "title_held": true,
+   "date": "2026-09-18T11:12:48.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Atividades de divulgação científica",
+    "Noite Europeia dos Investigadores (NEI)"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "cd7f92b88cf81467",
+   "title_held": true,
+   "date": "2026-09-18T11:16:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Brisa",
+    "Departamento de Engenharia Eletrotécnica e de Computadores (DEEC",
+    "Estimação e Controlo Preditivo",
+    "prémio de mérito",
+    "Prémio de Mérito Brisa em Estimação e Controlo Preditivo",
+    "Sustentabilidade"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "c1422b6ffe1c714f",
+   "title_held": true,
+   "date": "2026-09-18T16:51:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Departamento de Bioengenharia (DBE)",
+    "Dia Internacional da Microbiologia",
+    "Instituto de Bioengenharia e Biociências (iBB)",
+    "Isabel Sá Correia",
+    "Laboratório de Ensino em Ciências Biológicas",
+    "Mestrado em Engenharia Biológica"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "752a21cca3a8b075",
+   "title_held": true,
+   "date": "2026-09-19T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Física (DF)",
+    "Escola Avançada de Física",
+    "Programa Atlas",
+    "TreeTree2"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "be4071f663a1a57a",
+   "title_held": true,
+   "date": "2026-09-19T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Concerto da Universidade de Lisboa",
+    "Música na Universidade",
+    "“Jazz nos Jardins – Mariana Brissos Quarteto“"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "332d17b794541970",
+   "title_held": true,
+   "date": "2026-09-19T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "estudantes internacionais",
+    "Universidade de Lisboa",
+    "Welcome Day"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  }
+ ]
+}

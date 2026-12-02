@@ -1,0 +1,43 @@
+{
+ "town": "loule",
+ "week": "2026-W43",
+ "count": 2,
+ "tech": 0,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "d22eac116c7b430b",
+   "title_held": true,
+   "date": "2026-10-20T17:00:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.nera.pt",
+   "source_name": "NERA Associação Empresarial da Região do Algarve",
+   "source_type": "business_association",
+   "categories": [
+    "Nera",
+    "Notícias"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d87b982901be0086",
+   "title_held": true,
+   "date": "2026-10-22T15:35:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.nera.pt",
+   "source_name": "NERA Associação Empresarial da Região do Algarve",
+   "source_type": "business_association",
+   "categories": [
+    "Nera",
+    "Notícias"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  }
+ ]
+}

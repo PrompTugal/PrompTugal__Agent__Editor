@@ -1,0 +1,485 @@
+{
+ "town": "lisboa",
+ "week": "2026-W17",
+ "count": 25,
+ "tech": 4,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "b46d05f8a759dfd8",
+   "title_held": true,
+   "date": "2026-04-20T16:36:12.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Conversas com cientistas",
+    "Dia Aberto do Técnico",
+    "Feira de Ciência",
+    "Oferta formativa",
+    "Universidade de Lisboa",
+    "Visitas a laboratório"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "735dfe1a552bc4f9",
+   "title_held": true,
+   "date": "2026-04-20T17:27:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Cultura"
+   ],
+   "topics": [
+    "innovation",
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ab4c7cb0546f25a7",
+   "title_held": true,
+   "date": "2026-04-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Coffee with Career Center",
+    "Edição primavera-verão",
+    "Técnico Career Center"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5996028bb1adb9be",
+   "title_held": true,
+   "date": "2026-04-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Núcleo de Física do Instituto Superior Técnico (NFIST)",
+    "Semana da Física"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "196f8025de5a80f4",
+   "title_held": true,
+   "date": "2026-04-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Processo de Projeto Arquitetónico em Habitação de Betão Pré-fabricado”",
+    "Centro para a Inovação em Território. Urbanismo e Arquitetura (CiTUA)",
+    "VitaC"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "908b16b1e861f023",
+   "title_held": true,
+   "date": "2026-04-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Feira do Livro da Universidade de Lisboa"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d7a33a142bde4c52",
+   "title_held": true,
+   "date": "2026-04-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Bioengenharia (DBE)",
+    "Laboratórios Abertos",
+    "Núcleo de Engenharia Biológica (NEBIST)",
+    "Núcleo de Engenharia Biomédica (NEBM)"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1782584ab367c305",
+   "title_held": true,
+   "date": "2026-04-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "HEPiX Spring Meeting",
+    "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2ec712e5190b530a",
+   "title_held": true,
+   "date": "2026-04-21T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Semana das Carreiras do Técnico",
+    "Semana Informática",
+    "SINFO",
+    "Técnico Career Weeks"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "917610ca648a44c9",
+   "title_held": true,
+   "date": "2026-04-21T11:44:36.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Provedoria do Instituto Superior Técnico",
+    "Valores Orientadores",
+    "Valores orientadores do Técnico"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "a41466eb99355b16",
+   "title_held": true,
+   "date": "2026-04-21T13:50:14.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Teresa Almeida",
+    "Programa Regional de Lisboa",
+    "Fundos Europeus",
+    "Lisboa 2030",
+    "Desenvolvimento Regional"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ced157cd1b57284f",
+   "title_held": true,
+   "date": "2026-04-21T16:11:53.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "\"Depois da Tempestade: Preparar o país para eventos extremos\"",
+    "Associação de Antigos Alunos do Instituto Superior Técnico (AAAIST)",
+    "Técnico alumni"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "53d7706d97aab932",
+   "title_held": true,
+   "date": "2026-04-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "SentInnov",
+    "Startup Grind Lisboa",
+    "“From Zero to Founder”"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f2d55266922f50a3",
+   "title_held": true,
+   "date": "2026-04-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Career Center",
+    "Jerónimo Martins",
+    "Rede de Parceiros do Técnico"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "17ab276c9cf3d1fe",
+   "title_held": true,
+   "date": "2026-04-22T11:46:13.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Embaixadores da Universidade de Lisboa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "df6994f94ebf0118",
+   "title_held": true,
+   "date": "2026-04-22T11:49:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Career Center",
+    "Career Training Workshops",
+    "Inscrições",
+    "Spring Summer Edition",
+    "Técnico Job Bank"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "33f971f37a692a6f",
+   "title_held": true,
+   "date": "2026-04-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "minifloresta",
+    "Núcleo de Sustentabilidade do Instituto Superior Técnico´",
+    "Oficina prática",
+    "Urbem"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bb302e95f6048389",
+   "title_held": true,
+   "date": "2026-04-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Associação do Pessoal do Instituto Superior Técnico (APIST)",
+    "Feira do Livro",
+    "Festa da Primavera"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "afa4b1c0b5159d6c",
+   "title_held": true,
+   "date": "2026-04-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Universidade de Lisboa",
+    "“Comunicação em Ciência na Era da Desinformação”"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5e3068f51b14d293",
+   "title_held": true,
+   "date": "2026-04-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Campus Oeiras",
+    "Dia internacional das Raparigas nas Tecnologias da informação e Comunicação",
+    "GIRLSTEAM"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "4309e5adea2810da",
+   "title_held": true,
+   "date": "2026-04-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Lançamento oficial",
+    "Técnico Alumni Chapter de Amesterdão",
+    "Técnico Alumni Chapters"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c9a6ebd6a08dd788",
+   "title_held": true,
+   "date": "2026-04-24T09:32:25.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Departamento de Bioengenharia (DBE)",
+    "Evolutionary Systems and Biomedical Engineering Lab (LaSEEB)",
+    "Laboratórios Abertos do DBE",
+    "Núcleo de Engenharia Biológica Instituto Superior Técnico (NEBIST)",
+    "Núcleo de Engenharia Biomédica (NBEM)"
+   ],
+   "topics": [
+    "health",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "208f960270d4dc4f",
+   "title_held": true,
+   "date": "2026-04-24T10:00:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Núcleo de Física do Instituto Superior Técnico (NFIST)",
+    "Semana da Física do Instituto Superior Técnico"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c26471c53275d529",
+   "title_held": true,
+   "date": "2026-04-24T11:01:07.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Centro de Excelência",
+    "Instituto de Engenharia de Sistemas e Computadores. Investigação e Desenvolvimento em Lisboa (INESC-ID)",
+    "Inteligência Artifical",
+    "Programa Horizon Europe"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f80552ef60270ff0",
+   "title_held": true,
+   "date": "2026-04-24T15:38:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Economia Circular",
+    "Núcleo de Sustentabilidade do Técnico",
+    "Sustentabilidade"
+   ],
+   "topics": [
+    "environment",
+    "economy"
+   ],
+   "tech": false
+  }
+ ]
+}

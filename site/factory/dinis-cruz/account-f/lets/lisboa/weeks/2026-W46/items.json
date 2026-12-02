@@ -1,0 +1,731 @@
+{
+ "town": "lisboa",
+ "week": "2026-W46",
+ "count": 40,
+ "tech": 9,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "03d11f11871588ec",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-11-09T10:34:07.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "unicornfactorylisboa.com",
+   "source_name": "Unicorn Factory Lisboa",
+   "source_type": "startup_hub",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "443a1e2425e45538",
+   "title_held": true,
+   "date": "2026-11-09T11:28:34.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Comunidade Técnico Spin-Off"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "ef55e623ba5ac05a",
+   "title_held": true,
+   "date": "2026-11-09T12:29:56.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Desenvolvimento e Coesão",
+    "Saúde"
+   ],
+   "topics": [
+    "health",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "5b03c488e069e09b",
+   "title_held": true,
+   "date": "2026-11-09T12:57:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Bolsa Gulbenkian Novos Talentos",
+    "Fundação Calouste Gulbenkian",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "3b1d470c912bacd4",
+   "title_held": true,
+   "date": "2026-11-09T13:41:26.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Presidência LVT",
+    "Lisboa 2030"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1f542175f3b86316",
+   "title_held": true,
+   "date": "2026-11-09T14:32:15.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Aliança Unite!",
+    "Bolsas de Doutoramento",
+    "Fundação para a Ciência e a Tecnologia (FCT)",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "21b933b27f54f1b2",
+   "title_held": true,
+   "date": "2026-11-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Provedoria do Instituto Superior Técnico",
+    "Valores orientadores do Técnico"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "433b517aa3657a38",
+   "title_held": true,
+   "date": "2026-11-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Conferência ULisboa RedeMOV",
+    "Conversas à Terça",
+    "RedeMOV",
+    "“Desigualdades Urbanas Mobilidade Pedonal e Bem-estar Mental”"
+   ],
+   "topics": [
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0266a3cd9bb4038f",
+   "title_held": true,
+   "date": "2026-11-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "UniVerse – Academia Empreendedora",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9a04de060e0a0115",
+   "title_held": true,
+   "date": "2026-11-10T10:51:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f290d3e65180d3cc",
+   "title_held": true,
+   "date": "2026-11-10T11:00:12.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Centro de Ciências e Tecnologias Nucleares (C2TN)",
+    "Física Nuclear",
+    "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+    "Nuclear Physics European Collaboration Committee (NuPECC)",
+    "Tecnologias e Ciências Nucleares"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "859711447243c29a",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-11-10T11:31:15.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "unicornfactorylisboa.com",
+   "source_name": "Unicorn Factory Lisboa",
+   "source_type": "startup_hub",
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "e044c9ed813e3d5b",
+   "title_held": true,
+   "date": "2026-11-10T12:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ulisboa.pt",
+   "source_name": "Universidade de Lisboa",
+   "source_type": "university",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "97c74fc47b0a6bad",
+   "title_held": true,
+   "date": "2026-11-10T12:59:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Centro de Quimica Estrutural (CQE)",
+    "Doutoramentos (3.º Ciclo)",
+    "Escola Doutoral do Técnico",
+    "Programa Doutoral em Engenharia Física Tecnológica",
+    "Programa Doutoral em Engenharia Informática e de Computadores"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "19dcd209818490be",
+   "title_held": true,
+   "date": "2026-11-10T18:35:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "693500fa82164f35",
+   "title_held": true,
+   "date": "2026-11-11T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Biblioteca do Instituto Superior Técnico (BIST)"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bcd5c10b4437cf2c",
+   "title_held": true,
+   "date": "2026-11-11T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"A Perspetiva Temporal no Planeamento Espacial\"",
+    "Bienal das Cidades e dos Urbanistas da Europa",
+    "Centro para a Inovação em Território Urbanismo e Arquitetura (CiTUA)",
+    "European Council of Spatial Planners – Conseil Européen des Urbanistes ( ECTP-CEU)"
+   ],
+   "topics": [
+    "innovation",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b79f93b96af19518",
+   "title_held": true,
+   "date": "2026-11-11T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Ana Azevedo",
+    "Explica-me como se tivesse cinco anos",
+    "Instituto de Bioengenharia e Biociências (iBB)"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "35f9cdb34d341b25",
+   "title_held": true,
+   "date": "2026-11-11T09:30:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Doutoramento (3.º Ciclo)",
+    "Escola Doutoral",
+    "Estudantes de doutoramento",
+    "PhD Open Days"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "066b9344fa9fc636",
+   "title_held": true,
+   "date": "2026-11-11T12:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ulisboa.pt",
+   "source_name": "Universidade de Lisboa",
+   "source_type": "university",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "86974397b552454c",
+   "title_held": true,
+   "date": "2026-11-11T12:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ulisboa.pt",
+   "source_name": "Universidade de Lisboa",
+   "source_type": "university",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "eed1d41c031530b0",
+   "title_held": true,
+   "date": "2026-11-11T12:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ulisboa.pt",
+   "source_name": "Universidade de Lisboa",
+   "source_type": "university",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "04a551719ceae20e",
+   "title_held": true,
+   "date": "2026-11-11T12:31:21.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Cultura"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "eeff69b2a35f7e59",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-11-11T15:05:03.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "unicornfactorylisboa.com",
+   "source_name": "Unicorn Factory Lisboa",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "5d0a0902d42f1231",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-11-11T15:22:48.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "unicornfactorylisboa.com",
+   "source_name": "Unicorn Factory Lisboa",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "0478032f36d08333",
+   "title_held": true,
+   "date": "2026-11-11T17:08:12.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "JUNITEC",
+    "maratona tecnológica",
+    "TecStorm"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6daf03343e864ec5",
+   "title_held": true,
+   "date": "2026-11-11T17:18:25.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "CWTS Leiden ranking",
+    "Produção científica",
+    "Ranking",
+    "Universidade de Lisboa"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "8ba8d9233b2bb73d",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-11-11T18:03:47.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "unicornfactorylisboa.com",
+   "source_name": "Unicorn Factory Lisboa",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "0e9c0285bc8e076a",
+   "title_held": true,
+   "date": "2026-11-12T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Carlos Salema",
+    "Instituto de Telecomunicações",
+    "Sessão de homenagem"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "cfce0dc4d03ec88f",
+   "title_held": true,
+   "date": "2026-11-12T12:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ulisboa.pt",
+   "source_name": "Universidade de Lisboa",
+   "source_type": "university",
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "33d76a23809b28a0",
+   "title_held": true,
+   "date": "2026-11-12T14:10:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Acubic",
+    "Centro de Recursos Naturais e Ambiente (CERENA)",
+    "Engenharia de Telecomunicações e Informática",
+    "Engenharia Mecânica",
+    "Instituto de Tecnologias Interativas (ITI)",
+    "Lab2Market",
+    "Laboratório de Robótica e Sistemas de Engenharia (LARSyS)",
+    "Mestrado em Engenharia e Recursos Energéticos",
+    "Mestrado em Engenharia Informática e de Computadores",
+    "Ripenew",
+    "Técnico Venture Lab"
+   ],
+   "topics": [
+    "tech",
+    "education",
+    "environment"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f7282bc1292f60d8",
+   "title_held": true,
+   "date": "2026-11-12T14:43:57.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Oeste",
+    "Área Metropolitana de Lisboa (AML)",
+    "Ambiente"
+   ],
+   "topics": [
+    "environment",
+    "mobility",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "588b89fb1e99e475",
+   "title_held": true,
+   "date": "2026-11-13T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Departamento de Física",
+    "estudantes do ensino básico e secundário",
+    "Náboj de Física",
+    "Núcleo de Física do Instituto Superior Técnico (NFIST)",
+    "TreeTree2"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "03ec62851dcd8944",
+   "title_held": true,
+   "date": "2026-11-13T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Centro de Recursos Naturais e Ambiente (CERENA)",
+    "concurso de anotação de imagens de aves",
+    "Técnico Nightjar Annotiathon"
+   ],
+   "topics": [
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ee5296c98ac120aa",
+   "title_held": true,
+   "date": "2026-11-13T12:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ulisboa.pt",
+   "source_name": "Universidade de Lisboa",
+   "source_type": "university",
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d6e4bf8ebe6f4122",
+   "title_held": true,
+   "date": "2026-11-13T12:01:29.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Associação do Instituto Superior Técnico para a Investigação e Desenvolvimento (IST-ID)",
+    "Centro de Análise Matemática",
+    "Centro de Análise Matemática Geometria e Sistemas Dinâmicos (CAMGSD)",
+    "Centro de Astrofísica e Gravitação (CENTRA)",
+    "Centro de Ciência e Tecnologia do Ambiente e do Mar (MARETEC)",
+    "Centro de Ciências e Tecnologias Nucleares (C2TN)",
+    "Centro de Engenharia e Tecnologia Naval e Oceânica (CENTEC)",
+    "Centro de Estudos de Gestão do IST (CEGIST)",
+    "Centro de Física e Engenharia de Materiais Avançados (CeFEMA)",
+    "Centro de Física Teórica das Partículas (CFTP)",
+    "Centro de Matemática Computacional e Estocástica (CEMAT)",
+    "Centro de Química Estrutural do Técnico (CQE)",
+    "Centro de Recursos Naturais e Ambiente (CERENA)",
+    "Centro em Território Urbanismo e Arquitetura (CiTUA)",
+    "Grupo de Física Matemática (GMF)",
+    "Instituto de Bioengenharia e Biociências (iBB)",
+    "Instituto de Investigação e Inovação em Engenharia Civil para a Sustentabilidade (CEris)",
+    "Instituto de Plasmas e Fusão Nuclear (IPFN)",
+    "Instituto de Sistemas e Robótica (ISR-IST)",
+    "Instituto de Tecnologias Interativas (ITI)"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "environment",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "40962556f72082e7",
+   "title_held": true,
+   "date": "2026-11-13T16:28:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "ciência e tecnologia",
+    "Departamento de Engenharia Civil",
+    "Internalização"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "4723c7a1e9a6ac03",
+   "title_held": true,
+   "date": "2026-11-13T17:36:02.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Comissão Europeia"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "29e0fb2340f01382",
+   "title_held": true,
+   "title_pending": true,
+   "date": "2026-11-13T18:38:02.000Z",
+   "date_kind": "sitemap_lastmod",
+   "source": "unicornfactorylisboa.com",
+   "source_name": "Unicorn Factory Lisboa",
+   "source_type": "startup_hub",
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "193e1670728daa94",
+   "title_held": true,
+   "date": "2026-11-14T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Concerto de outono da Universidade de Lisboa",
+    "Música na Universidade",
+    "“Crepúsculo”"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  }
+ ]
+}

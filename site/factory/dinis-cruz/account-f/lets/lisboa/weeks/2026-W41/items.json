@@ -1,0 +1,474 @@
+{
+ "town": "lisboa",
+ "week": "2026-W41",
+ "count": 23,
+ "tech": 8,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "9daf266bf5b79f7a",
+   "title_held": true,
+   "date": "2026-10-06T10:34:25.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Calamidades"
+   ],
+   "topics": [
+    "education",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "bcb14e291282e37a",
+   "title_held": true,
+   "date": "2026-10-06T11:07:32.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Prémio Universidade de Lisboa"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "3ecde0ef113a6359",
+   "title_held": true,
+   "date": "2026-10-06T11:12:16.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Career Center",
+    "Career Training Workshops",
+    "Edição de inverno",
+    "Inscrições"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "01451b88021e04e1",
+   "title_held": true,
+   "date": "2026-10-07T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Núcleo Estudantil de Informática do Instituto Superior Técnico (NEIIST)"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "5a1deaf221fc5263",
+   "title_held": true,
+   "date": "2026-10-07T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "0f23babdd39d1ae5",
+   "title_held": true,
+   "date": "2026-10-07T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Agenda Ecocerâmica e Cristalaria de Portugal (Agenda ECP).",
+    "ECP Green Summit",
+    "Plano de Recuperação e Resiliência (PRR)"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4befcef105c373e1",
+   "title_held": true,
+   "date": "2026-10-07T09:08:15.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Centro de Estudos em Inovação",
+    "descarbonização",
+    "Energia",
+    "European Academies Science Advisory Council (EASAC)",
+    "Políticas Públicas",
+    "Tecnologia e Políticas de Desenvolvimento (IN+)",
+    "Transição Energética"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "environment",
+    "governance"
+   ],
+   "tech": true
+  },
+  {
+   "id": "168dfe937163c782",
+   "title_held": true,
+   "date": "2026-10-07T10:32:37.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Instituto de Bioengenharia e Biociências (iBB)",
+    "Nobel da Medicina",
+    "Prémios Nobel"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "health"
+   ],
+   "tech": true
+  },
+  {
+   "id": "952171ca34821146",
+   "title_held": true,
+   "date": "2026-10-07T10:37:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "avisos",
+    "Recrutamento",
+    "Recursos Humanos"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "e0a0c837a57d692c",
+   "title_held": true,
+   "date": "2026-10-07T11:03:28.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Bolsas de Mérito",
+    "Fundação Calouste Gulbenkian"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "b7f0edb14d321783",
+   "title_held": true,
+   "date": "2026-10-08T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "BCG",
+    "Breaking into the Job Market",
+    "Career Center",
+    "Career Training Workshops"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "6b0380220c9008d0",
+   "title_held": true,
+   "date": "2026-10-08T13:15:58.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Teresa Almeida",
+    "Presidente",
+    "Fundos Europeus",
+    "Lisboa 2030",
+    "CCDR LVT"
+   ],
+   "topics": [
+    "economy",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "0059b9bde0b497a8",
+   "title_held": true,
+   "date": "2026-10-08T13:23:58.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Bolsa de Estudos Engenheiro Carlos Morais",
+    "Bolsas de Estudo",
+    "Bolsas de Mecenato",
+    "Mestrado em Engenharia Civil"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "ea88945a06ffb381",
+   "title_held": true,
+   "date": "2026-10-08T16:01:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "2.ª fase",
+    "Acolhimento",
+    "Concurso Nacional de Acesso ao Ensino Superior (CNAES)",
+    "Licenciatura em Engenharia Aeroespacial",
+    "Licenciatura em Engenharia Biológica",
+    "Licenciatura em Engenharia Química",
+    "Licenciaturas (1.º Ciclo)",
+    "Núcleo de Apoio ao Estudante (NAPE)"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "64d7547a59e5113c",
+   "title_held": true,
+   "date": "2026-10-09T10:40:55.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Comunicação de Ciência",
+    "Departamento de Engenharia de Recursos Minerais e Energéticos (DER)",
+    "Departamento de Engenharia Química (DEQ) - IST",
+    "European Inventor Network"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "f1a5c2ef7ed6a19f",
+   "title_held": true,
+   "date": "2026-10-09T10:44:09.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Engenharia Civil",
+    "Universidade de Lisboa",
+    "US News Best Global Universities Subject Rankings"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "30701c9ecf257496",
+   "title_held": true,
+   "date": "2026-10-09T10:57:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Campus Oeiras",
+    "Experimenta o Técnico"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "1f6abfd797e57266",
+   "title_held": true,
+   "date": "2026-10-09T13:00:23.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Centro de Quimica Estrutural (CQE)",
+    "Nobel da Química",
+    "Prémio Nobel"
+   ],
+   "topics": [
+    "tech",
+    "innovation"
+   ],
+   "tech": true
+  },
+  {
+   "id": "3b2dbbc5e370f15e",
+   "title_held": true,
+   "date": "2026-10-09T14:35:30.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Prémio de Mérito KPMG",
+    "Rede de Parceiros do Técnico",
+    "unidade Curricular"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "151c7192d1cb3885",
+   "title_held": true,
+   "date": "2026-10-09T16:02:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "education",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "9920d13a721dccad",
+   "title_held": true,
+   "date": "2026-10-09T17:46:35.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+    "Nobel da Física",
+    "Prémio Nobel"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "culture"
+   ],
+   "tech": true
+  },
+  {
+   "id": "a82ffc6e4ef529ca",
+   "title_held": true,
+   "date": "2026-10-10T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Hackathon Internacional de Tecnologia e Inteligência Artificial",
+    "JunctionX Lisbon"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "da4782b5a9a4ea0c",
+   "title_held": true,
+   "date": "2026-10-10T09:00:49.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Bolsa José Miranda",
+    "Bolsas de Estudo",
+    "Departamento de Engenharia Mecânica (DEM)"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  }
+ ]
+}

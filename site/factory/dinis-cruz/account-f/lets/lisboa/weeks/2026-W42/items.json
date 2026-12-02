@@ -1,0 +1,473 @@
+{
+ "town": "lisboa",
+ "week": "2026-W42",
+ "count": 23,
+ "tech": 9,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "c7479eca4e037a86",
+   "title_held": true,
+   "date": "2026-10-12T09:47:46.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "1.º Ciclo (Licenciaturas)",
+    "3.ª Fase",
+    "Concurso Nacional de Acesso ao Ensino Superior (CNAES)"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "14ce09392632d300",
+   "title_held": true,
+   "date": "2026-10-12T10:22:50.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "bolsas de mobilidade para estudantes docentes e investigadores",
+    "Fundação para a Ciência e a Tecnologia (FCT)",
+    "Programa CMU Portugal",
+    "Visiting Faculty & Researchers Program",
+    "Visiting Students Program"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "mobility"
+   ],
+   "tech": true
+  },
+  {
+   "id": "1f51e8fd04fe2a11",
+   "title_held": true,
+   "date": "2026-10-12T13:09:25.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias"
+   ],
+   "topics": [
+    "innovation",
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "4ad81c47f10fa92e",
+   "title_held": true,
+   "date": "2026-10-12T13:24:49.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Programa PerCursos Singulares",
+    "Rede de Mentores",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7223d4c9fb12930d",
+   "title_held": true,
+   "date": "2026-10-12T17:47:19.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Península de Setubal",
+    "Presidência LVT"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "be1e621cdda5a34c",
+   "title_held": true,
+   "date": "2026-10-13T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Concerto do Instituto Superior Técnico",
+    "Ópera na Academia e na Cidade",
+    "“Música de Câmara: harpa e violino”"
+   ],
+   "topics": [
+    "culture",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "43822c453ade1c35",
+   "title_held": true,
+   "date": "2026-10-13T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Licenciatura em Matemática Aplicada e Computação (LMAC)",
+    "Núcleo de Estudantes de Matemática do Técnico (NMath)"
+   ],
+   "topics": [
+    "tech",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "d97f35bd951a129d",
+   "title_held": true,
+   "date": "2026-10-13T13:24:35.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Engenharia e Ciência Vão à Escola",
+    "Ensino Básico",
+    "Investigadores",
+    "Semana da Ciência e Tecnologia"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "a39c93bac8d29fbb",
+   "title_held": true,
+   "date": "2026-10-13T17:28:01.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Ranking de Stanford"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "a09510f65ad717e6",
+   "title_held": true,
+   "date": "2026-10-14T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Alumni Talks",
+    "Career Center"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "c8f84620644ade52",
+   "title_held": true,
+   "date": "2026-10-14T10:39:16.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Escola Doutoral",
+    "Estudantes de doutoramento",
+    "PhD Open Days"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "96f663b26b71dbda",
+   "title_held": true,
+   "date": "2026-10-14T14:00:15.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "colaboração",
+    "Inteligência Artificial",
+    "Produtividade",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "a82670dcf3574e55",
+   "title_held": true,
+   "date": "2026-10-14T17:43:18.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News"
+   ],
+   "topics": [
+    "mobility",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a9f03f7cd4060a4d",
+   "title_held": true,
+   "date": "2026-10-15T11:01:34.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "bolsas de doutoramento Dual Degree",
+    "Fundação para a Ciência e Tecnologia (FCT)",
+    "Programa CMU Portugal"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "82eb77f6c9eabf96",
+   "title_held": true,
+   "date": "2026-10-15T11:08:37.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "b44a423dba2d52d6",
+   "title_held": true,
+   "date": "2026-10-15T11:53:43.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Astrofísica",
+    "Astronomia",
+    "Comunicação de Ciência",
+    "Cosmologia",
+    "Divulgação científica",
+    "Licenciatura em Engenharia Aeroespacial",
+    "StarTalk Live",
+    "Zita Martins"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "60531bee95f6b9ec",
+   "title_held": true,
+   "date": "2026-10-15T15:08:44.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Bolsas de Estudo",
+    "Engenharia Informática e de Computadores"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "ccfc8861dd5a9f83",
+   "title_held": true,
+   "date": "2026-10-16T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"The Value of Outside Options: Measurement Impact and Inequality\"",
+    "Centro de Estudos de Gestão do Instituto Superior Técnico (CEGIST)",
+    "Rodrigo Barrela",
+    "Seminário CEGIST"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "de00b10ffb3434fb",
+   "title_held": true,
+   "date": "2026-10-16T08:54:05.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Licenciatura em Engenharia e Gestão Industrial",
+    "Licenciatura em Engenharia Eletrónica",
+    "Licenciatura em Engenharia Eletrotécnica e de Computadores",
+    "Licenciatura em Engenharia Informática e de Computadores",
+    "Mestrado em Engenharia Informática e de Computadores",
+    "Programa Doutoral em Engenharia Física Tecnológica",
+    "Rede de Parceiros do Técnico",
+    "TecInnov Brisa"
+   ],
+   "topics": [
+    "tech",
+    "education",
+    "mobility",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "be36853d0f6b544f",
+   "title_held": true,
+   "date": "2026-10-16T10:57:42.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Bolsas de Estudo TagEnergy",
+    "Bolsas Women in Energy MSc",
+    "Diversidade e Igualdade de Género",
+    "Mestrado em Engenharia Mecânica"
+   ],
+   "topics": [
+    "innovation",
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c7ddc1345174b086",
+   "title_held": true,
+   "date": "2026-10-16T14:14:48.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Ciência e Tecnologia",
+    "Notícias",
+    "Centro de Estudos de Gestão do Instituto Superior Técnico (CEGIST)",
+    "Nobel da Economia",
+    "Prémios Nobel"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "economy"
+   ],
+   "tech": true
+  },
+  {
+   "id": "371d15df45fa17d8",
+   "title_held": true,
+   "date": "2026-10-17T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Associação do Pessoal do Instituto Superior Técnico (APIST)",
+    "Caminhada",
+    "Tapada de Monserrate (Sintra)"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "62d530c3d0c6b70c",
+   "title_held": true,
+   "date": "2026-10-17T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Concerto da Universidade de Lisboa",
+    "Concerto de Apresentação da Temporada",
+    "Música na Universidade",
+    "Orquestra Académica da Universidade de Lisboa"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  }
+ ]
+}

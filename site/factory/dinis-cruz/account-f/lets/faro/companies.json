@@ -1,0 +1,8 @@
+{
+ "town": "faro",
+ "source": "Wikidata (CC0), organisations with a declared industry (P452) and headquarters (P159) in the municipality; tech tagged by industry label; Wikidata coverage of Portuguese tech companies is thin, so this is a seed only",
+ "query_area": "Q159457",
+ "count": 0,
+ "tech_count": 0,
+ "orgs": []
+}

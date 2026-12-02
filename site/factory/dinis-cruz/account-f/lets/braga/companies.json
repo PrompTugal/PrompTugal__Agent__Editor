@@ -1,0 +1,51 @@
+{
+ "town": "braga",
+ "source": "Wikidata (CC0), organisations with a declared industry (P452) and headquarters (P159) in the municipality; tech tagged by industry label; Wikidata coverage of Portuguese tech companies is thin, so this is a seed only",
+ "query_area": "Q83247",
+ "count": 3,
+ "tech_count": 2,
+ "orgs": [
+  {
+   "wikidata": "Q30290196",
+   "name": "Keep Solutions",
+   "hq": "Braga",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "software industry"
+   ],
+   "website": "https://www.keep.pt",
+   "founded": "2008",
+   "tech": true
+  },
+  {
+   "wikidata": "Q140775092",
+   "name": "Grupo Casais",
+   "hq": "Braga",
+   "instance_of": [
+    "business"
+   ],
+   "industry": [
+    "construction industry"
+   ],
+   "website": "https://casais.pt/",
+   "founded": "1958",
+   "tech": false
+  },
+  {
+   "wikidata": "Q141181643",
+   "name": "Cozecare",
+   "hq": "Braga",
+   "instance_of": [
+    "startup company"
+   ],
+   "industry": [
+    "health care industry"
+   ],
+   "website": "https://cozecare.com/",
+   "founded": "2026",
+   "tech": true
+  }
+ ]
+}

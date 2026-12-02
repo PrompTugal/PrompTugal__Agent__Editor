@@ -1,0 +1,464 @@
+{
+ "town": "lisboa",
+ "week": "2026-W39",
+ "count": 23,
+ "tech": 5,
+ "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "items": [
+  {
+   "id": "ad318aaa555e305c",
+   "title_held": true,
+   "date": "2026-09-21T09:40:06.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "PROT LOVT"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6f4c0841d8561aba",
+   "title_held": true,
+   "date": "2026-09-21T09:44:54.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "Recrutamento"
+   ],
+   "topics": [
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "764ef26c6220a38b",
+   "title_held": true,
+   "date": "2026-09-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Campus Alameda",
+    "Coffee with Career Center",
+    "Técnico Career Center"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "30f06bad702dddc6",
+   "title_held": true,
+   "date": "2026-09-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"A matter of choice? Signs of change after 20 years of connecting design and human diversity\"",
+    "\"Experience of blindness and architectural design\"",
+    "Centro para a Inovação em Território. Urbanismo e Arquitetura (CiTUA)",
+    "Projeto SHADE"
+   ],
+   "topics": [
+    "innovation"
+   ],
+   "tech": false
+  },
+  {
+   "id": "af033938a646fa78",
+   "title_held": true,
+   "date": "2026-09-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "\"Implementing Place-Based Sustainable Transitions\"",
+    "Centro de Estudos de Gestão do Instituto Superior Técnico (CEGIST)",
+    "Markus Dettenhofer",
+    "Seminário CEGIST"
+   ],
+   "topics": [
+    "environment",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a72335d928e6e670",
+   "title_held": true,
+   "date": "2026-09-22T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Saúde mental",
+    "Universidade de Lisboa",
+    "“Setembro Amarelo: Porque é que a vida vale a pena?”"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "a084e2a4707c6d3f",
+   "title_held": true,
+   "date": "2026-09-22T12:33:56.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Departamento de Física",
+    "Licenciatura em Engenharia Física Tecnológica",
+    "Mestrado em Engenharia Física Tecnológica",
+    "Programa Doutoral em Engenharia Física Tecnológica",
+    "Simpósio IST-PhysFront"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "3d3f3dca36bee1cb",
+   "title_held": true,
+   "date": "2026-09-23T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "IP Talks",
+    "IP Talks@Técnico",
+    "Núcleo de Propriedade Intelectual (NPI)",
+    "“Fantastic ideas and how to protect them: understanding IP at Técnico”"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "f00ed976b59b6bd6",
+   "title_held": true,
+   "date": "2026-09-23T14:12:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Aliança Unite!",
+    "Grupo de estudantes ambientalista do Técnico (AmbientalIST)",
+    "Sustentabilidade",
+    "Universidade de Lisboa"
+   ],
+   "topics": [
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "2e383c9b342ec85d",
+   "title_held": true,
+   "date": "2026-09-23T16:22:20.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "www.ccdr-lvt.pt",
+   "source_name": "CCDR LVT",
+   "source_type": "regional_body",
+   "categories": [
+    "News",
+    "PROT LOVT"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "83a1b7b3e4e5a592",
+   "title_held": true,
+   "date": "2026-09-24T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Campus Oeiras",
+    "Coffee with Career Center",
+    "Técnico Career Center"
+   ],
+   "topics": [],
+   "tech": false
+  },
+  {
+   "id": "bec7a61b5bd990d5",
+   "title_held": true,
+   "date": "2026-09-24T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "redeSAÚDE",
+    "Universidade de Lisboa",
+    "“Neuroses Coletivas: Quem decide sobre a nossa saúde?”"
+   ],
+   "topics": [
+    "health"
+   ],
+   "tech": false
+  },
+  {
+   "id": "d15d07942014e038",
+   "title_held": true,
+   "date": "2026-09-24T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Concerto da Universidade de Lisboa",
+    "Música na Universidade",
+    "“As Quatro Estações de Vivaldi”"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false
+  },
+  {
+   "id": "fcb9c5bf281815ad",
+   "title_held": true,
+   "date": "2026-09-24T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Fundação Santander",
+    "Inteligência Artificial",
+    "Técnico Ignite AI Builders"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "27a673baf19bef70",
+   "title_held": true,
+   "date": "2026-09-24T13:50:41.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "European Patent Office (EPO",
+    "formação online",
+    "Modular IP Education Framework (MIPEF)",
+    "Núcleo de Propriedade Intelectual (NPI)"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "b2985dc7e25d2f46",
+   "title_held": true,
+   "date": "2026-09-24T13:53:04.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Candidaturas",
+    "Notícias",
+    "Bolsas",
+    "Mobilidade de Pessoal Técnico e Administrativo (STT)",
+    "Programa Erasmus+"
+   ],
+   "topics": [
+    "innovation",
+    "education",
+    "mobility"
+   ],
+   "tech": false
+  },
+  {
+   "id": "f47ae320a656bc0b",
+   "title_held": true,
+   "date": "2026-09-25T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Dia da Sustentabilidade",
+    "Minifloresta do Técnico",
+    "Núcleo de Sustentabilidade do Técnico"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "6829d7b454bf64ea",
+   "title_held": true,
+   "date": "2026-09-25T00:00:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Eventos",
+    "Direcção de Transferência de Tecnologia",
+    "“Get to Know KPMG”"
+   ],
+   "topics": [
+    "tech"
+   ],
+   "tech": true
+  },
+  {
+   "id": "fa376a23b0e56f24",
+   "title_held": true,
+   "date": "2026-09-25T13:07:10.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Campus Oeiras",
+    "Experimenta o Técnico"
+   ],
+   "topics": [
+    "education",
+    "governance"
+   ],
+   "tech": false
+  },
+  {
+   "id": "7256277f3765789a",
+   "title_held": true,
+   "date": "2026-09-25T13:32:45.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Compiladores",
+    "Departamento de Engenharia Informática (DEI)",
+    "Licenciatura em Engenharia Informática e de Computadores (LEIC)",
+    "Prémio de Mérito FuriosaAI",
+    "Prémios de Mérito"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education"
+   ],
+   "tech": true
+  },
+  {
+   "id": "47818f8cbaf4f37b",
+   "title_held": true,
+   "date": "2026-09-25T13:39:54.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Centro de Recursos Naturais e Ambiente (CERENA)",
+    "Sustentabilidade"
+   ],
+   "topics": [
+    "education",
+    "environment"
+   ],
+   "tech": false
+  },
+  {
+   "id": "c77b11a521da05a0",
+   "title_held": true,
+   "date": "2026-09-25T15:31:00.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Engenharia Civil",
+    "Fórum Civil",
+    "Under Construction"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false
+  },
+  {
+   "id": "cc8477d7e746a08a",
+   "title_held": true,
+   "date": "2026-09-27T10:00:26.000Z",
+   "date_kind": "feed_pubdate",
+   "source": "tecnico.ulisboa.pt",
+   "source_name": "Instituto Superior Técnico",
+   "source_type": "university",
+   "categories": [
+    "Campus e Comunidade",
+    "Notícias",
+    "Job2BE",
+    "Licenciatura em Engenharia Informática e de Computadores",
+    "Mestrado em Engenharia Informática e de Computadores",
+    "Saúde mental",
+    "Semana da Bioengenharia Biomédica",
+    "Startup"
+   ],
+   "topics": [
+    "tech",
+    "health",
+    "education"
+   ],
+   "tech": true
+  }
+ ]
+}

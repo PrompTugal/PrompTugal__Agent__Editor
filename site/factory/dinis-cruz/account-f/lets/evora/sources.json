@@ -1,0 +1,96 @@
+{
+ "town": "evora",
+ "region": "Alentejo",
+ "first_pass": "official and first-party sources only, no news organisations",
+ "sources": [
+  {
+   "name": "Universidade de Évora",
+   "type": "university",
+   "home": "https://www.uevora.pt/",
+   "host": "www.uevora.pt",
+   "status": "no_feed",
+   "reason": "home page read; no RSS or Atom feed found, no sitemap in robots.txt",
+   "method": null,
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:43:40.329Z"
+  },
+  {
+   "name": "Câmara Municipal de Évora",
+   "type": "council",
+   "home": "https://www.cm-evora.pt/",
+   "host": "www.cm-evora.pt",
+   "status": "usable_feed",
+   "reason": null,
+   "method": "rss (paged back through the year)",
+   "feeds": [
+    "https://www.cm-evora.pt/feed/"
+   ],
+   "sitemaps": [
+    "https://www.cm-evora.pt/sitemap_index.xml"
+   ],
+   "robots": {
+    "disallow_count": 2,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 485,
+   "probed_at": "2026-12-02T02:43:40.107Z"
+  },
+  {
+   "name": "PACT Parque do Alentejo de Ciência e Tecnologia",
+   "type": "startup_hub",
+   "home": "https://www.pact.pt/",
+   "host": "www.pact.pt",
+   "status": "usable_feed",
+   "reason": null,
+   "method": null,
+   "feeds": [
+    "https://pact.pt/feed/",
+    "https://www.pact.pt/noticias/feed/"
+   ],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": 0,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T02:43:47.287Z"
+  },
+  {
+   "name": "CCDR Alentejo",
+   "type": "regional_body",
+   "home": "https://www.ccdr-a.gov.pt/",
+   "host": "www.ccdr-a.gov.pt",
+   "status": "usable_feed",
+   "reason": null,
+   "method": "rss (paged back through the year)",
+   "feeds": [
+    "https://www.ccdr-a.gov.pt/feed/",
+    "https://www.ccdr-a.gov.pt/noticias/feed/",
+    "https://www.ccdr-a.gov.pt/pt/noticias/feed/"
+   ],
+   "sitemaps": [
+    "https://www.ccdr-a.gov.pt/wp-sitemap.xml"
+   ],
+   "robots": {
+    "disallow_count": 1,
+    "disallows_all": false,
+    "blocks_all_for": []
+   },
+   "terms": "not read yet (for cl-6.rights)",
+   "items_2026": 251,
+   "probed_at": "2026-12-02T02:43:39.305Z"
+  }
+ ]
+}
