@@ -24,14 +24,22 @@
   "runs/cl-6.editor/** (run reports)"
  ],
  "briefs": [
-  "cl-6.journalist (session_016CrbJLKhavAwkyS5igaMpF)",
-  "cl-6.curator (session_016CrbJLsMrLvFQSaXufU7Xs)",
-  "cl-6.correspondent (session_016CrbJNZdJWYa56WquGDySr)",
-  "cl-6.algarve (session_016CrbJLkrvrPeXkpLXEteXb)",
-  "cl-6.lvt (session_016CrbJNN24HrY1YZsjNUqUf)",
-  "cl-6.homepage (session_016CrbJMXdDTctjEP1uK8BNj), on the homepage order"
+  "cl-6.journalist (session_016CrbJNeBPeshWJNe67sw86)",
+  "cl-6.curator (session_016CrbJJjXWM1qPZAH81ZrAz)",
+  "cl-6.correspondent (session_016CrbJK86JwAmYEPX9SDuqQ)",
+  "cl-6.algarve (session_016CrbJMVC8HRjxjq4eHdYZE)",
+  "cl-6.lvt (session_016CrbJNTwFDxiWPyafiwrf4)",
+  "cl-6.place.loule (session_016CrbJNNAEQnxX3Gn3NRzwA)",
+  "cl-6.place.faro (session_016CrbJJ2nYoqRUkZsbp7Gah)",
+  "cl-6.place.lisboa (session_016CrbJMfms3e4cFafNcizbm)",
+  "cl-6.homepage (session_016CrbJM1xWxWXnkkA9v8wL5)",
+  "cl-6.designer (session_016CrbJKnk1brEbFLeWGxmxT)",
+  "cl-6.rights (session_016CrbJJ4rKxNqiEKKhAaWAT)",
+  "cl-6.abp (session_016CrbJLnbr219cU3eVRGxBW)",
+  "cl-6.maestro (session_016CrbJLhMav2zB2keuGiC9H)",
+  "cl-6.conductor (session_016CrbJMiN8eUtML9vvvGCVt)"
  ],
- "updated": "2026-12-02T02:05Z",
+ "updated": "2026-12-02T03:35Z",
  "timeline": [
   {
    "at": "2026-12-02T02:02Z",
