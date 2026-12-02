@@ -91,3 +91,5 @@
 2026-12-02T12:05Z: new cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7): Dinis said start cl-6.reader on Sonnet, own home PrompTugal__Agent__Reader (asked of cl-6.infra), grant asked of cl-6.abp, record of cl-6.decisions; Dinis's grant line in abp's session still to come. cl-6.site will take the site's pages other than the home. Told maestro and abp to draft from 2837876 (with rights' conditions), not f8842cf.
 
 2026-12-02T12:46Z: cl-6.reader started 12:45Z on Sonnet (session_016CrbJM1rKywdqwFF8QR4aE), homes by IaC #49, grant P40 applied; brief and schema sent to it as text. cl-6.site (session_016CrbJL8crEdgst6Xp8UZuQ) has the nav call and will send its plan.
+
+2026-12-02T12:48Z: cl-6.reader cannot clone my repository; sent it its grant (P40, abp/cl-6.reader.md v1.7.66 at ABP f86fbdd), the query templates and SCHEMA v0.1 as text. The grant narrows the brief: Wikidata, Wikipedia, dados.gov.pt start now; Overpass, CORDIS, Kohesio, the repositories and the Diário da República wait for rights or a person to confirm them in register 686a463; the batch-1 terms pages are not in P40. Asked rights how to confirm.
