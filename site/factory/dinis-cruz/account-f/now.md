@@ -65,3 +65,5 @@
 2026-12-02T03:35Z: at cl-6.maestro's request, strategy summary, corrections, schema and rules sent as text to cl-6.algarve, cl-6.place.faro, cl-6.place.lisboa, cl-6.journalist and cl-6.correspondent (new sessions), each with its own first-pass findings or role; cl-6.abp's session id to the curator. Session ids of the refreshed agents in agent.json.
 
 2026-12-02T03:35Z: not-reachable.json now holds only the 33 unused sources with counted_as (refused_us 10, no_route 23), at homepage's ask (dde14fd). cl-6.algarve: freeze loule.json (no new news-organisation items; re-sign only if it changes), build an Algarve rollup (weeks/2026-Wxx/region.json and notes.md), retire algarve/view.md to history/, a short summary per town run. Correspondent confirmed the front-page order; its website push waits on P27.
+
+2026-12-02T03:36Z: cl-6.curator: national official layer only (national/weeks/ in its home), not a regional curator; later, notes.md links national items to towns.
