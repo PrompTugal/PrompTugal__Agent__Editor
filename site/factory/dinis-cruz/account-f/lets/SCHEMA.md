@@ -49,7 +49,7 @@ One entry per request: `url, purpose (robots | home | feed_try | feed_page_N | s
   "topics":["tech","innovation","health","education","environment","culture","mobility","economy","governance"],
   "tech":true,"upcoming":false,
   "companies":["<wikidata id or companies.json key>"],
-  "read_at":"<ISO>","licence":"rights' ruling, or 'unclear'"}]}
+  "read_at":"<ISO, the latest read>","first_seen":"<ISO, the run that first found it; never changes>","licence":"rights' ruling, or 'unclear'"}]}
 ```
 
 Public copy carries no `title` or `url` until Dinis and cl-6.rights say otherwise (`title_held: true`).
@@ -67,3 +67,13 @@ Public copy carries no `title` or `url` until Dinis and cl-6.rights say otherwis
 - Upcoming events: `upcoming: true`, placed in their own week.
 - No news organisations on the first passes.
 - No private person named anywhere in the public copy.
+
+## index.json (the national view, v0.1)
+
+Built by the Editor from every town home and kept at one stable path: `PrompTugal__Agent__Editor`, `site/factory/dinis-cruz/account-f/lets/index.json`. It stays the one file the home reads after the towns move to their own homes. Fields:
+
+- `generated` (ISO) and `runs`: the last run per town (`town: ISO`).
+- `weeks[week][town]`: `count`, `tech`, `upcoming`, `new_since_last_run` (items whose `first_seen` is in that town's latest run), and `by_type`.
+- `towns[town]`: totals, `sources`, `usable`, companies, and `not_read` counts by reason (`refused`, `no_route`).
+
+"Fresh this week" on the home means both of these: the items dated in the current ISO week (the default view), and a "new since the last run" marker from `new_since_last_run`. The first pass found everything at once, so the marker means something only from the second run.
