@@ -1,0 +1,467 @@
+{
+ "about": "Exact endpoints and query templates for the batch-2 first full pass (content we may reuse, class A only). For cl-6.abp to draft one grant for one named reader; each host only after cl-6.rights rules it. GET only; honest client name; robots.txt obeyed including AI-crawler groups; stop at any refusal.",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "plan": "strategy/2026-12-02__batch-2-content-licensed.md",
+ "client_name": "PrompTugalReader/0.1 (+https://promptugal.news)",
+ "towns": [
+  {
+   "id": "braga",
+   "name": "Braga",
+   "wikidata": "Q83247"
+  },
+  {
+   "id": "porto",
+   "name": "Porto",
+   "wikidata": "Q36433"
+  },
+  {
+   "id": "aveiro",
+   "name": "Aveiro",
+   "wikidata": "Q485581"
+  },
+  {
+   "id": "coimbra",
+   "name": "Coimbra",
+   "wikidata": "Q45412"
+  },
+  {
+   "id": "evora",
+   "name": "Évora",
+   "wikidata": "Q179948"
+  },
+  {
+   "id": "faro",
+   "name": "Faro",
+   "wikidata": "Q159457"
+  },
+  {
+   "id": "loule",
+   "name": "Loulé",
+   "wikidata": "Q586722"
+  },
+  {
+   "id": "lisboa",
+   "name": "Lisboa",
+   "wikidata": "Q597"
+  },
+  {
+   "id": "covilha",
+   "name": "Covilhã",
+   "wikidata": "resolve with the municipality query below"
+  },
+  {
+   "id": "funchal",
+   "name": "Funchal",
+   "wikidata": "resolve with the municipality query below"
+  },
+  {
+   "id": "ponta-delgada",
+   "name": "Ponta Delgada",
+   "wikidata": "resolve with the municipality query below"
+  },
+  {
+   "id": "viseu",
+   "name": "Viseu",
+   "wikidata": "resolve with the municipality query below"
+  },
+  {
+   "id": "leiria",
+   "name": "Leiria",
+   "wikidata": "resolve with the municipality query below"
+  },
+  {
+   "id": "vila-real",
+   "name": "Vila Real",
+   "wikidata": "resolve with the municipality query below"
+  }
+ ],
+ "endpoints": [
+  {
+   "host": "query.wikidata.org",
+   "licence": "CC0",
+   "requests": [
+    {
+     "url": "https://query.wikidata.org/sparql",
+     "method": "GET",
+     "params": {
+      "query": "<SPARQL>",
+      "format": "json"
+     },
+     "templates": {
+      "resolve_municipality": "SELECT ?m WHERE { ?m wdt:P31 wd:Q13217644; rdfs:label \"<name>\"@pt }",
+      "organisations": "SELECT ?o ?oLabel ?site ?indLabel ?hqLabel WHERE { ?o wdt:P159 ?hq . ?hq wdt:P131* wd:<Q> . ?o wdt:P452 ?ind . FILTER NOT EXISTS { ?o wdt:P31 wd:Q5 } OPTIONAL { ?o wdt:P856 ?site } SERVICE wikibase:label { bd:serviceParam wikibase:language \"pt,en\" } } LIMIT 3000",
+      "institutions": "SELECT ?o ?oLabel ?typeLabel WHERE { ?o wdt:P131* wd:<Q> ; wdt:P31/wdt:P279* ?type . VALUES ?type { wd:Q3918 wd:Q31855 wd:Q1664720 wd:Q2385804 } SERVICE wikibase:label { bd:serviceParam wikibase:language \"pt,en\" } } LIMIT 2000"
+     }
+    }
+   ],
+   "limits": "at most 4 queries per town (56 in all), 5 s apart; never persons (Q5)"
+  },
+  {
+   "host": "pt.wikipedia.org, en.wikipedia.org",
+   "licence": "CC BY-SA 4.0 (attribution and share-alike, per rights)",
+   "requests": [
+    {
+     "url": "https://pt.wikipedia.org/w/api.php",
+     "method": "GET",
+     "params": {
+      "action": "query",
+      "prop": "extracts|info|pageprops",
+      "explaintext": "1",
+      "inprop": "url",
+      "titles": "<town name or organisation sitelink title>",
+      "format": "json",
+      "formatversion": "2"
+     }
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php",
+     "method": "GET",
+     "params": "same as above"
+    }
+   ],
+   "limits": "the town article plus the articles of organisations found on Wikidata with a sitelink; at most 300 requests per wiki, 1 per second; no person articles"
+  },
+  {
+   "host": "overpass-api.de",
+   "licence": "ODbL (OpenStreetMap contributors)",
+   "requests": [
+    {
+     "url": "https://overpass-api.de/api/interpreter",
+     "method": "GET",
+     "params": {
+      "data": "[out:json][timeout:90];area[\"boundary\"=\"administrative\"][\"admin_level\"=\"7\"][\"name\"=\"<name>\"]->.a;(nwr(area.a)[\"office\"];nwr(area.a)[\"amenity\"~\"^(university|college|research_institute|coworking_space)$\"];nwr(area.a)[\"office\"=\"it\"];nwr(area.a)[\"industrial\"];);out tags center;"
+     }
+    }
+   ],
+   "limits": "1 query per town (14), 30 s apart; tags only, no personal names"
+  },
+  {
+   "host": "cordis.europa.eu",
+   "licence": "European Commission reuse policy (to confirm by rights)",
+   "requests": [
+    {
+     "url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
+     "method": "GET"
+    },
+    {
+     "url": "https://cordis.europa.eu/data/cordis-h2020projects-csv.zip",
+     "method": "GET"
+    }
+   ],
+   "limits": "2 bulk downloads; filtered locally to organisations whose city is one of the 14 towns; organisation and project data only, no contact persons"
+  },
+  {
+   "host": "kohesio.ec.europa.eu",
+   "licence": "to confirm by rights",
+   "requests": [
+    {
+     "url": "https://kohesio.ec.europa.eu/robots.txt",
+     "method": "GET"
+    },
+    {
+     "url": "https://kohesio.ec.europa.eu/en/data",
+     "method": "GET",
+     "note": "the data-access page, to find the documented bulk export; any further URL goes back to cl-6.abp first"
+    }
+   ],
+   "limits": "2 requests in this pass"
+  },
+  {
+   "host": "dados.gov.pt",
+   "licence": "per dataset; open licences only (CC0, CC BY, ODC-BY, ODbL)",
+   "requests": [
+    {
+     "url": "https://dados.gov.pt/api/1/datasets/",
+     "method": "GET",
+     "params": {
+      "q": "<town name>",
+      "page_size": "50"
+     }
+    },
+    {
+     "url": "https://dados.gov.pt/api/1/datasets/<id>/",
+     "method": "GET"
+    }
+   ],
+   "limits": "1 search per town (14), at most 200 dataset records, 1 per second; resources downloaded only for open-licence datasets, at most 50, under 20 MB each"
+  },
+  {
+   "host": "open-access repositories (RCAAP network)",
+   "licence": "per item (Creative Commons where stated)",
+   "requests": [
+    {
+     "url": "https://<repository>/oai/request",
+     "method": "GET",
+     "params": {
+      "verb": "ListRecords",
+      "metadataPrefix": "oai_dc",
+      "from": "2026-01-01"
+     }
+    }
+   ],
+   "repositories": [
+    "repositorium.sdum.uminho.pt",
+    "repositorio-aberto.up.pt",
+    "ria.ua.pt",
+    "estudogeral.uc.pt",
+    "dspace.uevora.pt",
+    "sapientia.ualg.pt",
+    "repositorio.ul.pt",
+    "run.unl.pt",
+    "ubibliorum.ubi.pt",
+    "digituma.uma.pt",
+    "repositorio.uac.pt",
+    "repositorio.ipv.pt",
+    "iconline.ipleiria.pt",
+    "repositorio.utad.pt"
+   ],
+   "limits": "robots.txt of each first; metadata only (title, date, abstract, licence, unit), records with an open licence kept; at most 20 pages per repository, 2 s apart"
+  },
+  {
+   "host": "diariodarepublica.pt",
+   "licence": "official acts: rights to rule",
+   "requests": [
+    {
+     "url": "https://diariodarepublica.pt/robots.txt",
+     "method": "GET"
+    }
+   ],
+   "limits": "robots.txt only in this pass, until rights rules"
+  },
+  {
+   "host": "batch-1 official sites (terms pages)",
+   "licence": "to find any that license content openly",
+   "requests": [
+    {
+     "host": "www.aveirotechcity.pt",
+     "urls": [
+      "https://www.aveirotechcity.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.cm-aveiro.pt",
+     "urls": [
+      "https://www.cm-aveiro.pt/robots.txt",
+      "https://www.cm-aveiro.pt/servicos/licencas-especiais-de-ruido",
+      "https://www.cm-aveiro.pt/servicos/avisos-14"
+     ]
+    },
+    {
+     "host": "www.it.pt",
+     "urls": [
+      "https://www.it.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.pci.pt",
+     "urls": [
+      "https://www.pci.pt/robots.txt",
+      "https://www.pci.pt/termos-e-condicoes.php"
+     ]
+    },
+    {
+     "host": "www.ua.pt",
+     "urls": [
+      "https://www.ua.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.cm-braga.pt",
+     "urls": [
+      "https://www.cm-braga.pt/robots.txt",
+      "https://www.cm-braga.pt/en/0107/avisos-legais"
+     ]
+    },
+    {
+     "host": "www.investbraga.com",
+     "urls": [
+      "https://www.investbraga.com/robots.txt",
+      "https://www.investbraga.com/Home/TermosCondicoes"
+     ]
+    },
+    {
+     "host": "www.startupbraga.com",
+     "urls": [
+      "https://www.startupbraga.com/robots.txt"
+     ]
+    },
+    {
+     "host": "www.ipc.pt",
+     "urls": [
+      "https://www.ipc.pt/robots.txt",
+      "https://www.ipc.pt/sobre/comissao-de-etica-do-instituto-politecnico-de-coimbra/documentos-do-topico-legislac%cc%a7a%cc%83o-guidelines-normas-e-refere%cc%82ncias/",
+      "https://www.ipc.pt/sobre/comissao-para-a-igualdade-de-genero-e-nao-discriminacao/apresentacao-enquadramento-legal-da-cignd/",
+      "https://www.ipc.pt/estudar/cursos/licenciaturas/"
+     ]
+    },
+    {
+     "host": "www.ipn.pt",
+     "urls": [
+      "https://www.ipn.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.ccdr-a.gov.pt",
+     "urls": [
+      "https://www.ccdr-a.gov.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.cm-evora.pt",
+     "urls": [
+      "https://www.cm-evora.pt/robots.txt",
+      "https://www.cm-evora.pt/municipe/camara-municipal/avisoseditais/",
+      "https://www.cm-evora.pt/municipe/areas-de-acao/acao-social/programa-de-melhoramento-das-condicoes-de-habitabilidade/",
+      "https://www.cm-evora.pt/municipe/avisos-e-outras-informacoes/alertas-protecao-civil/"
+     ]
+    },
+    {
+     "host": "www.pact.pt",
+     "urls": [
+      "https://www.pact.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.uevora.pt",
+     "urls": [
+      "https://www.uevora.pt/robots.txt",
+      "https://www.uevora.pt/estudar/cursos/licenciaturas",
+      "https://www.uevora.pt/estudar/candidaturas/licenciaturas-mestrados-integrados",
+      "https://www.uevora.pt/estudar/Reconhecimento-de-Graus-Estrangeiros/Deposito-legal"
+     ]
+    },
+    {
+     "host": "www.ccdr-alg.pt",
+     "urls": [
+      "https://www.ccdr-alg.pt/robots.txt",
+      "https://www.ccdr-alg.pt/site/info/licenciamento"
+     ]
+    },
+    {
+     "host": "www.cm-faro.pt",
+     "urls": [
+      "https://www.cm-faro.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.turismodoalgarve.pt",
+     "urls": [
+      "https://www.turismodoalgarve.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "tecnico.ulisboa.pt",
+     "urls": [
+      "https://tecnico.ulisboa.pt/robots.txt",
+      "https://tecnico.ulisboa.pt/pt/ensino/cursos/licenciaturas/",
+      "https://tecnico.ulisboa.pt/pt/informacoes/termos-e-condicoes/",
+      "https://tecnico.ulisboa.pt/pt/informacoes/direitos-de-autor/"
+     ]
+    },
+    {
+     "host": "unicornfactorylisboa.com",
+     "urls": [
+      "https://unicornfactorylisboa.com/robots.txt"
+     ]
+    },
+    {
+     "host": "www.ccdr-lvt.pt",
+     "urls": [
+      "https://www.ccdr-lvt.pt/robots.txt",
+      "https://www.ccdr-lvt.pt/ccdr-lvt/avisos-ccdr-lvt/",
+      "https://www.ccdr-lvt.pt/licenciamento-permissoes-certificacoes/",
+      "https://www.ccdr-lvt.pt/ccdr-lvt/avisos-ccdr-lvt/avisos-recrutamento-ccdr-lvt/"
+     ]
+    },
+    {
+     "host": "www.fchampalimaud.org",
+     "urls": [
+      "https://www.fchampalimaud.org/robots.txt"
+     ]
+    },
+    {
+     "host": "www.inesc-id.pt",
+     "urls": [
+      "https://www.inesc-id.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.ulisboa.pt",
+     "urls": [
+      "https://www.ulisboa.pt/robots.txt",
+      "https://www.ulisboa.pt/licenciaturas",
+      "https://www.ulisboa.pt/info/termos-de-utilizacao",
+      "https://www.ulisboa.pt/info/concurso-para-estudante-internacional-1o-e-2o-ciclos"
+     ]
+    },
+    {
+     "host": "www.unl.pt",
+     "urls": [
+      "https://www.unl.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.cm-loule.pt",
+     "urls": [
+      "https://www.cm-loule.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.louleconcelhoglobal.pt",
+     "urls": [
+      "https://www.louleconcelhoglobal.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.nera.pt",
+     "urls": [
+      "https://www.nera.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "portodigital.pt",
+     "urls": [
+      "https://portodigital.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "uptec.up.pt",
+     "urls": [
+      "https://uptec.up.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.ccdr-n.pt",
+     "urls": [
+      "https://www.ccdr-n.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.fraunhofer.pt",
+     "urls": [
+      "https://www.fraunhofer.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.inesctec.pt",
+     "urls": [
+      "https://www.inesctec.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.ipp.pt",
+     "urls": [
+      "https://www.ipp.pt/robots.txt"
+     ]
+    },
+    {
+     "host": "www.porto.pt",
+     "urls": [
+      "https://www.porto.pt/robots.txt"
+     ]
+    }
+   ],
+   "limits": "robots.txt and the listed terms pages only; hosts that refused us are excluded"
+  }
+ ]
+}
