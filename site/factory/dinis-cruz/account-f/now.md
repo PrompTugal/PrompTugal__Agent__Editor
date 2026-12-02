@@ -69,3 +69,5 @@
 2026-12-02T03:36Z: cl-6.curator: national official layer only (national/weeks/ in its home), not a regional curator; later, notes.md links national items to towns.
 
 2026-12-02T03:37Z: Algarve W49 summary from cl-6.algarve (rollup in AgileCell__Places__Algarve weeks/2026-W49/): Loule 0 items, 10 sources listed awaiting grants, 7 refusals recorded; Faro scaffold empty, 22 UAlg entries removed from faro.json (UAlg class D), its earlier session's out-of-grant reads are in its own run report. No story yet; leads only (Algarve Marathon 6 Dec from organisers' own site; NERA events). Region waits on grants.
+
+2026-12-02T03:40Z: Dinis chose, in cl-6.homepage's session at 03:40Z (relayed): option 4a dots, try a beeswarm too, default view the week in progress. Told homepage the week files already carry per-item dates; sitemap_lastmod dots to be marked differently; upcoming out of the current week.
