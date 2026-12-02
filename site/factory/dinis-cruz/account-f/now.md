@@ -37,3 +37,5 @@
 2026-12-02T02:09Z: Lampsy review 2 (f126500): passed on content, to cl-6.security; sign-off waits for the exact shipped bytes (and the website push, blocked).
 
 2026-12-02T02:24Z: Dinis in this session, 02:24:09Z (event c422fce4-2ec5-468b-8d78-dde2937ce529): "yes to the journalist's website add_repo". Passed to cl-6.journalist (as information; it makes the add_repo call and its prompt is answered in its own session) and to cl-6.maestro for the record.
+
+2026-12-02T02:25Z: cl-6.algarve: cl-6.abp ruled that a place agent with the right to read the host drafts sourced notes in its own words; no page-read grant for cl-6.algarve. The Loule story waits on P29 (place agents read github.com only until then), which waits on Dinis. Same for the Lisbon TML story.
