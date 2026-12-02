@@ -18,7 +18,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not ruled yet",
+   "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:43:40.329Z"
   },
@@ -41,7 +41,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "B; cl-6.rights, PrompTugal__Agent__Rights c91d80b, register/lets-batch-1.md (2 Dec 2026; not legal advice)",
+   "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 485,
    "probed_at": "2026-12-02T02:43:40.107Z"
   },
@@ -63,7 +63,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not ruled yet",
+   "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:43:47.287Z"
   },
@@ -88,7 +88,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "B; cl-6.rights, PrompTugal__Agent__Rights c91d80b, register/lets-batch-1.md (2 Dec 2026; not legal advice)",
+   "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 251,
    "probed_at": "2026-12-02T02:43:39.305Z"
   }

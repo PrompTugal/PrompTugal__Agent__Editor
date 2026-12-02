@@ -8,7 +8,7 @@
    "type": "university",
    "home": "https://www.uminho.pt/",
    "host": "www.uminho.pt",
-   "status": "no_feed",
+   "status": "refused",
    "reason": "home page read; no RSS or Atom feed found, no sitemap in robots.txt",
    "method": null,
    "feeds": [],
@@ -18,7 +18,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not ruled yet",
+   "terms": "D (connection reset: a refusal; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:48:22.188Z"
   },
@@ -60,7 +60,7 @@
      "google-extended"
     ]
    },
-   "terms": "not ruled yet",
+   "terms": "D (robots.txt bars Claude and Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:42:22.745Z"
   },
@@ -79,7 +79,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not ruled yet",
+   "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:42:31.196Z"
   },
@@ -101,7 +101,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "B (non-profit public use with source named: pointers and facts with credit only); cl-6.rights, PrompTugal__Agent__Rights c91d80b, register/lets-batch-1.md (2 Dec 2026; not legal advice)",
+   "terms": "B (non-profit public use with source named: pointers and facts with credit only); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 10,
    "probed_at": "2026-12-02T02:43:20.956Z"
   },
@@ -120,7 +120,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not ruled yet",
+   "terms": "C (link only; terms bar commercial reproduction); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:42:28.682Z"
   }

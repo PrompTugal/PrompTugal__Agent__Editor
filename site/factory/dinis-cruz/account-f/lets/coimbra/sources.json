@@ -8,7 +8,7 @@
    "type": "university",
    "home": "https://www.uc.pt/",
    "host": "www.uc.pt",
-   "status": "blocked",
+   "status": "refused",
    "reason": "HTTP 403 to our requests",
    "method": null,
    "feeds": [],
@@ -18,7 +18,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not ruled yet",
+   "terms": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:43:11.233Z"
   },
@@ -43,7 +43,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not ruled yet",
+   "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:43:20.514Z"
   },
@@ -52,7 +52,7 @@
    "type": "council",
    "home": "https://www.cm-coimbra.pt/",
    "host": "www.cm-coimbra.pt",
-   "status": "blocked",
+   "status": "refused",
    "reason": "HTTP 403 to our requests",
    "method": null,
    "feeds": [],
@@ -62,7 +62,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not ruled yet",
+   "terms": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:43:18.179Z"
   },
@@ -71,7 +71,7 @@
    "type": "regional_body",
    "home": "https://www.ccdrc.pt/",
    "host": "www.ccdrc.pt",
-   "status": "blocked",
+   "status": "refused",
    "reason": "bot challenge page",
    "method": null,
    "feeds": [],
@@ -81,7 +81,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not ruled yet",
+   "terms": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:44:23.097Z"
   },
@@ -106,7 +106,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "B; cl-6.rights, PrompTugal__Agent__Rights c91d80b, register/lets-batch-1.md (2 Dec 2026; not legal advice)",
+   "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 156,
    "probed_at": "2026-12-02T02:43:21.098Z"
   }
