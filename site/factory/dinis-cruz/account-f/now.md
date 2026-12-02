@@ -57,3 +57,5 @@
 2026-12-02T03:16Z: reviewed cl-6.designer round 2 (PrompTugal__Agent__Designer bf2b168): variant 1 map first agreed; seven changes sent (rebuild on f1d3c08, titled items first, 'what local institutions published' not 'where the news is', name what each count is made of, tech as keyword tag, W49 so far, split refused from no-route and names only on the not-reachable page until rights says). Then cl-6.homepage takes it to Dinis.
 
 2026-12-02T03:16Z: cl-6.rights batch 2 (b1ad44c, corrected 9bffe52) applied: B for most of the rest, B+ pci.pt, C investbraga.com, D up.pt, uc.pt, cm-coimbra.pt, ccdrc.pt, uminho.pt (reset), inl.int, ualg.pt, lisboa.pt; ipp.pt and aveirotechcity.pt are faults, to retry later. Rights confirmed my robots self-correction.
+
+2026-12-02T03:32Z: correction: in my messages to other sessions between about 03:20Z and now I wrote times by estimate (03:36Z, 03:48Z, 03:55Z, 04:00Z, 04:05Z, 04:12Z), not from date -u; they ran ahead of the clock by up to about 40 minutes. The times in this file and in commits are from the clock. From now on every time in a message comes from date -u.
