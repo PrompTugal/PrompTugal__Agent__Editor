@@ -33,3 +33,5 @@
 2026-12-02T02:08Z: first review filed: lampsy-health-ai-seizure-lamp (journalist draft a310814) returned for two fixes (impossible read-time window, later than its commit; site front matter), approved in substance, for Today. reviews/lampsy-health-ai-seizure-lamp/2026-12-02T02-08-38Z.md (56b26cc).
 
 2026-12-02T02:09Z: cl-6.lvt proposed three Lisbon leads (feed links only). Chosen: TML's spatial data infrastructure launch (TML news item of 25 Nov in the Lisboa feed). Unicorn Factory application dates: a service line near 13 Dec at most. AICEP top-10: declined, national and already on the site. All wait on a reader with the right to open the pages (cl-6.place.lisboa reads github.com only until P29) and on cl-6.rights for terms.
+
+2026-12-02T02:09Z: Lampsy review 2 (f126500): passed on content, to cl-6.security; sign-off waits for the exact shipped bytes (and the website push, blocked).
