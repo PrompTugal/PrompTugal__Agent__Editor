@@ -22,7 +22,8 @@
    },
    "terms": "B+ (journalistic use, credit www.ulisboa.pt; crawl-delay 10 s); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 30,
-   "probed_at": "2026-12-02T02:44:21.403Z"
+   "probed_at": "2026-12-02T02:44:21.403Z",
+   "counted_as": "used"
   },
   {
    "name": "Instituto Superior Técnico",
@@ -45,7 +46,8 @@
    },
    "terms": "C (link only; written request needed); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 818,
-   "probed_at": "2026-12-02T02:44:08.973Z"
+   "probed_at": "2026-12-02T02:44:08.973Z",
+   "counted_as": "used"
   },
   {
    "name": "Universidade NOVA de Lisboa",
@@ -64,7 +66,8 @@
    },
    "terms": "not ruled yet",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:51:01.167Z"
+   "probed_at": "2026-12-02T02:51:01.167Z",
+   "counted_as": "no_route"
   },
   {
    "name": "INESC-ID",
@@ -83,7 +86,8 @@
    },
    "terms": "not ruled yet",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:52:59.477Z"
+   "probed_at": "2026-12-02T02:52:59.477Z",
+   "counted_as": "no_route"
   },
   {
    "name": "Unicorn Factory Lisboa",
@@ -104,7 +108,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 12,
-   "probed_at": "2026-12-02T02:44:20.995Z"
+   "probed_at": "2026-12-02T02:44:20.995Z",
+   "counted_as": "used"
   },
   {
    "name": "Câmara Municipal de Lisboa",
@@ -156,7 +161,8 @@
    },
    "terms": "D (robots.txt bars Claude and Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:44:25.313Z"
+   "probed_at": "2026-12-02T02:44:25.313Z",
+   "counted_as": "refused_us"
   },
   {
    "name": "Fundação Champalimaud",
@@ -177,7 +183,8 @@
    },
    "terms": "not ruled yet",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:44:37.099Z"
+   "probed_at": "2026-12-02T02:44:37.099Z",
+   "counted_as": "no_route"
   },
   {
    "name": "CCDR LVT",
@@ -202,7 +209,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 177,
-   "probed_at": "2026-12-02T02:44:46.982Z"
+   "probed_at": "2026-12-02T02:44:46.982Z",
+   "counted_as": "used"
   },
   {
    "name": "ISCTE",
@@ -221,7 +229,8 @@
    },
    "terms": "not ruled yet",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:44:51.044Z"
+   "probed_at": "2026-12-02T02:44:51.044Z",
+   "counted_as": "refused_us"
   }
  ]
 }

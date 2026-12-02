@@ -22,7 +22,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:43:00.137Z"
+   "probed_at": "2026-12-02T02:43:00.137Z",
+   "counted_as": "no_route"
   },
   {
    "name": "Instituto de Telecomunicações",
@@ -43,7 +44,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:57.843Z"
+   "probed_at": "2026-12-02T02:42:57.843Z",
+   "counted_as": "no_route"
   },
   {
    "name": "Câmara Municipal de Aveiro",
@@ -62,7 +64,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:43:07.200Z"
+   "probed_at": "2026-12-02T02:43:07.200Z",
+   "counted_as": "no_route"
   },
   {
    "name": "Parque de Ciência e Inovação",
@@ -81,7 +84,8 @@
    },
    "terms": "B+ (journalistic use with \"Source: pci.pt\"); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:43:06.259Z"
+   "probed_at": "2026-12-02T02:43:06.259Z",
+   "counted_as": "no_route"
   },
   {
    "name": "Aveiro Tech City Living Lab",
@@ -100,7 +104,8 @@
    },
    "terms": "fault (server error): retry later; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:48:21.941Z"
+   "probed_at": "2026-12-02T02:48:21.941Z",
+   "counted_as": "no_route"
   }
  ]
 }

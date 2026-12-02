@@ -20,7 +20,8 @@
    },
    "terms": "D (connection reset: a refusal; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:48:22.188Z"
+   "probed_at": "2026-12-02T02:48:22.188Z",
+   "counted_as": "refused_us"
   },
   {
    "name": "INL International Iberian Nanotechnology Laboratory",
@@ -62,7 +63,8 @@
    },
    "terms": "D (robots.txt bars Claude and Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:22.745Z"
+   "probed_at": "2026-12-02T02:42:22.745Z",
+   "counted_as": "refused_us"
   },
   {
    "name": "Startup Braga",
@@ -81,7 +83,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:31.196Z"
+   "probed_at": "2026-12-02T02:42:31.196Z",
+   "counted_as": "no_route"
   },
   {
    "name": "Câmara Municipal de Braga",
@@ -103,7 +106,8 @@
    },
    "terms": "B (non-profit public use with source named: pointers and facts with credit only); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 10,
-   "probed_at": "2026-12-02T02:43:20.956Z"
+   "probed_at": "2026-12-02T02:43:20.956Z",
+   "counted_as": "used"
   },
   {
    "name": "Braga Municipal Investment / InvestBraga",
@@ -122,7 +126,8 @@
    },
    "terms": "C (link only; terms bar commercial reproduction); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:28.682Z"
+   "probed_at": "2026-12-02T02:42:28.682Z",
+   "counted_as": "no_route"
   }
  ]
 }

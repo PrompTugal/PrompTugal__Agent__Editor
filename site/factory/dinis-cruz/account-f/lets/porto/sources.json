@@ -68,7 +68,8 @@
    },
    "terms": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:24.298Z"
+   "probed_at": "2026-12-02T02:42:24.298Z",
+   "counted_as": "refused_us"
   },
   {
    "name": "Notícias U.Porto",
@@ -141,7 +142,8 @@
    },
    "terms": "D (robots.txt disallows ClaudeBot, anthropic-ai, Claude-Web; do not use what was read); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:30.836Z"
+   "probed_at": "2026-12-02T02:42:30.836Z",
+   "counted_as": "refused_us"
   },
   {
    "name": "INESC TEC",
@@ -172,7 +174,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:39.388Z"
+   "probed_at": "2026-12-02T02:42:39.388Z",
+   "counted_as": "no_route"
   },
   {
    "name": "UPTEC",
@@ -193,7 +196,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:30.951Z"
+   "probed_at": "2026-12-02T02:42:30.951Z",
+   "counted_as": "no_route"
   },
   {
    "name": "Porto Digital",
@@ -214,7 +218,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:37.194Z"
+   "probed_at": "2026-12-02T02:42:37.194Z",
+   "counted_as": "no_route"
   },
   {
    "name": "Câmara Municipal do Porto",
@@ -236,7 +241,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 2157,
-   "probed_at": "2026-12-02T02:43:30.172Z"
+   "probed_at": "2026-12-02T02:43:30.172Z",
+   "counted_as": "used"
   },
   {
    "name": "Fraunhofer Portugal AICOS",
@@ -255,7 +261,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:42:48.664Z"
+   "probed_at": "2026-12-02T02:42:48.664Z",
+   "counted_as": "no_route"
   },
   {
    "name": "CCDR Norte",
@@ -274,7 +281,8 @@
    },
    "terms": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:43:07.323Z"
+   "probed_at": "2026-12-02T02:43:07.323Z",
+   "counted_as": "no_route"
   },
   {
    "name": "Instituto Politécnico do Porto",
@@ -293,7 +301,8 @@
    },
    "terms": "fault (incomplete TLS chain): retry later with the honest agent, never ignoring the TLS error; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
    "items_2026": 0,
-   "probed_at": "2026-12-02T02:53:46.624Z"
+   "probed_at": "2026-12-02T02:53:46.624Z",
+   "counted_as": "no_route"
   }
  ]
 }
