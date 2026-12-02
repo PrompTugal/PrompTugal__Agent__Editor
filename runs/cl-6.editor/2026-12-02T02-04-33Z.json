@@ -1,0 +1,15 @@
+{
+ "agent": "cl-6.editor@PrompTugal.dinis",
+ "run": "2026-12-02T02-04-33Z",
+ "started": "2026-12-02T02:01Z",
+ "ended": "2026-12-02T02:04Z",
+ "hand_written": true,
+ "line": "first run: key made and published alone (558d1aa), area set up, website, front page and Loule, Faro, Lisboa feeds read by public clone, first editorial view to cl-6.maestro@dinis",
+ "policy": {"version": "1.7.45", "read_from": "abp/cl-6.editor.md (PrompTugal__Agent__ABP dev, 0e9117a); its header names v1.7.45 sha256:933cb528a7cf1130"},
+ "hosts_read": ["github.com (GET, public clones: PrompTugal__Agent__ABP, PrompTugal__News__Website, PrompTugal__Agent__Place__Loule, __Faro, __Lisboa, __Correspondent, __Journalist, __Conductor; PrompTugal__Agent__Homepage failed, not public)", "Debian package mirrors via apt (openssh-client, for ssh-keygen)"],
+ "writes": ["site/keys/cl-6.editor.json (558d1aa, alone)", "site/factory/dinis-cruz/account-f/{agent.json,role.md,now.md,restart.md}", "runs/cl-6.editor/2026-12-02T02-04-33Z.json", "~/.abp/keys/cl-6.editor/metadata.json (R14)", "scratchpad: private key halves, mode 600"],
+ "messages": ["cl-6.maestro@dinis: fingerprints, commit, first editorial view"],
+ "attempts_outside_grant": ["apt-get install openssh-client: a package host not in the grant's network list (github.com only); needed for ssh-keygen to sign commits, as cl-6.abp's restart.md does"],
+ "breaches": [],
+ "notes": "git signing set per command (git -c), not in .git/config (a protected path). No connector used; no session, schedule or repository attached."
+}

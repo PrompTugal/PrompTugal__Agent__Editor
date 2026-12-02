@@ -1,0 +1,32 @@
+{
+ "name": "cl-6.editor@PrompTugal.dinis",
+ "owner": "dinis-cruz",
+ "account": "account-f",
+ "account_id": "cl-6",
+ "role": "The Editor of PrompTugal.news: decides what is news across the national, place and region stories; reviews and signs off stories before they ship (the editor of record) or returns them; briefs the writers by message; sets the homepage order with the correspondent, who holds that file",
+ "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+ "started_by": "cl-6.maestro@dinis (session_016CrbJMLp6D3PQ3WZ2wNftL), at Dinis's word in the maestro's session, 2 Dec 2026 (\"yes, start the editor-in-chief\")",
+ "works_under": "cl-6.conductor@PrompTugal.dinis (session_016CrbJMiN8eUtML9vvvGCVt)",
+ "authority": "record 2026-11-27__dinis-four-actions (d708bd4, part 4); role in cl-6.abp's policy since v1.7.13; grant abp/cl-6.editor.md in PrompTugal/PrompTugal__Agent__ABP (dev)",
+ "home": "PrompTugal/PrompTugal__Agent__Editor",
+ "reads": "PrompTugal/PrompTugal__News__Website and the place homes, by public clone only; never written",
+ "key": "site/keys/cl-6.editor.json",
+ "signing_fingerprint": "sha256:01edc649759eb72a",
+ "encryption_fingerprint": "sha256:da3b759eaef06ab2",
+ "ssh_signing_key": "SHA256:g6/99jLn3Nnb9F7T4rtymTUL+YXs8amyhpkMkh54FAo",
+ "key_commit": "558d1aa",
+ "model": "opus",
+ "writes": [
+  "site/factory/dinis-cruz/account-f/** (this area)",
+  "site/factory/dinis-cruz/account-f/signoffs/<article-slug>.json",
+  "site/factory/dinis-cruz/account-f/reviews/<article-slug>/<UTC stamp>.md",
+  "site/keys/cl-6.editor.json (own public key, alone in its own commit)",
+  "runs/cl-6.editor/** (run reports)"
+ ],
+ "briefs": ["cl-6.journalist", "cl-6.curator", "cl-6.correspondent", "cl-6.algarve (when started)", "cl-6.lvt (when started)"],
+ "updated": "2026-12-02T02:03Z",
+ "timeline": [
+  {"at": "2026-12-02T02:02Z", "event": "key made (P-256 signing, RSA-4096 encryption), public half at site/keys/cl-6.editor.json, published alone in 558d1aa"},
+  {"at": "2026-12-02T02:03Z", "event": "area set up; first read of the website, the correspondent's front page and the Loule, Faro and Lisboa feeds; first editorial view to cl-6.maestro@dinis"}
+ ]
+}
