@@ -113,3 +113,5 @@
 2026-12-02T13:03Z: national index merged with the reader's batch 2 (ccca606): 14 towns, an 'open' block per town (orgs, tech orgs, dated 2026, licences, Wikipedia), open_sources summary; planned list emptied. Assessment written: lets/ASSESSMENT-2026-12-02.md (strong on entities, thin on dated reusable content, refusal is the main limit).
 
 2026-12-02T13:04Z: account 6 in real-time mode (maestro, Dinis about 13:05Z): woken by the maestro; report Dinis's direct words to the maestro at once, and again when done or blocked. Sent the maestro my done and blocked status. restart.md updated.
+
+2026-12-02T16:25Z: decision via maestro for cl-6.site (brief Site 7840dc7): the home's 'Everything else' block hides its links to Companies, People, the Algarve, Portugal and the graph until rebuilt on real data; kept only if links to real data remain.
