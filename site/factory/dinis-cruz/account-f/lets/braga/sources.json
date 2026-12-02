@@ -18,7 +18,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not read yet (for cl-6.rights)",
+   "terms": "not ruled yet",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:48:22.188Z"
   },
@@ -27,8 +27,8 @@
    "type": "research",
    "home": "https://inl.int/",
    "host": "inl.int",
-   "status": "feed_empty",
-   "reason": "feed found but no items parsed",
+   "status": "refused",
+   "reason": "robots.txt disallows AI crawlers by name (claudebot, claude-web, anthropic-ai); what was read is not used and was deleted",
    "method": "rss",
    "feeds": [
     "https://inl.int/feed/",
@@ -60,7 +60,7 @@
      "google-extended"
     ]
    },
-   "terms": "not read yet (for cl-6.rights)",
+   "terms": "not ruled yet",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:42:22.745Z"
   },
@@ -79,7 +79,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not read yet (for cl-6.rights)",
+   "terms": "not ruled yet",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:42:31.196Z"
   },
@@ -101,7 +101,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not read yet (for cl-6.rights)",
+   "terms": "B (non-profit public use with source named: pointers and facts with credit only); cl-6.rights, PrompTugal__Agent__Rights c91d80b, register/lets-batch-1.md (2 Dec 2026; not legal advice)",
    "items_2026": 10,
    "probed_at": "2026-12-02T02:43:20.956Z"
   },
@@ -120,7 +120,7 @@
     "disallows_all": false,
     "blocks_all_for": []
    },
-   "terms": "not read yet (for cl-6.rights)",
+   "terms": "not ruled yet",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:42:28.682Z"
   }

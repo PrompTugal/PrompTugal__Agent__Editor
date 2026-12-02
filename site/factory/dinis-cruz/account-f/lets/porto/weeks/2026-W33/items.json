@@ -1,8 +1,8 @@
 {
  "town": "porto",
  "week": "2026-W33",
- "count": 248,
- "tech": 84,
+ "count": 245,
+ "tech": 83,
  "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
@@ -94,29 +94,6 @@
    "source_type": "council",
    "topics": [
     "governance"
-   ],
-   "tech": false
-  },
-  {
-   "id": "4a3ccbf2beff874d",
-   "title_held": true,
-   "date": "2026-08-10T08:00:29.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Notícias",
-    "biodiversidade",
-    "biologia",
-    "BIOPOLIS",
-    "CIBIO",
-    "FCUP",
-    "investigação"
-   ],
-   "topics": [
-    "innovation"
    ],
    "tech": false
   },
@@ -759,36 +736,6 @@
     "economy"
    ],
    "tech": false
-  },
-  {
-   "id": "86eb77bed9955296",
-   "title_held": true,
-   "date": "2026-08-12T07:00:15.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Destaques",
-    "Mérito",
-    "No Mundo",
-    "Notícias",
-    "cancro",
-    "cancro do pulmão",
-    "Ciência de Computadores",
-    "Comissão Europeia",
-    "FCUP",
-    "INESC TEC",
-    "inteligência artificial",
-    "saúde"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "health"
-   ],
-   "tech": true
   },
   {
    "id": "cc0ed105ef9d67a3",
@@ -3033,33 +2980,6 @@
    "topics": [
     "education",
     "governance"
-   ],
-   "tech": false
-  },
-  {
-   "id": "795c87bf0c19e7df",
-   "title_held": true,
-   "date": "2026-08-14T09:00:09.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Notícias",
-    "cooperação",
-    "FMDUP",
-    "FPCEUP",
-    "i3S",
-    "ICBAS",
-    "inovação",
-    "investigação",
-    "saúde",
-    "saúde mental"
-   ],
-   "topics": [
-    "innovation",
-    "health"
    ],
    "tech": false
   },

@@ -1,7 +1,7 @@
 {
  "town": "porto",
  "week": "2026-W35",
- "count": 62,
+ "count": 58,
  "tech": 3,
  "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
  "items": [
@@ -191,28 +191,6 @@
    "source_name": "UPTEC",
    "source_type": "startup_hub",
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "86ae10754c0f8983",
-   "title_held": true,
-   "date": "2026-08-24T09:00:04.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Destaques",
-    "Destaques site U.Porto",
-    "No Mundo",
-    "Notícias",
-    "ARWU",
-    "investigação",
-    "rankings"
-   ],
-   "topics": [
-    "innovation"
-   ],
    "tech": false
   },
   {
@@ -493,53 +471,6 @@
    "tech": false
   },
   {
-   "id": "68e33094b6442d1a",
-   "title_held": true,
-   "date": "2026-08-25T09:57:45.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "No Mundo",
-    "Notícias",
-    "CEGOT",
-    "FLUP",
-    "geografia",
-    "investigação"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "1f67dd07bd5a5bfd",
-   "title_held": true,
-   "date": "2026-08-25T12:49:18.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Notícias",
-    "Alzheimer",
-    "doenças neurológicas",
-    "FMUP",
-    "investigação",
-    "RISE-Health",
-    "saúde",
-    "saúde mental"
-   ],
-   "topics": [
-    "innovation",
-    "health"
-   ],
-   "tech": false
-  },
-  {
    "id": "02ff65b2dbca6d25",
    "title_held": true,
    "title_pending": true,
@@ -785,37 +716,6 @@
    "source_name": "Câmara Municipal do Porto",
    "source_type": "council",
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "a0555ddefd91f3ff",
-   "title_held": true,
-   "date": "2026-08-28T08:15:57.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Ciência e Inovação",
-    "Notícias",
-    "ciência",
-    "engenharia",
-    "ensino",
-    "Ensino Secundário",
-    "i3S",
-    "investigação",
-    "neurociências",
-    "Parkinson",
-    "prémios",
-    "Raquel Seruca",
-    "saúde"
-   ],
-   "topics": [
-    "innovation",
-    "health",
-    "education"
-   ],
    "tech": false
   },
   {

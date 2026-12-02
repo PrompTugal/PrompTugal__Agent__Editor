@@ -1,8 +1,8 @@
 {
  "town": "porto",
  "week": "2026-W44",
- "count": 79,
- "tech": 7,
+ "count": 52,
+ "tech": 4,
  "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
@@ -113,52 +113,6 @@
    "tech": false
   },
   {
-   "id": "2a80d9bed390fbf3",
-   "title_held": true,
-   "date": "2026-10-26T05:26:52.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Destaques",
-    "Destaques site U.Porto",
-    "No Mundo",
-    "Notícias",
-    "feiras internacionais",
-    "internacionalização"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "49da26fc3079923a",
-   "title_held": true,
-   "date": "2026-10-26T10:00:26.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Cultura",
-    "Destaques",
-    "Notícias",
-    "artes",
-    "efemérides",
-    "escultura",
-    "FBAUP",
-    "FLUP",
-    "MNSR"
-   ],
-   "topics": [
-    "culture"
-   ],
-   "tech": false
-  },
-  {
    "id": "f420c71a756e4404",
    "title_held": true,
    "title_pending": true,
@@ -174,29 +128,6 @@
    "tech": true
   },
   {
-   "id": "b3dc0b35d3f3f4ee",
-   "title_held": true,
-   "date": "2026-10-26T11:00:27.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Destaques",
-    "Multimédia",
-    "Notícias",
-    "Vídeo",
-    "FEUP",
-    "governação"
-   ],
-   "topics": [
-    "environment",
-    "governance"
-   ],
-   "tech": false
-  },
-  {
    "id": "c3785afad5a05648",
    "title_held": true,
    "title_pending": true,
@@ -210,182 +141,6 @@
     "economy"
    ],
    "tech": false
-  },
-  {
-   "id": "517acfe9f75298e3",
-   "title_held": true,
-   "date": "2026-10-26T12:00:27.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Destaques",
-    "No Mundo",
-    "Notícias",
-    "ensino superior",
-    "Reitor"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "323588ce7bc80123",
-   "title_held": true,
-   "date": "2026-10-26T12:00:58.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "ICBAS",
-    "One Health"
-   ],
-   "topics": [
-    "health"
-   ],
-   "tech": false
-  },
-  {
-   "id": "a635c15779d53359",
-   "title_held": true,
-   "date": "2026-10-26T14:16:18.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Ciência e Inovação",
-    "Destaques",
-    "Multimédia",
-    "Notícias",
-    "Vídeo",
-    "ciência aberta",
-    "investigação"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "29c03017b02cb1ba",
-   "title_held": true,
-   "date": "2026-10-26T14:24:19.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "arquitetura",
-    "FAUP",
-    "Última Aula"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "07c664d3c55159ec",
-   "title_held": true,
-   "date": "2026-10-26T14:30:18.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "economia",
-    "FEP"
-   ],
-   "topics": [
-    "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "245eaa26e5452938",
-   "title_held": true,
-   "date": "2026-10-26T14:34:37.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Notícias",
-    "empreendedorismo",
-    "empresas",
-    "inovação",
-    "internacionalização",
-    "spin-off U.Porto",
-    "spin-offs",
-    "tecnologia",
-    "UPTEC"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "economy"
-   ],
-   "tech": true
-  },
-  {
-   "id": "d6a216f5079b2391",
-   "title_held": true,
-   "date": "2026-10-26T14:47:32.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Mérito",
-    "Notícias",
-    "FADEUP",
-    "fisiologia",
-    "investigação",
-    "prémios"
-   ],
-   "topics": [
-    "innovation",
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "f34623211d934f81",
-   "title_held": true,
-   "date": "2026-10-26T15:01:19.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Mérito",
-    "Notícias",
-    "Ciência de Computadores",
-    "FCUP",
-    "FEUP",
-    "FLUP",
-    "INESC TEC",
-    "inteligência artificial",
-    "investigação"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
   },
   {
    "id": "6149d7216bd5d325",
@@ -438,26 +193,6 @@
    "source_name": "Câmara Municipal do Porto",
    "source_type": "council",
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "4120804437e6a9ca",
-   "title_held": true,
-   "date": "2026-10-27T14:00:33.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Cultura",
-    "Notícias",
-    "Casa Comum",
-    "Cinanima",
-    "cinema"
-   ],
-   "topics": [
-    "culture"
-   ],
    "tech": false
   },
   {
@@ -618,119 +353,6 @@
    "topics": [
     "culture"
    ],
-   "tech": false
-  },
-  {
-   "id": "4a8c712959555431",
-   "title_held": true,
-   "date": "2026-10-28T11:50:13.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "alimentação",
-    "FCUP",
-    "saúde",
-    "solidariedade",
-    "Voluntariado"
-   ],
-   "topics": [
-    "health"
-   ],
-   "tech": false
-  },
-  {
-   "id": "9b391a5d15b589b7",
-   "title_held": true,
-   "date": "2026-10-28T12:45:05.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "biomecânica",
-    "FADEUP",
-    "inovação",
-    "investigação",
-    "Labiomep",
-    "natação"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "db37578f64b9d115",
-   "title_held": true,
-   "date": "2026-10-28T13:00:38.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Desporto",
-    "Notícias",
-    "Andebol de Praia",
-    "CDUP-UP",
-    "desporto universitário",
-    "Europeus Universitários",
-    "FADU",
-    "Jogos Mundiais Universitários",
-    "karaté",
-    "prémios",
-    "remo",
-    "Ténis de Mesa"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "562d2fb6acd09534",
-   "title_held": true,
-   "date": "2026-10-28T13:46:16.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Notícias",
-    "agronomia",
-    "ciências agrárias",
-    "FCUP",
-    "GreenUPorto",
-    "LAQV-REQUIMTE"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "96e09d772d2dc42a",
-   "title_held": true,
-   "date": "2026-10-28T18:00:41.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Desporto",
-    "Notícias",
-    "Basquetebol 3x3",
-    "CDUP-UP",
-    "Estádio Universitário do Porto",
-    "torneio"
-   ],
-   "topics": [],
    "tech": false
   },
   {
@@ -901,68 +523,6 @@
    "tech": false
   },
   {
-   "id": "8ee0914e763e7b33",
-   "title_held": true,
-   "date": "2026-10-29T12:40:12.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Destaques",
-    "Notícias",
-    "Comissão de Ética",
-    "ética",
-    "FCNAUP"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "1be705e8e28025e0",
-   "title_held": true,
-   "date": "2026-10-29T14:58:59.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Notícias",
-    "Cardiologia",
-    "doenças cardiovasculares",
-    "FMUP",
-    "obesidade",
-    "saúde"
-   ],
-   "topics": [
-    "innovation",
-    "health"
-   ],
-   "tech": false
-  },
-  {
-   "id": "be778315b2d4e2b5",
-   "title_held": true,
-   "date": "2026-10-29T15:04:57.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "arquitetura paisagista",
-    "efemérides",
-    "FCUP"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
    "id": "0392a99392f752ca",
    "title_held": true,
    "title_pending": true,
@@ -1056,27 +616,6 @@
    "tech": false
   },
   {
-   "id": "8c7a5495cc886c11",
-   "title_held": true,
-   "date": "2026-10-30T00:30:15.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Desporto",
-    "Notícias",
-    "Campos de Férias Desportivas",
-    "CDUP-UP",
-    "Estádio Universitário do Porto",
-    "Natal",
-    "Planetário do Porto"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
    "id": "8593efd25a8351ea",
    "title_held": true,
    "title_pending": true,
@@ -1088,36 +627,6 @@
    "topics": [
     "culture",
     "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "3af4f5f7285e9a20",
-   "title_held": true,
-   "date": "2026-10-30T10:51:56.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Ciência e Inovação",
-    "Destaques",
-    "Mérito",
-    "Notícias",
-    "alumni",
-    "cancro",
-    "cooperação",
-    "filantropia",
-    "i3S",
-    "investigação",
-    "mecenato",
-    "prémios",
-    "saúde"
-   ],
-   "topics": [
-    "innovation",
-    "health"
    ],
    "tech": false
   },
@@ -1172,56 +681,6 @@
    "tech": false
   },
   {
-   "id": "988c8ee754b90d55",
-   "title_held": true,
-   "date": "2026-10-30T14:34:01.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Cultura",
-    "Destaques",
-    "Fotogaleria",
-    "Multimédia",
-    "Casa Comum",
-    "cultura",
-    "design",
-    "Helena Cardoso"
-   ],
-   "topics": [
-    "culture"
-   ],
-   "tech": false
-  },
-  {
-   "id": "4619e3ee1cc55340",
-   "title_held": true,
-   "date": "2026-10-30T17:12:25.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Destaques site U.Porto",
-    "No Mundo",
-    "Notícias",
-    "INESC TEC",
-    "inovação",
-    "investigação",
-    "patentes",
-    "transferência de tecnologia",
-    "u",
-    "U.Porto Inovação"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
-  },
-  {
    "id": "7197e22bb19e2b42",
    "title_held": true,
    "title_pending": true,
@@ -1244,76 +703,6 @@
    "source_type": "council",
    "topics": [
     "culture"
-   ],
-   "tech": false
-  },
-  {
-   "id": "d7e970c44663d69d",
-   "title_held": true,
-   "date": "2026-10-31T09:00:02.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Notícias",
-    "estudantes internacionais",
-    "FCNAUP",
-    "gastronomia",
-    "mobilidade"
-   ],
-   "topics": [
-    "education",
-    "mobility"
-   ],
-   "tech": false
-  },
-  {
-   "id": "f583561be9e18559",
-   "title_held": true,
-   "date": "2026-10-31T12:00:05.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Cultura",
-    "Notícias",
-    "artes",
-    "bem-estar",
-    "Casa Comum",
-    "cultura",
-    "expressão corporal"
-   ],
-   "topics": [
-    "culture"
-   ],
-   "tech": false
-  },
-  {
-   "id": "4c6487e902b7ac6d",
-   "title_held": true,
-   "date": "2026-11-01T16:00:41.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Ciência e Inovação",
-    "Multimédia",
-    "Notícias",
-    "Vídeo",
-    "biomarcadores",
-    "biomedicina",
-    "FMUP",
-    "investigação",
-    "medicina",
-    "saúde"
-   ],
-   "topics": [
-    "innovation",
-    "health"
    ],
    "tech": false
   }

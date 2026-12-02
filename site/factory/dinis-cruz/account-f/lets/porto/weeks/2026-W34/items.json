@@ -1,8 +1,8 @@
 {
  "town": "porto",
  "week": "2026-W34",
- "count": 214,
- "tech": 64,
+ "count": 207,
+ "tech": 62,
  "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
@@ -259,58 +259,6 @@
    "source": "uptec.up.pt",
    "source_name": "UPTEC",
    "source_type": "startup_hub",
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "5325defa692bc781",
-   "title_held": true,
-   "date": "2026-08-17T15:18:21.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Mérito",
-    "Notícias",
-    "Engenharia e Gestão Industrial",
-    "Engenharia Eletrotécnica",
-    "Engenharia Informática e Computação",
-    "engenharia mecânica",
-    "FEUP",
-    "Formula Student"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "education",
-    "economy"
-   ],
-   "tech": true
-  },
-  {
-   "id": "7ba045ba7359d7f9",
-   "title_held": true,
-   "date": "2026-08-17T15:34:42.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Destaques",
-    "Destaques site U.Porto",
-    "Multimédia",
-    "Notícias",
-    "Vídeo",
-    "EIA",
-    "empreendedorismo",
-    "European Innovation Academy",
-    "inovação"
-   ],
    "topics": [
     "innovation"
    ],
@@ -891,31 +839,6 @@
    "source_name": "UPTEC",
    "source_type": "startup_hub",
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "effa2665f21b4279",
-   "title_held": true,
-   "date": "2026-08-18T13:24:10.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Destaques",
-    "Destaques site U.Porto",
-    "No Mundo",
-    "Notícias",
-    "biodiversidade",
-    "BIOPOLIS",
-    "CIBIO",
-    "internacionalização",
-    "investigação"
-   ],
-   "topics": [
-    "innovation"
-   ],
    "tech": false
   },
   {
@@ -2029,23 +1952,6 @@
    "tech": false
   },
   {
-   "id": "179b68de58efa2c7",
-   "title_held": true,
-   "date": "2026-08-19T11:27:59.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Inovação",
-    "Notícias"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
    "id": "08ac0628b9e3434e",
    "title_held": true,
    "title_pending": true,
@@ -2358,33 +2264,6 @@
    "source_name": "UPTEC",
    "source_type": "startup_hub",
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "1d295f4aa8af0b35",
-   "title_held": true,
-   "date": "2026-08-21T13:57:29.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Cultura",
-    "Destaques",
-    "Destaques site U.Porto",
-    "Notícias",
-    "conhecimento",
-    "cultura",
-    "livros",
-    "Palácio de Cristal",
-    "Porto",
-    "U.Porto",
-    "U.Porto Press. Feira do Livro do Porto"
-   ],
-   "topics": [
-    "culture"
-   ],
    "tech": false
   },
   {
@@ -2795,26 +2674,6 @@
    "tech": false
   },
   {
-   "id": "6f6ca316bc32031c",
-   "title_held": true,
-   "date": "2026-08-22T12:30:36.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Destaques",
-    "Destaques site U.Porto",
-    "Notícias",
-    "Acesso ao Ensino Superior"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
    "id": "eea2028178c7760f",
    "title_held": true,
    "title_pending": true,
@@ -2957,27 +2816,6 @@
    "source_type": "startup_hub",
    "topics": [],
    "tech": false
-  },
-  {
-   "id": "c58bc96126aadfd3",
-   "title_held": true,
-   "date": "2026-08-23T15:30:20.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Destaques",
-    "Notícias",
-    "Acesso ao Ensino Superior",
-    "novos estudantes"
-   ],
-   "topics": [
-    "tech",
-    "education"
-   ],
-   "tech": true
   }
  ]
 }

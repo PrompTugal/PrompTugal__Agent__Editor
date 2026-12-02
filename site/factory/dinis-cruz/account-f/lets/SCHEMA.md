@@ -60,6 +60,9 @@ Public copy carries no `title` or `url` until Dinis and cl-6.rights say otherwis
 
 ## Rules that shape the data
 
+- robots.txt: obey the groups for `*`, for our own agent name, and for every AI crawler group that names us (ClaudeBot, Claude-Web, Claude-User, anthropic-ai). A site that disallows those is `refused`: what was read is deleted and not used (cl-6.rights c91d80b, noticias.up.pt).
+- `terms` carries cl-6.rights' class per host (method 933f2ac): A open licence; B facts and titles as fact-pointers with the body named, link and read date, no text, images or logos; C link only, written request needed; D do not use. Titles that name an individual in a performing or private capacity are cut (after ", por", ", de" or a spaced dash); a public office-holder or researcher in their institutional role may stay; a student, patient, participant, child or private person is never named.
+
 - Dates: say what the date is (`date_kind`); a sitemap lastmod shared by every URL is not a date (mark the source `sitemap_dates_unusable`).
 - Upcoming events: `upcoming: true`, placed in their own week.
 - No news organisations on the first passes.

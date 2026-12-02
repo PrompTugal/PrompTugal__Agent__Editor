@@ -1,57 +1,10 @@
 {
  "town": "porto",
  "week": "2026-W01",
- "count": 10,
+ "count": 7,
  "tech": 0,
  "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
  "items": [
-  {
-   "id": "96c54dda1ffc9115",
-   "title_held": true,
-   "date": "2025-12-30T13:57:48.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Destaques",
-    "Destaques site U.Porto",
-    "Notícias",
-    "Acesso ao Ensino Superior",
-    "ensino",
-    "estudantes internacionais",
-    "internacionalização"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "41b1f078f0e2d159",
-   "title_held": true,
-   "date": "2025-12-30T15:26:43.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Destaques",
-    "No Mundo",
-    "Notícias",
-    "alumni",
-    "bioengenharia",
-    "FEUP",
-    "ICBAS",
-    "saúde",
-    "U.Porto Talento e Carreira"
-   ],
-   "topics": [
-    "health"
-   ],
-   "tech": false
-  },
   {
    "id": "c382bbef4088d87e",
    "title_held": true,
@@ -115,26 +68,6 @@
    "source_name": "Câmara Municipal do Porto",
    "source_type": "council",
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "94203af6380fe8c6",
-   "title_held": true,
-   "date": "2026-01-02T12:00:03.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "noticias.up.pt",
-   "source_name": "Notícias U.Porto",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Bambup",
-    "CDUP-UP",
-    "saúde mental"
-   ],
-   "topics": [
-    "health"
-   ],
    "tech": false
   },
   {

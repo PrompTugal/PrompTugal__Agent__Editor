@@ -49,3 +49,5 @@
 2026-12-02T03:10Z: new cl-6.maestro session_016CrbJLhMav2zB2keuGiC9H has SCHEMA.md v0 and the corrections. cl-6.homepage passed SCHEMA.md to cl-6.designer (session_016CrbJKnk1brEbFLeWGxmxT); concepts come to me before Dinis sees them.
 
 2026-12-02T03:12Z: host lists for the first batch (Braga, Porto, Aveiro, Coimbra, Evora) sent to cl-6.rights (session_016CrbJJ4rKxNqiEKKhAaWAT) at commit 967eb25, for its per-host ruling (method 933f2ac); commit sent to cl-6.maestro, which passes it to cl-6.abp (one P-number for the batch) and cl-6.infra (the five homes), then brings Dinis the lines.
+
+2026-12-02T03:13Z: cl-6.rights ruled batch 1 (c91d80b): B for most official sources, B+ ulisboa.pt, A Wikidata, C tecnico.ulisboa.pt (link only), D noticias.up.pt (robots bars ClaudeBot and anthropic-ai). My probe only obeyed the * group: a mistake. Fixed: AI-named robots groups now apply to us; noticias.up.pt, up.pt, lisboa.pt, inl.int, ualg.pt marked refused; noticias.up.pt items (1,227) removed from lets/ and the raw reads of all five deleted. Totals now 4,809 items. Rights' classes are in each sources.json terms field and in SCHEMA.md.
