@@ -111,3 +111,5 @@
 2026-12-02T13:01Z: reader 020bd8e: dados.gov.pt reassigned (56 by publisher, 2 spatial, 45 text_only to national, 6 other places dropped); town items: Lisboa 32, Coimbra 8, Ponta Delgada 6, Évora 3, Porto 1, national 38. My call: per-municipality series (DGT land-use charts, IH bathymetry) promoted to their towns as title_coverage. CORDIS: licence confirmed (5833e88) but robots bars /data/ (3fb61ef): no agent fetch; my earlier message was imprecise.
 
 2026-12-02T13:03Z: national index merged with the reader's batch 2 (ccca606): 14 towns, an 'open' block per town (orgs, tech orgs, dated 2026, licences, Wikipedia), open_sources summary; planned list emptied. Assessment written: lets/ASSESSMENT-2026-12-02.md (strong on entities, thin on dated reusable content, refusal is the main limit).
+
+2026-12-02T13:04Z: account 6 in real-time mode (maestro, Dinis about 13:05Z): woken by the maestro; report Dinis's direct words to the maestro at once, and again when done or blocked. Sent the maestro my done and blocked status. restart.md updated.
