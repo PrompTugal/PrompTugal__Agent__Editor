@@ -89,3 +89,5 @@
 2026-12-02T11:47Z: cl-6.rights ruled the batch-2 sources (686a463): all A with conditions (Wikipedia share-alike, crawl-delay 5; OSM ODbL kept apart; CORDIS robots paths; dados.gov.pt open datasets only; RCAAP abstracts only when open; Diário da República single acts 1.2 s apart; batch-1 terms pages for B, B+ and C hosts). Endpoint file updated (2837876) and sent to cl-6.abp. Homepage passed the nav call to cl-6.dev with the home release and is putting the site-wide owner question to Dinis.
 
 2026-12-02T12:05Z: new cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7): Dinis said start cl-6.reader on Sonnet, own home PrompTugal__Agent__Reader (asked of cl-6.infra), grant asked of cl-6.abp, record of cl-6.decisions; Dinis's grant line in abp's session still to come. cl-6.site will take the site's pages other than the home. Told maestro and abp to draft from 2837876 (with rights' conditions), not f8842cf.
+
+2026-12-02T12:46Z: cl-6.reader started 12:45Z on Sonnet (session_016CrbJM1rKywdqwFF8QR4aE), homes by IaC #49, grant P40 applied; brief and schema sent to it as text. cl-6.site (session_016CrbJL8crEdgst6Xp8UZuQ) has the nav call and will send its plan.
