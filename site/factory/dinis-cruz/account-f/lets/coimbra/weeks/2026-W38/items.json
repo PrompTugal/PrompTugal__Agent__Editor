@@ -3,11 +3,12 @@
  "week": "2026-W38",
  "count": 6,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "d4adc08e7b1da9a5",
-   "title_held": true,
+   "title": "UPCoimbra tem 540 vagas disponíveis na 2.ª fase do Concurso Nacional de Acesso",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-tem-540-vagas-disponiveis-na-2-a-fase-do-concurso-nacional-de-acesso/",
    "date": "2026-09-14T14:55:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "3bc66bfec0e8ec38",
-   "title_held": true,
+   "title": "Assembleia Cidadã vai propor medidas para reter os jovens na região de Coimbra",
+   "url": "https://www.ipc.pt/artigos/assembleia-cidada-vai-propor-medidas-para-reter-os-jovens-na-regiao-de-coimbra/",
    "date": "2026-09-17T10:25:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -39,7 +41,8 @@
   },
   {
    "id": "46851b00dfc165b1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/unigreen-outreach-program-candidaturas-abertas-applications-open/",
    "date": "2026-09-17T11:38:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -55,7 +58,8 @@
   },
   {
    "id": "9548c563ef6443e0",
-   "title_held": true,
+   "title": "Mais de 150 estudantes Erasmus+ na “Meet. Connect. Belong.",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-recebeu-estudantes-erasmus-welcome-day/",
    "date": "2026-09-18T00:35:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -71,7 +75,8 @@
   },
   {
    "id": "ac3a8c830c09e83d",
-   "title_held": true,
+   "title": "Universidade Politécnica de Coimbra recebe visita institucional do Instituto Federal do Acre",
+   "url": "https://www.ipc.pt/artigos/universidade-politecnica-de-coimbra-recebe-visita-institucional-do-instituto-federal-do-acre/",
    "date": "2026-09-18T09:22:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -85,7 +90,8 @@
   },
   {
    "id": "fe04472483e0fc0e",
-   "title_held": true,
+   "title": "UPCoimbra e CCG-ZGDV criam novo Polo de investigação e inovação",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-e-ccg-zgdv-estabelecem-parceria-estrategica-e-criam-novo-polo-de-investigacao-e-inovacao/",
    "date": "2026-09-18T10:17:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

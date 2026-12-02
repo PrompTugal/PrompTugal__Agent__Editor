@@ -3,11 +3,12 @@
  "week": "2026-W49",
  "count": 2,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "cc180989d37bd059",
-   "title_held": true,
+   "title": "Presidente da Câmara de Braga assina compromisso com utentes da CERCI Braga",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23693",
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",
@@ -20,7 +21,8 @@
   },
   {
    "id": "d97c34c4e5eb0c7f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23695",
    "date": "2026-12-01T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",

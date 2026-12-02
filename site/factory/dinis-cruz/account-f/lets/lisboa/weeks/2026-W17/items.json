@@ -3,11 +3,11 @@
  "week": "2026-W17",
  "count": 25,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "b46d05f8a759dfd8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-20T16:36:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -29,7 +29,8 @@
   },
   {
    "id": "735dfe1a552bc4f9",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/04/ccdr-lvt-reforca-cooperacao-com-ordem-dos-arquitectos-e-cria-parceria-para-o-premio-ruy-dathouguia/",
    "date": "2026-04-20T17:27:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -48,7 +49,7 @@
   },
   {
    "id": "ab4c7cb0546f25a7",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -65,7 +66,7 @@
   },
   {
    "id": "5996028bb1adb9be",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -81,7 +82,7 @@
   },
   {
    "id": "196f8025de5a80f4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -100,7 +101,7 @@
   },
   {
    "id": "908b16b1e861f023",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -117,7 +118,7 @@
   },
   {
    "id": "d7a33a142bde4c52",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -137,7 +138,7 @@
   },
   {
    "id": "1782584ab367c305",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -155,7 +156,7 @@
   },
   {
    "id": "2ec712e5190b530a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -175,7 +176,7 @@
   },
   {
    "id": "917610ca648a44c9",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-21T11:44:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -192,7 +193,8 @@
   },
   {
    "id": "a41466eb99355b16",
-   "title_held": true,
+   "title": "Com o Lisboa 2030, vidas descolam e ganham novo rumo",
+   "url": "https://www.ccdr-lvt.pt/2026/04/com-o-lisboa2030-vidas-descolam-e-ganham-novo-rumo/",
    "date": "2026-04-21T13:50:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -213,7 +215,7 @@
   },
   {
    "id": "ced157cd1b57284f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-21T16:11:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -232,7 +234,7 @@
   },
   {
    "id": "53d7706d97aab932",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -251,7 +253,7 @@
   },
   {
    "id": "f2d55266922f50a3",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -268,7 +270,7 @@
   },
   {
    "id": "17ab276c9cf3d1fe",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-22T11:46:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -286,7 +288,7 @@
   },
   {
    "id": "df6994f94ebf0118",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-22T11:49:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -308,7 +310,7 @@
   },
   {
    "id": "33f971f37a692a6f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -328,7 +330,7 @@
   },
   {
    "id": "bb302e95f6048389",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -347,7 +349,7 @@
   },
   {
    "id": "afa4b1c0b5159d6c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -365,7 +367,7 @@
   },
   {
    "id": "5e3068f51b14d293",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -384,7 +386,7 @@
   },
   {
    "id": "4309e5adea2810da",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -401,7 +403,7 @@
   },
   {
    "id": "c9a6ebd6a08dd788",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-24T09:32:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -423,7 +425,7 @@
   },
   {
    "id": "208f960270d4dc4f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-24T10:00:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -440,7 +442,7 @@
   },
   {
    "id": "c26471c53275d529",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-24T11:01:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -462,7 +464,7 @@
   },
   {
    "id": "f80552ef60270ff0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-24T15:38:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

@@ -1,13 +1,14 @@
 {
  "town": "porto",
  "week": "2026-W28",
- "count": 69,
- "tech": 10,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "count": 53,
+ "tech": 2,
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "371044064766092c",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/carater-poetico-e-portuense-de-ines-lourenco-habita-casa-de-palavras-que-e-a-feira-do-livro/",
    "title_pending": true,
    "date": "2026-07-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -21,7 +22,8 @@
   },
   {
    "id": "9c66c940a3f79118",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/feira-do-livro-do-porto-tem-assinatura-feminina-na-homenagem-programacao-e-curadoria/",
    "title_pending": true,
    "date": "2026-07-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -36,7 +38,8 @@
   },
   {
    "id": "b1564cdc7f84b83b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/abertas-inscricoes-de-editores-livreiros-e-alfarrabistas-para-a-feira-do-livro/",
    "title_pending": true,
    "date": "2026-07-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -50,7 +53,8 @@
   },
   {
    "id": "ae15d08613d09504",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/inscricoes-para-feira-do-livro-do-porto-decorrem-ate-sexta-feira/",
    "title_pending": true,
    "date": "2026-07-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -64,7 +68,8 @@
   },
   {
    "id": "2b0fc0948d92d117",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/galeria-municipal-inaugura-exposicoes-de-augustas-serapinas-e-de-lydia-ourahmane/",
    "title_pending": true,
    "date": "2026-07-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -79,7 +84,8 @@
   },
   {
    "id": "fb8660fb660c7193",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/aguas-e-energia-do-porto-reforca-satisfacao-dos-clientes/",
    "title_pending": true,
    "date": "2026-07-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -93,7 +99,8 @@
   },
   {
    "id": "b46a064cd53c2427",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/projeto-cityflow-concluido-com-vista-ao-reforco-da-gestao-urbana-inteligente-do-porto/",
    "title_pending": true,
    "date": "2026-07-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -105,7 +112,8 @@
   },
   {
    "id": "1871559ff1ea3b61",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/reflexao-sobre-o-futuro-do-centro-historico-enquanto-patrimonio-mundial-marca-arranque-do-malha/",
    "title_pending": true,
    "date": "2026-07-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -119,22 +127,9 @@
    "tech": true
   },
   {
-   "id": "49554da06008c1a4",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-06T11:33:25.212Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "tech"
-   ],
-   "tech": true
-  },
-  {
    "id": "eec9578a6fcc63d4",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/festival-temporal-estreia-se-em-espacos-culturais-de-campanha/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -148,7 +143,8 @@
   },
   {
    "id": "ad2ee73a0940a09b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/museu-romantico-volta-a-abrir-os-jardins-a-musica/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -162,7 +158,8 @@
   },
   {
    "id": "252bc0bb249d2344",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/municipio-procura-investigacoes-academicas-sobre-desenvolvimento-economico-sustentavel-da-cidade/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -179,7 +176,8 @@
   },
   {
    "id": "b94cc5c329127b70",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/municipio-convida-a-refletir-sobre-alimentacao-e-saude-com-apresentacao-do-e-book-cozinhar-o-futuro/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -195,7 +193,8 @@
   },
   {
    "id": "9594d7c54e7ec78b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/reabilitacao-urbana-para-fazer-do-bonfim-um-territorio-de-referencia-equilibra-inovacao-e-preservacao/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -209,7 +208,8 @@
   },
   {
    "id": "9da529be6139680c",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/tap-tem-mais-ligacoes-aereas-do-porto-para-cabo-verde/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -221,7 +221,8 @@
   },
   {
    "id": "76db6a29b29a1072",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/do-porto-para-o-mundo-o-i3s-celebra-10-anos-com-a-premissa-de-que-a-ciencia-e-uma-forma-de-servir/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -235,7 +236,8 @@
   },
   {
    "id": "9e9080f55ddd5f4a",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/capital-nacional-de-juventude-assinala-quatro-decadas-do-cartao-jovem/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -247,7 +249,8 @@
   },
   {
    "id": "ff340aeb90e45c86",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/serralves-em-luz-regressa-com-percurso-imersivo-e-musica-inedita/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -262,7 +265,8 @@
   },
   {
    "id": "9c4e80f15ea196f3",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-acelera-execucao-do-contrato-climatico-rumo-a-neutralidade-carbonica/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -276,7 +280,8 @@
   },
   {
    "id": "5589bf3dc0e88dea",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-cidade-amiga-das-pessoas-idosas-abre-open-call-para-integracao-de-projetos-inovadores/",
    "title_pending": true,
    "date": "2026-07-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -287,185 +292,9 @@
    "tech": false
   },
   {
-   "id": "a9a9028127ccce98",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:08:49.293Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "7ec2cf5b0cc08b9b",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:37:07.536Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "c328f261242ff704",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:38:22.479Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "358318b8247f5215",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:39:52.041Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "tech"
-   ],
-   "tech": true
-  },
-  {
-   "id": "40b23e05b7e82d71",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:41:33.032Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "tech"
-   ],
-   "tech": true
-  },
-  {
-   "id": "08a258e255847b86",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:42:33.257Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "tech",
-    "economy"
-   ],
-   "tech": true
-  },
-  {
-   "id": "eb311447a0b772b1",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:44:05.494Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "d7038f4f3730f620",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:48:28.904Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "tech",
-    "economy"
-   ],
-   "tech": true
-  },
-  {
-   "id": "15dc855849b4455e",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:52:42.155Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "tech"
-   ],
-   "tech": true
-  },
-  {
-   "id": "52f4f6c1aae60d52",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:54:32.308Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "72e3cbf06f69aaf1",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:55:49.929Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "137cfa9d998111bf",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:56:44.352Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "tech",
-    "economy"
-   ],
-   "tech": true
-  },
-  {
-   "id": "2e91048274298e00",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-07T16:57:45.243Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [],
-   "tech": false
-  },
-  {
    "id": "7b3ee54af8f06287",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/iluminacoes-de-natal-com-apoio-municipal-de-765-mil-euros/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -479,7 +308,8 @@
   },
   {
    "id": "737afb62a135edbe",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/estrategia-municipal-para-a-1-infancia-preve-quase-800-novos-lugares-em-creche/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -493,7 +323,8 @@
   },
   {
    "id": "5e9e18bd47d6ad3d",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/projeto-a-mar-te-da-voz-ao-oceano-e-promove-a-educacao-ambiental-nos-40-anos-da-bandeira-azul/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -508,7 +339,8 @@
   },
   {
    "id": "97f3bfcfe264aed9",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/dialogo-sobre-unidade-de-execucao-de-aldoar-consubstancia-solucao-mais-homogenea-para-o-territorio/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -520,7 +352,8 @@
   },
   {
    "id": "06607f7f243765ef",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/noites-de-verao-com-jazz-ao-relento-nos-jardins-do-palacio-de-cristal/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -532,7 +365,8 @@
   },
   {
    "id": "24ffd1528690daa5",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/menu-do-festival-da-comida-continente-inclui-tony-carreira-mc-livinho-e-anselmo-ralph/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -546,7 +380,8 @@
   },
   {
    "id": "dcc60a53951142f7",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-vai-investir-22-milhoes-de-euros-na-reabilitacao-da-ribeira-da-riguinha/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -558,7 +393,8 @@
   },
   {
    "id": "791d6bfbbaa1a9db",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/embaixadora-da-bulgaria-recebida-nos-pacos-do-concelho/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -570,7 +406,8 @@
   },
   {
    "id": "71b27cc3b45f4559",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/antigos-alunos-da-faculdade-de-engenharia-promovem-debate-sob-o-tema-os-desafios-atuais-do-porto/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -584,7 +421,8 @@
   },
   {
    "id": "6c114736c47f8504",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/praca-de-d-joao-i-recebe-transmissao-dos-quartos-de-final-do-mundial-de-futebol/",
    "title_pending": true,
    "date": "2026-07-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -596,7 +434,8 @@
   },
   {
    "id": "2129fb734a907049",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/fan-zone-transmite-jogos-dos-oitavos-de-final-do-mundial-de-futebol/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -608,7 +447,8 @@
   },
   {
    "id": "98bc6d5c6cd4e5ca",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/equipamentos-desportivos-municipais-passam-a-estar-incluidos-no-reportaporto/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -622,7 +462,8 @@
   },
   {
    "id": "c851de86a80a4132",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/camara-vai-avancar-com-varios-projetos-para-que-a-vida-em-comunidade-seja-uma-realidade/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -636,7 +477,8 @@
   },
   {
    "id": "8982a2f8125d29aa",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/marina-herlop-apresenta-novo-album-no-teatro-campo-alegre/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -650,7 +492,8 @@
   },
   {
    "id": "fc078be5d26d9659",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-perspetiva-o-futuro-e-debate-a-importancia-do-turismo-inteligente-e-sustentavel/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -665,7 +508,8 @@
   },
   {
    "id": "ab40da075aa6d4a5",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/plano-municipal-de-juventude-comeca-a-ser-construido-com-os-jovens-nas-freguesias/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -679,7 +523,8 @@
   },
   {
    "id": "36078e287f356f5d",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/historias-e-ciencia-cruzam-se-na-casa-enorme-desmedida-da-infancia-de-sophia/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -693,7 +538,8 @@
   },
   {
    "id": "fa67875dec8f95da",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/volta-a-portugal-em-bicicleta-corta-a-linha-da-meta-na-avenida-dos-aliados/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -707,7 +553,8 @@
   },
   {
    "id": "0db544c4a565dc0c",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/parque-de-sao-roque-danca-ao-som-de-kussondulola-mike-el-nite-e-jose-alberto-reis/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -719,7 +566,8 @@
   },
   {
    "id": "29fe32bc65071ef4",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-na-praca-vai-ser-alargado-para-os-sabados-ja-no-proximo-fim-de-semana/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -731,7 +579,8 @@
   },
   {
    "id": "71e46dd758bda947",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/executivo-municipal-visita-parque-das-aguas-depois-da-reabertura/",
    "title_pending": true,
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -745,22 +594,9 @@
    "tech": false
   },
   {
-   "id": "a1fa0ca41400890e",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-09T08:45:19.314Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
    "id": "f53f6e39d72aef8d",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/lancado-concurso-publico-para-servicos-de-limpeza-seguranca-e-manutencao-no-mercado-do-bolhao/",
    "title_pending": true,
    "date": "2026-07-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -774,7 +610,8 @@
   },
   {
    "id": "9a6f170e43986137",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/laboratorios-colaborativos-assinalam-cinco-anos-do-mediador-do-alojamento-local/",
    "title_pending": true,
    "date": "2026-07-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -786,7 +623,8 @@
   },
   {
    "id": "525a9a8d8afb6872",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/espaco-todos-abriu-as-portas-ao-open-house-porto/",
    "title_pending": true,
    "date": "2026-07-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -798,7 +636,8 @@
   },
   {
    "id": "f611fc9f856bde67",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/reservatorio-celebra-cinco-anos-com-uma-viagem-pelo-mundo-atraves-da-arqueologia/",
    "title_pending": true,
    "date": "2026-07-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -810,7 +649,8 @@
   },
   {
    "id": "8baeb86f358da8e1",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/homenagear-o-legado-do-mapa-humano-portuense-a-olhar-para-o-futuro-da-cidade/",
    "title_pending": true,
    "date": "2026-07-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -822,7 +662,8 @@
   },
   {
    "id": "9dbc43a2ca5825ed",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/clube-bilhar-de-campanha-homenageado-nos-pacos-do-concelho/",
    "title_pending": true,
    "date": "2026-07-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -834,7 +675,8 @@
   },
   {
    "id": "72b73610212c3b3a",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/novo-concurso-publico-para-a-rua-do-monte-pedral/",
    "title_pending": true,
    "date": "2026-07-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -848,7 +690,8 @@
   },
   {
    "id": "20149e48d380020b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/evento/cooperativa-arvore-criacao-contemporanea/",
    "title_pending": true,
    "date": "2026-07-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -859,23 +702,9 @@
    "tech": false
   },
   {
-   "id": "3b335ea28af2dd01",
-   "title_held": true,
-   "title_pending": true,
-   "date": "2026-07-10T15:01:03.836Z",
-   "date_kind": "sitemap_lastmod",
-   "source": "uptec.up.pt",
-   "source_name": "UPTEC",
-   "source_type": "startup_hub",
-   "topics": [
-    "tech",
-    "economy"
-   ],
-   "tech": true
-  },
-  {
    "id": "bebd18210c4609be",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/mais-de-60-espacos-expositivos-do-porto-abrem-portas-para-celebrar-a-arte-contemporanea/",
    "title_pending": true,
    "date": "2026-07-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -889,7 +718,8 @@
   },
   {
    "id": "ac334ae264221fd7",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/reciclar-e-fish-mostra-aos-mais-novos-a-importancia-de-preservar-as-praias/",
    "title_pending": true,
    "date": "2026-07-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -901,7 +731,8 @@
   },
   {
    "id": "01c475783387fde7",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/quem-sou-eu-passou-pelo-teatro-campo-alegre/",
    "title_pending": true,
    "date": "2026-07-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -915,7 +746,8 @@
   },
   {
    "id": "363d5c6e61b3e272",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/historias-da-cidade-i-rally-das-vindimas-animou-coracao-da-invicta/",
    "title_pending": true,
    "date": "2026-07-12T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -927,7 +759,8 @@
   },
   {
    "id": "daa97988c72f636b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/reversoes-nos-sentidos-de-transito-na-baixa-aumentam-extensao-de-vias-bus/",
    "title_pending": true,
    "date": "2026-07-12T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",

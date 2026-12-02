@@ -3,11 +3,12 @@
  "week": "2026-W32",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "edd5016ad7cb1c50",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/portal-infocursos-confirma-elevada-empregabilidade-nos-cursos-da-universidade-politecnica-de-coimbra/",
    "date": "2026-08-05T11:36:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "b39a841fc1d96e12",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/equipas-de-futebol-fazem-historia-com-5o-lugar-nos-jogos-europeus-universitarios-salerno-2026/",
    "date": "2026-08-06T15:00:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "8d7e648a380ef5b5",
-   "title_held": true,
+   "title": "UPCoimbra lidera Projeto IMPAR para promover o empreendedorismo social feminino em África",
+   "url": "https://www.ipc.pt/artigos/upc-lidera-projeto-impar-para-promover-o-empreendedorismo-social-feminino-em-africa/",
    "date": "2026-08-07T10:00:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

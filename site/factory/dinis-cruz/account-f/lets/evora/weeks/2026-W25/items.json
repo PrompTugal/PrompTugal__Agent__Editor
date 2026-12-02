@@ -3,11 +3,12 @@
  "week": "2026-W25",
  "count": 17,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "5a54d4434be95ddc",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/caminhada-cromoneta-em-n-a-sr-a-de-machede/",
    "date": "2026-06-15T10:49:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "5ddc6794cbafa591",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-2027-deve-afirmar-a-cultura-como-alicerce-da-gestao-do-territorio-defendeu-carlos-zorrinho/",
    "date": "2026-06-15T19:48:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "523d6f386e970e32",
-   "title_held": true,
+   "title": "ÚLTIMA HORA – Eborenses convocados para apoiar Portugal",
+   "url": "https://www.cm-evora.pt/ultima-hora-eborenses-convocados-para-apoiar-portugal/",
    "date": "2026-06-16T10:56:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -51,7 +54,8 @@
   },
   {
    "id": "ff512104f610f3c6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-presente-no-hastear-da-primeira-bandeira-azul-2026-praia-fluvial-de-mourao/",
    "date": "2026-06-16T13:51:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -68,7 +72,8 @@
   },
   {
    "id": "eba86d6b2fb9b3cd",
-   "title_held": true,
+   "title": "Évora é o município convidado da BTL 2027 no ano em que assume título de Capital Europeia da Cultura",
+   "url": "https://www.cm-evora.pt/evora-e-o-municipio-convidado-da-btl-2027-no-ano-em-que-assume-titulo-de-capital-europeia-da-cultura/",
    "date": "2026-06-16T20:43:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -85,7 +90,8 @@
   },
   {
    "id": "88d16e79ed678fbf",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/grande-premio-s-joao-treinos-oficiais/",
    "date": "2026-06-17T08:05:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -101,7 +107,8 @@
   },
   {
    "id": "77c6146fc9d45b21",
-   "title_held": true,
+   "title": "CCDR Autarquias",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-autarquias-maio-junho-2026/",
    "date": "2026-06-17T12:57:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -114,7 +121,8 @@
   },
   {
    "id": "3dc1af3539ce7ac2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/patrimonios-do-baixo-alentejo-recebe-inventariacao-e-valorizacao-das-bandas-filarmonicas/",
    "date": "2026-06-17T15:15:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -131,7 +139,8 @@
   },
   {
    "id": "fb44b57384d9c8eb",
-   "title_held": true,
+   "title": "Investimento de 400 milhões de euros reforça setor mineiro em Aljustrel",
+   "url": "https://www.ccdr-a.gov.pt/investimento-de-400-milhoes-de-euros-reforca-setor-mineiro-em-aljustrel/",
    "date": "2026-06-17T16:21:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -148,7 +157,8 @@
   },
   {
    "id": "e59318f81431e438",
-   "title_held": true,
+   "title": "Mais de mil pessoas acompanham estreia de Portugal no Mundial na Fanzone de Évora",
+   "url": "https://www.cm-evora.pt/mais-de-mil-pessoas-acompanham-estreia-de-portugal-no-mundial-na-fanzone-de-evora/",
    "date": "2026-06-17T20:19:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -162,7 +172,8 @@
   },
   {
    "id": "a50689cb0e81389c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/sessao-publica-de-apresentacao-da-proposta-da-4a-revisao-do-plano-de-urbanizacao-de-evora/",
    "date": "2026-06-18T14:39:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -176,7 +187,8 @@
   },
   {
    "id": "551f0ca95c142deb",
-   "title_held": true,
+   "title": "Presidente da Câmara de Évora participa na inauguração das novas instalações da ANTRAL",
+   "url": "https://www.cm-evora.pt/presidente-da-camara-de-evora-participa-na-inauguracao-das-novas-instalacoes-da-antral/",
    "date": "2026-06-18T20:19:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -192,7 +204,8 @@
   },
   {
    "id": "3a761fa39871fc4d",
-   "title_held": true,
+   "title": "Esclarecimento",
+   "url": "https://www.cm-evora.pt/esclarecimento/",
    "date": "2026-06-19T09:48:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -206,7 +219,8 @@
   },
   {
    "id": "4ee6226a4ec902f1",
-   "title_held": true,
+   "title": "CCDR Alentejo recebeu reflexão sobre os desafios e oportunidades da Évora_27 para o Centro Histórico",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebeu-reflexao-sobre-os-desafios-e-oportunidades-da-evora_27-para-o-centro-historico/",
    "date": "2026-06-19T13:27:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -223,7 +237,8 @@
   },
   {
    "id": "909b3df2955afed0",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/odemira-acolheu-apresentacao-do-modelo-de-governacao-do-iti-agua-e-ecossistemas-de-paisagem/",
    "date": "2026-06-19T15:22:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -241,7 +256,8 @@
   },
   {
    "id": "d865e4d2a5b0d90f",
-   "title_held": true,
+   "title": "Évora acolhe primeira grande mostra de arte contemporânea indiana em Portugal com 90 obras de 20 artistas",
+   "url": "https://www.cm-evora.pt/evora-acolhe-primeira-grande-mostra-de-arte-contemporanea-indiana-em-portugal-com-90-obras-de-20-artistas/",
    "date": "2026-06-20T19:01:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -257,7 +273,8 @@
   },
   {
    "id": "139963136051be06",
-   "title_held": true,
+   "title": "Primeiro treino oficial prepara participantes para o Grande Prémio de Atletismo de São João",
+   "url": "https://www.cm-evora.pt/primeiro-treino-oficial-prepara-participantes-para-o-grande-premio-de-atletismo-de-sao-joao/",
    "date": "2026-06-21T09:50:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

@@ -3,11 +3,11 @@
  "week": "2026-W44",
  "count": 19,
  "tech": 9,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "c347295547fd7770",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -29,7 +29,7 @@
   },
   {
    "id": "4e82dee6bf4211f4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -49,7 +49,7 @@
   },
   {
    "id": "11e879dd68645ced",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-26T09:52:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -70,7 +70,7 @@
   },
   {
    "id": "f65673bf753c0146",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-26T10:08:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -96,7 +96,8 @@
   },
   {
    "id": "7f590c1ef89198f6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/aviso-procedimento-de-recrutamento-por-mobilidade-1-tecnico-superior-area-de-conservacao-restauro-para-a-unidade-de-cultura-ref-a-b-oe202610-0755/",
    "date": "2026-10-26T11:57:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -117,7 +118,7 @@
   },
   {
    "id": "bd3e84284975e33f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-26T15:55:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -138,7 +139,7 @@
   },
   {
    "id": "1136ca73922f0ff8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -158,7 +159,7 @@
   },
   {
    "id": "ea276d4d65491d95",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -180,7 +181,7 @@
   },
   {
    "id": "1fef52fa32a84581",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-27T11:23:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -203,7 +204,7 @@
   },
   {
    "id": "77ceb3db1d53d926",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-27T13:52:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -221,7 +222,7 @@
   },
   {
    "id": "73e64a0f22c9c183",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-28T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -239,7 +240,7 @@
   },
   {
    "id": "2533edf2727bbe53",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-28T12:12:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -259,7 +260,7 @@
   },
   {
    "id": "ab2a51803eaf7279",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-28T15:14:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -277,7 +278,7 @@
   },
   {
    "id": "c4fcc5d30e8b9151",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -297,7 +298,7 @@
   },
   {
    "id": "89e3ef8771f64fd6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-29T15:39:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -320,7 +321,8 @@
   },
   {
    "id": "3a825f6bb0fde7ff",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/preparacao-do-proximo-quadro-europeu-arranca-no-oeste-e-vale-do-tejo/",
    "date": "2026-10-29T18:19:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -338,7 +340,7 @@
   },
   {
    "id": "242e3a49ecb9f46b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-30T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -358,7 +360,7 @@
   },
   {
    "id": "b4e56fc2d1562513",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-30T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -375,7 +377,7 @@
   },
   {
    "id": "7be6c0813305da34",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-30T13:24:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

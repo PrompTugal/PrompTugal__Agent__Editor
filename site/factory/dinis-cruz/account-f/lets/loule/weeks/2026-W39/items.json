@@ -3,11 +3,12 @@
  "week": "2026-W39",
  "count": 1,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "ef102501c9ff970c",
-   "title_held": true,
+   "title": "VÍTOR NETO DISTINGUIDO COM O TÍTULO DE DOUTOR HONORIS CAUSA PELA UNIVERSIDADE DO ALGARVE",
+   "url": "https://nera.pt/noticias/doutorhonoriscausa",
    "date": "2026-09-25T19:00:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.nera.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W01",
  "count": 7,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "c382bbef4088d87e",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/atletas-apoiadas-pelo-municipio-entre-as-40-mulheres-mais-influentes-do-desporto/",
    "title_pending": true,
    "date": "2026-01-02T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -21,7 +22,8 @@
   },
   {
    "id": "d1f509eb8108e7d4",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/clientes-da-aguas-e-energia-do-porto-satisfeitos-com-qualidade-do-servico-da-empresa/",
    "title_pending": true,
    "date": "2026-01-02T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -36,7 +38,8 @@
   },
   {
    "id": "f33b515bbef3b4c5",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/milhares-estiveram-nos-aliados-e-deram-as-boas-vindas-a-2026/",
    "title_pending": true,
    "date": "2026-01-02T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -48,7 +51,8 @@
   },
   {
    "id": "1fba956506c252cd",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/avenida-dos-aliados-recebeu-concerto-da-banda-sinfonica-portuguesa-no-primeiro-dia-do-ano/",
    "title_pending": true,
    "date": "2026-01-02T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -60,7 +64,8 @@
   },
   {
    "id": "1c16f95bf0af4e74",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/acoes-de-limpeza-na-baixa-apagam-vestigios-da-festa-do-novo-ano/",
    "title_pending": true,
    "date": "2026-01-02T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -72,7 +77,8 @@
   },
   {
    "id": "46edd582cc04fe28",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/agenda-porto-com-primeira-edicao-do-ano-ja-disponivel/",
    "title_pending": true,
    "date": "2026-01-03T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -84,7 +90,8 @@
   },
   {
    "id": "427e192199100cec",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/historias-da-cidade-rua-ganha-nova-vida-e-ate-ja-e-das-mais-cool-do-mundo/",
    "title_pending": true,
    "date": "2026-01-04T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",

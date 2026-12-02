@@ -3,11 +3,12 @@
  "week": "2026-W31",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "62135950e345a0ab",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/horse-buddy-projeto-patenteado-do-ipc-que-junta-cavalos-e-bem-estar-dos-estudantes/",
    "date": "2026-07-29T09:47:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "30bc864746c6cace",
-   "title_held": true,
+   "title": "Inov4Industry aproxima investigação do Politécnico de Coimbra às necessidades da indústria",
+   "url": "https://www.ipc.pt/artigos/inov4industry-aproxima-investigacao-do-politecnico-de-coimbra-as-necessidades-da-industria/",
    "date": "2026-07-29T13:16:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -41,7 +43,8 @@
   },
   {
    "id": "508a31f1bfd38047",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/candidata-te-ao-ipc-e-faz-parte-da-primeira-geracao-da-futura-universidade-politecnica-de-coimbra/",
    "date": "2026-07-30T16:17:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

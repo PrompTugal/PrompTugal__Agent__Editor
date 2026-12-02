@@ -3,11 +3,12 @@
  "week": "2026-W13",
  "count": 37,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "b01189b2716fbde2",
-   "title_held": true,
+   "title": "Feira do Livro 2026 de 02 a 09 de maio",
+   "url": "https://www.cm-evora.pt/feira-do-livro-2026-de-02-a-09-de-maio/",
    "date": "2026-03-23T10:01:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "3e1ca738801a2adb",
-   "title_held": true,
+   "title": "Final da “Alentejana” decide-se em Évora este domingo",
+   "url": "https://www.cm-evora.pt/final-da-alentejana-decide-se-em-evora-este-domingo/",
    "date": "2026-03-23T11:30:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "2d4fe94ae4a2e00f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/assinado-protocolo-que-garante-infraestruturas-essenciais-ao-futuro-hospital-central-do-alentejo/",
    "date": "2026-03-23T17:04:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "fb1f40a296de3ef9",
-   "title_held": true,
+   "title": "INTERLIFE PT 2026",
+   "url": "https://www.cm-evora.pt/interlife-pt-2026-evora/",
    "date": "2026-03-24T10:22:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -68,7 +72,8 @@
   },
   {
    "id": "86d33c1676d7eb0d",
-   "title_held": true,
+   "title": "Voluntários precisam-se!",
+   "url": "https://www.cm-evora.pt/voluntarios-precisam-se/",
    "date": "2026-03-24T11:04:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -82,7 +87,8 @@
   },
   {
    "id": "bbfa931e00e2226c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/aviso-aplicacao-de-produto-fitofarmaceutico-herbicida/",
    "date": "2026-03-24T11:59:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -96,7 +102,8 @@
   },
   {
    "id": "1e14c3e94a674c20",
-   "title_held": true,
+   "title": "Música filarmónica percorre freguesias de Évora em mais uma edição do Bandas à Rua",
+   "url": "https://www.cm-evora.pt/musica-filarmonica-percorre-freguesias-de-evora-em-mais-uma-edicao-do-bandas-a-rua/",
    "date": "2026-03-24T14:01:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -112,7 +119,8 @@
   },
   {
    "id": "83c910addd669e54",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/relatorios-de-monitorizacao/",
    "date": "2026-03-24T16:00:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -128,7 +136,8 @@
   },
   {
    "id": "e001135f40fe3b8a",
-   "title_held": true,
+   "title": "Câmara de Évora reuniu com Ministério do Ambiente e Energia",
+   "url": "https://www.cm-evora.pt/camara-de-evora-reuniu-com-ministerio-do-ambiente-e-energia/",
    "date": "2026-03-25T08:59:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -145,7 +154,8 @@
   },
   {
    "id": "6aa38c661c986240",
-   "title_held": true,
+   "title": "CCDR Alentejo, I.P., participa nas comemorações do 20.º aniversário do Parque de Natureza de Noudar",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-i-p-participa-nas-comemoracoes-do-20-o-aniversario-do-parque-de-natureza-de-noudar/",
    "date": "2026-03-25T09:13:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -162,7 +172,8 @@
   },
   {
    "id": "85d6147e2b674473",
-   "title_held": true,
+   "title": "Volta ao Alentejo arranca hoje e decide-se domingo em Évora",
+   "url": "https://www.cm-evora.pt/volta-ao-alentejo-arranca-hoje-e-decide-se-domingo-em-evora/",
    "date": "2026-03-25T09:21:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -176,7 +187,8 @@
   },
   {
    "id": "f451842f280625b3",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/casa-de-burgos-recebeu-a-apresentacao-da-obra-financiamento-europeu-para-os-setores-culturais-e-criativos-guia-para-uma-candidatura-de-sucesso/",
    "date": "2026-03-25T15:16:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -195,7 +207,8 @@
   },
   {
    "id": "6f39f7c49687640f",
-   "title_held": true,
+   "title": "Comissão Municipal de Património de Évora retoma atividade",
+   "url": "https://www.cm-evora.pt/comissao-municipal-de-patrimonio-de-evora-retoma-atividade/",
    "date": "2026-03-25T15:18:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -212,7 +225,8 @@
   },
   {
    "id": "f779cb82eeb335fa",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/inaugurado-o-centro-tecnologico-especializado-de-informatica-na-escola-secundaria-de-campo-maior/",
    "date": "2026-03-25T16:45:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -229,7 +243,8 @@
   },
   {
    "id": "9a552f73f679f0d1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/curso-de-nadador-salvador-2/",
    "date": "2026-03-26T09:53:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -245,7 +260,8 @@
   },
   {
    "id": "8a5e7d5b15e67871",
-   "title_held": true,
+   "title": "Aviso | Incentivos à Colocação no Mercado de Trabalho",
+   "url": "https://www.ccdr-a.gov.pt/aviso-incentivos-a-colocacao-no-mercado-de-trabalho-ftj-2/",
    "date": "2026-03-26T16:37:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -256,7 +272,8 @@
   },
   {
    "id": "6954fd32300bdad7",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/camara-de-evora-assinala-62-anos-da-descoberta-da-anta-grande-do-zambujeiro-e-do-cromeleque-dos-almendres/",
    "date": "2026-03-26T17:59:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -272,7 +289,8 @@
   },
   {
    "id": "546a9b27e51c1376",
-   "title_held": true,
+   "title": "“A experiência que marca é a que toca o coração”, diz Zorrinho",
+   "url": "https://www.cm-evora.pt/a-experiencia-que-marca-e-a-que-toca-o-coracao-diz-zorrinho/",
    "date": "2026-03-26T19:41:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -286,7 +304,8 @@
   },
   {
    "id": "a75d65ee9cd5aea1",
-   "title_held": true,
+   "title": "𝗘́𝘃𝗼𝗿𝗮 𝗮𝘀𝘀𝗶𝗻𝗮𝗹𝗮 𝗼 𝗗𝗶𝗮 𝗠𝘂𝗻𝗱𝗶𝗮𝗹 𝗱𝗼 𝗠𝗶𝗲𝗹𝗼𝗺𝗮",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%98%f0%9d%98%83%f0%9d%97%bc%f0%9d%97%bf%f0%9d%97%ae-%f0%9d%97%ae%f0%9d%98%80%f0%9d%98%80%f0%9d%97%b6%f0%9d%97%bb%f0%9d%97%ae%f0%9d%97%b9%f0%9d%97%ae-%f0%9d%97%bc-%f0%9d%97%97/",
    "date": "2026-03-26T22:09:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -300,7 +319,8 @@
   },
   {
    "id": "44bde8bb27c23150",
-   "title_held": true,
+   "title": "Volta ao Alentejo 2026",
+   "url": "https://www.cm-evora.pt/volta-ao-alentejo-2026/",
    "date": "2026-03-27T08:57:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -314,7 +334,8 @@
   },
   {
    "id": "8b7123033dbe9918",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-mexe-se-a-partir-de-hoje-com-o-desafio-pela-saude/",
    "date": "2026-03-27T08:58:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -330,7 +351,8 @@
   },
   {
    "id": "6768dabacdabce9a",
-   "title_held": true,
+   "title": "CCDR Alentejo esteve presente em evento dedicado ao Turismo",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-esteve-presente-em-evento-dedicado-ao-turismo/",
    "date": "2026-03-27T11:12:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -348,7 +370,8 @@
   },
   {
    "id": "c767744bd7f224e7",
-   "title_held": true,
+   "title": "DESAFIO PELA SAÚDE",
+   "url": "https://www.cm-evora.pt/desafio-pela-saude-caminhada-serpente-papa-leguas/",
    "date": "2026-03-27T13:09:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -364,7 +387,8 @@
   },
   {
    "id": "70b831d37f9c2685",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebeu-1-a-reuniao-de-stakeholders-regionais-do-projeto-integra/",
    "date": "2026-03-27T14:03:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -382,7 +406,8 @@
   },
   {
    "id": "4d4383613e75a4d3",
-   "title_held": true,
+   "title": "Desafio pela Saúde",
+   "url": "https://www.cm-evora.pt/desafio-pela-saude/",
    "date": "2026-03-27T14:16:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -398,7 +423,8 @@
   },
   {
    "id": "2cc5c180ce1a7914",
-   "title_held": true,
+   "title": "Desafio pela Saúde",
+   "url": "https://www.cm-evora.pt/desafio-pela-saude-2/",
    "date": "2026-03-27T15:22:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -414,7 +440,8 @@
   },
   {
    "id": "1b95fc5b85e84b2d",
-   "title_held": true,
+   "title": "Desafio pela Saúde",
+   "url": "https://www.cm-evora.pt/desafio-pela-saude-3/",
    "date": "2026-03-27T15:30:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -430,7 +457,8 @@
   },
   {
    "id": "15d6da30baa4f584",
-   "title_held": true,
+   "title": "Évora apresenta resultados preliminares do Diagnóstico de Saúde e lança fase de consulta pública",
+   "url": "https://www.cm-evora.pt/evora-apresenta-resultados-preliminares-do-diagnostico-de-saude-e-lanca-fase-de-consulta-publica/",
    "date": "2026-03-27T17:55:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -447,7 +475,8 @@
   },
   {
    "id": "11adc83c4ca84cbd",
-   "title_held": true,
+   "title": "Volta ao Alentejo termina amanhã em Évora",
+   "url": "https://www.cm-evora.pt/volta-ao-alentejo-termina-amanha-em-evora/",
    "date": "2026-03-28T07:27:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -461,7 +490,8 @@
   },
   {
    "id": "7db2f32914a843e4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/desafio-pela-saude-hoje-e-amanha-mobiliza-evora-com-dezenas-de-atividades/",
    "date": "2026-03-28T07:45:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -477,7 +507,8 @@
   },
   {
    "id": "aa51f40d6b9cfb5d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/desafio-pela-saude-4/",
    "date": "2026-03-28T13:48:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -493,7 +524,8 @@
   },
   {
    "id": "e325cbf1a990d112",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/desafio-pela-saude-5/",
    "date": "2026-03-28T18:00:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -509,7 +541,8 @@
   },
   {
    "id": "5932fcf16cf4178b",
-   "title_held": true,
+   "title": "Volta ao Alentejo: Termina hoje em Évora",
+   "url": "https://www.cm-evora.pt/volta-ao-alentejo-termina-hoje-em-evora/",
    "date": "2026-03-29T08:01:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -523,7 +556,8 @@
   },
   {
    "id": "192693656c6384f3",
-   "title_held": true,
+   "title": "Desafio pela Saúde",
+   "url": "https://www.cm-evora.pt/desafio-pela-saude-6/",
    "date": "2026-03-29T12:42:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -539,7 +573,8 @@
   },
   {
    "id": "edfe6da49a745f70",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/torneio-eborae-basket-reune-cerca-de-400-atletas-em-evora/",
    "date": "2026-03-29T18:35:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -553,7 +588,8 @@
   },
   {
    "id": "8de18210a0008bc1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/tiago-antunes-conquista-alentejana-em-evora/",
    "date": "2026-03-29T19:11:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -567,7 +603,8 @@
   },
   {
    "id": "734e68cbf018cc68",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/desafio-pela-saude-chegou-ao-fim/",
    "date": "2026-03-29T20:08:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

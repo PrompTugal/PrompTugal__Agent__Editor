@@ -3,11 +3,12 @@
  "week": "2026-W36",
  "count": 11,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "112f75097e2d687a",
-   "title_held": true,
+   "title": "OCS Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/ocs-regiao-alentejo-aniversarios-setembro-2026/",
    "date": "2026-09-01T09:24:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -22,7 +23,8 @@
   },
   {
    "id": "eab6bb6e08fa80f7",
-   "title_held": true,
+   "title": "Câmara de Évora recebeu delegação municipal japonesa de Ibaraki",
+   "url": "https://www.cm-evora.pt/camara-de-evora-recebeu-delegacao-municipal-japonesa-de-ibaraki/",
    "date": "2026-09-01T14:35:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "2a61e2b2f039bee4",
-   "title_held": true,
+   "title": "Câmara de Évora realiza reunião pública no dia 3 de setembro de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-reuniao-publica-no-dia-3-de-setembro-de-2026/",
    "date": "2026-09-02T09:40:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "69c20547d08f2767",
-   "title_held": true,
+   "title": "BIKÉVORA promove uso da bicicleta de 06 a 29 de setembro",
+   "url": "https://www.cm-evora.pt/bikevora-promove-uso-da-bicicleta-de-06-a-29-de-setembro/",
    "date": "2026-09-02T09:54:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -70,7 +74,8 @@
   },
   {
    "id": "4fbf856471143fdd",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/secretario-de-estado-da-agricultura-visita-polos-de-inovacao-agricola-nas-herdades-da-aboboda-e-dos-lameiroes/",
    "date": "2026-09-02T17:18:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -88,7 +93,8 @@
   },
   {
    "id": "26f4a1e88a49e48a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/inauguracao-da-nova-variante-nascente-de-evora-ao-ip2-reduz-volume-de-transito-que-atravessa-a-cidade-ate-40/",
    "date": "2026-09-03T11:25:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -102,7 +108,8 @@
   },
   {
    "id": "88fd5818399b5b54",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-lideranca-do-alentejo-na-competitividade-industrial-europeia-durante-entrega-do-titulo-de-exploracao-do-projeto-alba/",
    "date": "2026-09-03T15:23:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -119,7 +126,8 @@
   },
   {
    "id": "3efe622d2c3bcc53",
-   "title_held": true,
+   "title": "Câmara de Évora assina protocolo para desenvolvimento do futebol na região",
+   "url": "https://www.cm-evora.pt/camara-de-evora-assina-protocolo-para-desenvolvimento-do-futebol-na-regiao/",
    "date": "2026-09-04T14:34:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -135,7 +143,8 @@
   },
   {
    "id": "8eb7c2c8096a7bb3",
-   "title_held": true,
+   "title": "CME executa em 8 meses 94% dos projetos PRR no âmbito da Capital Europeia da Cultura",
+   "url": "https://www.cm-evora.pt/cme-executa-em-8-meses-94-dos-projetos-prr-no-ambito-da-capital-europeia-da-cultura/",
    "date": "2026-09-04T16:50:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -152,7 +161,8 @@
   },
   {
    "id": "f25d8b267f6b2420",
-   "title_held": true,
+   "title": "Associação de Futebol de Évora celebrou o seu Centenário com Gala no Évora Hotel",
+   "url": "https://www.cm-evora.pt/associacao-de-futebol-de-evora-celebrou-o-seu-centenario-com-gala-no-evora-hotel/",
    "date": "2026-09-05T10:37:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -166,7 +176,8 @@
   },
   {
    "id": "2b140fdfa389bf65",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/maratona-cycling-trouxe-energia-e-boa-disposicao-a-evora/",
    "date": "2026-09-06T16:30:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

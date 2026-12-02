@@ -3,11 +3,11 @@
  "week": "2026-W10",
  "count": 24,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "d876576acfed310e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -26,7 +26,7 @@
   },
   {
    "id": "4aede3f23931f271",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -45,7 +45,7 @@
   },
   {
    "id": "b9c5eb98da8d4791",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-02T00:56:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -65,7 +65,8 @@
   },
   {
    "id": "1664ec75fece8a84",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/03/teresa-almeida-tomou-posse-para-novo-mandato-na-ccdr-lvt/",
    "date": "2026-03-02T15:35:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -82,7 +83,7 @@
   },
   {
    "id": "a437ffddb733841d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-03T12:22:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -101,7 +102,7 @@
   },
   {
    "id": "634889df990e7ba4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-03T16:21:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -123,7 +124,7 @@
   },
   {
    "id": "c524f57b8a34e54e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-03T16:30:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -145,7 +146,7 @@
   },
   {
    "id": "ae75cbac75811cb3",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-03T17:12:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -166,7 +167,7 @@
   },
   {
    "id": "381dec177079f771",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-03T17:42:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -184,7 +185,8 @@
   },
   {
    "id": "cb95f4747468c45f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/03/inovacao-atraves-do-atlantico-moldar-o-futuro-das-relacoes-transatlanticas/",
    "date": "2026-03-03T20:02:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -201,7 +203,7 @@
   },
   {
    "id": "87c722abd0900095",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-04T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -220,7 +222,8 @@
   },
   {
    "id": "ec971505f48dd70b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/03/aviso-procedimento-concursal-2-tecnicos-superiores-para-a-unidade-de-ordenamento-do-territorio/",
    "date": "2026-03-04T12:14:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -234,7 +237,7 @@
   },
   {
    "id": "ec89301b120c44c8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-04T15:45:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -255,7 +258,7 @@
   },
   {
    "id": "0e5184ecfd318be7",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-05T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -274,7 +277,7 @@
   },
   {
    "id": "735e8426354cf5cb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-05T10:00:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -294,7 +297,8 @@
   },
   {
    "id": "7656f7938cc6bd66",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/03/aviso-procedimento-concursal-4-assistentes-tecnicos-para-a-unidade-de-gestao-administrativa-financeira-e-de-recursos-humanos-ugafrh/",
    "date": "2026-03-05T14:43:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -310,7 +314,8 @@
   },
   {
    "id": "e42a1c244672e680",
-   "title_held": true,
+   "title": "Vice-Presidentes da CCDR Lisboa e Vale do Tejo tomam posse para novo mandato",
+   "url": "https://www.ccdr-lvt.pt/2026/03/vice-presidentes-da-ccdr-lisboa-e-vale-do-tejo-tomam-posse-para-novo-mandato/",
    "date": "2026-03-05T16:53:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -327,7 +332,7 @@
   },
   {
    "id": "dcd8b2a524c138b2",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-06T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -346,7 +351,7 @@
   },
   {
    "id": "86b502639481e56f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-06T10:46:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -364,7 +369,8 @@
   },
   {
    "id": "4853d864ee377262",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/03/aviso-procedimento-concursal-cargo-de-direcao-intermedia-de-2-o-grau-da-divisao-de-licenciamento-e-pareceres/",
    "date": "2026-03-06T11:04:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -378,7 +384,7 @@
   },
   {
    "id": "b21138d626bbed89",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-06T13:37:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -400,7 +406,7 @@
   },
   {
    "id": "08489acaf0eb6526",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-06T15:05:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -421,7 +427,7 @@
   },
   {
    "id": "d0dab52a0074bf6d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-07T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -441,7 +447,7 @@
   },
   {
    "id": "b507d550821a3800",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-07T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

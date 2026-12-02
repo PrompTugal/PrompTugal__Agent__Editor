@@ -3,11 +3,12 @@
  "week": "2026-W07",
  "count": 11,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "42f8dbfa1dd99f28",
-   "title_held": true,
+   "title": "A caminho de Évora_27",
+   "url": "https://www.cm-evora.pt/a-caminho-de-evora_27-capital-europeia-da-cultura-a-arena-de-evora-cantou-o-vagar/",
    "date": "2026-02-09T11:31:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "dc7dde90881a5a3a",
-   "title_held": true,
+   "title": "PISCINAS MUNICIPAIS ENCERRADAS",
+   "url": "https://www.cm-evora.pt/piscinas-municipais-encerradas/",
    "date": "2026-02-09T14:05:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -39,7 +41,8 @@
   },
   {
    "id": "a2b87b3dfafdd74c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/alunos-de-erasmus-recebidos-nos-pacos-do-concelho-de-evora/",
    "date": "2026-02-09T16:03:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -55,7 +58,8 @@
   },
   {
    "id": "222b99a27962dd07",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/jogos-olimpicos-de-inverno-eborense-jose-cabeca-fica-a-55-segundos-do-vencedor/",
    "date": "2026-02-10T09:34:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -69,7 +73,8 @@
   },
   {
    "id": "6a5f7e0b789f2bdb",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/conselho-regional-elege-roberto-grilo-para-vice-presidente-da-ccdr-alentejo-e-herminia-vilar-para-presidente-da-comissao-permanente/",
    "date": "2026-02-10T16:12:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -86,7 +91,8 @@
   },
   {
    "id": "ab9478cc269609ca",
-   "title_held": true,
+   "title": "𝗗𝗲𝘀𝗳𝗶𝗹𝗲 𝗱𝗲 𝗖𝗮𝗿𝗻𝗮𝘃𝗮𝗹 𝗰𝗮𝗻𝗰𝗲𝗹𝗮𝗱𝗼 𝗱𝗲𝘃𝗶𝗱𝗼 𝗮̀𝘀 𝗰𝗼𝗻𝗱𝗶𝗰̧𝗼̃𝗲𝘀 𝗰𝗹𝗶𝗺𝗮𝘁𝗲́𝗿𝗶𝗰𝗮𝘀 𝗮𝗱𝘃𝗲𝗿𝘀𝗮𝘀",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%97%f0%9d%97%b2%f0%9d%98%80%f0%9d%97%b3%f0%9d%97%b6%f0%9d%97%b9%f0%9d%97%b2-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%96%f0%9d%97%ae%f0%9d%97%bf%f0%9d%97%bb%f0%9d%97%ae%f0%9d%98%83%f0%9d%97%ae/",
    "date": "2026-02-11T10:44:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -100,7 +106,8 @@
   },
   {
    "id": "8afc34ab1222c196",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/na-arena-devora-turismo-procura-captar-mao-de-obra-jovem/",
    "date": "2026-02-12T13:35:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -116,7 +123,8 @@
   },
   {
    "id": "bd9ec8a0f6d8bf44",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/iniciativa-conversas-a-volta-das-brincas-de-carnaval-juntou-os-tres-grupos-em-atividade/",
    "date": "2026-02-12T15:06:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -130,7 +138,8 @@
   },
   {
    "id": "3433528b7838abf1",
-   "title_held": true,
+   "title": "Município de Évora recebeu workshop de preparação para a Capital Europeia da Cultura",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-recebeu-workshop-de-preparacao-para-a-capital-europeia-da-cultura/",
    "date": "2026-02-12T16:26:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -147,7 +156,8 @@
   },
   {
    "id": "90e765615872cd2b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/dia-mundial-da-radio-com-o-tema-a-inteligencia-artificial-e-o-futuro-da-radio/",
    "date": "2026-02-13T12:03:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -164,7 +174,8 @@
   },
   {
    "id": "1ac8a284516780ac",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/concurso-para-selecao-de-uma-jovem-dama-de-evora-para-participacao-no-cortejo-de-abertura-das-sanjoaninas-em-angra-do-heroismo-acores/",
    "date": "2026-02-13T15:47:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

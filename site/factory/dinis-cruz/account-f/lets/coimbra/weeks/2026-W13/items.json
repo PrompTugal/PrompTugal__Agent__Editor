@@ -3,11 +3,12 @@
  "week": "2026-W13",
  "count": 2,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "fef10bf726521329",
-   "title_held": true,
+   "title": "IPC desafia estudantes a projetos de sustentabilidade com impacto real no âmbito da UNIgreen Alliance",
+   "url": "https://www.ipc.pt/artigos/ipc-desafia-estudantes-a-projetos-de-sustentabilidade-com-impacto-real-no-ambito-da-unigreen-alliance/",
    "date": "2026-03-25T17:09:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "b963be8d79c940d1",
-   "title_held": true,
+   "title": "Presidente da Câmara Municipal de Coimbra visitou obra das novas residências do IPC",
+   "url": "https://www.ipc.pt/artigos/presidente-da-camara-municipal-de-coimbra-visitou-obra-das-novas-residencias-do-ipc/",
    "date": "2026-03-25T17:30:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

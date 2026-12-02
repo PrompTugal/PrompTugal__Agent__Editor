@@ -3,11 +3,12 @@
  "week": "2026-W17",
  "count": 6,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "1b6aa9a36dcf3ff9",
-   "title_held": true,
+   "title": "Espaço U: nova residência do IPC recebe visita de acompanhamento do PRR",
+   "url": "https://www.ipc.pt/artigos/espaco-u-nova-residencia-do-ipc-recebe-visita-de-acompanhamento-do-prr/",
    "date": "2026-04-20T16:12:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "36eed82fd2ad9120",
-   "title_held": true,
+   "title": "Campeões universitários vão representar Politécnico de Coimbra em Itália",
+   "url": "https://www.ipc.pt/artigos/campeoes-universitarios-vao-representar-politecnico-de-coimbra-em-italia/",
    "date": "2026-04-21T09:42:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "150718e07984d463",
-   "title_held": true,
+   "title": "Politécnico de Coimbra e Município de Tondela estabelecem parceria estratégica",
+   "url": "https://www.ipc.pt/artigos/o-politecnico-de-coimbra-e-o-municipio-de-tondela-estabelecem-parceria-estrategica/",
    "date": "2026-04-21T09:55:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -53,7 +56,8 @@
   },
   {
    "id": "b91f454b8ca2a3d8",
-   "title_held": true,
+   "title": "IPC e Associação de Estudantes Angolanos em Coimbra assinam protocolo de colaboração",
+   "url": "https://www.ipc.pt/artigos/ipc-e-associacao-de-estudantes-angolanos-em-coimbra-assinam-protocolo-de-colaboracao/",
    "date": "2026-04-21T16:47:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -69,7 +73,8 @@
   },
   {
    "id": "4f20bd2ed0a5cef4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/1ep_quintas-academicas_cristovao_monteiro/",
    "date": "2026-04-22T17:54:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -83,7 +88,8 @@
   },
   {
    "id": "25e6ffec7da5067c",
-   "title_held": true,
+   "title": "Politécnico de Coimbra estreita laços com Instituto Federal de Santa Catarina (Brasil)",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-estreita-lacos-com-instituto-federal-de-santa-catarina-brasil/",
    "date": "2026-04-24T23:46:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

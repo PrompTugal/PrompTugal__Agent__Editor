@@ -3,11 +3,12 @@
  "week": "2026-W37",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "90be960a322c5a3c",
-   "title_held": true,
+   "title": "UPCoimbra coordena projeto europeu para tornar as cidades mais resilientes às alterações climáticas",
+   "url": "https://www.ipc.pt/artigos/projeto-ressudscita-cidades-mais-resilientes-as-alteracoes-climaticas/",
    "date": "2026-09-07T10:00:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "b7787565a1adb3a2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/encontro-nacional-de-provedores-dos-estudantes-debate-direitos-humanos/",
    "date": "2026-09-09T10:35:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "b0ffe119900f81e1",
-   "title_held": true,
+   "title": "UPCoimbra reforça estratégia de internacionalização na 36.ª EAIE Conference and Exhibition",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-reforca-redes-de-cooperacao-internacional-na-36-a-eaie-conference-and-exhibition/",
    "date": "2026-09-11T22:12:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

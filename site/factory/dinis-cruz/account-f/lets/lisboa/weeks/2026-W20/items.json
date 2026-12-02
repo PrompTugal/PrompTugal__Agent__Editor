@@ -3,11 +3,11 @@
  "week": "2026-W20",
  "count": 24,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "5bfcbf5a6ee2d330",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-11T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -26,7 +26,7 @@
   },
   {
    "id": "57faf209284a928f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-11T15:07:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -45,7 +45,7 @@
   },
   {
    "id": "b97431e29c907e31",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-12T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -65,7 +65,7 @@
   },
   {
    "id": "5e0154cf1034a8ff",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-12T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -84,7 +84,7 @@
   },
   {
    "id": "57f9dce22ec6e071",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-12T11:22:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -103,7 +103,7 @@
   },
   {
    "id": "4efe35e8210727c3",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-12T13:04:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -125,7 +125,7 @@
   },
   {
    "id": "e13066ac871e88a8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-12T13:26:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -148,7 +148,7 @@
   },
   {
    "id": "be27d68da0547613",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-13T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -167,7 +167,7 @@
   },
   {
    "id": "9a82e7fbdc480cf8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-13T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -186,7 +186,7 @@
   },
   {
    "id": "75b5489163a9cdef",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-13T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -200,7 +200,7 @@
   },
   {
    "id": "184a2698233cb4c3",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-13T14:13:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -222,7 +222,7 @@
   },
   {
    "id": "41e27d2710527fbc",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-14T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -241,7 +241,7 @@
   },
   {
    "id": "be9b598a21cb37c8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-14T08:33:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -261,7 +261,7 @@
   },
   {
    "id": "c10d406a7f3334cb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-14T09:18:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -281,7 +281,8 @@
   },
   {
    "id": "f5b20fa5e2d1c4fb",
-   "title_held": true,
+   "title": "CCDR LVT participa em seminário sobre saúde sustentável",
+   "url": "https://www.ccdr-lvt.pt/2026/05/ccdr-lvt-participa-em-seminario-sobre-saude-sustentavel/",
    "date": "2026-05-14T14:13:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -303,7 +304,8 @@
   },
   {
    "id": "e406cda75fde98b9",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/05/ccdr-de-lisboa-e-vale-do-tejo-promove-debate-sobre-macrorregiao-do-atlantico/",
    "date": "2026-05-14T15:05:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -320,7 +322,7 @@
   },
   {
    "id": "cf63484ddddc382c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-15T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -334,7 +336,7 @@
   },
   {
    "id": "2f8cb032d42c8202",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-15T12:51:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -354,7 +356,7 @@
   },
   {
    "id": "747e624fba0713c4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-15T13:00:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -372,7 +374,7 @@
   },
   {
    "id": "ed51dc39c262b6fe",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -388,7 +390,7 @@
   },
   {
    "id": "f1b74577347f87b6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -404,7 +406,7 @@
   },
   {
    "id": "02ee5cddfb3ce7f1",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -420,7 +422,7 @@
   },
   {
    "id": "64315d9788c4f10e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -436,7 +438,7 @@
   },
   {
    "id": "f442ce4dc3ffb6a9",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-17T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

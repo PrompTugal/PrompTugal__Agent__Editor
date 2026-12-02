@@ -3,11 +3,12 @@
  "week": "2026-W12",
  "count": 13,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "1094d60fc290063d",
-   "title_held": true,
+   "title": "Câmara de Évora realiza a sua reunião pública no dia 19 de março",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-a-sua-reuniao-publica-no-dia-19-de-marco/",
    "date": "2026-03-16T09:51:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "f4ac467007672538",
-   "title_held": true,
+   "title": "Autarca de Évora recebe comando local da GNR",
+   "url": "https://www.cm-evora.pt/autarca-de-evora-recebe-comando-local-da-gnr/",
    "date": "2026-03-16T12:44:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "8c9610f76293aa51",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/entre-27-e-29-de-marco-evora-volta-a-mobilizar-a-comunidade-para-o-desafio-pela-saude/",
    "date": "2026-03-16T14:34:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -53,7 +56,8 @@
   },
   {
    "id": "9880b8ec93f2bcdb",
-   "title_held": true,
+   "title": "𝗢𝗸𝘂𝗽𝗮-𝘁𝗲 𝗜𝗻𝗰𝗹𝘂𝘀𝗶𝘃𝗼 | 𝗣𝗮́𝘀𝗰𝗼𝗮 | 𝟮𝟬𝟮𝟲",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a2%f0%9d%97%b8%f0%9d%98%82%f0%9d%97%bd%f0%9d%97%ae-%f0%9d%98%81%f0%9d%97%b2-%f0%9d%97%9c%f0%9d%97%bb%f0%9d%97%b0%f0%9d%97%b9%f0%9d%98%82%f0%9d%98%80%f0%9d%97%b6%f0%9d%98%83%f0%9d%97%bc/",
    "date": "2026-03-16T18:00:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -67,7 +71,8 @@
   },
   {
    "id": "ad58f7ecead06cd3",
-   "title_held": true,
+   "title": "Município de Évora marcou presença na apresentação do projeto “Pintar Portugal”",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-marcou-presenca-na-apresentacao-do-projeto-pintar-portugal/",
    "date": "2026-03-17T08:18:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -83,7 +88,8 @@
   },
   {
    "id": "56a610e812f5de56",
-   "title_held": true,
+   "title": "Volta ao Alentejo 2026 termina dia 29 em Évora",
+   "url": "https://www.cm-evora.pt/volta-ao-alentejo-2026-termina-dia-29-em-evora/",
    "date": "2026-03-17T08:52:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -97,7 +103,8 @@
   },
   {
    "id": "6b6a6dd70c58fd23",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-reforca-inovacao-e-cooperacao-com-projeto-europeu-circular-minds/",
    "date": "2026-03-18T10:48:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -114,7 +121,8 @@
   },
   {
    "id": "de8a43a884da388e",
-   "title_held": true,
+   "title": "Évora recebe delegação da Agência de Desenvolvimento Regional do Nordeste da Roménia",
+   "url": "https://www.cm-evora.pt/evora-recebe-delegacao-da-agencia-de-desenvolvimento-regional-do-nordeste-da-romenia/",
    "date": "2026-03-18T12:43:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -128,7 +136,8 @@
   },
   {
    "id": "288764e8d4777ebe",
-   "title_held": true,
+   "title": "Semana da Saúde Oral na Unidade de Saúde Militar de Évora",
+   "url": "https://www.cm-evora.pt/semana-da-saude-oral-na-unidade-de-saude-militar-de-evora/",
    "date": "2026-03-18T13:23:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -144,7 +153,8 @@
   },
   {
    "id": "433f05b29791310d",
-   "title_held": true,
+   "title": "REPARAR ÉVORA",
+   "url": "https://www.cm-evora.pt/reparar-evora-rua-padre-americo/",
    "date": "2026-03-19T12:30:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -158,7 +168,8 @@
   },
   {
    "id": "f5b6a6000cb16a5c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/revista-new-in-evora/",
    "date": "2026-03-19T20:15:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -172,7 +183,8 @@
   },
   {
    "id": "34a63229157df452",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/certame-transfronteirico-de-jovens-criadores-mostra-em-evora-trabalho-de-jovens-artistas-da-extremadura-espanhola-e-do-alentejo/",
    "date": "2026-03-20T14:42:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -186,7 +198,8 @@
   },
   {
    "id": "6492a9e470bb09df",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/acessos-e-redes-do-hospital-central-do-alentejo-desbloqueadas/",
    "date": "2026-03-20T15:15:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

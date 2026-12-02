@@ -3,11 +3,12 @@
  "week": "2026-W19",
  "count": 45,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "2abe670e2ad55ec8",
-   "title_held": true,
+   "title": "CCDR Autarquias",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-autarquias-marco-abril-2026/",
    "date": "2026-05-04T09:17:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -20,7 +21,8 @@
   },
   {
    "id": "f421ea4a17ba778a",
-   "title_held": true,
+   "title": "CCDR Alentejo, acolheu o II Seminário Internacional do Projeto BRIDGES",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-acolheu-o-ii-seminario-internacional-do-projeto-bridges/",
    "date": "2026-05-04T11:04:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "302d42b9e82cfbbb",
-   "title_held": true,
+   "title": "Artes animaram esta manhã a Feira do Livro",
+   "url": "https://www.cm-evora.pt/artes-animaram-esta-manha-a-feira-do-livro/",
    "date": "2026-05-04T13:13:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -53,7 +56,8 @@
   },
   {
    "id": "e00148ed37ca27ca",
-   "title_held": true,
+   "title": "𝟱.ª 𝗜𝘁𝗶𝗻𝗲𝗿𝗮̂𝗻𝗰𝗶𝗮 𝗱𝗮 𝗨𝗻𝗶𝗱𝗮𝗱𝗲 𝗘𝘀𝗽𝗲𝗰𝗶𝗮𝗹 𝗱𝗲 𝗥𝗲𝗰𝗼𝗹𝗵𝗮 𝗱𝗲 𝗥𝗲𝘀𝗶́𝗱𝘂𝗼𝘀 𝗣𝗲𝗿𝗶𝗴𝗼𝘀𝗼𝘀 𝗰𝗵𝗲𝗴𝗮 𝗮 𝗘́𝘃𝗼𝗿𝗮",
+   "url": "https://www.cm-evora.pt/%f0%9d%9f%b1-a-%f0%9d%97%9c%f0%9d%98%81%f0%9d%97%b6%f0%9d%97%bb%f0%9d%97%b2%f0%9d%97%bf%f0%9d%97%ae%cc%82%f0%9d%97%bb%f0%9d%97%b0%f0%9d%97%b6%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%ae-%f0%9d%97%a8/",
    "date": "2026-05-04T14:31:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -67,7 +71,8 @@
   },
   {
    "id": "655679f1dab9cdda",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/embaixadores-da-uniao-europeia-visitam-evora/",
    "date": "2026-05-04T15:00:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -81,7 +86,8 @@
   },
   {
    "id": "de04974b7cd97f86",
-   "title_held": true,
+   "title": "Reparar Évora",
+   "url": "https://www.cm-evora.pt/reparar-evora-4/",
    "date": "2026-05-05T07:57:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -95,7 +101,8 @@
   },
   {
    "id": "43437f2231489699",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/tulio-espanca-apresentado-a-jovens-estudantes/",
    "date": "2026-05-05T10:45:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -111,7 +118,8 @@
   },
   {
    "id": "097fc999321dac85",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/diana-de-liz-e-florbela-espanca-recordadas-na-feira-do-livro/",
    "date": "2026-05-05T11:17:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -127,7 +135,8 @@
   },
   {
    "id": "0a5e3980f9867bf4",
-   "title_held": true,
+   "title": "Feira do Livro de Évora trouxe ficção literária contemporânea ao debate",
+   "url": "https://www.cm-evora.pt/feira-do-livro-de-evora-trouxe-ficcao-literaria-contemporanea-ao-debate/",
    "date": "2026-05-05T11:28:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -143,7 +152,8 @@
   },
   {
    "id": "1c75a57d3ff8b006",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/maratona-de-leitura-na-feira-do-livro/",
    "date": "2026-05-05T11:42:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -159,7 +169,8 @@
   },
   {
    "id": "52edeb70ec695352",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/sexta-feira-na-praca-de-giraldo-os-vizinhos-dao-a-conhecer-so-se-estraga-uma-casa/",
    "date": "2026-05-05T12:25:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -173,7 +184,8 @@
   },
   {
    "id": "c6f428c5e2ec5937",
-   "title_held": true,
+   "title": "𝗖𝗮̂𝗺𝗮𝗿𝗮 𝗱𝗲 𝗘́𝘃𝗼𝗿𝗮 𝗺𝗲𝗹𝗵𝗼𝗿𝗮 𝘀𝗶𝘁𝘂𝗮𝗰̧𝗮̃𝗼 𝗹𝗮𝗯𝗼𝗿𝗮𝗹 𝗱𝗲 𝗺𝗮𝗶𝘀 𝘁𝗿𝗮𝗯𝗮𝗹𝗵𝗮𝗱𝗼𝗿𝗲𝘀",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%96%f0%9d%97%ae%cc%82%f0%9d%97%ba%f0%9d%97%ae%f0%9d%97%bf%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%98%f0%9d%98%83%f0%9d%97%bc%f0%9d%97%bf%f0%9d%97%ae-%f0%9d%97%ba%f0%9d%97%b2/",
    "date": "2026-05-05T14:26:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -187,7 +199,8 @@
   },
   {
    "id": "bf91089dce7e5035",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/na-feira-do-livro-de-evora-nuno-vilaranda-alertou-mais-novos-para-o-valor-da-seguranca-na-estrada/",
    "date": "2026-05-05T14:35:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -204,7 +217,8 @@
   },
   {
    "id": "91200805188768f2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/gabriel-pereira-em-destaque-na-feira-do-livro/",
    "date": "2026-05-05T15:04:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -220,7 +234,8 @@
   },
   {
    "id": "c362a873aeb44139",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/marcantonio-del-carlo-apresentou-contos-na-feira-do-livro-de-evora/",
    "date": "2026-05-05T15:12:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -236,7 +251,8 @@
   },
   {
    "id": "1931f84d474976c6",
-   "title_held": true,
+   "title": "Literatura, música e debate marcam mais um dia da Feira do Livro de Évora",
+   "url": "https://www.cm-evora.pt/literatura-musica-e-debate-marcam-mais-um-dia-da-feira-do-livro-de-evora/",
    "date": "2026-05-05T20:23:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -252,7 +268,8 @@
   },
   {
    "id": "8f4c4b8627c9aedb",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-participa-nas-comemoracoes-dos-110-anos-da-caixa-de-credito-agricola-mutuo-da-costa-azul/",
    "date": "2026-05-06T08:25:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -269,7 +286,8 @@
   },
   {
    "id": "0ae3b9406e5d8162",
-   "title_held": true,
+   "title": "𝗠𝗮𝗻𝗵𝗮̃ 𝗻𝗮 𝗙𝗲𝗶𝗿𝗮 𝗱𝗼 𝗟𝗶𝘃𝗿𝗼, 𝗔𝘁𝗶𝘃𝗶𝗱𝗮𝗱𝗲𝘀 𝗱𝗶𝗻𝗮𝗺𝗶𝘇𝗮𝗺 𝗼 𝗾𝘂𝗶𝗻𝘁𝗼 𝗱𝗶𝗮 𝗱𝗲𝘀𝘁𝗲 𝗰𝗲𝗿𝘁𝗮𝗺𝗲 𝗹𝗶𝘁𝗲𝗿𝗮́𝗿𝗶𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a0%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%b5%f0%9d%97%ae%cc%83-%f0%9d%97%bb%f0%9d%97%ae-%f0%9d%97%99%f0%9d%97%b2%f0%9d%97%b6%f0%9d%97%bf%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%bc-%f0%9d%97%9f/",
    "date": "2026-05-06T15:07:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -283,7 +301,8 @@
   },
   {
    "id": "0d660abdb267e003",
-   "title_held": true,
+   "title": "CCDR Alentejo participa no arranque do projeto europeu COMPiTE para reforçar a transição energética na EuroAAA",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-participa-no-arranque-do-projeto-europeu-compite-para-reforcar-a-transicao-energetica-na-euroaaa/",
    "date": "2026-05-06T15:37:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -300,7 +319,8 @@
   },
   {
    "id": "c127f8e1b003dafd",
-   "title_held": true,
+   "title": "𝗣𝗿𝗲́𝗺𝗶𝗼 𝗟𝗲𝗶𝘁𝗼𝗿+ 𝗥𝗕𝗘𝘃",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a3%f0%9d%97%bf%f0%9d%97%b2%f0%9d%97%ba%f0%9d%97%b6%f0%9d%97%bc-%f0%9d%97%9f%f0%9d%97%b2%f0%9d%97%b6%f0%9d%98%81%f0%9d%97%bc%f0%9d%97%bf-%f0%9d%97%a5%f0%9d%97%95%f0%9d%97%98/",
    "date": "2026-05-06T15:56:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -314,7 +334,8 @@
   },
   {
    "id": "3edc18e7ec24c3d2",
-   "title_held": true,
+   "title": "𝗠𝗲𝘀𝗮 𝗿𝗲𝗱𝗼𝗻𝗱𝗮 𝗲𝘃𝗼𝗰𝗼𝘂 𝗼 𝗹𝗲𝗴𝗮𝗱𝗼 𝗱𝗲 𝗦𝗲𝘃𝗲𝗿𝗶𝗺 𝗱𝗲 𝗙𝗮𝗿𝗶𝗮 𝗻𝗮 𝗙𝗲𝗶𝗿𝗮 𝗱𝗼 𝗟𝗶𝘃𝗿𝗼 𝗱𝗲 𝗘́𝘃𝗼𝗿𝗮",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a0%f0%9d%97%b2%f0%9d%98%80%f0%9d%97%ae-%f0%9d%97%bf%f0%9d%97%b2%f0%9d%97%b1%f0%9d%97%bc%f0%9d%97%bb%f0%9d%97%b1%f0%9d%97%ae-%f0%9d%97%b2%f0%9d%98%83%f0%9d%97%bc%f0%9d%97%b0%f0%9d%97%bc/",
    "date": "2026-05-06T16:17:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -328,7 +349,8 @@
   },
   {
    "id": "fbb4aa2fb34979ba",
-   "title_held": true,
+   "title": "Dia da Europa assinalado em Évora com debate",
+   "url": "https://www.cm-evora.pt/dia-da-europa-assinalado-em-evora-com-debate/",
    "date": "2026-05-07T07:00:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -342,7 +364,8 @@
   },
   {
    "id": "8a4307c9b97803f7",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/agrupamento-de-escolas-andre-de-gouveia-hasteou-bandeira-da-etica/",
    "date": "2026-05-07T07:28:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -356,7 +379,8 @@
   },
   {
    "id": "0ff1f4fba22fd9bf",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/as-bruxas-de-evora-estiveram-na-biblioteca/",
    "date": "2026-05-07T09:04:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -370,7 +394,8 @@
   },
   {
    "id": "4dfbb78f45718df7",
-   "title_held": true,
+   "title": "𝗢 𝗳𝗶𝗺 𝗱𝗼 𝗱𝗶𝗮 𝗱𝗲 𝗼𝗻𝘁𝗲𝗺, 𝟲 𝗱𝗲 𝗺𝗮𝗶𝗼, 𝗳𝗼𝗶 𝗮𝘀𝘀𝗶𝗻𝗮𝗹𝗮𝗱𝗼 𝗽𝗼𝗿 𝘃𝗮́𝗿𝗶𝗼𝘀 𝗺𝗼𝗺𝗲𝗻𝘁𝗼𝘀 𝗱𝗲 𝗰𝘂𝗹𝘁𝘂𝗿𝗮, 𝘁𝗿𝗮𝗱𝗶𝗰̧𝗮̃𝗼 𝗲 𝗮𝗻𝗶𝗺𝗮𝗰̧𝗮̃𝗼.",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a2-%f0%9d%97%b3%f0%9d%97%b6%f0%9d%97%ba-%f0%9d%97%b1%f0%9d%97%bc-%f0%9d%97%b1%f0%9d%97%b6%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%bc%f0%9d%97%bb%f0%9d%98%81%f0%9d%97%b2%f0%9d%97%ba/",
    "date": "2026-05-07T09:24:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -384,7 +409,8 @@
   },
   {
    "id": "68caefc31ce45b55",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/municipios-dao-a-cara-e-sao-solucao-mas-falta-lhes-o-suporte-relembra-carlos-zorrinho/",
    "date": "2026-05-07T09:56:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -400,7 +426,8 @@
   },
   {
    "id": "b9d4c31cf36d4b7f",
-   "title_held": true,
+   "title": "𝗙𝗘𝗜𝗥𝗔 𝗗𝗢 𝗟𝗜𝗩𝗥𝗢 𝗗𝗘 𝗘́𝗩𝗢𝗥𝗔 𝗖𝗢𝗠 𝗠𝗔𝗡𝗛𝗔̃𝗦 𝗗𝗘𝗗𝗜𝗖𝗔𝗗𝗔𝗦 𝗔𝗢𝗦 𝗠𝗔𝗜𝗦 𝗡𝗢𝗩𝗢𝗦",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%99%f0%9d%97%98%f0%9d%97%9c%f0%9d%97%a5%f0%9d%97%94-%f0%9d%97%97%f0%9d%97%a2-%f0%9d%97%9f%f0%9d%97%9c%f0%9d%97%a9%f0%9d%97%a5%f0%9d%97%a2-%f0%9d%97%97%f0%9d%97%98-%f0%9d%97%98/",
    "date": "2026-05-07T12:01:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -414,7 +441,8 @@
   },
   {
    "id": "9494d2a21a80a145",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/entre-carris-e-palavras-comboio-literario-chega-a-feira-do-livro-de-evora/",
    "date": "2026-05-07T12:26:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -430,7 +458,8 @@
   },
   {
    "id": "ee2cd6ee37663c47",
-   "title_held": true,
+   "title": "𝗔𝗡𝗗𝗥𝗘́ 𝗗𝗘 𝗚𝗢𝗨𝗩𝗘𝗜𝗔 𝗙𝗢𝗜 𝗧𝗘𝗠𝗔 𝗗𝗘 𝗖𝗢𝗡𝗩𝗘𝗥𝗦𝗔 𝗡𝗔 𝗙𝗘𝗜𝗥𝗔 𝗗𝗢 𝗟𝗜𝗩𝗥𝗢",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%97%f0%9d%97%a5%f0%9d%97%98-%f0%9d%97%97%f0%9d%97%98-%f0%9d%97%9a%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%a9%f0%9d%97%98%f0%9d%97%9c%f0%9d%97%94-%f0%9d%97%99/",
    "date": "2026-05-07T15:53:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -444,7 +473,8 @@
   },
   {
    "id": "8197aed417555a03",
-   "title_held": true,
+   "title": "𝗣𝗮𝘁𝗿𝗶𝗰𝗶𝗮 𝗥𝗲𝗶𝘀 𝗮𝗽𝗿𝗲𝘀𝗲𝗻𝘁𝗼𝘂 “𝗢 𝗹𝘂𝗴𝗮𝗿 𝗱𝗲 𝗜𝗻𝗰𝗲𝗿𝘁𝗲𝘇𝗮” 𝗻𝗮 𝗙𝗲𝗶𝗿𝗮 𝗱𝗼 𝗟𝗶𝘃𝗿𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a3%f0%9d%97%ae%f0%9d%98%81%f0%9d%97%bf%f0%9d%97%b6%f0%9d%97%b0%f0%9d%97%b6%f0%9d%97%ae-%f0%9d%97%a5%f0%9d%97%b2%f0%9d%97%b6%f0%9d%98%80-%f0%9d%97%ae%f0%9d%97%bd%f0%9d%97%bf%f0%9d%97%b2/",
    "date": "2026-05-07T20:58:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -458,7 +488,8 @@
   },
   {
    "id": "bdf6a0aef881b510",
-   "title_held": true,
+   "title": "CCDR Alentejo entrega Título Digital de Instalação ao projeto GalpH2Park",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-entrega-titulo-digital-de-instalacao-ao-projeto-galph2park/",
    "date": "2026-05-08T08:47:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -476,7 +507,8 @@
   },
   {
    "id": "ebfd632f26124e24",
-   "title_held": true,
+   "title": "“Só se Estraga uma Casa” encheu Praça de Giraldo",
+   "url": "https://www.cm-evora.pt/so-se-estraga-uma-casa-encheu-praca-de-giraldo/",
    "date": "2026-05-08T10:38:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -490,7 +522,8 @@
   },
   {
    "id": "3f33176e358f3cd4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-defendeu-uma-uniao-de-defesa-pela-paz-no-dia-da-europa/",
    "date": "2026-05-08T10:49:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -504,7 +537,8 @@
   },
   {
    "id": "ba1c1272b09c9ce5",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/feira-do-livro-de-evora-2026-mesa-redonda-dedicada-ao-professor-manuel-ferreira-patricio/",
    "date": "2026-05-08T15:20:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -520,7 +554,8 @@
   },
   {
    "id": "acdc680fbc0897cc",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/na-feira-do-livro-de-evora-alexandra-santos-rosa-apresentou-o-livro-chaparim-quer-comer-a-lua/",
    "date": "2026-05-08T15:26:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -536,7 +571,8 @@
   },
   {
    "id": "49dfdcf05ba8ae98",
-   "title_held": true,
+   "title": "«E EM VEZ DO MEDO?",
+   "url": "https://www.cm-evora.pt/e-em-vez-do-medo-a-coragem-dos-lusiadas-na-feira-do-livro-de-evora/",
    "date": "2026-05-08T15:36:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -552,7 +588,8 @@
   },
   {
    "id": "3995382c70b0cc93",
-   "title_held": true,
+   "title": "𝗙𝗲𝗶𝗿𝗮 𝗱𝗼 𝗟𝗶𝘃𝗿𝗼: 𝗣𝗲𝗱𝗿𝗼 𝗱𝗼𝘀 𝗦𝗮𝗻𝘁𝗼𝘀 𝗮𝗽𝗿𝗲𝘀𝗲𝗻𝘁𝗼𝘂 (𝗥𝗲)𝗖𝗼𝗺𝗲𝗰̧𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%99%f0%9d%97%b2%f0%9d%97%b6%f0%9d%97%bf%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%bc-%f0%9d%97%9f%f0%9d%97%b6%f0%9d%98%83%f0%9d%97%bf%f0%9d%97%bc-%f0%9d%97%a3%f0%9d%97%b2%f0%9d%97%b1%f0%9d%97%bf/",
    "date": "2026-05-08T19:43:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -566,7 +603,8 @@
   },
   {
    "id": "c19583dd72164127",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-revisitada-martim-sousa-tavares-fez-visita-guiada-e-promoveu-conversa-na-feira-do-livro/",
    "date": "2026-05-08T20:25:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -582,7 +620,8 @@
   },
   {
    "id": "b35d856aad5a2acf",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/jorge-araujo-apresentou-livro-que-explica-as-alteracoes-climaticas-aos-mais-novos/",
    "date": "2026-05-08T21:00:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -598,7 +637,8 @@
   },
   {
    "id": "04d9568c35897047",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-assinala-hoje-o-dia-mundial-da-cruz-vermelha-e-do-crescente-vermelho/",
    "date": "2026-05-08T21:58:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -612,7 +652,8 @@
   },
   {
    "id": "7eaa5a9328ad0567",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/dicionario-de-linguagem-popular-do-alentejo-apresentado-no-ultimo-dia-da-feira-do-livro/",
    "date": "2026-05-09T11:58:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -628,7 +669,8 @@
   },
   {
    "id": "db8981c7b863e81b",
-   "title_held": true,
+   "title": "Évora entrou no mapa dos grandes eventos literários nacionais",
+   "url": "https://www.cm-evora.pt/evora-entrou-no-mapa-dos-grandes-eventos-literarios-nacionais/",
    "date": "2026-05-09T18:50:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -642,7 +684,8 @@
   },
   {
    "id": "c54656504b18ccfc",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/showcase-de-luisa-sobral-encerrou-programa-de-espetaculos-da-feira-do-livro/",
    "date": "2026-05-09T20:52:16.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -658,7 +701,8 @@
   },
   {
    "id": "288752dc499470fb",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-felicita-o-clube-de-rugby-de-evora/",
    "date": "2026-05-10T05:34:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -674,7 +718,8 @@
   },
   {
    "id": "637ec5374bc1fe7f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-assinala-o-dia-nacional-da-pessoa-com-deficiencia-intelectual/",
    "date": "2026-05-10T21:23:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

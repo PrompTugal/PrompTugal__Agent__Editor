@@ -3,11 +3,11 @@
  "week": "2026-W01",
  "count": 8,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "f935964205aa3e91",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2025-12-29T10:28:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -27,7 +27,7 @@
   },
   {
    "id": "5ec049baabab7e01",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2025-12-29T11:41:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -48,7 +48,7 @@
   },
   {
    "id": "9745fcd8be2db3db",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2025-12-29T12:46:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -64,7 +64,8 @@
   },
   {
    "id": "a1749cc887eb9c07",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2025/12/aviso-procedimento-concursal-2-tecnicos-superiores-para-a-unidade-de-servicos-juridicos-e-de-apoio-a-administracao-local-usjaal/",
    "date": "2025-12-29T18:33:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -78,7 +79,7 @@
   },
   {
    "id": "681aa8f11e29c025",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2025-12-30T09:00:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -103,7 +104,8 @@
   },
   {
    "id": "399b17b98e3fdce4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2025/12/ccdr-lvt-lanca-podcast-que-da-voz-as-conversas-do-lvt-inova-talks/",
    "date": "2025-12-30T12:10:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -120,7 +122,7 @@
   },
   {
    "id": "6b37c1fa245b9567",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2025-12-30T13:37:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -139,7 +141,8 @@
   },
   {
    "id": "c76fee962176b349",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/01/ccdr-lvt-divulga-novo-boletim-informativo-com-dados-atualizados-sobre-a-regiao-de-lisboa-e-vale-do-tejo/",
    "date": "2026-01-02T20:28:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",

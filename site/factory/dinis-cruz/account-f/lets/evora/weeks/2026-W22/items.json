@@ -3,11 +3,12 @@
  "week": "2026-W22",
  "count": 23,
  "tech": 2,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "f44346a3644b2120",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 28 de maio de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-28-de-maio-de-2026/",
    "date": "2026-05-25T11:16:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "cdbae4afc8c324ed",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/arena-devora-recebe-concerto-reerguer-alcacer/",
    "date": "2026-05-25T15:22:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "d0c3261fdfd4c2af",
-   "title_held": true,
+   "title": "2ª Edição da Feira da Saúde, na Arena de Évora",
+   "url": "https://www.cm-evora.pt/2a-edicao-da-feira-da-saude-na-arena-de-evora/",
    "date": "2026-05-25T15:52:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -53,7 +56,8 @@
   },
   {
    "id": "41a173f7d7096037",
-   "title_held": true,
+   "title": "Câmara de Évora homenageia campeãs nacionais de Basquetebol",
+   "url": "https://www.cm-evora.pt/camara-de-evora-homenageia-campeas-nacionais-de-basquetebol/",
    "date": "2026-05-25T17:20:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -69,7 +73,8 @@
   },
   {
    "id": "e97f232e9a6131b9",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/5a-itinerancia-da-unidade-especial-de-recolha-de-residuos-perigosos-chega-a-evora/",
    "date": "2026-05-26T10:00:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -85,7 +90,8 @@
   },
   {
    "id": "878cf4227122417b",
-   "title_held": true,
+   "title": "Executivo eborense valoriza talento dos utentes do Centro de Convívio",
+   "url": "https://www.cm-evora.pt/executivo-eborense-valoriza-talento-dos-utentes-do-centro-de-convivio/",
    "date": "2026-05-26T11:13:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -99,7 +105,8 @@
   },
   {
    "id": "6ca45ade11f8a94c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/fileira-dos-frutos-secos-reunida-em-evora/",
    "date": "2026-05-26T11:34:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -113,7 +120,8 @@
   },
   {
    "id": "e362c8e9282f3f76",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/roda-exposicao-de-fotografia-de-fatima-pinheiro-na-igreja-de-sao-vicente/",
    "date": "2026-05-26T11:42:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -129,7 +137,8 @@
   },
   {
    "id": "24ab059c2d234ca9",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/v-meeting-cidade-de-evora-vi-memorial-ricardo-ribeiro/",
    "date": "2026-05-26T12:10:16.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -143,7 +152,8 @@
   },
   {
    "id": "4a693b91f1f41d0b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/projeto-do-bairro-comercial-digital-de-evora-continua-a-avancar/",
    "date": "2026-05-26T12:30:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -159,7 +169,8 @@
   },
   {
    "id": "f186f11acb8520b4",
-   "title_held": true,
+   "title": "Câmara de Évora melhora procedimentos de gestão urbanística: Lançada a 2.ª fase da plataforma ePaper",
+   "url": "https://www.cm-evora.pt/camara-de-evora-melhora-procedimentos-de-gestao-urbanistica-lancada-a-2-a-fase-da-plataforma-epaper-atendimento-online/",
    "date": "2026-05-26T19:03:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -176,7 +187,8 @@
   },
   {
    "id": "4a1a79e97729d12d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-e-oulu-estreitam-relacoes-culturais-entre-capitais-europeias-da-cultura/",
    "date": "2026-05-27T13:37:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -192,7 +204,8 @@
   },
   {
    "id": "26549c0b2d531f29",
-   "title_held": true,
+   "title": "Feira da Saúde estimulou seniores eborenses a uma maior qualidade de vida",
+   "url": "https://www.cm-evora.pt/feira-da-saude-estimulou-seniores-eborenses-a-uma-maior-qualidade-de-vida/",
    "date": "2026-05-28T11:19:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -208,7 +221,8 @@
   },
   {
    "id": "0abf52559ee09bc1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/a-epoca-balnear-nas-piscinas-municipais-abre-a-3-de-junho/",
    "date": "2026-05-28T12:00:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -224,7 +238,8 @@
   },
   {
    "id": "423dbdfd4a2d6e8e",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-marca-presenca-no-xviii-congresso-internacional-de-cidades-educadoras-em-granollers/",
    "date": "2026-05-28T14:09:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -240,7 +255,8 @@
   },
   {
    "id": "965ed557ab897a7a",
-   "title_held": true,
+   "title": "COMUNICADO",
+   "url": "https://www.cm-evora.pt/comunicado-2/",
    "date": "2026-05-29T09:43:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -254,7 +270,8 @@
   },
   {
    "id": "50d2ab38cb66057e",
-   "title_held": true,
+   "title": "Dia Mundial da Bicicleta",
+   "url": "https://www.cm-evora.pt/dia-mundial-da-bicicleta/",
    "date": "2026-05-29T10:47:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -270,7 +287,8 @@
   },
   {
    "id": "5f1bedaa65e10be5",
-   "title_held": true,
+   "title": "Em reunião pública de Câmara de 28 de maio de 2026: Aprovado o projeto da segunda fase da reabilitação do Rossio de S. Brás no valor de 3 milhões e 335 mil euros",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-camara-de-28-de-maio-de-2026-aprovado-o-projeto-da-segunda-fase-da-reabilitacao-do-rossio-de-s-bras-no-valor-de-3-milhoes-335-mil-euros/",
    "date": "2026-05-29T10:57:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -286,7 +304,8 @@
   },
   {
    "id": "1d7bfadffc8ba6bf",
-   "title_held": true,
+   "title": "Programa “Okupa-te” | Verão 2026",
+   "url": "https://www.cm-evora.pt/programa-okupa-te-verao-2026/",
    "date": "2026-05-29T14:02:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -300,7 +319,8 @@
   },
   {
    "id": "1ab1bc36bb2def75",
-   "title_held": true,
+   "title": "CCDR Alentejo participa em iniciativa sobre o impacto do melhoramento de plantas na produtividade da agricultura",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-participa-em-iniciativa-sobre-o-impacto-do-melhoramento-de-plantas-na-produtividade-da-agricultura/",
    "date": "2026-05-29T15:20:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -318,7 +338,8 @@
   },
   {
    "id": "4f11fb8d5d6d2e9d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-reune-em-articulacao-institucional-para-acompanhar-ciclo-de-desenvolvimento-industrial-de-sines/",
    "date": "2026-05-29T16:06:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -335,7 +356,8 @@
   },
   {
    "id": "1dc0f5ddb6623aee",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-acolhe-cerimonia-de-tomada-de-posse-da-ordem-dos-engenheiros-tecnicos/",
    "date": "2026-05-30T15:23:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -349,7 +371,8 @@
   },
   {
    "id": "b342bff6095b4c76",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/caminhada-da-vizinhanca-uniu-bacelo-e-canaviais-nas-celebracoes-do-dia-europeu-do-vizinho/",
    "date": "2026-05-31T14:07:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

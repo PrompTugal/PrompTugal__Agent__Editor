@@ -3,11 +3,12 @@
  "week": "2026-W16",
  "count": 2,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "0b9f260e413a5817",
-   "title_held": true,
+   "title": "Casa Cor de Rosa do IPC acolhe espaço do VOLUNTAS",
+   "url": "https://www.ipc.pt/artigos/casa-cor-de-rosa-do-ipc-acolhe-espaco-do-voluntas-gabinete-de-voluntariado/",
    "date": "2026-04-15T16:17:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "f7740905ddf71b10",
-   "title_held": true,
+   "title": "Job Summit aproxima mais de 500 estudantes do tecido empresarial em edição de sucesso",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-aproxima-mais-de-500-estudantes-do-tecido-empresarial-em-edicao-de-sucesso-do-job-summit/",
    "date": "2026-04-15T18:05:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

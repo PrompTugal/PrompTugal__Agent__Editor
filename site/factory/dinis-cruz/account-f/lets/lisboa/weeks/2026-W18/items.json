@@ -3,11 +3,11 @@
  "week": "2026-W18",
  "count": 22,
  "tech": 8,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "468e28aeea60c5d7",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -27,7 +27,7 @@
   },
   {
    "id": "fde49d53678a6d10",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -44,7 +44,7 @@
   },
   {
    "id": "0791bbd3a301ce2c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-27T08:16:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -66,7 +66,8 @@
   },
   {
    "id": "2d2593abdd28d7e6",
-   "title_held": true,
+   "title": "12.º Encontro da Rede dos ODS na RLVT reuniu mais de 30 parceiros e definiu novos passos para a Agenda 2030",
+   "url": "https://www.ccdr-lvt.pt/2026/04/12-o-encontro-da-rede-dos-ods-na-rlvt-reuniu-mais-de-30-parceiros-e-definiu-novos-passos-para-a-agenda-2030/",
    "date": "2026-04-27T10:17:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -83,7 +84,7 @@
   },
   {
    "id": "3b907cbe184a0acf",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-27T11:49:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -106,7 +107,7 @@
   },
   {
    "id": "bff6a30f5eaba5e4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-27T17:00:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -126,7 +127,7 @@
   },
   {
    "id": "9f4a62d15b6ceefd",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-28T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -148,7 +149,7 @@
   },
   {
    "id": "8a1ce99c8549b1de",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-28T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -166,7 +167,7 @@
   },
   {
    "id": "ae9ab8b260080b41",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-28T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -185,7 +186,7 @@
   },
   {
    "id": "6a7533b34a258ce6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-28T16:32:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -207,7 +208,7 @@
   },
   {
    "id": "840341881cde03d9",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-28T23:27:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -226,7 +227,7 @@
   },
   {
    "id": "97ebf0d727bd7bb8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -243,7 +244,7 @@
   },
   {
    "id": "d771754e43cf4e33",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-29T10:41:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -266,7 +267,8 @@
   },
   {
    "id": "62bada7159d29aee",
-   "title_held": true,
+   "title": "PRR lança aviso de 20 milhões para modernização da agricultura afetada por intempéries",
+   "url": "https://www.ccdr-lvt.pt/2026/04/prr-lanca-aviso-de-20-milhoes-para-modernizacao-da-agricultura-afetada-por-intemperies/",
    "date": "2026-04-29T17:03:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -283,7 +285,7 @@
   },
   {
    "id": "a68189bf6fba6324",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-30T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -300,7 +302,7 @@
   },
   {
    "id": "1a4072403a0fdd49",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-30T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -320,7 +322,7 @@
   },
   {
    "id": "87aa871f9af82c8c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-30T11:42:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -341,7 +343,7 @@
   },
   {
    "id": "bb8a00e2249e664a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-30T11:45:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -364,7 +366,7 @@
   },
   {
    "id": "556dbc4bf0ecb269",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-30T13:42:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -385,7 +387,7 @@
   },
   {
    "id": "60ba0897f78c6655",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-30T15:28:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -404,7 +406,7 @@
   },
   {
    "id": "22a6a57fc9df5893",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-30T23:31:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -424,7 +426,8 @@
   },
   {
    "id": "5dc31002474350e7",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/05/ccdr-lvt-presente-em-apresentacao-do-barometro-da-qualidade-que-revela-forcas-e-desafios-da-regiao-de-lisboa/",
    "date": "2026-05-01T17:52:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",

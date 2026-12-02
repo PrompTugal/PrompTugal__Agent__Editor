@@ -3,11 +3,12 @@
  "week": "2026-W15",
  "count": 13,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "8888a4559d200278",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/arena-desportiva-esta-de-regresso/",
    "date": "2026-04-07T09:47:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "2e60dbd13e3a0251",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/clube-de-rugby-de-evora-inaugurou-nova-sede-no-complexo-desportivo/",
    "date": "2026-04-07T19:23:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -35,7 +37,8 @@
   },
   {
    "id": "6bc6135a8f5388bc",
-   "title_held": true,
+   "title": "FEIRA DO LIVRO DE ÉVORA VAI EVOLUIR PARA FESTIVAL LITERÁRIO EM 2027",
+   "url": "https://www.cm-evora.pt/feira-do-livro-de-evora-vai-evoluir-para-festival-literario-em-2027/",
    "date": "2026-04-08T15:43:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -51,7 +54,8 @@
   },
   {
    "id": "8ac9b50ae736f8a6",
-   "title_held": true,
+   "title": "Presidente da Câmara de Évora recebe homólogo da Guarda",
+   "url": "https://www.cm-evora.pt/presidente-da-camara-de-evora-recebe-homologo-da-guarda/",
    "date": "2026-04-09T11:42:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -67,7 +71,8 @@
   },
   {
    "id": "e1c9cdf1882384c3",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/25-de-abril-evora-celebra-50-anos-de-poder-local-democratico/",
    "date": "2026-04-09T13:49:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -81,7 +86,8 @@
   },
   {
    "id": "9b70853a170bc3eb",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/cinquentenario-da-constituicao-da-republica-portuguesa-assinalado-pelo-tribunal-da-relacao-de-evora/",
    "date": "2026-04-09T15:17:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -95,7 +101,8 @@
   },
   {
    "id": "2baeddab566ac433",
-   "title_held": true,
+   "title": "Évora é, por estes dias, a capital nacional da gastronomia",
+   "url": "https://www.cm-evora.pt/evora-e-por-estes-dias-a-capital-nacional-da-gastronomia/",
    "date": "2026-04-10T09:12:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -109,7 +116,8 @@
   },
   {
    "id": "3bf98a7d64457de6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebe-ministro-da-agricultura-e-mar-no-ambito-do-terra-e-mar-2026/",
    "date": "2026-04-10T21:34:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -127,7 +135,8 @@
   },
   {
    "id": "87a4bae25be0b890",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-celebra-gastronomia-com-a-comunidade-no-arranque-da-gala-repsol/",
    "date": "2026-04-10T23:17:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -141,7 +150,8 @@
   },
   {
    "id": "de46c3d2759655af",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-vibrou-com-os-bandidos-do-cante/",
    "date": "2026-04-10T23:46:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -155,7 +165,8 @@
   },
   {
    "id": "8e302cf2832a899f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-promove-sabores-locais-em-demonstracao-gastronomica-no-ambito-da-gala-dos-sois-repsol/",
    "date": "2026-04-11T11:49:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -169,7 +180,8 @@
   },
   {
    "id": "da8216d92a3112be",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/palacio-de-d-manuel-recebe-atividades-para-familias-no-ambito-do-sois-guia-repsol/",
    "date": "2026-04-11T12:36:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -183,7 +195,8 @@
   },
   {
    "id": "1d1b912010d17e7f",
-   "title_held": true,
+   "title": "𝗙𝗶𝗴𝗵𝘁𝗶𝗻𝗴 𝗦𝗽𝗶𝗿𝗶𝘁 𝟭𝟮 𝗻𝗮 𝗔𝗿𝗲𝗻𝗮 𝗱𝗲 𝗘́𝘃𝗼𝗿𝗮",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%99%f0%9d%97%b6%f0%9d%97%b4%f0%9d%97%b5%f0%9d%98%81%f0%9d%97%b6%f0%9d%97%bb%f0%9d%97%b4-%f0%9d%97%a6%f0%9d%97%bd%f0%9d%97%b6%f0%9d%97%bf%f0%9d%97%b6%f0%9d%98%81-%f0%9d%9f%ad%f0%9d%9f%ae/",
    "date": "2026-04-12T15:34:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

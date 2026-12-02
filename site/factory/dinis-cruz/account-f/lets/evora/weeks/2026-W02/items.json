@@ -3,11 +3,12 @@
  "week": "2026-W02",
  "count": 10,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "248fd898de707b2f",
-   "title_held": true,
+   "title": "OCS Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/ocs-regiao-alentejo-aniversarios-janeiro-2026/",
    "date": "2026-01-05T10:08:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -22,7 +23,8 @@
   },
   {
    "id": "397cf70cb6498586",
-   "title_held": true,
+   "title": "𝗡𝗮𝘁𝗮𝗹 𝗻𝗼 𝗔𝗹𝘁𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a1%f0%9d%97%ae%f0%9d%98%81%f0%9d%97%ae%f0%9d%97%b9-%f0%9d%97%bb%f0%9d%97%bc-%f0%9d%97%94%f0%9d%97%b9%f0%9d%98%81%f0%9d%97%bc/",
    "date": "2026-01-05T16:00:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -36,7 +38,8 @@
   },
   {
    "id": "da7c40afd15f27bb",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/cantos-de-janeiras-ouviram-se-em-evora/",
    "date": "2026-01-06T12:48:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -50,7 +53,8 @@
   },
   {
    "id": "44b18a906bb37319",
-   "title_held": true,
+   "title": "Certificados do concurso “Árvores de Natal Recicladas 2025” já entregues",
+   "url": "https://www.cm-evora.pt/certificados-do-concurso-arvores-de-natal-recicladas-2025-ja-entregues/",
    "date": "2026-01-06T16:45:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -66,7 +70,8 @@
   },
   {
    "id": "92e951a49a6c4fdb",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/dia-internacional-da-dieta-mediterranica-novo-reconhecimento-novo-marco/",
    "date": "2026-01-06T16:46:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -81,7 +86,8 @@
   },
   {
    "id": "b0014822366069f9",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/alunos-da-eb-1-de-s-mamede-vieram-cantar-as-janeiras-aos-pacos-do-concelho/",
    "date": "2026-01-06T16:48:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -97,7 +103,8 @@
   },
   {
    "id": "572181b87eb6e81f",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 8 de janeiro",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-8-de-janeiro/",
    "date": "2026-01-07T10:32:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -113,7 +120,8 @@
   },
   {
    "id": "4959e1ebb91c3f59",
-   "title_held": true,
+   "title": "CCDR Alentejo promove sessão de esclarecimento sobre ordenamento do território e urbanismo",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promove-sessao-de-esclarecimento-sobre-ordenamento-do-territorio-e-urbanismo/",
    "date": "2026-01-07T16:11:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -130,7 +138,8 @@
   },
   {
    "id": "94f0ab283d616400",
-   "title_held": true,
+   "title": "Estado cumpre no território: CCDR Alentejo concretiza apoio aos agricultores afetados pelos incêndios de 2025",
+   "url": "https://www.ccdr-a.gov.pt/estado-cumpre-no-territorio-ccdr-alentejo-concretiza-apoio-aos-agricultores-afetados-pelos-incendios-de-2025/",
    "date": "2026-01-09T09:56:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -147,7 +156,8 @@
   },
   {
    "id": "b1c04eb74a91ec87",
-   "title_held": true,
+   "title": "Principais assuntos tratados na reunião pública de Câmara de 8 de janeiro: Évora acolhe importante cerimónia militar pública no dia 16 de janeiro",
+   "url": "https://www.cm-evora.pt/principais-assuntos-tratados-na-reuniao-publica-de-camara-de-8-de-janeiro-evora-acolhe-importante-cerimonia-militar-publica-no-dia-16-de-janeiro/",
    "date": "2026-01-09T12:03:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

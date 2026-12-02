@@ -3,11 +3,11 @@
  "week": "2026-W26",
  "count": 24,
  "tech": 3,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "c8845872b70f229a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -26,7 +26,7 @@
   },
   {
    "id": "7bab24073713e40d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -49,7 +49,7 @@
   },
   {
    "id": "33e6559a696c6bf0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-22T11:23:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -69,7 +69,7 @@
   },
   {
    "id": "6b1a7a86049d91b6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-22T15:18:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -89,7 +89,8 @@
   },
   {
    "id": "8f0e8d6d2f1ae9e4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/reserva-natural-do-paul-do-boquilobo-assinala-46-o-aniversario-com-semana-aberta/",
    "date": "2026-06-22T20:09:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -103,7 +104,7 @@
   },
   {
    "id": "3b459b1e0e826a1d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-23T10:57:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -129,7 +130,7 @@
   },
   {
    "id": "8fdc4264f17ee88a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-23T10:59:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -148,7 +149,8 @@
   },
   {
    "id": "fd46ec3e9d914baa",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-de-recrutamento-por-mobilidade-1-tecnico-superior-para-a-unidade-de-ambiente-conservacao-da-natureza-e-biodiversidade-uacnb-oe202606-1211/",
    "date": "2026-06-23T16:57:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -167,7 +169,7 @@
   },
   {
    "id": "3acf5387cfc2ff5b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -187,7 +189,7 @@
   },
   {
    "id": "a83ba0c704dcbe9a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -206,7 +208,7 @@
   },
   {
    "id": "9eb1909930ee8616",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -224,7 +226,7 @@
   },
   {
    "id": "df615d7047c16dbd",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-24T09:30:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -246,7 +248,7 @@
   },
   {
    "id": "4662df0c8d993a9e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-24T13:50:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -265,7 +267,7 @@
   },
   {
    "id": "9feff35ab7a87be2",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-25T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -281,7 +283,7 @@
   },
   {
    "id": "545b2d7e896a727b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-25T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -302,7 +304,7 @@
   },
   {
    "id": "5f05dc11315769e8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-25T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -318,7 +320,7 @@
   },
   {
    "id": "a196c03acd02a473",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-25T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -339,7 +341,7 @@
   },
   {
    "id": "bb233a6f688d1bfd",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-25T09:00:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -360,7 +362,7 @@
   },
   {
    "id": "710d8b118c31fc61",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -380,7 +382,7 @@
   },
   {
    "id": "9153207addb5bfc3",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -395,7 +397,7 @@
   },
   {
    "id": "ed2b1ad1ebcbfe8d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -413,7 +415,8 @@
   },
   {
    "id": "b439644d7962a5de",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-desbloqueia-entrada-em-exploracao-plena-da-barragem-de-alvorninha/",
    "date": "2026-06-26T11:23:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -429,7 +432,7 @@
   },
   {
    "id": "3c64ca256c4cb0f0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -451,7 +454,7 @@
   },
   {
    "id": "ed34b1f5a19b4b2f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-28T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

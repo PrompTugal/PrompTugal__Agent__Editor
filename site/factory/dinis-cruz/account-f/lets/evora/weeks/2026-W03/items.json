@@ -3,11 +3,12 @@
  "week": "2026-W03",
  "count": 7,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "30ca53b30e384102",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/conselho-local-de-acao-social-de-evora-empenhado-na-protecao-dos-mais-vulneraveis/",
    "date": "2026-01-15T10:59:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "a2f055927517413b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-prepara-se-para-receber-uma-grande-cerimonia-de-juramento-de-bandeira-do-exercito/",
    "date": "2026-01-15T15:52:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -35,7 +37,8 @@
   },
   {
    "id": "e69cd3c8f92090f7",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/conferencia-as-mulheres-rurais-na-reforma-agraria/",
    "date": "2026-01-16T10:41:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -50,7 +53,8 @@
   },
   {
    "id": "b49d185739301d2b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-i-p-reune-os-47-municipios-da-regiao-em-sessao-de-esclarecimento-sobre-ordenamento-do-territorio-e-urbanismo/",
    "date": "2026-01-16T13:46:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -67,7 +71,8 @@
   },
   {
    "id": "f2bf0853a8e8c4b4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/jovens-militares-juram-bandeira-em-evora/",
    "date": "2026-01-16T19:58:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -81,7 +86,8 @@
   },
   {
    "id": "6928f1775db34107",
-   "title_held": true,
+   "title": "Terceiro mandato à frente da AAUE",
+   "url": "https://www.cm-evora.pt/terceiro-mandato-a-frente-da-aaue/",
    "date": "2026-01-16T21:10:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -95,7 +101,8 @@
   },
   {
    "id": "da2caa4664e5c74c",
-   "title_held": true,
+   "title": "Comboios vão circular na nova linha ferroviária Sines/Évora/Elvas já em 2027",
+   "url": "https://www.cm-evora.pt/comboios-vao-circular-na-nova-linha-ferroviaria-sines-evora-elvas-ja-em-2027/",
    "date": "2026-01-17T21:48:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

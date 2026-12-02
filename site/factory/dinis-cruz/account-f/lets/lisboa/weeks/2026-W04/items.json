@@ -3,11 +3,11 @@
  "week": "2026-W04",
  "count": 24,
  "tech": 5,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "9d8e08f8ef40bc37",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-19T10:30:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -27,7 +27,7 @@
   },
   {
    "id": "09e8180c04296b00",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-20T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -48,7 +48,7 @@
   },
   {
    "id": "3f12fa2de87eca0e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-20T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -66,7 +66,7 @@
   },
   {
    "id": "aa050e0d63c73a2c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-20T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -85,7 +85,7 @@
   },
   {
    "id": "5ee90ec7ce3b1654",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-20T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -101,7 +101,7 @@
   },
   {
    "id": "2dc08ac4641b6725",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-20T12:02:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -122,7 +122,7 @@
   },
   {
    "id": "75b1a3cb0d86bd68",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-20T16:17:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -145,7 +145,7 @@
   },
   {
    "id": "ac128ffb9e0f230b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-21T10:00:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -162,7 +162,7 @@
   },
   {
    "id": "8b0b88181fb6e653",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-21T12:09:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -183,7 +183,7 @@
   },
   {
    "id": "f78776b622f2b367",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -197,7 +197,7 @@
   },
   {
    "id": "5cd5e8e0af4dcc6a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -216,7 +216,7 @@
   },
   {
    "id": "acbb6dac1fb178fc",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -235,7 +235,7 @@
   },
   {
    "id": "5d3a0621e0581d44",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -255,7 +255,7 @@
   },
   {
    "id": "5d1675f2d051f905",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-22T09:52:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -276,7 +276,7 @@
   },
   {
    "id": "567e0b83bf8a1fd2",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-22T10:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -297,7 +297,7 @@
   },
   {
    "id": "d3cb2ec881b95843",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-22T14:53:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -318,7 +318,7 @@
   },
   {
    "id": "abd6b1e9fecefe07",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-22T15:27:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -338,7 +338,7 @@
   },
   {
    "id": "bc1bae9b556dda64",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -361,7 +361,7 @@
   },
   {
    "id": "784122550745f692",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-23T09:01:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -382,7 +382,7 @@
   },
   {
    "id": "ee18c125c045df41",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-23T09:08:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -402,7 +402,7 @@
   },
   {
    "id": "c29ad79a0742a518",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-23T11:09:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -423,7 +423,8 @@
   },
   {
    "id": "465307104c40394b",
-   "title_held": true,
+   "title": "Quando a cultura ganha casa, a comunidade ganha voz",
+   "url": "https://www.ccdr-lvt.pt/2026/01/quando-a-cultura-ganha-casa-a-comunidade-ganha-voz/",
    "date": "2026-01-23T16:31:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -439,7 +440,7 @@
   },
   {
    "id": "cb5dca72b0ffc695",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-23T16:35:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -460,7 +461,7 @@
   },
   {
    "id": "943086a1f89925d4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

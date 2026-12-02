@@ -3,11 +3,11 @@
  "week": "2026-W28",
  "count": 26,
  "tech": 11,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "c0ce9b3e3cd61ed5",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-06T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -23,7 +23,8 @@
   },
   {
    "id": "d472f1bc8f5d8ffe",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/lisboa-recebe-mostra-dos-fundos-europeus-de-3-a-5-de-novembro/",
    "date": "2026-07-06T12:10:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -41,7 +42,7 @@
   },
   {
    "id": "37a1138b751c1d8c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-06T14:00:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -63,7 +64,7 @@
   },
   {
    "id": "153d0fffde5528e9",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-06T15:51:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -81,7 +82,7 @@
   },
   {
    "id": "64b2ab6327980cf8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-07T11:12:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -103,7 +104,7 @@
   },
   {
    "id": "0e54e5903caabe2f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-07T13:38:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -155,7 +156,8 @@
   },
   {
    "id": "bdd9c2a2ea70ddfa",
-   "title_held": true,
+   "title": "CCDR LVT participa na assinatura dos contratos que vão levar fibra ótica a todo o território",
+   "url": "https://www.ccdr-lvt.pt/2026/07/ccdr-lvt-participa-na-assinatura-dos-contratos-que-vao-levar-fibra-otica-a-todo-o-territorio/",
    "date": "2026-07-07T15:19:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -172,7 +174,7 @@
   },
   {
    "id": "ac15ad01494439d0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-07T15:25:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -191,7 +193,7 @@
   },
   {
    "id": "d2f7f8313f44f545",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-07T16:00:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -219,7 +221,7 @@
   },
   {
    "id": "6369cbca0af2c205",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-08T09:00:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -242,7 +244,7 @@
   },
   {
    "id": "fa562f00dd71bda2",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-08T10:44:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -263,7 +265,7 @@
   },
   {
    "id": "3e871ae500786246",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-08T13:02:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -283,7 +285,8 @@
   },
   {
    "id": "15396a4e32cd90df",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/aviso-procedimento-concursal-1-tecnico-superior-para-a-unidade-agroalimentar-e-licenciamentos-ual-ref-a-a-oe202607-0197/",
    "date": "2026-07-08T15:24:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -297,7 +300,8 @@
   },
   {
    "id": "f09ee976a24b4803",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/aviso-procedimento-concursal-1-tecnico-superior-para-a-unidade-agroalimentar-e-licenciamentos-ual-ref-a-b-oe202607-0202/",
    "date": "2026-07-08T15:28:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -311,7 +315,7 @@
   },
   {
    "id": "205c9e8564a462a6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -331,7 +335,8 @@
   },
   {
    "id": "92878950f53b53b9",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/ccdr-lvt-associa-se-ao-concurso-de-fotografia-de-natureza-olhares-sobre-a-reserva-natural-do-estuario-do-tejo/",
    "date": "2026-07-09T11:41:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -350,7 +355,7 @@
   },
   {
    "id": "e3cc8d70855e85f2",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-09T14:57:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -367,7 +372,7 @@
   },
   {
    "id": "3953ab1a056b26a0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-10T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -385,7 +390,7 @@
   },
   {
    "id": "4e40c28fca44e4fe",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-10T08:17:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -415,7 +420,7 @@
   },
   {
    "id": "b27cf300b9b3d60e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-10T08:19:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -438,7 +443,7 @@
   },
   {
    "id": "a730c83f3c19c38f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-10T09:00:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -468,7 +473,7 @@
   },
   {
    "id": "1cc0734daa825782",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-10T12:37:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -488,7 +493,8 @@
   },
   {
    "id": "b3ac61f979e669d5",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/nova-data-candidaturas-a-2-a-edicao-dos-premios-dos-fundos-europeus-prorrogadas-ate-31-de-julho/",
    "date": "2026-07-10T13:33:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -509,7 +515,7 @@
   },
   {
    "id": "135da901aa44f793",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-11T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -529,7 +535,7 @@
   },
   {
    "id": "fad59a2877423f19",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-11T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -548,7 +554,7 @@
   },
   {
    "id": "a3f757affdd0e64b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-11T09:00:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W40",
  "count": 10,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "047c93e3dd867d35",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/circularte-mercado-de-roupa-em-segunda-mao-animou-o-largo-chao-das-covas/",
    "date": "2026-09-28T09:48:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "672b6b527628a929",
-   "title_held": true,
+   "title": "Câmara de Évora realiza reunião pública no dia 1 de outubro de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-reuniao-publica-no-dia-1-de-outubro-de-2026/",
    "date": "2026-09-29T10:16:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -39,7 +41,8 @@
   },
   {
    "id": "9cfbf0290bb785c9",
-   "title_held": true,
+   "title": "CCDR Autarquias",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-autarquias-julho-agosto-setembro-2026/",
    "date": "2026-09-30T10:58:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -55,7 +58,8 @@
   },
   {
    "id": "f134c8731421b9b2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promove-reuniao-sobre-o-corredor-sudoeste-iberico/",
    "date": "2026-09-30T16:58:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -72,7 +76,8 @@
   },
   {
    "id": "7c5827d1e9d69380",
-   "title_held": true,
+   "title": "OCS Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/ocs-regiao-alentejo-aniversarios-outubro-2026/",
    "date": "2026-10-01T08:18:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -87,7 +92,8 @@
   },
   {
    "id": "f63d1483a83d016e",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/dia-mundial-da-musica-assinalado-com-concerto-do-coro-polifonico-eborae-mvsica-em-evora/",
    "date": "2026-10-02T10:59:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -104,7 +110,8 @@
   },
   {
    "id": "f5becf2ec4c91d04",
-   "title_held": true,
+   "title": "Programa Cultura apoia a criação artística com quase 11 milhões de euros",
+   "url": "https://www.cm-evora.pt/programa-cultura-apoia-a-criacao-artistica-com-quase-11-milhoes-de-euros/",
    "date": "2026-10-02T11:56:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -120,7 +127,8 @@
   },
   {
    "id": "95f6fb9bcc893a52",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-camara-de-1-de-outubro-de-2026-iniciadas-obras-de-reabilitacao-de-pavimentos-varios-na-zona-da-garraia-e-sizuda-no-quadro-da-cooperacao-entre-a-camara-municipal-de-evora/",
    "date": "2026-10-02T11:58:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -137,7 +145,8 @@
   },
   {
    "id": "8d33918b631fdcd1",
-   "title_held": true,
+   "title": "Incerteza global e valorização dos territórios em debate em Évora com participação do Presidente da CCDR Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/incerteza-global-e-valorizacao-dos-territorios-em-debate-em-evora-com-participacao-do-presidente-da-ccdr-alentejo/",
    "date": "2026-10-02T13:44:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -154,7 +163,8 @@
   },
   {
    "id": "67c745914c7fb690",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-presente-na-cerimonia-de-entrega-dos-premios-e-inauguracao-da-exposicao-internacional-de-fotografia-santiago-castelo/",
    "date": "2026-10-02T15:42:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

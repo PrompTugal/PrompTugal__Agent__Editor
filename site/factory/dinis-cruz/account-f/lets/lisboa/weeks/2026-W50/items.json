@@ -3,11 +3,11 @@
  "week": "2026-W50",
  "count": 2,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "f11d94ae92a8c463",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-12-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -25,7 +25,7 @@
   },
   {
    "id": "49d2d6241baa29f0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-12-12T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

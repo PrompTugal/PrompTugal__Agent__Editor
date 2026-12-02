@@ -3,11 +3,12 @@
  "week": "2026-W36",
  "count": 4,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "2f0e9899094d1feb",
-   "title_held": true,
+   "title": "Concurso AGIR reconhecido em prémio internacional de empreendedorismo",
+   "url": "https://www.ipc.pt/artigos/concurso-agir-reconhecido-em-premio-internacional-de-empreendedorismo/",
    "date": "2026-08-31T11:25:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "4d1aa01d2ad73fe1",
-   "title_held": true,
+   "title": "UPCoimbra reforça cooperação com o Instituto Federal de Santa Catarina em seminário internacional",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-reforca-cooperacao-com-o-instituto-federal-de-santa-catarina-brasil-em-seminario-internacional/",
    "date": "2026-09-01T08:23:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "6c92693866fc3516",
-   "title_held": true,
+   "title": "UPCoimbra promove integração académica de novos estudantes com liberdade de escolha",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-promove-integracao-academica-de-novos-estudantes-com-liberdade-de-escolha/",
    "date": "2026-09-02T13:44:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "f870ed0e5c06c84c",
-   "title_held": true,
+   "title": "Projeto HydroKat conquista 3.º lugar no Concurso Nacional Poliempreende",
+   "url": "https://www.ipc.pt/artigos/projeto-hydrokat-conquista-3-o-lugar-no-concurso-poliempreende-nacional/",
    "date": "2026-09-05T12:32:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

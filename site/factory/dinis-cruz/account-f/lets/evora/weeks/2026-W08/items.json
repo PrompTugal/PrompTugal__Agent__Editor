@@ -3,11 +3,12 @@
  "week": "2026-W08",
  "count": 15,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "88b74096e375afe8",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/brincas-de-carnaval-animaram-a-praca-de-sertorio/",
    "date": "2026-02-16T15:09:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "77b96af82457bca5",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/interdicao-da-circulacao-automovel-no-cm-1184-entre-torre-de-coelheiros-e-s-mancos/",
    "date": "2026-02-16T16:07:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -35,7 +37,8 @@
   },
   {
    "id": "2cc7e43865e713aa",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-recebe-a-gala-dos-sois-repsol-a-13-de-abril-e-coloca-o-alentejo-no-centro-da-gastronomia-iberica/",
    "date": "2026-02-18T09:59:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -49,7 +52,8 @@
   },
   {
    "id": "ab6887cc33de2c83",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/marta-de-azevedo-pereira-foi-a-grande-vencedora-do-concurso-de-imagem-grafica-mes-da-juventude-2026/",
    "date": "2026-02-18T11:34:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -65,7 +69,8 @@
   },
   {
    "id": "02768f4e9299dfe8",
-   "title_held": true,
+   "title": "Reparar Évora | Câmara intervém na Garraia",
+   "url": "https://www.cm-evora.pt/reparar-evora-camara-intervem-na-garraia/",
    "date": "2026-02-18T18:01:16.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -81,7 +86,8 @@
   },
   {
    "id": "9b074d3de1cae858",
-   "title_held": true,
+   "title": "Câmara de Évora realiza a sua reunião pública esta tarde, 19 de fevereiro",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-a-sua-reuniao-publica-esta-tarde-19-de-fevereiro/",
    "date": "2026-02-19T09:33:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -97,7 +103,8 @@
   },
   {
    "id": "c4edd2acf0efe7b3",
-   "title_held": true,
+   "title": "Governo simplifica gestão dos fundos europeus e altera o PEPAC",
+   "url": "https://www.ccdr-a.gov.pt/governo-simplifica-gestao-dos-fundos-europeus-e-altera-o-pepac/",
    "date": "2026-02-19T12:16:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -115,7 +122,8 @@
   },
   {
    "id": "f00737f0e7929130",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/comunicado-recolha-de-residuos-solidos-urbanos/",
    "date": "2026-02-19T14:16:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -131,7 +139,8 @@
   },
   {
    "id": "798360b55c338dda",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/conferencia-as-mulheres-rurais-na-reforma-agraria-2/",
    "date": "2026-02-20T10:22:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -146,7 +155,8 @@
   },
   {
    "id": "145ed96c2e25d23f",
-   "title_held": true,
+   "title": "Reparar Évora",
+   "url": "https://www.cm-evora.pt/reparar-evora/",
    "date": "2026-02-20T10:26:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -160,7 +170,8 @@
   },
   {
    "id": "594a347a7f4f5045",
-   "title_held": true,
+   "title": "Évora reuniu agentes para delinear o desenvolvimento social até 2027",
+   "url": "https://www.cm-evora.pt/evora-reuniu-agentes-para-delinear-o-desenvolvimento-social-ate-2027/",
    "date": "2026-02-20T10:46:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -175,7 +186,8 @@
   },
   {
    "id": "87c3a7ae85feeca1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/autarca-de-evora-reflete-em-seminario-sobre-a-tragedia-da-ponte-hintze-ribeiro/",
    "date": "2026-02-20T10:49:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -189,7 +201,8 @@
   },
   {
    "id": "bd74c5ed0edbb4da",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-19-de-fevereiro-camara-de-evora-lanca-campanha-de-primavera-para-reparar-vias-municipais/",
    "date": "2026-02-20T11:22:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -205,7 +218,8 @@
   },
   {
    "id": "4eaa84842964ae6b",
-   "title_held": true,
+   "title": "Escola Gabriel Pereira inaugura Centro Tecnológico Especializado",
+   "url": "https://www.cm-evora.pt/escola-gabriel-pereira-inaugura-centro-tecnologico-especializado/",
    "date": "2026-02-20T21:34:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -219,7 +233,8 @@
   },
   {
    "id": "8a35db6965979448",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/sindicato-democratico-dos-professores-assinala-40-aniversario-em-evora/",
    "date": "2026-02-20T21:59:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

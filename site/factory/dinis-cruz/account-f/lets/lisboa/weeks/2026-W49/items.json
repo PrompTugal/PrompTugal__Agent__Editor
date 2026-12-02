@@ -3,11 +3,11 @@
  "week": "2026-W49",
  "count": 18,
  "tech": 2,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "36c5752e1ada4893",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -21,7 +21,7 @@
   },
   {
    "id": "fdf3b8a7a84fe650",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-30T10:40:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -42,7 +42,7 @@
   },
   {
    "id": "2150956e070d6157",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-30T11:03:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -67,7 +67,8 @@
   },
   {
    "id": "7af2a5a95711f4f0",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ulisboa.pt/noticia/estudante-do-tecnico-sagrou-se-bicampeao-nacional-universitario-de-natacao-adaptada",
    "date": "2026-11-30T12:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ulisboa.pt",
@@ -80,7 +81,8 @@
   },
   {
    "id": "96acc5c1533d7617",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ulisboa.pt/noticia/equipa-da-fdul-alcanca-o-5o-lugar-na-xvii-competicao-brasileira-de-arbitragem-empresarial",
    "date": "2026-11-30T12:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ulisboa.pt",
@@ -93,7 +95,8 @@
   },
   {
    "id": "108d87108f36c965",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ulisboa.pt/noticia/cinco-docentes-do-tecnico-ulisboa-distinguidos-nos-premios-nacionais-da-ordem-dos",
    "date": "2026-11-30T12:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ulisboa.pt",
@@ -106,7 +109,7 @@
   },
   {
    "id": "ea11d3ff3f484b08",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-30T12:25:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -128,7 +131,7 @@
   },
   {
    "id": "1827cce27accc861",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-30T12:28:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -151,7 +154,7 @@
   },
   {
    "id": "49bf305eaca77525",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-30T13:06:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -167,7 +170,7 @@
   },
   {
    "id": "c692b4e068e0e15d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-30T14:44:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -191,7 +194,8 @@
   },
   {
    "id": "c471b8e1d90fc1dd",
-   "title_held": true,
+   "title": "CCDR LVT promove encontro interno em Tomar com foco nas alterações climáticas e no futuro da Região",
+   "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-promove-encontro-interno-em-tomar-com-foco-nas-alteracoes-climaticas-e-no-futuro-da-regiao/",
    "date": "2026-11-30T18:41:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -208,7 +212,8 @@
   },
   {
    "id": "5b5faa61bd14704b",
-   "title_held": true,
+   "title": "LVT +Música: candidaturas abertas até 31 de dezembro",
+   "url": "https://www.ccdr-lvt.pt/2026/12/lvt-musica-candidaturas-abertas-ate-31-de-dezembro/",
    "date": "2026-12-01T10:41:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -227,7 +232,7 @@
   },
   {
    "id": "57667e4c5da1a40d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-12-03T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -244,7 +249,7 @@
   },
   {
    "id": "ad16b8829b8a44b6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-12-03T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -261,7 +266,7 @@
   },
   {
    "id": "a21515711b43641e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-12-04T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -278,7 +283,7 @@
   },
   {
    "id": "28a56ea5aee1d692",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-12-05T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -299,7 +304,7 @@
   },
   {
    "id": "3cdfed2d0c4ca0fc",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-12-05T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -322,7 +327,7 @@
   },
   {
    "id": "58ede84a29732f67",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-12-05T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

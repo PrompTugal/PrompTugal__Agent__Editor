@@ -3,11 +3,11 @@
  "week": "2026-W38",
  "count": 26,
  "tech": 6,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "89ad19962d1e25e0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-14T13:13:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -27,7 +27,8 @@
   },
   {
    "id": "b2245404e661bc26",
-   "title_held": true,
+   "title": "CCDR LVT participa em encontro online da Comissão do Arco Atlântico dedicado à inovação",
+   "url": "https://www.ccdr-lvt.pt/2026/09/ccdr-lvt-participa-em-encontro-online-da-comissao-do-arco-atlantico-dedicado-a-inovacao/",
    "date": "2026-09-14T16:26:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -46,7 +47,8 @@
   },
   {
    "id": "6b544be5fcd2bc62",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/09/aviso-procedimento-de-recrutamento-por-mobilidade-1-tecnico-superior-para-o-conselho-diretivo-oe202609-0419/",
    "date": "2026-09-14T17:41:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -63,7 +65,7 @@
   },
   {
    "id": "a0ad7f76fb7933be",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-15T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -79,7 +81,7 @@
   },
   {
    "id": "81a0d1faafcd0d3a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-15T09:52:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -99,7 +101,7 @@
   },
   {
    "id": "36e65895ab85bac5",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-15T14:02:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -120,7 +122,7 @@
   },
   {
    "id": "d0656c901b43fbef",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -141,7 +143,7 @@
   },
   {
    "id": "f3139a9ad5abfc50",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -159,7 +161,7 @@
   },
   {
    "id": "fad3a363ca2fc62a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -175,7 +177,8 @@
   },
   {
    "id": "12f795dba667782a",
-   "title_held": true,
+   "title": "Presidente da CCDR LVT inaugura ampliação da escola básica em Sesimbra",
+   "url": "https://www.ccdr-lvt.pt/2026/09/presidente-da-ccdr-lvt-inaugura-ampliacao-da-escola-basica-em-sesimbra/",
    "date": "2026-09-16T09:48:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -196,7 +199,7 @@
   },
   {
    "id": "bacea396a4b794c2",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-16T13:04:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -214,7 +217,7 @@
   },
   {
    "id": "6069c85781f50d85",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-16T13:57:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -234,7 +237,8 @@
   },
   {
    "id": "e9ee6bf0e4f22e54",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/09/periodo-excecional-de-candidaturas-a-reestruturacao-e-conversao-de-vinhas-vitis-intemperies/",
    "date": "2026-09-16T16:05:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -254,7 +258,7 @@
   },
   {
    "id": "7eb1ba436b0b6ca1",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-17T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -275,7 +279,7 @@
   },
   {
    "id": "1db5ca995fbc2c9f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-17T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -294,7 +298,7 @@
   },
   {
    "id": "0da451bd81667c8b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-17T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -310,7 +314,7 @@
   },
   {
    "id": "abe55b82b0540e97",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-17T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -330,7 +334,7 @@
   },
   {
    "id": "83fba2ae75ad6a67",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-17T15:58:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -345,7 +349,7 @@
   },
   {
    "id": "c06da4b57b462c10",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-18T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -363,7 +367,7 @@
   },
   {
    "id": "c731ed85e24fd1ee",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-18T11:07:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -387,7 +391,7 @@
   },
   {
    "id": "6dad2f58784da44c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-18T11:12:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -407,7 +411,7 @@
   },
   {
    "id": "cd7f92b88cf81467",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-18T11:16:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -433,7 +437,7 @@
   },
   {
    "id": "c1422b6ffe1c714f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-18T16:51:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -457,7 +461,7 @@
   },
   {
    "id": "752a21cca3a8b075",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-19T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -475,7 +479,7 @@
   },
   {
    "id": "be4071f663a1a57a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-19T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -494,7 +498,7 @@
   },
   {
    "id": "332d17b794541970",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-19T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

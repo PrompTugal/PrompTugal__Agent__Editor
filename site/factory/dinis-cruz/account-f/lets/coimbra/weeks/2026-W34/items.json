@@ -3,11 +3,12 @@
  "week": "2026-W34",
  "count": 8,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "e23927924f7b0c70",
-   "title_held": true,
+   "title": "Universidade Politécnica de Coimbra lança campanha para comunicar nova etapa",
+   "url": "https://www.ipc.pt/artigos/universidade-politecnica-de-coimbra-lanca-campanha-para-comunicar-nova-etapa/",
    "date": "2026-08-17T15:19:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "6f985aaeb1384601",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/phisec-racing-upcoimbra-em-competicoes-formula-student/",
    "date": "2026-08-18T12:00:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "6957313005fa2498",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/reitora-da-universidade-politecnica-de-coimbra-reune-com-ordem-dos-engenheiros-tecnicos/",
    "date": "2026-08-19T12:59:16.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -51,7 +54,8 @@
   },
   {
    "id": "8524069830773039",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/todas-as-unidades-de-ensino-distinguidas-com-a-bandeira-verde-eco-escolas/",
    "date": "2026-08-20T14:51:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -67,7 +71,8 @@
   },
   {
    "id": "0954a89e33d02281",
-   "title_held": true,
+   "title": "TOGETHER – Projeto internacional une farmácias e saúde contra as doenças cardiovasculares",
+   "url": "https://www.ipc.pt/artigos/together-projeto-internacional-reforca-colaboracao-entre-farmacias-e-cuidados-de-saude-para-prevenir-doencas-cardiovasculares/",
    "date": "2026-08-21T11:01:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -83,7 +88,8 @@
   },
   {
    "id": "c17392e98caf9306",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/matriculas-dos-novos-estudantes-da-universidade-politecnica-de-coimbra/",
    "date": "2026-08-21T16:00:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -99,7 +105,8 @@
   },
   {
    "id": "29779ddf1e5d67a1",
-   "title_held": true,
+   "title": "Universidade Politécnica de Coimbra recebe 1.980 novos estudantes na 1.ª fase do Concurso Nacional de Acesso",
+   "url": "https://www.ipc.pt/artigos/universidade-politecnica-de-coimbra-recebe-1-980-novos-estudantes-na-1-a-fase-do-concurso-nacional-de-acesso/",
    "date": "2026-08-22T14:20:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -115,7 +122,8 @@
   },
   {
    "id": "d4e4993f44591812",
-   "title_held": true,
+   "title": "UPCoimbra tem 377 vagas para a 2ª fase do Concurso Nacional de Acesso",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-tem-377-vagas-para-a-2a-fase-do-concurso-nacional-de-acesso/",
    "date": "2026-08-23T14:22:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

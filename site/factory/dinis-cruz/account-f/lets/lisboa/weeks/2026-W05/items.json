@@ -3,11 +3,11 @@
  "week": "2026-W05",
  "count": 13,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "012c14390966ca0e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -29,7 +29,7 @@
   },
   {
    "id": "2942dbaa0057ad10",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-27T10:13:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -53,7 +53,7 @@
   },
   {
    "id": "27e07f31e1c48c00",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-27T11:00:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -76,7 +76,7 @@
   },
   {
    "id": "53ccd429f7474be8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-28T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -96,7 +96,7 @@
   },
   {
    "id": "7aa7fa5386e62038",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-28T14:12:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -117,7 +117,7 @@
   },
   {
    "id": "0288833098e67feb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -135,7 +135,7 @@
   },
   {
    "id": "f144008b4754a961",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -152,7 +152,8 @@
   },
   {
    "id": "6075a1659adede4a",
-   "title_held": true,
+   "title": "Abertura de candidaturas à eleição de Vice-Presidente da CCDR LVT",
+   "url": "https://www.ccdr-lvt.pt/2026/01/abertura-de-candidaturas-a-eleicao-de-vice-presidente-da-ccdr-lvt/",
    "date": "2026-01-29T11:22:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -169,7 +170,8 @@
   },
   {
    "id": "f4b7ef9317e0b21f",
-   "title_held": true,
+   "title": "CCDR LVT disponibiliza plataforma para prejuízos agrícolas causados por tempestades",
+   "url": "https://www.ccdr-lvt.pt/2026/01/ccdr-lvt-disponibiliza-plataforma-para-prejuizos-agricolas-causados-por-tempestades/",
    "date": "2026-01-29T17:52:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -191,7 +193,7 @@
   },
   {
    "id": "468a2f818314293b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-30T09:48:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -213,7 +215,7 @@
   },
   {
    "id": "52303ccaf4dcc8b9",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-30T12:19:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -230,7 +232,7 @@
   },
   {
    "id": "c7494c944ada301b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-30T15:48:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -252,7 +254,7 @@
   },
   {
    "id": "5117d8a1a4ca6c17",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-30T17:05:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

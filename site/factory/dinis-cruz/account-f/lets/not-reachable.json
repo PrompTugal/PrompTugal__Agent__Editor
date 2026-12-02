@@ -1,6 +1,6 @@
 {
  "about": "every source we tried and could not use in the first pass, with the reason, the date and how we tried; the record that we tried",
- "generated": "2026-12-02T03:13:04.898Z",
+ "generated": "2026-12-02T03:15:24.450Z",
  "sources": [
   {
    "town": "braga",
@@ -293,8 +293,8 @@
    "type": "startup_hub",
    "home": "https://uptec.up.pt/",
    "host": "uptec.up.pt",
-   "status": "sitemap_only",
-   "reason": "no feed; sitemap named in robots.txt",
+   "status": "sitemap_dates_unusable",
+   "reason": "sitemap lastmod is a bulk-edit date (666 news URLs on 43 days, 105 on one day; August dates on older stories), not a publication date",
    "method": "sitemap",
    "feeds": [],
    "sitemaps": [
@@ -306,7 +306,7 @@
     "blocks_all_for": []
    },
    "terms": "B; cl-6.rights, PrompTugal__Agent__Rights c91d80b, register/lets-batch-1.md (2 Dec 2026; not legal advice)",
-   "items_2026": 684,
+   "items_2026": 0,
    "probed_at": "2026-12-02T02:42:30.951Z"
   },
   {

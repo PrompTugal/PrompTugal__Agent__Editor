@@ -3,11 +3,11 @@
  "week": "2026-W07",
  "count": 14,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "d025960e1f936367",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -26,7 +26,8 @@
   },
   {
    "id": "6d5d238c7c298753",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/02/aviso-procedimento-concursal-cargo-de-direcao-intermedia-de-2-o-grau-da-divisao-de-sistemas-e-tecnologias-de-informacao/",
    "date": "2026-02-09T16:06:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -42,7 +43,7 @@
   },
   {
    "id": "bc90ea3973aa1eb1",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-09T23:53:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -63,7 +64,7 @@
   },
   {
    "id": "781c73f51d23988f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-10T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -82,7 +83,7 @@
   },
   {
    "id": "9d5e9d026968f877",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-10T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -101,7 +102,7 @@
   },
   {
    "id": "a7b0cda5428bcebe",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-11T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -122,7 +123,7 @@
   },
   {
    "id": "e381484d3a66740f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-11T11:40:16.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -141,7 +142,8 @@
   },
   {
    "id": "1f005ab92722432c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/02/lisboa-2030-abre-candidaturas-ao-apoio-redes-e-capacitacao-institucional-ris3/",
    "date": "2026-02-11T15:02:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -162,7 +164,7 @@
   },
   {
    "id": "1441083b43894c36",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-12T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -180,7 +182,7 @@
   },
   {
    "id": "15dc633f2ee4e84e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-12T11:47:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -202,7 +204,7 @@
   },
   {
    "id": "024b3a5c6b652e13",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-12T16:17:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -225,7 +227,7 @@
   },
   {
    "id": "de389029a8305570",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-13T11:10:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -245,7 +247,7 @@
   },
   {
    "id": "b6aa242feb496413",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-13T13:59:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -266,7 +268,7 @@
   },
   {
    "id": "65240345b1b1b012",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-14T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

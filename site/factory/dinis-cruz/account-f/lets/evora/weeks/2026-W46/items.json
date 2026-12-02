@@ -3,11 +3,12 @@
  "week": "2026-W46",
  "count": 12,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "29e631a829f47a0a",
-   "title_held": true,
+   "title": "Câmara de Évora realiza reunião pública no dia 12 de novembro de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-reuniao-publica-no-dia-12-de-novembro-de-2026/",
    "date": "2026-11-09T10:59:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "1bc0fefe5c05c8a6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-defende-valorizacao-dos-vinhos-e-das-tradicoes-como-ativos-estrategicos-para-afirmar-o-alentejo/",
    "date": "2026-11-10T11:23:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "5740e37c785a390f",
-   "title_held": true,
+   "title": "Mercado de Natal de Évora 2026 | Inscrições abertas para o Mercado de Natal que vai decorrer de 08 a 23 de dezembro de 2026",
+   "url": "https://www.cm-evora.pt/mercado-de-natal-de-evora-2026-inscricoes-abertas-para-o-mercado-de-natal-que-vai-decorrer-de-08-a-23-de-dezembro-de-2026/",
    "date": "2026-11-10T12:04:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -52,7 +55,8 @@
   },
   {
    "id": "cb8283dfe944c898",
-   "title_held": true,
+   "title": "Incêndios rurais de 2026 reconhecidos como catástrofe natural: freguesias do Alentejo abrangidas por apoio à recuperação agrícola",
+   "url": "https://www.ccdr-a.gov.pt/incendios-rurais-de-2026-reconhecidos-como-catastrofe-natural-freguesias-do-alentejo-abrangidas-por-apoio-a-recuperacao-agricola/",
    "date": "2026-11-10T13:34:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -67,7 +71,8 @@
   },
   {
    "id": "69b4ec46f8f7094e",
-   "title_held": true,
+   "title": "CÂMARA MUNICIPAL DE ÉVORA SUSPENDE ATIVIDADES PRESENCIAIS NÃO ESSENCIAIS A 11 DE NOVEMBRO E ATIVA CENTRO DE ACOLHIMENTO PARA PESSOAS EM SITUAÇÃO DE SEM-ABRIGO",
+   "url": "https://www.cm-evora.pt/camara-municipal-de-evora-suspende-atividades-presenciais-nao-essenciais-a-11-de-novembro-e-ativa-centro-de-acolhimento-para-pessoas-em-situacao-de-sem-abrigo/",
    "date": "2026-11-10T18:22:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -83,7 +88,8 @@
   },
   {
    "id": "d4a7cd3de2e827b9",
-   "title_held": true,
+   "title": "Encerramento dos serviços da CCDR Alentejo I.P. no dia 11 de novembro",
+   "url": "https://www.ccdr-a.gov.pt/encerramento-dos-servicos-da-ccdr-alentejo-i-p-no-dia-11-de-novembro/",
    "date": "2026-11-10T20:27:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -100,7 +106,8 @@
   },
   {
    "id": "869cf6b829d126e4",
-   "title_held": true,
+   "title": "Arena acolhe pessoas sem abrigo",
+   "url": "https://www.cm-evora.pt/arena-acolhe-pessoas-sem-abrigo/",
    "date": "2026-11-10T20:40:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -114,7 +121,8 @@
   },
   {
    "id": "5b0bc9fe2300f6fd",
-   "title_held": true,
+   "title": "CCDR Autarquias",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-autarquias-outubro-novembro-2026/",
    "date": "2026-11-13T09:13:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -130,7 +138,8 @@
   },
   {
    "id": "aac94251ce4e9e59",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-destaca-transicao-verde-e-coesao-territorial-na-volta-inaugural-do-reguengos-ecobus/",
    "date": "2026-11-13T12:07:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -148,7 +157,8 @@
   },
   {
    "id": "35f29922f6086dde",
-   "title_held": true,
+   "title": "Évora recebeu delegação da Associação Timișoara Capital Europeia da Cultura 2023",
+   "url": "https://www.cm-evora.pt/evora-recebeu-delegacao-da-associacao-timisoara-capital-europeia-da-cultura-2023/",
    "date": "2026-11-13T14:37:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -164,7 +174,8 @@
   },
   {
    "id": "e9824fcbeb48b349",
-   "title_held": true,
+   "title": "CCDR Alentejo acolheu a reunião de lançamento do projeto GREENSMARTMED",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-acolheu-a-reuniao-de-lancamento-do-projeto-greensmartmed/",
    "date": "2026-11-13T16:09:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -181,7 +192,8 @@
   },
   {
    "id": "9b816bb535300f9d",
-   "title_held": true,
+   "title": "Câmara de Évora aprova protocolo para programação do Teatro Garcia de Resende até 2029",
+   "url": "https://www.cm-evora.pt/camara-de-evora-aprova-protocolo-para-programacao-do-teatro-garcia-de-resende-ate-2029/",
    "date": "2026-11-13T17:40:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

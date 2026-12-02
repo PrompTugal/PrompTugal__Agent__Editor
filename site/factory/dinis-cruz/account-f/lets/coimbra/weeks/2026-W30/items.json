@@ -3,11 +3,12 @@
  "week": "2026-W30",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "ffb086b5151a749b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/quintas-academicas-com-alumni-ep-4-ana-saltao/",
    "date": "2026-07-23T15:02:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "f95708fafaef8f35",
-   "title_held": true,
+   "title": "IPC parte para Itália com duas equipas campeãs nacionais universitárias",
+   "url": "https://www.ipc.pt/artigos/ipc-parte-para-italia-com-duas-equipas-campeas-nacionais-universitarias/",
    "date": "2026-07-23T17:23:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "95fe60a89a13e4f1",
-   "title_held": true,
+   "title": "Universidade Politécnica de Coimbra: a consolidação de um percurso marcado pela qualidade",
+   "url": "https://www.ipc.pt/artigos/universidade-politecnica-de-coimbra-a-consolidacao-de-um-percurso-marcado-pela-qualidade/",
    "date": "2026-07-24T11:54:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

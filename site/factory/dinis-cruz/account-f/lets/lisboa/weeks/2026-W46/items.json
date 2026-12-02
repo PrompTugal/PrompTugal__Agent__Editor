@@ -3,11 +3,12 @@
  "week": "2026-W46",
  "count": 40,
  "tech": 9,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "03d11f11871588ec",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://unicornfactorylisboa.com/innovation-hubs/",
    "title_pending": true,
    "date": "2026-11-09T10:34:07.000Z",
    "date_kind": "sitemap_lastmod",
@@ -21,7 +22,7 @@
   },
   {
    "id": "443a1e2425e45538",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-09T11:28:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -40,7 +41,8 @@
   },
   {
    "id": "ef55e623ba5ac05a",
-   "title_held": true,
+   "title": "CCDR LVT participa no ACP Conecta para debater saúde mental, solidão e conexão social",
+   "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-participa-no-acp-conecta-para-debater-saude-mental-solidao-e-conexao-social/",
    "date": "2026-11-09T12:29:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -59,7 +61,7 @@
   },
   {
    "id": "5b03c488e069e09b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-09T12:57:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -80,7 +82,8 @@
   },
   {
    "id": "3b1d470c912bacd4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/11/teresa-almeida-destaca-o-papel-dos-fundos-europeus-na-transformacao-do-pais-e-na-melhoria-da-vida-das-pessoas/",
    "date": "2026-11-09T13:41:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -98,7 +101,7 @@
   },
   {
    "id": "1f542175f3b86316",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-09T14:32:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -121,7 +124,7 @@
   },
   {
    "id": "21b933b27f54f1b2",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-10T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -137,7 +140,7 @@
   },
   {
    "id": "433b517aa3657a38",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-10T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -157,7 +160,7 @@
   },
   {
    "id": "0266a3cd9bb4038f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-10T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -175,7 +178,8 @@
   },
   {
    "id": "9a04de060e0a0115",
-   "title_held": true,
+   "title": "Depressão CHARLES: aviso vermelho na Região de Lisboa e Vale do Tejo",
+   "url": "https://www.ccdr-lvt.pt/2026/11/depressao-charles-aviso-vermelho-na-regiao-de-lisboa-e-vale-do-tejo-postos-de-atendimento-da-ccdr-lvt-encerrados/",
    "date": "2026-11-10T10:51:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -191,7 +195,7 @@
   },
   {
    "id": "f290d3e65180d3cc",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-10T11:00:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -215,7 +219,8 @@
   },
   {
    "id": "859711447243c29a",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://unicornfactorylisboa.com/startups/",
    "title_pending": true,
    "date": "2026-11-10T11:31:15.000Z",
    "date_kind": "sitemap_lastmod",
@@ -229,7 +234,8 @@
   },
   {
    "id": "e044c9ed813e3d5b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ulisboa.pt/noticia/aviso-comunidade-academica-encerramento-dos-servicos-da-reitoria",
    "date": "2026-11-10T12:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ulisboa.pt",
@@ -240,7 +246,7 @@
   },
   {
    "id": "97c74fc47b0a6bad",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-10T12:59:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -263,7 +269,7 @@
   },
   {
    "id": "19dcd209818490be",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-10T18:35:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -278,7 +284,7 @@
   },
   {
    "id": "693500fa82164f35",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-11T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -293,7 +299,7 @@
   },
   {
    "id": "bcd5c10b4437cf2c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-11T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -314,7 +320,7 @@
   },
   {
    "id": "b79f93b96af19518",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-11T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -333,7 +339,7 @@
   },
   {
    "id": "35f9cdb34d341b25",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-11T09:30:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -355,7 +361,8 @@
   },
   {
    "id": "066b9344fa9fc636",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ulisboa.pt/noticia/professor-do-tecnico-ulisboa-integra-grupo-da-comissao-europeia-para-aconselhamento-sobre",
    "date": "2026-11-11T12:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ulisboa.pt",
@@ -366,7 +373,8 @@
   },
   {
    "id": "86974397b552454c",
-   "title_held": true,
+   "title": "CIÊNCIAS lança Centro dedicado à segurança climática e resiliência",
+   "url": "https://www.ulisboa.pt/noticia/ciencias-lanca-centro-dedicado-seguranca-climatica-e-resiliencia",
    "date": "2026-11-11T12:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ulisboa.pt",
@@ -379,7 +387,8 @@
   },
   {
    "id": "eed1d41c031530b0",
-   "title_held": true,
+   "title": "UniVerse 2026 deu palco ao talento e à inovação de base académica",
+   "url": "https://www.ulisboa.pt/noticia/universe-2026-deu-palco-ao-talento-e-inovacao-de-base-academica",
    "date": "2026-11-11T12:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ulisboa.pt",
@@ -392,7 +401,8 @@
   },
   {
    "id": "04a551719ceae20e",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/11/encontro-regional-debate-o-futuro-do-patrimonio-cultural-imaterial-em-lisboa-e-vale-do-tejo/",
    "date": "2026-11-11T12:31:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -409,7 +419,8 @@
   },
   {
    "id": "eeff69b2a35f7e59",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://unicornfactorylisboa.com/active-programs/",
    "title_pending": true,
    "date": "2026-11-11T15:05:03.000Z",
    "date_kind": "sitemap_lastmod",
@@ -421,7 +432,8 @@
   },
   {
    "id": "5d0a0902d42f1231",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://unicornfactorylisboa.com/",
    "title_pending": true,
    "date": "2026-11-11T15:22:48.000Z",
    "date_kind": "sitemap_lastmod",
@@ -433,7 +445,7 @@
   },
   {
    "id": "0478032f36d08333",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-11T17:08:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -453,7 +465,7 @@
   },
   {
    "id": "6daf03343e864ec5",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-11T17:18:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -472,7 +484,8 @@
   },
   {
    "id": "8ba8d9233b2bb73d",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://unicornfactorylisboa.com/privacy-policy/",
    "title_pending": true,
    "date": "2026-11-11T18:03:47.000Z",
    "date_kind": "sitemap_lastmod",
@@ -484,7 +497,7 @@
   },
   {
    "id": "0e9c0285bc8e076a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-12T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -503,7 +516,8 @@
   },
   {
    "id": "cfce0dc4d03ec88f",
-   "title_held": true,
+   "title": "Fundação “la Caixa” financia projetos da ULisboa em saúde: do coração à leucemia, da malária à reabilitação neurológica",
+   "url": "https://www.ulisboa.pt/noticia/fundacao-la-caixa-financia-projetos-da-ulisboa-em-saude-do-coracao-leucemia-da-malaria",
    "date": "2026-11-12T12:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ulisboa.pt",
@@ -516,7 +530,7 @@
   },
   {
    "id": "33d76a23809b28a0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-12T14:10:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -546,7 +560,8 @@
   },
   {
    "id": "f7282bc1292f60d8",
-   "title_held": true,
+   "title": "CCDR LVT promove ciclo de reuniões com AML e CIM Oeste sobre gestão de resíduos e biorresíduos",
+   "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-promove-ciclo-de-reunioes-com-aml-e-cim-oeste-sobre-gestao-de-residuos-e-biorresiduos/",
    "date": "2026-11-12T14:43:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -567,7 +582,7 @@
   },
   {
    "id": "588b89fb1e99e475",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-13T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -588,7 +603,7 @@
   },
   {
    "id": "03ec62851dcd8944",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-13T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -608,7 +623,8 @@
   },
   {
    "id": "ee5296c98ac120aa",
-   "title_held": true,
+   "title": "Ecossistema de Inovação da ULisboa em Destaque na Web Summit 2026",
+   "url": "https://www.ulisboa.pt/noticia/ecossistema-de-inovacao-da-ulisboa-em-destaque-na-web-summit-2026",
    "date": "2026-11-13T12:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ulisboa.pt",
@@ -621,7 +637,7 @@
   },
   {
    "id": "d6e4bf8ebe6f4122",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-13T12:01:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -662,7 +678,7 @@
   },
   {
    "id": "40962556f72082e7",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-13T16:28:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -683,7 +699,8 @@
   },
   {
    "id": "4723c7a1e9a6ac03",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/11/comissao-europeia-recolhe-contributos-para-a-futura-estrategia-maritima-e-macrorregional-do-atlantico/",
    "date": "2026-11-13T17:36:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -698,7 +715,8 @@
   },
   {
    "id": "29e0fb2340f01382",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://unicornfactorylisboa.com/terms-and-conditions/",
    "title_pending": true,
    "date": "2026-11-13T18:38:02.000Z",
    "date_kind": "sitemap_lastmod",
@@ -710,7 +728,7 @@
   },
   {
    "id": "193e1670728daa94",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-14T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

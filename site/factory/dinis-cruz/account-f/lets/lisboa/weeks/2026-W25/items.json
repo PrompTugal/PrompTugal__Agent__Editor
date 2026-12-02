@@ -3,11 +3,11 @@
  "week": "2026-W25",
  "count": 22,
  "tech": 8,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "f1b471111494a22c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-15T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -23,7 +23,7 @@
   },
   {
    "id": "1aa93dde7ae00170",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-15T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -44,7 +44,7 @@
   },
   {
    "id": "924116bf08e2fc7b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-15T08:44:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -62,7 +62,8 @@
   },
   {
    "id": "29b233c902a67c58",
-   "title_held": true,
+   "title": "Projetos apoiados pelo Lisboa 2030, no Seixal e em Sesimbra, receberam visita de representantes da Comissão Europeia",
+   "url": "https://www.ccdr-lvt.pt/2026/06/projetos-apoiados-pelo-lisboa-2030-no-seixal-e-em-sesimbra-receberam-visita-de-representantes-da-comissao-europeia/",
    "date": "2026-06-15T10:10:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -84,7 +85,7 @@
   },
   {
    "id": "0f9c826f1873c855",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-15T13:11:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -112,7 +113,7 @@
   },
   {
    "id": "af6300d8ffa3ba31",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -128,7 +129,7 @@
   },
   {
    "id": "b3817c388408663a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -146,7 +147,8 @@
   },
   {
    "id": "718f1b9d720874de",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/beneficiarios-do-lisboa-2020-e-lisboa-2030-podem-candidatar-projetos-aos-premios-dos-fundos-europeus/",
    "date": "2026-06-16T09:17:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -165,7 +167,8 @@
   },
   {
    "id": "9813138e1a125cf0",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-participa-em-reuniao-do-comite-de-acompanhamento-do-mar-2030/",
    "date": "2026-06-16T09:53:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -183,7 +186,7 @@
   },
   {
    "id": "4e4ead639f70dc03",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-17T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -205,7 +208,7 @@
   },
   {
    "id": "d91e994fb038256a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-17T10:12:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -224,7 +227,7 @@
   },
   {
    "id": "cf2984e4ab7d36cb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-17T10:16:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -245,7 +248,7 @@
   },
   {
    "id": "3c9b54c9b735e8fd",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-17T11:16:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -265,7 +268,7 @@
   },
   {
    "id": "eeaff18ba48bd43b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-17T14:09:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -295,7 +298,8 @@
   },
   {
    "id": "00cfb88292220ed4",
-   "title_held": true,
+   "title": "CCDR LVT participa em conferência-debate sobre caminhos para a Saúde em Portugal",
+   "url": "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-participa-em-conferencia-debate-sobre-caminhos-para-a-saude-em-portugal/",
    "date": "2026-06-17T15:44:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -312,7 +316,8 @@
   },
   {
    "id": "d6fd538cc6a35e01",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/teresa-almeida-destaca-visao-estrategica-para-o-futuro-do-atlantico-no-quebec/",
    "date": "2026-06-18T09:34:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -326,7 +331,7 @@
   },
   {
    "id": "8ebfd268b80bf98a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-18T10:30:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -347,7 +352,7 @@
   },
   {
    "id": "8fb05a497aba8206",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-18T13:42:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -370,7 +375,7 @@
   },
   {
    "id": "5f4fc4342a2753d6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-18T13:43:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -390,7 +395,7 @@
   },
   {
    "id": "aeb38074d2e136ff",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-19T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -409,7 +414,7 @@
   },
   {
    "id": "ecf9af10e98db380",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-19T09:30:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -431,7 +436,7 @@
   },
   {
    "id": "7481cadbb90b82e9",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-19T10:23:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

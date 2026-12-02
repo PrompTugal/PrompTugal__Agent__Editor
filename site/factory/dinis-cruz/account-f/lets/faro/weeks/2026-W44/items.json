@@ -3,11 +3,12 @@
  "week": "2026-W44",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "c02815b4b71313fc",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-alg.pt/site/info/dia-nacional-das-racas-autoctones-assinalado-em-tavira-com-forum-sobre-racas-algarvias",
    "date": "2026-10-26T10:09:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-alg.pt",
@@ -18,7 +19,8 @@
   },
   {
    "id": "b8a9ce5f53f6703f",
-   "title_held": true,
+   "title": "Apresentação dos resultados dos projetos POCTEP 2021-2027",
+   "url": "https://www.ccdr-alg.pt/site/info/apresentacao-dos-resultados-dos-projetos-poctep-2021-2027",
    "date": "2026-10-26T13:55:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-alg.pt",
@@ -29,7 +31,8 @@
   },
   {
    "id": "4e5d560daf53fe18",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-alg.pt/site/info/residuos-um-futuro-urgente",
    "date": "2026-10-26T16:23:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-alg.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W29",
  "count": 5,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "5081633ad41ab9c0",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/tempestade-kristin-prazo-para-submissao-das-candidaturas-termina-a-20-de-julho/",
    "date": "2026-07-13T10:16:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "8e00751a55e8fa08",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-entrega-voto-de-louvor-ao-grupo-vizinhos/",
    "date": "2026-07-13T15:20:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -41,7 +43,8 @@
   },
   {
    "id": "7d533c17cd2e0266",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promove-formacao-em-sistemas-de-informacao-geografica-para-tecnicos-do-municipio-de-evora/",
    "date": "2026-07-14T08:32:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -58,7 +61,8 @@
   },
   {
    "id": "b32c73528e091e3a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/exposicao-de-fotografia-de-antonio-carrapato-coloca-em-destaque-rimas-e-dialogos-no-centro-historico-de-evora/",
    "date": "2026-07-14T11:53:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -74,7 +78,8 @@
   },
   {
    "id": "db3703cb87663673",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/atraves-de-protocolo-de-colaboracao-assinado-esta-manha-municipio-de-evora-reforca-verba-anual-atribuida-aos-bombeiros-voluntarios/",
    "date": "2026-07-16T13:13:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

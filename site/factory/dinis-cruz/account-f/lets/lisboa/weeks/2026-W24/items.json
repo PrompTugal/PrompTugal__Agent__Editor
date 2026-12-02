@@ -3,11 +3,11 @@
  "week": "2026-W24",
  "count": 19,
  "tech": 3,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "0510009a3828470c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-08T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -26,7 +26,7 @@
   },
   {
    "id": "7b7816c7777b5373",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-08T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -43,7 +43,7 @@
   },
   {
    "id": "d57315db7914c181",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-08T14:28:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -66,7 +66,7 @@
   },
   {
    "id": "a151e4f2f811ade0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-08T14:34:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -86,7 +86,7 @@
   },
   {
    "id": "b7380136bc999419",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -103,7 +103,7 @@
   },
   {
    "id": "df985cfa195a3930",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -124,7 +124,7 @@
   },
   {
    "id": "70ea920d1bb3eded",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -146,7 +146,7 @@
   },
   {
    "id": "84202c60a32ba532",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -166,7 +166,7 @@
   },
   {
    "id": "b18283cffb855703",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-09T09:27:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -186,7 +186,7 @@
   },
   {
    "id": "1367748fcd1af6f6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-09T13:33:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -209,7 +209,7 @@
   },
   {
    "id": "7e723bb75374d018",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-11T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -229,7 +229,8 @@
   },
   {
    "id": "8908d92bc56ff82c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-de-recrutamento-por-mobilidade-2-tecnicos-superiores-para-a-unidade-de-servicos-juridicos-e-de-apoio-a-administracao-local-direito/",
    "date": "2026-06-11T08:51:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -249,7 +250,8 @@
   },
   {
    "id": "8d1d76b76c435bd3",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-concursal-cargo-de-direcao-intermedia-de-2-o-grau-da-divisao-de-incentivos-das-pescas-e-do-mar/",
    "date": "2026-06-11T10:29:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -268,7 +270,8 @@
   },
   {
    "id": "1aad7d5dd5180483",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/teresa-almeida-destaca-importancia-do-planeamento-territorial-na-resposta-aos-desafios-da-habitacao-e-da-coesao/",
    "date": "2026-06-11T11:50:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -284,7 +287,8 @@
   },
   {
    "id": "d5c6a5b81b0f6e7a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/teresa-almeida-destaca-os-desafios-da-regiao-nos-proximos-em-entrevista-a-rtp-antena-1/",
    "date": "2026-06-11T11:52:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -300,7 +304,8 @@
   },
   {
    "id": "21843b5401870145",
-   "title_held": true,
+   "title": "CCDR LVT assinala entrega da primeira edição do Prémio Ruy d’Athouguia",
+   "url": "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-assinala-entrega-da-primeira-edicao-do-premio-ruy-dathouguia/",
    "date": "2026-06-11T17:13:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -320,7 +325,7 @@
   },
   {
    "id": "b946b127604c1a6e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-12T10:19:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -338,7 +343,7 @@
   },
   {
    "id": "e16e187d96b597cf",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-13T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -358,7 +363,7 @@
   },
   {
    "id": "857e2c5531d2c035",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-14T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

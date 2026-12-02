@@ -3,11 +3,12 @@
  "week": "2026-W31",
  "count": 5,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "32862a5c97794597",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-trabalhos-de-limpeza-e-manutencao-no-cemiterio-dos-remedios/",
    "date": "2026-07-29T12:25:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "2e679933210d00ba",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-icnf-e-municipios-reforcam-parceria-para-dinamizar-o-centro-nacional-de-educacao-ambiental-para-a-conservacao-da-natureza/",
    "date": "2026-07-29T14:33:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -42,7 +44,8 @@
   },
   {
    "id": "ee77afeec24b9487",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/urge-resolver-muro-da-travessa-da-palmeira/",
    "date": "2026-07-29T14:36:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -56,7 +59,8 @@
   },
   {
    "id": "8ed2ec24bcd437ec",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-apresenta-programa-de-apoio-a-iniciativas-culturais-locais-ou-regionais-de-caracter-nao-profissional/",
    "date": "2026-07-29T16:12:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -74,7 +78,8 @@
   },
   {
    "id": "96500fcf96ef9f2f",
-   "title_held": true,
+   "title": "OCS Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/ocs-regiao-alentejo-aniversarios-agosto-2026/",
    "date": "2026-07-31T16:07:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

@@ -3,11 +3,11 @@
  "week": "2026-W23",
  "count": 24,
  "tech": 3,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "b519b199cc891553",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-01T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -28,7 +28,7 @@
   },
   {
    "id": "d14011849e24cd5f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-01T09:53:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -53,7 +53,8 @@
   },
   {
    "id": "423c8132de5d2230",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/presidente-da-ccdr-lvt-visita-obra-da-nova-ligacao-entre-a-a8-e-a-area-empresarial-das-palhagueiras/",
    "date": "2026-06-01T17:32:16.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -72,7 +73,8 @@
   },
   {
    "id": "d7efc0d170dad923",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/7-a-reuniao-do-comite-de-acompanhamento-do-programa-regional-lisboa-2030-em-odivelas/",
    "date": "2026-06-01T22:16:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -88,7 +90,7 @@
   },
   {
    "id": "e8929012b47e8706",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -107,7 +109,7 @@
   },
   {
    "id": "1f10ae5b42020191",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -125,7 +127,8 @@
   },
   {
    "id": "d1d7a4ae769f7459",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-concursal-1-tecnico-superior-para-a-unidade-agroalimentar-e-licenciamentos-ual-5/",
    "date": "2026-06-02T08:33:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -139,7 +142,8 @@
   },
   {
    "id": "5052a4682213ec4f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-concursal-3-tecnicos-superiores-para-a-unidade-de-investimento-na-agricultura-e-pescas-uiap/",
    "date": "2026-06-02T08:37:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -156,7 +160,8 @@
   },
   {
    "id": "ef8713db8b2595e0",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-concursal-3-tecnicos-superiores-para-a-unidade-de-investimento-na-agricultura-e-pescas-uiap-2/",
    "date": "2026-06-02T09:52:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -177,7 +182,8 @@
   },
   {
    "id": "711f6dbfeff8d403",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-concursal-2-tecnicos-superiores-para-a-unidade-de-investimento-na-agricultura-e-pescas-uiap-ref-a-a/",
    "date": "2026-06-02T10:37:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -198,7 +204,8 @@
   },
   {
    "id": "ad7ae90fced9baa1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-concursal-4-tecnicos-superiores-para-a-unidade-de-investimento-na-agricultura-e-pescas-uiap-ref-a-c/",
    "date": "2026-06-02T14:05:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -219,7 +226,7 @@
   },
   {
    "id": "df495e1ddfa3a071",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-02T22:35:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -240,7 +247,7 @@
   },
   {
    "id": "727d6aff5ed06084",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-03T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -257,7 +264,7 @@
   },
   {
    "id": "e36a3abb041968d1",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-03T00:10:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -278,7 +285,8 @@
   },
   {
    "id": "0c80cbebf361006b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-reune-com-unidades-locais-de-saude-da-regiao-para-reforcar-articulacao-na-area-da-saude/",
    "date": "2026-06-03T14:10:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -296,7 +304,8 @@
   },
   {
    "id": "2ab50e3760abb187",
-   "title_held": true,
+   "title": "Vice-Presidente da CCDR LVT participa em seminário sobre engenharia e ordenamento do território",
+   "url": "https://www.ccdr-lvt.pt/2026/06/vice-presidente-da-ccdr-lvt-participa-em-seminario-sobre-engenharia-e-ordenamento-do-territorio/",
    "date": "2026-06-03T14:26:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -315,7 +324,8 @@
   },
   {
    "id": "78a8ebe599ea7bdc",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-concursal-cargo-de-direcao-intermedia-de-2-o-grau-da-divisao-para-a-administracao-local/",
    "date": "2026-06-03T14:32:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -329,7 +339,8 @@
   },
   {
    "id": "561f64392b3cbd76",
-   "title_held": true,
+   "title": "CCDR LVT participa no BIOTA Invasoras Summit e defende integração dos riscos no planeamento regional",
+   "url": "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-participa-no-biota-invasoras-summit-e-defende-integracao-dos-riscos-no-planeamento-regional/",
    "date": "2026-06-03T14:33:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -347,7 +358,8 @@
   },
   {
    "id": "0e82f1eb55bb55db",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/teresa-almeida-destaca-visao-integrada-para-o-oeste-e-vale-do-tejo-em-entrevista/",
    "date": "2026-06-03T18:24:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -365,7 +377,7 @@
   },
   {
    "id": "c45c2d64cff3d584",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-05T10:00:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -386,7 +398,7 @@
   },
   {
    "id": "451e44f4d29a5ce7",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-05T10:41:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -408,7 +420,7 @@
   },
   {
    "id": "3382a53e2f6fd616",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-05T14:07:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -427,7 +439,7 @@
   },
   {
    "id": "14d0d0f713ee6e02",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-05T15:14:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -446,7 +458,7 @@
   },
   {
    "id": "cbe33276e0ee0a7b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-06T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

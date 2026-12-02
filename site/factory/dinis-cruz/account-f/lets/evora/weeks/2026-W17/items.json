@@ -3,11 +3,12 @@
  "week": "2026-W17",
  "count": 30,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "7d03b5d0919c660b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/parabens-gdr-andre-de-resende/",
    "date": "2026-04-21T08:33:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "6b1bc9ff1119d850",
-   "title_held": true,
+   "title": "CCDR Alentejo recebe reuniões de acompanhamento aos projetos PRR",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebe-reunioes-de-acompanhamento-aos-projetos-prr/",
    "date": "2026-04-21T09:19:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -39,7 +41,8 @@
   },
   {
    "id": "84cd9d64d328a815",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-participa-no-2-o-encontro-inter-regional-do-projeto-integra/",
    "date": "2026-04-21T11:59:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -53,7 +56,8 @@
   },
   {
    "id": "257bbf6b8941925d",
-   "title_held": true,
+   "title": "Vice‑Presidente da CCDR Alentejo participa nas comemorações dos 30 anos do CRI Alentejo Central",
+   "url": "https://www.ccdr-a.gov.pt/vice-presidente-da-ccdr-alentejo-participa-nas-comemoracoes-dos-30-anos-do-cri-alentejo-central/",
    "date": "2026-04-21T13:27:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -70,7 +74,8 @@
   },
   {
    "id": "81b0aa5e200a2e9b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/jeronimo-jose-visita-s-mancos-e-vendinha/",
    "date": "2026-04-21T15:01:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -84,7 +89,8 @@
   },
   {
    "id": "e64d96661bf6829e",
-   "title_held": true,
+   "title": "CCDR Alentejo assina protocolo com o Município de Campo Maior para reforço das qualificações dos trabalhadores",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-assina-protocolo-com-o-municipio-de-campo-maior-para-reforco-das-qualificacoes-dos-trabalhadores/",
    "date": "2026-04-21T16:07:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -102,7 +108,8 @@
   },
   {
    "id": "da380a6a58a2d25c",
-   "title_held": true,
+   "title": "Évora em destaque na “Internet”",
+   "url": "https://www.cm-evora.pt/evora-em-destaque-na-internet/",
    "date": "2026-04-22T09:55:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -116,7 +123,8 @@
   },
   {
    "id": "a25c363f88d10a73",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-organiza-mercadinho-de-primavera-do-monte-do-paio/",
    "date": "2026-04-22T11:05:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -133,7 +141,8 @@
   },
   {
    "id": "158fa687089dc68c",
-   "title_held": true,
+   "title": "𝗘́𝘃𝗼𝗿𝗮 𝗿𝗲𝗰𝗲𝗯𝗲 𝗼 𝟮.º 𝗘𝗻𝗰𝗼𝗻𝘁𝗿𝗼 𝗜𝗯𝗲́𝗿𝗶𝗰𝗼 𝗱𝗲 𝗖𝗼𝗺𝗽𝗼𝘀𝘁𝗮𝗴𝗲𝗺 𝗗𝗲𝘀𝗰𝗲𝗻𝘁𝗿𝗮𝗹𝗶𝘇𝗮𝗱𝗮, 𝘂𝗺𝗮 𝗶𝗻𝗶𝗰𝗶𝗮𝘁𝗶𝘃𝗮 𝗱𝗮 ZERO",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%98%f0%9d%98%83%f0%9d%97%bc%f0%9d%97%bf%f0%9d%97%ae-%f0%9d%97%bf%f0%9d%97%b2%f0%9d%97%b0%f0%9d%97%b2%f0%9d%97%af%f0%9d%97%b2-%f0%9d%97%bc-%f0%9d%9f%ae-o-%f0%9d%97%98%f0%9d%97%bb/",
    "date": "2026-04-22T11:05:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -149,7 +158,8 @@
   },
   {
    "id": "5844d8b68665a750",
-   "title_held": true,
+   "title": "CLAS de Évora promove apresentação de respostas sociais locais",
+   "url": "https://www.cm-evora.pt/clas-de-evora-promove-apresentacao-de-respostas-sociais-locais/",
    "date": "2026-04-22T13:19:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -164,7 +174,8 @@
   },
   {
    "id": "e15920a3a674ac8c",
-   "title_held": true,
+   "title": "Câmara de Évora assinala cinco anos da Escola de Saúde e reforça aposta no futuro hospital universitário",
+   "url": "https://www.cm-evora.pt/camara-de-evora-assinala-cinco-anos-da-escola-de-saude-e-reforca-aposta-no-futuro-hospital-universitario/",
    "date": "2026-04-22T14:30:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -181,7 +192,8 @@
   },
   {
    "id": "2a1cdb6da6434a43",
-   "title_held": true,
+   "title": "Assembleia Municipal Jovem de Évora deu voz aos alunos do Concelho",
+   "url": "https://www.cm-evora.pt/83296-2/",
    "date": "2026-04-22T15:20:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -198,7 +210,8 @@
   },
   {
    "id": "94461a309541c309",
-   "title_held": true,
+   "title": "𝗘𝗯𝗼𝗿𝗮𝗲 𝗠𝘃𝘀𝗶𝗰𝗮 𝗱𝗲𝘂 𝗰𝗼𝗻𝗰𝗲𝗿𝘁𝗼 𝗰𝗼𝗺𝗲𝗺𝗼𝗿𝗮𝘁𝗶𝘃𝗼 𝗱𝗼 𝟮𝟱 𝗱𝗲 𝗮𝗯𝗿𝗶𝗹 𝗻𝗼 𝗦𝗮𝗹𝗮̃𝗼 𝗡𝗼𝗯𝗿𝗲 𝗱𝗼𝘀 𝗣𝗮𝗰̧𝗼𝘀 𝗱𝗼 𝗖𝗼𝗻𝗰𝗲𝗹𝗵𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%98%f0%9d%97%af%f0%9d%97%bc%f0%9d%97%bf%f0%9d%97%ae%f0%9d%97%b2-%f0%9d%97%a0%f0%9d%98%83%f0%9d%98%80%f0%9d%97%b6%f0%9d%97%b0%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%b2%f0%9d%98%82-%f0%9d%97%b0/",
    "date": "2026-04-23T10:23:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -212,7 +225,8 @@
   },
   {
    "id": "6e73228d528df449",
-   "title_held": true,
+   "title": "Hoje celebramos o Dia Mundial do Livro… e as histórias que nos transformam!",
+   "url": "https://www.cm-evora.pt/hoje-celebramos-o-dia-mundial-do-livro-e-as-historias-que-nos-transformam/",
    "date": "2026-04-23T10:23:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -228,7 +242,8 @@
   },
   {
    "id": "411d4ad9fd6eb276",
-   "title_held": true,
+   "title": "CCDR Alentejo relança FECA e assume liderança na execução da economia circular na região",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-relanca-feca-e-assume-lideranca-na-execucao-da-economia-circular-na-regiao/",
    "date": "2026-04-23T10:34:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -246,7 +261,8 @@
   },
   {
    "id": "12e6d4efd52f0d8b",
-   "title_held": true,
+   "title": "Dia Mundial do Livro: Crianças distribuem marcadores e convidam para a Feira do Livro de Évora",
+   "url": "https://www.cm-evora.pt/dia-mundial-do-livro-criancas-distribuem-marcadores-e-convidam-para-a-feira-do-livro-de-evora/",
    "date": "2026-04-23T11:58:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -262,7 +278,8 @@
   },
   {
    "id": "311f830e3cbbe2dd",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-participou-na-reuniao-de-project-leaders-do-interreg-europe-em-copenhaga-no-ambito-do-projeto-emrie/",
    "date": "2026-04-23T12:58:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -279,7 +296,8 @@
   },
   {
    "id": "d566df7dec9f0b19",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/jeronimo-jose-visita-valverde-e-tourega/",
    "date": "2026-04-23T14:57:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -293,7 +311,8 @@
   },
   {
    "id": "460aee625038fcca",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-i-p-marca-presenca-no-5-o-aniversario-da-escola-de-saude-e-desenvolvimento-humano-da-universidade-de-evora/",
    "date": "2026-04-23T16:39:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -311,7 +330,8 @@
   },
   {
    "id": "b6d5ef14e66fcf17",
-   "title_held": true,
+   "title": "O ponto alto das Comemorações do 25 abril acontece hoje à noite na Praça de Giraldo",
+   "url": "https://www.cm-evora.pt/o-ponto-alto-das-comemoracoes-do-25-abril-acontece-hoje-a-noite-na-praca-de-giraldo/",
    "date": "2026-04-24T10:10:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -325,7 +345,8 @@
   },
   {
    "id": "7b5ad057c362554d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/tempestade-kristin-municipios-nao-abrangidos-pela-situacao-de-calamidade/",
    "date": "2026-04-24T11:03:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -342,7 +363,8 @@
   },
   {
    "id": "1c532dadef0264c6",
-   "title_held": true,
+   "title": "Vice-Presidente da CCDR Alentejo para a Cultura marca lançamento da revista Lembranças em Évora",
+   "url": "https://www.ccdr-a.gov.pt/vice-presidente-da-ccdr-alentejo-para-a-cultura-marca-lancamento-da-revista-lembrancas-em-evora/",
    "date": "2026-04-24T11:26:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -360,7 +382,8 @@
   },
   {
    "id": "211104ff812cf64d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-inovacao-em-saude-no-alto-alentejo-health-innovation-summit/",
    "date": "2026-04-24T13:56:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -378,7 +401,8 @@
   },
   {
    "id": "10a522ca855df66d",
-   "title_held": true,
+   "title": "𝗔𝘀𝘀𝗼𝗰𝗶𝗮𝗰̧𝗮̃𝗼 𝗖𝗵𝗮̃𝗼 𝗱𝗼𝘀 𝗠𝗲𝗻𝗶𝗻𝗼𝘀 𝗮𝘀𝘀𝗶𝗻𝗮𝗹𝗮 𝗠𝗲̂𝘀 𝗱𝗮 𝗣𝗿𝗲𝘃𝗲𝗻𝗰̧𝗮̃𝗼 𝗱𝗼𝘀 𝗠𝗮𝘂𝘀-𝗧𝗿𝗮𝘁𝗼𝘀 𝗻𝗮 𝗜𝗻𝗳𝗮̂𝗻𝗰𝗶𝗮 𝗲 𝗝𝘂𝘃𝗲𝗻𝘁𝘂𝗱𝗲",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%94%f0%9d%98%80%f0%9d%98%80%f0%9d%97%bc%f0%9d%97%b0%f0%9d%97%b6%f0%9d%97%ae%f0%9d%97%b0%cc%a7%f0%9d%97%ae%cc%83%f0%9d%97%bc-%f0%9d%97%96%f0%9d%97%b5%f0%9d%97%ae%cc%83%f0%9d%97%bc-%f0%9d%97%b1/",
    "date": "2026-04-24T14:35:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -392,7 +416,8 @@
   },
   {
    "id": "f2fa46233d31670a",
-   "title_held": true,
+   "title": "𝗟𝗶𝗴𝗮 𝗕𝗼𝗰𝗰𝗶𝗮 𝗦𝗲́𝗻𝗶𝗼𝗿 𝗜𝗡𝗔𝗧𝗘𝗟 𝟮𝟬𝟮𝟲 𝗽𝗮𝘀𝘀𝗼𝘂 𝗽𝗼𝗿 𝗘́𝘃𝗼𝗿𝗮",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%9f%f0%9d%97%b6%f0%9d%97%b4%f0%9d%97%ae-%f0%9d%97%95%f0%9d%97%bc%f0%9d%97%b0%f0%9d%97%b0%f0%9d%97%b6%f0%9d%97%ae-%f0%9d%97%a6%f0%9d%97%b2%f0%9d%97%bb%f0%9d%97%b6%f0%9d%97%bc%f0%9d%97%bf/",
    "date": "2026-04-24T14:35:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -406,7 +431,8 @@
   },
   {
    "id": "bbff3f88e2cdd17a",
-   "title_held": true,
+   "title": "Évora acolheu encontro europeu sobre inclusão através das artes",
+   "url": "https://www.cm-evora.pt/evora-acolheu-encontro-europeu-sobre-inclusao-atraves-das-artes/",
    "date": "2026-04-24T15:36:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -420,7 +446,8 @@
   },
   {
    "id": "f42f18de9d4d9e1d",
-   "title_held": true,
+   "title": "Presidente da CCDR Alentejo abre Encontro Inter-regional do Projeto INTEGRA, em Évora",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-abre-encontro-inter-regional-do-projeto-integra-em-evora/",
    "date": "2026-04-24T15:43:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -438,7 +465,8 @@
   },
   {
    "id": "20c6c8aef3fce946",
-   "title_held": true,
+   "title": "Comemorações do 25 abril",
+   "url": "https://www.cm-evora.pt/comemoracoes-do-25-abril-atividades-desportivas/",
    "date": "2026-04-25T18:34:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -452,7 +480,8 @@
   },
   {
    "id": "a9b8ff363c657152",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/sessao-solene-assinalou-em-evora-os-50-anos-das-primeiras-eleicoes-autarquicas-democraticas/",
    "date": "2026-04-25T20:28:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -468,7 +497,8 @@
   },
   {
    "id": "b47fc56ae53dcada",
-   "title_held": true,
+   "title": "Associação Povo Alentejano celebrou Abril com almoço",
+   "url": "https://www.cm-evora.pt/associacao-povo-alentejano-celebrou-abril-com-almoco/",
    "date": "2026-04-25T20:46:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

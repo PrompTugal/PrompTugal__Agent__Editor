@@ -3,11 +3,11 @@
  "week": "2026-W09",
  "count": 29,
  "tech": 6,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "2ae62b74b7300e86",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -30,7 +30,7 @@
   },
   {
    "id": "ba50a6f15870aff0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -50,7 +50,7 @@
   },
   {
    "id": "4655f08649842137",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -70,7 +70,7 @@
   },
   {
    "id": "acc8d4c180eaa2d8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-23T11:54:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -90,7 +90,7 @@
   },
   {
    "id": "70b32191a29fe4eb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-23T15:57:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -110,7 +110,8 @@
   },
   {
    "id": "5deb8c0046a783a7",
-   "title_held": true,
+   "title": "CCDR LVT e OSAE reforçam cooperação com Municípios para resposta às intempéries",
+   "url": "https://www.ccdr-lvt.pt/2026/02/ccdr-lvt-e-osae-reforcam-cooperacao-com-municipios-para-resposta-as-intemperies/",
    "date": "2026-02-23T17:14:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -127,7 +128,8 @@
   },
   {
    "id": "093402cb2f312368",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/02/aviso-procedimento-de-recrutamento-por-mobilidade-4-tecnicos-superiores-para-a-unidade-de-cultura-divisao-do-patrimonio-cultural-area-da-arqueologia/",
    "date": "2026-02-23T17:51:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -144,7 +146,7 @@
   },
   {
    "id": "9c6ed4055108dee3",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -164,7 +166,7 @@
   },
   {
    "id": "e79dc4394996d2a7",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -180,7 +182,7 @@
   },
   {
    "id": "37ff5fc1415b7ec4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -200,7 +202,7 @@
   },
   {
    "id": "3f9235699166daa4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -219,7 +221,7 @@
   },
   {
    "id": "83bd2ea4e1b930ca",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -238,7 +240,7 @@
   },
   {
    "id": "861856a34b7b09bc",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -257,7 +259,7 @@
   },
   {
    "id": "ad90765bc9bdcebd",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -276,7 +278,8 @@
   },
   {
    "id": "a4a57d8e86dadbc8",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/02/aviso-procedimento-concursal-2-tecnicos-superiores-para-a-unidade-agroalimentar-e-licenciamentos-ual/",
    "date": "2026-02-24T14:29:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -295,7 +298,7 @@
   },
   {
    "id": "10172b3fcdaa762e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-25T11:47:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -317,7 +320,7 @@
   },
   {
    "id": "0f6f434bf3070a3d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -334,7 +337,7 @@
   },
   {
    "id": "637776779b2460d5",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -353,7 +356,7 @@
   },
   {
    "id": "8fcab50c93a41b6a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -374,7 +377,7 @@
   },
   {
    "id": "2dc22da6fc1be6ce",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -392,7 +395,7 @@
   },
   {
    "id": "25ae77777d2e2e76",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -411,7 +414,7 @@
   },
   {
    "id": "9a0a383f5c69ff3a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -431,7 +434,7 @@
   },
   {
    "id": "bc35f4eb5cb961eb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-27T10:40:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -453,7 +456,7 @@
   },
   {
    "id": "c7c86ddec8746cea",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-27T11:20:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -473,7 +476,7 @@
   },
   {
    "id": "309d8c3925d7855a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-27T11:23:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -493,7 +496,8 @@
   },
   {
    "id": "13520c22c8480344",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/02/prescricao-social-cultural-e-ambiental-na-regiao-de-lisboa-e-vale-do-tejo/",
    "date": "2026-02-27T11:40:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -512,7 +516,7 @@
   },
   {
    "id": "1b8f2cb3876d77fb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-27T14:13:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -533,7 +537,7 @@
   },
   {
    "id": "5d53df4d2355816f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-28T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -551,7 +555,7 @@
   },
   {
    "id": "5459bf3ce96f81e4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-02-28T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

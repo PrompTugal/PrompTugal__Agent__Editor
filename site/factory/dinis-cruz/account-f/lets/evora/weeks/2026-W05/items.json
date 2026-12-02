@@ -3,11 +3,12 @@
  "week": "2026-W05",
  "count": 12,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "2be8d5f6eeaae75c",
-   "title_held": true,
+   "title": "Aviso | Incentivos à Colocação no Mercado de Trabalho",
+   "url": "https://www.ccdr-a.gov.pt/aviso-incentivos-a-colocacao-no-mercado-de-trabalho-ftj/",
    "date": "2026-01-26T16:02:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -18,7 +19,8 @@
   },
   {
    "id": "705f62b6c52da8cd",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/camara-municipal-de-evora-distinguida-com-o-galardao-autarquia-voluntaria-2025/",
    "date": "2026-01-26T16:37:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -34,7 +36,8 @@
   },
   {
    "id": "0a405d98eeceaa54",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/estao-abertas-as-candidaturas-a-incentivos-para-ex-trabalhadores-da-central-termoeletrica-de-sines/",
    "date": "2026-01-26T16:50:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -51,7 +54,8 @@
   },
   {
    "id": "1462663404dd4d48",
-   "title_held": true,
+   "title": "Conselho Regional",
+   "url": "https://www.ccdr-a.gov.pt/conselho-regional-2/",
    "date": "2026-01-28T12:43:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -62,7 +66,8 @@
   },
   {
    "id": "05498f8cd88859ec",
-   "title_held": true,
+   "title": "Alentejo, PATRIMÓNIOS",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-patrimonios-visitas-guiadas-ao-patrimonio-no-alentejo-3/",
    "date": "2026-01-28T15:52:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -79,7 +84,8 @@
   },
   {
    "id": "a2985df44ab5db33",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/declaracao-de-prejuizos-fenomenos-climatericos-adversos/",
    "date": "2026-01-28T16:32:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -96,7 +102,8 @@
   },
   {
    "id": "a97644131e2f5df2",
-   "title_held": true,
+   "title": "Conselho Municipal de Juventude de Évora realiza a primeira reunião do novo mandato",
+   "url": "https://www.cm-evora.pt/conselho-municipal-de-juventude-de-evora-realiza-a-primeira-reuniao-do-novo-mandato/",
    "date": "2026-01-29T14:30:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -112,7 +119,8 @@
   },
   {
    "id": "4a7010a36173cffb",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/processo-aprovados-anteriores/",
    "date": "2026-01-29T16:37:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -126,7 +134,8 @@
   },
   {
    "id": "b9f4d1f49ac3ccb3",
-   "title_held": true,
+   "title": "𝗩𝗼𝘁𝗼 𝗮𝗻𝘁𝗲𝗰𝗶𝗽𝗮𝗱𝗼 𝗽𝗮𝗿𝗮 𝗮𝘀 𝗲𝗹𝗲𝗶𝗰̧𝗼̃𝗲𝘀 𝗣𝗿𝗲𝘀𝗶𝗱𝗲𝗻𝗰𝗶𝗮𝗶𝘀 | 𝟬𝟭 𝗱𝗲 𝗳𝗲𝘃𝗲𝗿𝗲𝗶𝗿𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a9%f0%9d%97%bc%f0%9d%98%81%f0%9d%97%bc-%f0%9d%97%ae%f0%9d%97%bb%f0%9d%98%81%f0%9d%97%b2%f0%9d%97%b0%f0%9d%97%b6%f0%9d%97%bd%f0%9d%97%ae%f0%9d%97%b1%f0%9d%97%bc-%f0%9d%97%bd%f0%9d%97%ae/",
    "date": "2026-01-29T17:27:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -140,7 +149,8 @@
   },
   {
    "id": "b49f182111509283",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/bairro-comercial-digital-de-evora-fortalece-comercio-local/",
    "date": "2026-01-30T15:39:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -156,7 +166,8 @@
   },
   {
    "id": "962b8755bc00e754",
-   "title_held": true,
+   "title": "OCS Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/ocs-regiao-alentejo-aniversarios-fevereiro-2026/",
    "date": "2026-01-30T16:25:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -171,7 +182,8 @@
   },
   {
    "id": "6e9eab53a6edf8c2",
-   "title_held": true,
+   "title": "Câmara de Évora entregou mais 12 casas em regime de arrendamento apoiado",
+   "url": "https://www.cm-evora.pt/camara-de-evora-entregou-mais-12-casas-em-regime-de-arrendamento-apoiado/",
    "date": "2026-01-30T17:21:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W39",
  "count": 6,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "6c344ffaa0aee58e",
-   "title_held": true,
+   "title": "ReROAD leva comunidade a repensar as ruas de Coimbra em primeiro encontro participativo",
+   "url": "https://www.ipc.pt/artigos/reroad-leva-comunidade-a-repensar-as-ruas-de-coimbra-em-primeiro-encontro-participativo/",
    "date": "2026-09-21T10:52:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "43f6636a7905c912",
-   "title_held": true,
+   "title": "UPCoimbra leva investigação a todos os públicos em Cantanhede",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-leva-investigacao-a-todos-os-publicos-em-cantanhede/",
    "date": "2026-09-22T15:28:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -39,7 +41,8 @@
   },
   {
    "id": "d85799a85a78209a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/docente-sara-proenca-nomeada-membro-do-grupo-de-especialistas-heinnovate/",
    "date": "2026-09-23T15:58:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -55,7 +58,8 @@
   },
   {
    "id": "3f8440fed265c526",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/quintas-academicas-com-alumni-ep-6-com-francisco-mesquita/",
    "date": "2026-09-24T15:35:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -69,7 +73,8 @@
   },
   {
    "id": "548d3129ada83a97",
-   "title_held": true,
+   "title": "“Ciência em Palco” coloca estudantes no centro da investigação da UPCoimbra",
+   "url": "https://www.ipc.pt/artigos/ciencia-em-palco-coloca-estudantes-no-centro-da-investigacao-da-upcoimbra/",
    "date": "2026-09-25T10:51:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -86,7 +91,8 @@
   },
   {
    "id": "bf11897b68855708",
-   "title_held": true,
+   "title": "Formação e investigação em Turismo e Gastronomia destacados no Dia Mundial do Turismo",
+   "url": "https://www.ipc.pt/artigos/formacao-e-investigacao-em-turismo-e-gastronomia-destacados-no-dia-mundial-do-turismo/",
    "date": "2026-09-25T11:30:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W37",
  "count": 43,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "e164920bbce039dd",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/estrategia-de-melhoria-de-circulacao-introduz-nova-faixa-bus-na-asprela/",
    "title_pending": true,
    "date": "2026-09-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -21,7 +22,8 @@
   },
   {
    "id": "f803c6692baeddeb",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/programa-para-familias-do-batalha-reune-filmes-de-animacao-classicos-e-sessoes-especiais/",
    "title_pending": true,
    "date": "2026-09-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -33,7 +35,8 @@
   },
   {
    "id": "c1e597dbcaf62752",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/festival-internacional-de-desporto-e-cultura-urbana-agitou-o-porto/",
    "title_pending": true,
    "date": "2026-09-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -47,7 +50,8 @@
   },
   {
    "id": "b7610920b68d2266",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/cidade-acolhe-reuniao-anual-da-associacao-europeia-de-tiroide/",
    "title_pending": true,
    "date": "2026-09-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -59,7 +63,8 @@
   },
   {
    "id": "af367055e29589e6",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/municipio-do-porto-lamenta-o-falecimento-do-antigo-presidente-da-camara-nuno-cardoso/",
    "title_pending": true,
    "date": "2026-09-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -73,7 +78,8 @@
   },
   {
    "id": "3995e7dcb0ac5eec",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/municipio-procura-ideias-para-mobilizar-cidadaos-para-a-acao-climatica/",
    "title_pending": true,
    "date": "2026-09-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -88,7 +94,8 @@
   },
   {
    "id": "84cdb7cb86eae9b8",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/cultura-em-expansao-promove-55-atividades-ate-ao-final-do-ano/",
    "title_pending": true,
    "date": "2026-09-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -102,7 +109,8 @@
   },
   {
    "id": "da38ab47420b0b60",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/evento/mercado-mercado-de-vilar-setembro/",
    "title_pending": true,
    "date": "2026-09-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -114,7 +122,8 @@
   },
   {
    "id": "6fa97164bde69f36",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/olhar-fotografico-de-aurelia-de-souza-e-rocknroll-de-victor-torpedo-em-destaque-no-museu-do-porto-em-setembro/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -126,7 +135,8 @@
   },
   {
    "id": "4cda491c16d92b75",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/mobilidade-no-porto-passa-pelo-futuro-e-tambem-pelos-eletricos-do-passado/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -140,7 +150,8 @@
   },
   {
    "id": "ffa2da51059acbe6",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/tenista-argentino-facundo-mena-vence-ct-porto-cup-2026/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -152,7 +163,8 @@
   },
   {
    "id": "140bf6f6234f1dbd",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/camara-do-porto-decreta-dois-de-luto-municipal-em-homenagem-a-nuno-cardoso/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -166,7 +178,8 @@
   },
   {
    "id": "08481d279aaa46f3",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/avaliacao-extraordinaria-identifica-necessidade-de-renovacao-do-arvoredo-da-avenida-dos-aliados/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -178,7 +191,8 @@
   },
   {
    "id": "f25859b2d27d2cd5",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/arrancou-a-obra-que-vai-trazer-um-novo-centro-de-saude-ao-carvalhido/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -192,7 +206,8 @@
   },
   {
    "id": "bf65cd94525a0e74",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/grupo-de-trabalho-sobre-o-centro-historico-recomenda-articulacao-proximidade-e-capacitacao-na-salvaguarda-do-patrimonio/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -207,7 +222,8 @@
   },
   {
    "id": "3d68a2eed8fc7635",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/feira-do-livro-do-porto-acolheu-230-mil-visitantes-nos-jardins-do-palacio-de-cristal/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -221,7 +237,8 @@
   },
   {
    "id": "c6069e7e7ff8b5f1",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/operadores-ja-podem-consultar-pagina-sobre-regime-de-circulacao-na-vci/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -233,7 +250,8 @@
   },
   {
    "id": "de0ed0bb5cc127fa",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/executivo-unanime-na-aprovacao-de-contrato-de-14-milhoes-de-euros-para-videovigilancia-em-ramalde/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -245,7 +263,8 @@
   },
   {
    "id": "ecb686a8de3c700e",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/comerciantes-do-bolhao-contra-quem-esta-a-denegrir-a-imagem-do-mercado/",
    "title_pending": true,
    "date": "2026-09-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -257,7 +276,8 @@
   },
   {
    "id": "23a0af657d7d4a89",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/nova-modalidade-de-pagamento-no-estacionamento-de-rua-com-mais-de-mil-operacoes/",
    "title_pending": true,
    "date": "2026-09-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -269,7 +289,8 @@
   },
   {
    "id": "55cc1373c8ced6d7",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/municipio-e-universidade-do-porto-firmam-protocolo-para-reforco-da-promocao-da-saude-e-do-bem-estar-na-cidade/",
    "title_pending": true,
    "date": "2026-09-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -284,7 +305,8 @@
   },
   {
    "id": "09f62e30e40d7527",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-summer-academy-arranca-com-90-estudantes-e-forte-apoio-empresarial/",
    "title_pending": true,
    "date": "2026-09-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -299,7 +321,8 @@
   },
   {
    "id": "5522e68d7f838dfa",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/catalogo-dedicado-a-obra-de-alberto-carneiro-apresentado-na-galeria-municipal/",
    "title_pending": true,
    "date": "2026-09-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -313,7 +336,8 @@
   },
   {
    "id": "cc3961345baec565",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/servicos-de-acompanhamento-social-uniformizados-e-robustecidos-em-todo-o-territorio/",
    "title_pending": true,
    "date": "2026-09-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -325,7 +349,8 @@
   },
   {
    "id": "dfbaecaf1fc60c44",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/primeira-fase-de-intervencao-na-rua-da-constituicao-esta-concluida/",
    "title_pending": true,
    "date": "2026-09-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -337,7 +362,8 @@
   },
   {
    "id": "7f13ed13f6904879",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/kiko-is-hot-suzy-guerra-e-saint-caboclo-celebram-diversidade-no-porto-pride/",
    "title_pending": true,
    "date": "2026-09-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -349,7 +375,8 @@
   },
   {
    "id": "bbeecaf17cd5a21b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/bolhao-celebra-quatro-anos-de-mercado-renovado-com-david-bruno/",
    "title_pending": true,
    "date": "2026-09-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -361,7 +388,8 @@
   },
   {
    "id": "6ef27823446e7c3c",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/meia-maratona-do-porto-vai-contar-com-15-mil-atletas-e-regressa-as-duas-margens-do-douro/",
    "title_pending": true,
    "date": "2026-09-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -373,7 +401,8 @@
   },
   {
    "id": "9fc28636721a1993",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/ao-fim-de-85-anos-coliseu-recebe-obras-profundas-de-reabilitacao/",
    "title_pending": true,
    "date": "2026-09-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -385,7 +414,8 @@
   },
   {
    "id": "301936592ae7b4d6",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/museu-guerra-junqueiro-torna-se-lugar-que-ouve-sons-no-patrimonio/",
    "title_pending": true,
    "date": "2026-09-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -399,7 +429,8 @@
   },
   {
    "id": "90b27319d6b4e5ea",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/evento/politica-reuniao-da-assembleia-municipal-14-setembro-2026/",
    "title_pending": true,
    "date": "2026-09-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -413,7 +444,8 @@
   },
   {
    "id": "624604faca4502fc",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/memorias-invictas-na-procura-das-palavras-que-mudem-o-mundo-regina-guimaraes-reclama-do-futuro-o-lugar-do-bem-comum/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -425,7 +457,8 @@
   },
   {
    "id": "3bfc0b614e289b66",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/batalha-revisita-a-obra-visionaria-do-cineasta-japones-satoshi-kon/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -437,7 +470,8 @@
   },
   {
    "id": "b081ee1f1d37ddb2",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/temporada-do-teatro-municipal-do-porto-arranca-na-rua-com-espetaculos-gratuitos/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -452,7 +486,8 @@
   },
   {
    "id": "e8c39244135d49bb",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/nova-imagem-dos-vidroes-incentiva-a-reciclar-de-forma-mais-intuitiva/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -464,7 +499,8 @@
   },
   {
    "id": "554930fa3be59d7e",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/comedia-musical-anima-quatro-espacos-num-so-dia/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -478,7 +514,8 @@
   },
   {
    "id": "2580af23b8db244d",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/projetos-de-urbanismo-e-inovacao-do-municipio-apresentados-a-comitiva-de-prefeitos-brasileiros/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -493,7 +530,8 @@
   },
   {
    "id": "49e94aadf164c2d4",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/cidade-acolhe-novo-centro-na-area-da-medicina-nuclear-onde-a-proximidade-com-o-utente-e-a-chave-mestra/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -507,7 +545,8 @@
   },
   {
    "id": "9c617b35b6718417",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/fitch-confirma-solidez-financeira-ao-elevar-classificacao-do-porto-para-a/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -519,7 +558,8 @@
   },
   {
    "id": "423a6b1348969505",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/trabalhadores-municipais-fazem-balanco-de-dois-meses-de-transportes-publicos-gratuitos/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -534,7 +574,8 @@
   },
   {
    "id": "a6f00ef84041f028",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/dia-europeu-da-enxaqueca-assinalado-com-acoes-de-sensibilizacao-na-cidade/",
    "title_pending": true,
    "date": "2026-09-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -546,7 +587,8 @@
   },
   {
    "id": "de1a79ffda7f08a3",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/rua-do-freixo-tambem-ja-conta-com-corredor-para-autocarros/",
    "title_pending": true,
    "date": "2026-09-12T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -560,7 +602,8 @@
   },
   {
    "id": "a6152b6a4bddbb28",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/passeio-alegre-recebe-segunda-edicao-do-porto-na-praca/",
    "title_pending": true,
    "date": "2026-09-13T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",

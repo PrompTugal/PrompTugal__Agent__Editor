@@ -3,11 +3,12 @@
  "week": "2026-W24",
  "count": 4,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "394fa9d511e41788",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-renova-distincao-do-ipdj-com-o-selo-estudante-atleta/",
    "date": "2026-06-09T10:05:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "07662a84ff262256",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/esac-premiada-no-campeonato-nacional-de-clubes-da-federacao-equestre-portuguesa/",
    "date": "2026-06-09T11:23:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "7ca28fab9833c978",
-   "title_held": true,
+   "title": "Doutoramento em Ciências do Desporto",
+   "url": "https://www.ipc.pt/artigos/candidaturas-abertas-doutoramento-em-ciencias-do-desporto/",
    "date": "2026-06-12T11:25:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "19a588c157208b75",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-abre-candidaturas-ao-unigreen-buddy-programme/",
    "date": "2026-06-12T16:12:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

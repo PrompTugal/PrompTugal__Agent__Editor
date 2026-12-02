@@ -3,11 +3,11 @@
  "week": "2026-W43",
  "count": 21,
  "tech": 3,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "4438f53a9563c3fd",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-19T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -35,7 +35,8 @@
   },
   {
    "id": "ddee68ac359f258f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/procedimento-concursal-1-tecnico-superior-para-a-unidade-de-educacao-ref-a-a-oe202610-0643/",
    "date": "2026-10-19T15:25:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -52,7 +53,8 @@
   },
   {
    "id": "40221a1d92797121",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/procedimento-concursal-2-tecnicos-superiores-para-a-unidade-de-educacao-ref-a-b-oe202610-0645/",
    "date": "2026-10-19T16:06:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -69,7 +71,8 @@
   },
   {
    "id": "98f8405dd9e242be",
-   "title_held": true,
+   "title": "CCDR LVT reúne com os 11 municípios da Lezíria do Tejo",
+   "url": "https://www.ccdr-lvt.pt/2026/10/ccdr-lvt-reune-com-os-11-municipios-da-leziria-do-tejo/",
    "date": "2026-10-19T16:16:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -87,7 +90,8 @@
   },
   {
    "id": "6b0b7d4a672db61f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/ccdr-lvt-defende-politicas-de-patrimonio-cultural-imaterial-centradas-nas-comunidades-e-na-transmissao-de-saberes/",
    "date": "2026-10-19T17:35:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -106,7 +110,7 @@
   },
   {
    "id": "e92a477d1380e2f9",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-20T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -124,7 +128,7 @@
   },
   {
    "id": "9da6ea3bf1b7f758",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-20T12:55:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -144,7 +148,8 @@
   },
   {
    "id": "5323aa916cdc11da",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/procedimento-concursal-2-tecnicos-superiores-para-a-unidade-de-educacao-ue-ref-a-c-oe202610-0646/",
    "date": "2026-10-20T15:40:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -163,7 +168,7 @@
   },
   {
    "id": "fbd3578f17f4ab0c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-20T15:53:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -188,7 +193,7 @@
   },
   {
    "id": "9c05f526a66bad96",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -208,7 +213,7 @@
   },
   {
    "id": "d38b2fee4b1e6970",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -226,7 +231,7 @@
   },
   {
    "id": "94dacb87f2602c0c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -245,7 +250,7 @@
   },
   {
    "id": "2f7c583acbed5473",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-21T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -262,7 +267,8 @@
   },
   {
    "id": "d7d30fe5a025d592",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/procedimento-concursal-1-assistente-operacional-motorista-para-a-unidade-de-educacao-ue-ref-a-d-oe202610-0648/",
    "date": "2026-10-21T14:01:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -281,7 +287,8 @@
   },
   {
    "id": "8f059a5b963f588b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/aviso-procedimento-de-recrutamento-por-mobilidade-4-tecnicos-superiores-para-a-unidade-de-cultura-ref-a-a-oe202610-0754/",
    "date": "2026-10-21T17:11:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -299,7 +306,7 @@
   },
   {
    "id": "d2763390666918dc",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -316,7 +323,7 @@
   },
   {
    "id": "d6363ecf7dcfeb1e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -337,7 +344,7 @@
   },
   {
    "id": "65cf924599509319",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -365,7 +372,7 @@
   },
   {
    "id": "af6195b1d2573842",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-23T11:47:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -386,7 +393,7 @@
   },
   {
    "id": "e5a5e0e75ae0ec86",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-23T14:03:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -406,7 +413,8 @@
   },
   {
    "id": "77c6b36b086fc062",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/aviso-procedimento-de-recrutamento-por-mobilidade-1-tecnico-superior-area-de-arqueologia-para-a-unidade-de-cultura-ref-a-c-oe202610-0756/",
    "date": "2026-10-23T15:02:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",

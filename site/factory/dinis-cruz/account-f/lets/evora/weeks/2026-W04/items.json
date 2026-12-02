@@ -3,11 +3,12 @@
  "week": "2026-W04",
  "count": 14,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "4482ee16824a5847",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/apresentacao-do-livro-fernao-cardim-um-jesuita-do-alentejo-ao-brasil-passando-por-roma-e-londres-seculos-xvi-xvii/",
    "date": "2026-01-20T11:00:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "0b4ff06a7a0546c9",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 22 de janeiro",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-22-de-janeiro/",
    "date": "2026-01-20T11:09:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -40,7 +42,8 @@
   },
   {
    "id": "eefa7fb7d0a488c7",
-   "title_held": true,
+   "title": "“𝗘𝗻𝘁𝗿𝗲 𝗟𝗶𝗻𝗵𝗮𝘀” 𝗹𝗲𝘃𝗼𝘂 𝗳𝗮𝗺𝗶́𝗹𝗶𝗮𝘀 𝗮𝗼 𝗣𝗮𝗹𝗮́𝗰𝗶𝗼 𝗗. 𝗠𝗮𝗻𝘂𝗲𝗹 𝗽𝗮𝗿𝗮 𝗱𝗲𝘀𝗲𝗻𝗵𝗮𝗿 𝗮 𝗰𝗶𝗱𝗮𝗱𝗲",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%98%f0%9d%97%bb%f0%9d%98%81%f0%9d%97%bf%f0%9d%97%b2-%f0%9d%97%9f%f0%9d%97%b6%f0%9d%97%bb%f0%9d%97%b5%f0%9d%97%ae%f0%9d%98%80-%f0%9d%97%b9%f0%9d%97%b2%f0%9d%98%83%f0%9d%97%bc/",
    "date": "2026-01-21T14:24:16.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "6b83d396cb43e7e9",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/premio-cidades-e-territorios-do-futuro-5-a-edicao/",
    "date": "2026-01-21T16:23:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -71,7 +75,8 @@
   },
   {
    "id": "2ff2a421783d2ef7",
-   "title_held": true,
+   "title": "Cities Forum 2027: abertas candidaturas para cidade anfitriã",
+   "url": "https://www.ccdr-a.gov.pt/cities-forum-2027-abertas-candidaturas-para-cidade-anfitria/",
    "date": "2026-01-21T16:59:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -88,7 +93,8 @@
   },
   {
    "id": "1443fa864e768f23",
-   "title_held": true,
+   "title": "Conselho Diretivo",
+   "url": "https://www.ccdr-a.gov.pt/conselho-diretivo/",
    "date": "2026-01-23T10:46:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -104,7 +110,8 @@
   },
   {
    "id": "cc072752aaeacfe7",
-   "title_held": true,
+   "title": "Conselho Regional",
+   "url": "https://www.ccdr-a.gov.pt/conselho-regional/",
    "date": "2026-01-23T11:36:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -120,7 +127,8 @@
   },
   {
    "id": "727dadfe158e9c10",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/camara-municipal-de-evora-distinguida-com-o-galardao-autarquia-voluntaria-2025-2/",
    "date": "2026-01-23T12:25:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -136,7 +144,8 @@
   },
   {
    "id": "08d6b8a1e7643cfd",
-   "title_held": true,
+   "title": "Em reunião pública de Câmara de 22 de janeiro de 2026: Câmara de Évora aprovou orçamento transparente, para reforçar a confiança e desenvolver o Concelho",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-camara-de-22-de-janeiro-de-2026-camara-de-evora-aprovou-orcamento-transparente-para-reforcar-a-confianca-e-desenvolver-o-concelho/",
    "date": "2026-01-23T14:37:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -152,7 +161,8 @@
   },
   {
    "id": "bd72477dc29e436d",
-   "title_held": true,
+   "title": "Conselho de Coordenação Intersectorial",
+   "url": "https://www.ccdr-a.gov.pt/conselho-de-coordenacao-intersectorial/",
    "date": "2026-01-23T14:46:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -168,7 +178,8 @@
   },
   {
    "id": "3b5acc3bf6fa8c14",
-   "title_held": true,
+   "title": "Conferência de Serviços",
+   "url": "https://www.ccdr-a.gov.pt/conferencia-de-servicos/",
    "date": "2026-01-23T15:08:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -184,7 +195,8 @@
   },
   {
    "id": "668bc1671a68d9ac",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/fiscal-unico/",
    "date": "2026-01-23T15:10:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -200,7 +212,8 @@
   },
   {
    "id": "6af999244f59bd22",
-   "title_held": true,
+   "title": "Sessão da Assembleia Municipal de Évora no dia 28 de janeiro",
+   "url": "https://www.cm-evora.pt/sessao-da-assembleia-municipal-de-evora-no-dia-28-de-janeiro/",
    "date": "2026-01-23T16:25:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -216,7 +229,8 @@
   },
   {
    "id": "cd09e18c402847fb",
-   "title_held": true,
+   "title": "Incentivos à Colocação no Mercado de Trabalho",
+   "url": "https://www.ccdr-a.gov.pt/incentivos-a-colocacao-no-mercado-de-trabalho-ftj/",
    "date": "2026-01-23T16:43:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

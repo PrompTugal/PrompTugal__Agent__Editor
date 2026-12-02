@@ -3,11 +3,12 @@
  "week": "2026-W20",
  "count": 31,
  "tech": 3,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "f60c77b34764f5be",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/grupo-de-caminheiros-do-condominio-promove-caminhada-solidaria/",
    "date": "2026-05-11T09:24:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "d130cdb7723bf695",
-   "title_held": true,
+   "title": "Autarquia faz balanço positivo da Feira do Livro",
+   "url": "https://www.cm-evora.pt/foi-evora-que-se-abriu-ao-mundo/",
    "date": "2026-05-11T09:44:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "88536d3b257e485b",
-   "title_held": true,
+   "title": "Évora celebra o sucesso do futebol do concelho",
+   "url": "https://www.cm-evora.pt/evora-celebra-o-sucesso-do-futebol-do-concelho/",
    "date": "2026-05-11T09:52:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -51,7 +54,8 @@
   },
   {
    "id": "9ee57968f13a196e",
-   "title_held": true,
+   "title": "CCDR Alentejo participou na Feira do Livro de Évora",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-participou-na-feira-do-livro-de-evora/",
    "date": "2026-05-11T09:58:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -69,7 +73,8 @@
   },
   {
    "id": "d2b42a248257f652",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 14 de maio",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-14-de-maio/",
    "date": "2026-05-11T11:21:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -85,7 +90,8 @@
   },
   {
    "id": "fc3926b18eab974f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-marcou-presenca-na-tomada-de-posse-do-novo-reitor-da-universidade-de-evora/",
    "date": "2026-05-11T16:56:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -99,7 +105,8 @@
   },
   {
    "id": "cce86b44d001517a",
-   "title_held": true,
+   "title": "IMAGEM DO “PÃO DE RALA",
+   "url": "https://www.cm-evora.pt/imagem-do-pao-de-rala-evora-foi-registada-segue-se-o-processo-de-certificacao/",
    "date": "2026-05-11T17:13:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -113,7 +120,8 @@
   },
   {
    "id": "54cec54b7b1f8be9",
-   "title_held": true,
+   "title": "CCDR Alentejo participa no lançamento do projeto transfronteiriço CROSSRURAL HUB EUROACE em Alegrete",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-participa-no-lancamento-do-projeto-transfronteirico-crossrural-hub-euroace-em-alegrete/",
    "date": "2026-05-12T10:25:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -130,7 +138,8 @@
   },
   {
    "id": "2f80608b7fbe9421",
-   "title_held": true,
+   "title": "Autarca de Évora destaca papel dos enfermeiros na inovação e humanização dos cuidados de saúde",
+   "url": "https://www.cm-evora.pt/autarca-de-evora-destaca-papel-dos-enfermeiros-na-inovacao-e-humanizacao-dos-cuidados-de-saude/",
    "date": "2026-05-12T11:56:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -148,7 +157,8 @@
   },
   {
    "id": "87c875ff26b3c079",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/marciano-lopes-destaca-importancia-dos-cuidados-integrados-nas-jornadas-de-urologia-e-oncologia-do-alentejo/",
    "date": "2026-05-13T14:23:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -165,7 +175,8 @@
   },
   {
    "id": "7350a2ac82f8b664",
-   "title_held": true,
+   "title": "Escola de Artes homenageia Câmara e cidade de Évora no 17.º aniversário",
+   "url": "https://www.cm-evora.pt/escola-de-artes-homenageia-camara-e-cidade-de-evora-no-17-o-aniversario/",
    "date": "2026-05-13T15:57:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -181,7 +192,8 @@
   },
   {
    "id": "40eee33eb68dab65",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-defende-evora-como-ponte-entre-europa-e-sul-global-em-encontro-da-ecoc-family/",
    "date": "2026-05-14T09:47:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -195,7 +207,8 @@
   },
   {
    "id": "3d11a964674980d4",
-   "title_held": true,
+   "title": "COMUNICADO | Recolha de resíduos urbanos | 14.05.2026",
+   "url": "https://www.cm-evora.pt/comunicado-recolha-de-residuos-urbanos-14-05-2026/",
    "date": "2026-05-14T10:17:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -211,7 +224,8 @@
   },
   {
    "id": "1de064c177014766",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/ride-across-portugal-parte-de-evora/",
    "date": "2026-05-15T07:39:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -227,7 +241,8 @@
   },
   {
    "id": "f76044aef9eee2f0",
-   "title_held": true,
+   "title": "CCDR Alentejo participou no Dia da Europa na EUROACE 2026, no Fundão",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-participou-no-dia-da-europa-na-euroace-2026-no-fundao/",
    "date": "2026-05-15T08:39:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -244,7 +259,8 @@
   },
   {
    "id": "7c3b2074c22fca52",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-e-pact-marcam-presenca-na-emissao-especial-dos-40-anos-da-radio-campanario/",
    "date": "2026-05-15T10:42:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -258,7 +274,8 @@
   },
   {
    "id": "3843d696cffb3f5a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-recebe-presidente-do-municipio-de-nova-gorica-nos-pacos-do-concelho/",
    "date": "2026-05-15T11:00:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -274,7 +291,8 @@
   },
   {
    "id": "988364c617dd784d",
-   "title_held": true,
+   "title": "Município de Évora reforça meios para normalizar recolha de resíduos no concelho",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-reforca-meios-para-normalizar-recolha-de-residuos-no-concelho/",
    "date": "2026-05-15T11:03:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -291,7 +309,8 @@
   },
   {
    "id": "06393a583371fa04",
-   "title_held": true,
+   "title": "Em reunião pública de Câmara de 14 de maio de 2026: Executivo anuncia reforço de meios para normalizar recolha de lixo e outros resíduos no Concelho de Évora",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-camara-de-14-de-maio-de-2026-executivo-anuncia-reforco-de-meios-para-normalizar-recolha-de-lixo-e-outros-residuos-no-concelho-de-evora/",
    "date": "2026-05-15T11:24:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -308,7 +327,8 @@
   },
   {
    "id": "63e82a115ccea02f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-assinala-a-semana-do-pessoal-nao-docente-com-diversas-atividades/",
    "date": "2026-05-15T11:35:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -322,7 +342,8 @@
   },
   {
    "id": "33d32d74a6be9c88",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-reune-autarcas-da-regiao-em-seminario-alusivo-ao-regime-juridico-dos-eleitos-locais/",
    "date": "2026-05-15T11:42:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -339,7 +360,8 @@
   },
   {
    "id": "ab1da7cc611dca26",
-   "title_held": true,
+   "title": "CCDR Alentejo reforça importância da cultura e dos museus no desenvolvimento regional em colóquio realizado em Monforte",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-reforca-importancia-da-cultura-e-dos-museus-no-desenvolvimento-regional-em-coloquio-realizado-em-monforte/",
    "date": "2026-05-15T14:56:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -357,7 +379,8 @@
   },
   {
    "id": "2afda109970f7557",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-presente-na-inauguracao-da-requalificada-praca-1-o-de-maio-na-freguesia-de-arcos-em-estremoz/",
    "date": "2026-05-15T16:21:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -372,7 +395,8 @@
   },
   {
    "id": "90dacbfa88581954",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-quer-descentralizacao-com-recursos-adequados-para-municipios-e-freguesias/",
    "date": "2026-05-15T17:20:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -389,7 +413,8 @@
   },
   {
    "id": "c43daff69d6ee43e",
-   "title_held": true,
+   "title": "Projeto VIDAS ATIVAS 5G comemorou Dia da Família em Évora",
+   "url": "https://www.cm-evora.pt/projeto-vidas-ativas-5g-comemorou-dia-da-familia-em-evora/",
    "date": "2026-05-15T18:17:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -405,7 +430,8 @@
   },
   {
    "id": "cb51121c724569d0",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/juventude-inaugura-complexo-desportivo-sanches-de-miranda/",
    "date": "2026-05-16T11:25:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -419,7 +445,8 @@
   },
   {
    "id": "5d88b59e906e70b6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/bombeiros-e-municipio-de-evora-reconhecidos-em-cerimonia-distrital-no-santuario-de-vila-vicosa/",
    "date": "2026-05-16T11:25:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -435,7 +462,8 @@
   },
   {
    "id": "f6b7eb260461553d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/basquetebol-evora-ja-sonha-com-a-elite-apos-vitoria-epica-do-andre-de-resende-no-primeiro-encontro-da-final-nacional-feminina/",
    "date": "2026-05-16T18:01:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -449,7 +477,8 @@
   },
   {
    "id": "cb95e58b371700ff",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/equipa-b-do-lusitano-de-evora-conquistou-a-taca-dinis-vital/",
    "date": "2026-05-17T10:02:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -463,7 +492,8 @@
   },
   {
    "id": "cd4dee54243f109a",
-   "title_held": true,
+   "title": "Évora celebra o Dia Mundial da Pastelaria com a iniciativa “Doces na Praça”",
+   "url": "https://www.cm-evora.pt/evora-celebra-o-dia-mundial-da-pastelaria-com-a-iniciativa-doces-na-praca/",
    "date": "2026-05-17T11:21:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -477,7 +507,8 @@
   },
   {
    "id": "ef20cffa16f5d468",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/camara-municipal-de-evora-reforca-meios-no-terreno-e-estabiliza-servico-de-recolha-de-lixo/",
    "date": "2026-05-17T15:41:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

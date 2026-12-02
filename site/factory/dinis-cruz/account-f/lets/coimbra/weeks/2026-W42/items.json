@@ -3,11 +3,12 @@
  "week": "2026-W42",
  "count": 6,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "08389ac28cffbb70",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-integra-rede-europeia-que-aproxima-universidades-das-rotas-culturais-do-conselho-da-europa/",
    "date": "2026-10-14T15:20:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "adae7b4f12398a5f",
-   "title_held": true,
+   "title": "XVIII Encontro de Química dos Alimentos reúne mais de 250 participantes em Coimbra",
+   "url": "https://www.ipc.pt/artigos/xviii-encontro-de-quimica-dos-alimentos-reune-mais-de-250-participantes-em-coimbra/",
    "date": "2026-10-15T11:59:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "04a648a9c491a189",
-   "title_held": true,
+   "title": "UPCoimbra reuniu estudantes das seis escolas numa receção marcada pela música e pelo convívio",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-reuniu-estudantes-das-seis-escolas-numa-rececao-marcada-pela-musica-e-pelo-convivio/",
    "date": "2026-10-15T15:08:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "824afd2c6d1b5d91",
-   "title_held": true,
+   "title": "UPCoimbra integra projeto europeu LIFE LUDWIGIA para combater espécies invasoras na Região de Coimbra",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-integra-projeto-europeu-life-ludwigia-para-combater-especies-invasoras-na-regiao-de-coimbra/",
    "date": "2026-10-16T10:56:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -68,7 +72,8 @@
   },
   {
    "id": "13c1967fed097b98",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/matriculas-dos-novos-estudantes-2a-fase-da-universidade-politecnica-de-coimbra-copy/",
    "date": "2026-10-16T18:37:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -84,7 +89,8 @@
   },
   {
    "id": "09cc2a49003a1a92",
-   "title_held": true,
+   "title": "Doutoramento em Ciências do Desporto arranca com a participação da UPCoimbra",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-integra-lancamento-do-primeiro-doutoramento-em-ciencias-do-desporto-do-ensino-superior-politecnico/",
    "date": "2026-10-17T09:49:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W48",
  "count": 8,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "1809ee222d591325",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23651",
    "date": "2026-11-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",
@@ -20,7 +21,8 @@
   },
   {
    "id": "6218d5252bee25a3",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23648",
    "date": "2026-11-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",
@@ -34,7 +36,8 @@
   },
   {
    "id": "f8e7321c2206607a",
-   "title_held": true,
+   "title": "Município de Braga promove Semana do Solo de 2 a 5 de dezembro",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23669",
    "date": "2026-11-25T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",
@@ -47,7 +50,8 @@
   },
   {
    "id": "7a269c6f16ad8c8d",
-   "title_held": true,
+   "title": "O outro Camilo: Braga redescobre o escritor através da música",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23677",
    "date": "2026-11-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",
@@ -60,7 +64,8 @@
   },
   {
    "id": "75e8b9a9b5c612d3",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23676",
    "date": "2026-11-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",
@@ -74,7 +79,8 @@
   },
   {
    "id": "598719a76bfda35d",
-   "title_held": true,
+   "title": "Braga convida a valorizar o comércio local neste Natal",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23686",
    "date": "2026-11-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",
@@ -85,7 +91,8 @@
   },
   {
    "id": "94d5acef625fdead",
-   "title_held": true,
+   "title": "“Braga é Natal” chega a 1 de dezembro e com muitas novidades",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23684",
    "date": "2026-11-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",
@@ -96,7 +103,8 @@
   },
   {
    "id": "be887a5f3db5c2ae",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23689",
    "date": "2026-11-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-braga.pt",

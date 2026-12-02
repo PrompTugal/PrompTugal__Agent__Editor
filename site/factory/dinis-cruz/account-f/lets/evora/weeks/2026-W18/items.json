@@ -3,11 +3,12 @@
  "week": "2026-W18",
  "count": 31,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "671939fe1de30820",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/pre-escolar-do-centro-infantil-irene-lisboa-conhece-o-funcionamento-dos-pacos-do-concelho/",
    "date": "2026-04-27T09:29:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "3a0a6a9355f00ccb",
-   "title_held": true,
+   "title": "Évora presente no Portugal Nação Global",
+   "url": "https://www.cm-evora.pt/evora-presente-no-portugal-nacao-global/",
    "date": "2026-04-27T09:51:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -35,7 +37,8 @@
   },
   {
    "id": "6ff49489cae682a2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-acolhe-30a-edicao-dos-jogos-nacionais-salesianos/",
    "date": "2026-04-27T10:34:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -49,7 +52,8 @@
   },
   {
    "id": "0434bd6553bc497e",
-   "title_held": true,
+   "title": "Inscrições abertas para o XLIV Grande Prémio de São João de Atletismo em Évora",
+   "url": "https://www.cm-evora.pt/inscricoes-abertas-para-o-xliv-grande-premio-de-sao-joao-de-atletismo-em-evora/",
    "date": "2026-04-27T13:27:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -65,7 +69,8 @@
   },
   {
    "id": "0b81ba9035821c18",
-   "title_held": true,
+   "title": "Rede ARMA impulsiona Estratégia para o Atlântico e prioridades de investimento",
+   "url": "https://www.ccdr-a.gov.pt/rede-arma-impulsiona-estrategia-para-o-atlantico-e-prioridades-de-investimento/",
    "date": "2026-04-27T13:44:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -82,7 +87,8 @@
   },
   {
    "id": "1343314de849108a",
-   "title_held": true,
+   "title": "Praça de Touros da Azaruja reconvertida em espaço cultural",
+   "url": "https://www.cm-evora.pt/praca-de-touros-da-azaruja-reconvertida-em-espaco-cultural/",
    "date": "2026-04-27T15:25:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -98,7 +104,8 @@
   },
   {
    "id": "db632b648e3af6fa",
-   "title_held": true,
+   "title": "Assembleia Municipal de Évora realiza uma sessão no dia 27 de abril de 2026",
+   "url": "https://www.cm-evora.pt/assembleia-municipal-de-evora-realiza-uma-sessao-no-dia-27-de-abril-de-2026/",
    "date": "2026-04-27T15:46:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -114,7 +121,8 @@
   },
   {
    "id": "a133fcf2b95bb609",
-   "title_held": true,
+   "title": "Milhares de pessoas celebraram o 25 de Abril em Évora",
+   "url": "https://www.cm-evora.pt/milhares-de-pessoas-celebraram-o-25-de-abril-em-evora/",
    "date": "2026-04-27T15:52:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -128,7 +136,8 @@
   },
   {
    "id": "0ff78c8d10b91167",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/moinho-das-artes-saberes-inaugurado-no-alto-de-sao-bento/",
    "date": "2026-04-27T16:07:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -142,7 +151,8 @@
   },
   {
    "id": "21a0f2147778d1ec",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/vozes-de-abril-e-orquestra-do-alentejo-cantaram-abril-na-praca-de-giraldo/",
    "date": "2026-04-27T16:18:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -156,7 +166,8 @@
   },
   {
    "id": "d5ff1d20c7024d2d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-recebe-hydrogeneu-para-apresentacao-e-manifestacao-de-investimento-em-evora/",
    "date": "2026-04-27T17:10:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -172,7 +183,8 @@
   },
   {
    "id": "67596d660f47a4d7",
-   "title_held": true,
+   "title": "“24 Horas a Patinar” regressa à Arena d’Évora para a sua 10.ª edição",
+   "url": "https://www.cm-evora.pt/24-horas-a-patinar-regressa-a-arena-devora-para-a-sua-10-a-edicao/",
    "date": "2026-04-28T08:55:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -186,7 +198,8 @@
   },
   {
    "id": "85e58374386f1868",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/levem-evora-no-coracao-pede-vereador-jeronimo-jose/",
    "date": "2026-04-28T10:52:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -200,7 +213,8 @@
   },
   {
    "id": "2c665c2267fcf9af",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 30 de abril",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-30-de-abril/",
    "date": "2026-04-28T10:58:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -216,7 +230,8 @@
   },
   {
    "id": "89ef7e4edb501eac",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-acolhe-comemoracoes-regionais-do-dia-do-associativismo-jovem-do-alentejo/",
    "date": "2026-04-29T08:06:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -230,7 +245,8 @@
   },
   {
    "id": "81453bf95cec521f",
-   "title_held": true,
+   "title": "CCDR Alentejo acolheu sessão de assinatura de contratos do programa Crescer com o Turismo em Évora",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-acolheu-sessao-de-assinatura-de-contratos-do-programa-crescer-com-o-turismo-em-evora/",
    "date": "2026-04-29T12:14:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -248,7 +264,8 @@
   },
   {
    "id": "3ddc6ff83a0e4038",
-   "title_held": true,
+   "title": "“Évora na linha da frente da diplomacia económica global”",
+   "url": "https://www.cm-evora.pt/evora-na-linha-da-frente-da-diplomacia-economica-global/",
    "date": "2026-04-29T12:57:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -262,7 +279,8 @@
   },
   {
    "id": "5a369d326c01533b",
-   "title_held": true,
+   "title": "CCDR Alentejo recebeu reunião de trabalho sobre a Nova Aldeia do Pisão",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebeu-reuniao-de-trabalho-sobre-a-nova-aldeia-do-pisao/",
    "date": "2026-04-29T14:00:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -279,7 +297,8 @@
   },
   {
    "id": "286b8efac2203619",
-   "title_held": true,
+   "title": "REPARAR ÉVORA",
+   "url": "https://www.cm-evora.pt/reparar-evora-avenidas-cartaxo-junior-e-das-fontanas/",
    "date": "2026-04-30T07:50:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -293,7 +312,8 @@
   },
   {
    "id": "9c174633073e3517",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-destaca-a-importancia-da-prevencao-dos-maus-tratos-na-infancia/",
    "date": "2026-04-30T11:48:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -307,7 +327,8 @@
   },
   {
    "id": "f704972cdc31cfd7",
-   "title_held": true,
+   "title": "FEIRA DO LIVRO DE ÉVORA COMEÇA NO SÁBADO COM CAMÕES EM DESTAQUE",
+   "url": "https://www.cm-evora.pt/feira-do-livro-de-evora-comeca-no-sabado-com-camoes-em-destaque/",
    "date": "2026-04-30T11:55:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -323,7 +344,8 @@
   },
   {
    "id": "fc3e18e019c528a8",
-   "title_held": true,
+   "title": "OCS Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/ocs-regiao-alentejo-aniversarios-maio-2026/",
    "date": "2026-04-30T16:22:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -338,7 +360,8 @@
   },
   {
    "id": "92a304b4f7ba9c61",
-   "title_held": true,
+   "title": "Em reunião pública de Câmara 30 de abril de 2026: Câmara de Évora aprovou os trâmites para conclusão da obra das rede de águas de S. Manços",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-camara-30-de-abril-de-2026-camara-de-evora-aprovou-os-tramites-para-conclusao-da-obra-das-rede-de-aguas-de-s-mancos/",
    "date": "2026-04-30T19:47:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -355,7 +378,8 @@
   },
   {
    "id": "893afed87afad022",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/extraordinario-espetaculo-no-arranque-jogos-nacionais-salesianos/",
    "date": "2026-04-30T22:58:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -369,7 +393,8 @@
   },
   {
    "id": "e918e42eed616ad2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/edicao-de-2026-decorre-ate-09-de-maio-com-o-templo-romano-como-palco/",
    "date": "2026-05-02T14:49:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -383,7 +408,8 @@
   },
   {
    "id": "488b0433cc0b06b7",
-   "title_held": true,
+   "title": "Basquetebol eborense em alta",
+   "url": "https://www.cm-evora.pt/basquetebol-eborense-em-alta/",
    "date": "2026-05-02T19:01:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -397,7 +423,8 @@
   },
   {
    "id": "668444a272ee291b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/gala-de-patinagem-do-grupo-desportivo-diana-celebra-10-a-edicao-do-24-horas-a-patinar-em-evora/",
    "date": "2026-05-02T21:07:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -411,7 +438,8 @@
   },
   {
    "id": "476b8513a591d675",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/pilar-del-rio-trouxe-saramago-a-feira-do-livro-de-evora/",
    "date": "2026-05-02T22:00:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -427,7 +455,8 @@
   },
   {
    "id": "bbb8180e73e6b19a",
-   "title_held": true,
+   "title": "Feira do Livro de Évora com manhã do agrado de miúdos e graúdos",
+   "url": "https://www.cm-evora.pt/feira-do-livro-de-evora-com-manha-do-agrado-de-miudos-e-graudos/",
    "date": "2026-05-03T16:41:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -443,7 +472,8 @@
   },
   {
    "id": "421ad499b2b24617",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/na-feira-do-livro-de-evora-francisco-bilou-apresenta-obra-livro-patrimonio-artistico-no-alentejo-do-marmore-escultura-ao-romano/",
    "date": "2026-05-03T18:40:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -459,7 +489,8 @@
   },
   {
    "id": "3b92c354d007a5ad",
-   "title_held": true,
+   "title": "Feira do Livro com tarde diversificada",
+   "url": "https://www.cm-evora.pt/feira-do-livro-com-tarde-diversificada/",
    "date": "2026-05-03T19:10:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W38",
  "count": 10,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "5d93508db0b32bf1",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 17 de setembro de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-17-de-setembro-de-2026/",
    "date": "2026-09-14T09:50:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "4fee73230828b635",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-participou-no-encerramento-do-projeto-alentejo-export-2030-e-nas-comemoracoes-do-39-o-aniversario-do-nerbe-aebal/",
    "date": "2026-09-16T10:39:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -40,7 +42,8 @@
   },
   {
    "id": "5224b75e8a635b46",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-participa-no-comite-executivo-da-arfe-em-caceres/",
    "date": "2026-09-16T14:25:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -57,7 +60,8 @@
   },
   {
    "id": "0ac2607cb190f952",
-   "title_held": true,
+   "title": "Presidente da CCDR Alentejo destacou ambição, cooperação e valorização do território na inauguração da Feira de setembro de Moura",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-destacou-ambicao-cooperacao-e-valorizacao-do-territorio-na-inauguracao-da-feira-de-setembro-de-moura/",
    "date": "2026-09-16T16:25:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -74,7 +78,8 @@
   },
   {
    "id": "3c71c47772452b27",
-   "title_held": true,
+   "title": "Município de Évora transfere mais de 932 mil euros para as freguesias em 2027",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-transfere-mais-de-932-mil-euros-para-as-freguesias-em-2027/",
    "date": "2026-09-17T08:04:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -90,7 +95,8 @@
   },
   {
    "id": "8c4514aa861863e8",
-   "title_held": true,
+   "title": "Município de Évora acolheu congresso sobre “Bem-estar e futuro da Educação”",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-acolheu-congresso-sobre-bem-estar-e-futuro-da-educacao/",
    "date": "2026-09-17T13:51:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -107,7 +113,8 @@
   },
   {
    "id": "3ae0c6fe21e35f17",
-   "title_held": true,
+   "title": "Município de Évora esclarece apoio ao CENDREV e reforça compromisso com a cultura",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-esclarece-apoio-ao-cendrev-e-reforca-compromisso-com-a-cultura/",
    "date": "2026-09-17T13:59:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -124,7 +131,8 @@
   },
   {
    "id": "9c2eeea7772d4bc2",
-   "title_held": true,
+   "title": "MUNICÍPIO LANÇA PROGRAMA “CASARIO BRANCO” PARA PROMOVER A CAIAÇÃO E PINTURA DE FACHADAS",
+   "url": "https://www.cm-evora.pt/municipio-lanca-programa-casario-branco-para-promover-a-caiacao-e-pintura-de-fachadas/",
    "date": "2026-09-17T14:38:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -140,7 +148,8 @@
   },
   {
    "id": "5f17f5c4a2c9c26e",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/consultas-publicas/",
    "date": "2026-09-18T11:15:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -156,7 +165,8 @@
   },
   {
    "id": "95d2d80d191a4c03",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-17-de-setembro-de-2026-municipio-de-evora-reforca-aposta-no-cluster-aeronautico-cedendo-a-universidade-de-evora-instalacoes-no-aerodromo-municipal-para-o-desenvolvimento-do-ens/",
    "date": "2026-09-18T13:17:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

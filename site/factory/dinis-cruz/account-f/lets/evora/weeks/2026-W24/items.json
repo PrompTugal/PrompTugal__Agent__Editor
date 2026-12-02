@@ -3,11 +3,12 @@
  "week": "2026-W24",
  "count": 21,
  "tech": 2,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "5b211a0c20bb5a82",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/vice-presidente-da-ccdr-alentejo-sonia-ramos-visitou-adpm-e-monte-do-velho-em-mertola/",
    "date": "2026-06-08T10:02:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "8959d2fab8b03031",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/vice-presidente-marciano-lopes-visitou-unidade-de-cuidados-continuados-de-selmes/",
    "date": "2026-06-08T10:06:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -41,7 +43,8 @@
   },
   {
    "id": "8a5a7475291e73a3",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/audicao-publica-sobre-a-instalacao-de-centrais-fotovoltaicas/",
    "date": "2026-06-08T10:14:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -55,7 +58,8 @@
   },
   {
    "id": "9cf9f2c44bc55dc1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-importancia-de-politicas-de-saude-articuladas-nas-ii-jornadas-da-saude/",
    "date": "2026-06-08T10:15:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -72,7 +76,8 @@
   },
   {
    "id": "432fca002957bddd",
-   "title_held": true,
+   "title": "Vice-Presidente da CCDR Alentejo Henrique Sim-Sim destaca valorização do património cultural em visita ao “Tapete está na Rua 2026”",
+   "url": "https://www.ccdr-a.gov.pt/vice-presidente-da-ccdr-alentejo-henrique-sim-sim-destaca-valorizacao-do-patrimonio-cultural-em-visita-ao-tapete-esta-na-rua-2026/",
    "date": "2026-06-08T10:51:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -90,7 +95,8 @@
   },
   {
    "id": "5dd8fc2ecbe2d0bc",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-assinala-dia-mundial-do-ambiente-em-vila-vicosa-com-participacao-do-presidente-ricardo-pinheiro-e-da-vice-presidente-sonia-ramos/",
    "date": "2026-06-08T11:07:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -108,7 +114,8 @@
   },
   {
    "id": "8fb9e4b62933a474",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 11 de junho de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-11-de-junho-de-2026/",
    "date": "2026-06-09T10:13:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -124,7 +131,8 @@
   },
   {
    "id": "e870d98061cf7634",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/vice-presidente-da-ccdr-alentejo-marca-presenca-na-abertura-do-mercado-do-patrimonio-cultural-imaterial-em-estremoz/",
    "date": "2026-06-09T15:27:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -142,7 +150,8 @@
   },
   {
    "id": "3349e7cb7116a376",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-ricardo-pinheiro-participa-em-conferencia-em-odemira-que-assinalou-os-40-anos-de-portugal-na-uniao-europeia/",
    "date": "2026-06-09T16:50:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -159,7 +168,8 @@
   },
   {
    "id": "27a64714e41ff1da",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/hoje-venha-assistir-em-grande-ecra-jogos-do-mundial-antes-da-feira-na-fan-zone-da-praca-1o-de-maio/",
    "date": "2026-06-11T13:46:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -173,7 +183,8 @@
   },
   {
    "id": "6f33f1bd3a696e90",
-   "title_held": true,
+   "title": "Vice-Presidente da CCDR Alentejo destaca impacto do novo RJUE em sessão de esclarecimento em Évora",
+   "url": "https://www.ccdr-a.gov.pt/vice-presidente-da-ccdr-alentejo-destaca-impacto-do-novo-rjue-em-sessao-de-esclarecimento-em-evora/",
    "date": "2026-06-11T14:00:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -190,7 +201,8 @@
   },
   {
    "id": "67a91b28bc4d8b2c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/aracelis-acolheu-evento-satelite-da-new-european-bauhaus-dedicado-aos-territorios-rurais/",
    "date": "2026-06-11T16:28:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -207,7 +219,8 @@
   },
   {
    "id": "bb6ef92366d0a2a3",
-   "title_held": true,
+   "title": "Évora inaugurou fan zone na Praça 1.º de Maio para acompanhar o Mundial de futebol",
+   "url": "https://www.cm-evora.pt/evora-inaugurou-fan-zone-na-praca-1-o-de-maio-para-acompanhar-o-mundial-de-futebol/",
    "date": "2026-06-11T19:45:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -221,7 +234,8 @@
   },
   {
    "id": "ccb5df343c360f2a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-11-de-junho-de-2026-camara-de-evora-aprova-o-programa-casario-branco-para-pintura-de-fachadas-no-centro-historico/",
    "date": "2026-06-12T11:08:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -237,7 +251,8 @@
   },
   {
    "id": "4a4b9b7bfc3f648f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebe-jovens-alunos-premiados-na-edicao-de-2026-do-concurso-uma-aventura-literaria-2026/",
    "date": "2026-06-12T11:44:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -255,7 +270,8 @@
   },
   {
    "id": "37ce21123017a70f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/agrupamento-de-escolas-manuel-ferreira-patricio-ofereceu-cultura-a-cidade/",
    "date": "2026-06-12T14:40:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -271,7 +287,8 @@
   },
   {
    "id": "be7245aec48aaa60",
-   "title_held": true,
+   "title": "Alentejo presente no debate europeu sobre o futuro das regiões",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-presente-no-debate-europeu-sobre-o-futuro-das-regioes/",
    "date": "2026-06-12T15:35:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -286,7 +303,8 @@
   },
   {
    "id": "264b0575f9eaa95d",
-   "title_held": true,
+   "title": "MINIOLIMPÍADAS ÉVORA 2026: O espírito olímpico chega aos mais novos!",
+   "url": "https://www.cm-evora.pt/miniolimpiadas-evora-2026-o-espirito-olimpico-chega-aos-mais-novos/",
    "date": "2026-06-12T15:53:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -300,7 +318,8 @@
   },
   {
    "id": "a16f164be390a820",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-realca-cooperacao-territorial-e-inovacao-na-sessao-de-abertura-de-simposio-sobre-emergencia-medica/",
    "date": "2026-06-12T16:43:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -318,7 +337,8 @@
   },
   {
    "id": "e080eab41626a0d6",
-   "title_held": true,
+   "title": "Câmara de Évora elogia boas práticas de civismo no arraial do CAI",
+   "url": "https://www.cm-evora.pt/camara-de-evora-elogia-boas-praticas-de-civismo-no-arraial-do-cai/",
    "date": "2026-06-13T12:09:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -334,7 +354,8 @@
   },
   {
    "id": "8eb7cc04fc6ddf75",
-   "title_held": true,
+   "title": "Assembleia Municipal de Évora realizou audição pública sobre a instalação de centrais fotovoltaicas",
+   "url": "https://www.cm-evora.pt/assembleia-municipal-de-evora-realizou-audicao-publica-sobre-a-instalacao-de-centrais-fotovoltaicas/",
    "date": "2026-06-13T17:35:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

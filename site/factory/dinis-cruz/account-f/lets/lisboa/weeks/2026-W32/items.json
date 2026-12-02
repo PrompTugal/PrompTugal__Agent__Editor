@@ -3,11 +3,11 @@
  "week": "2026-W32",
  "count": 7,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "0bc4c52dbb814035",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-08-05T09:00:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -28,7 +28,7 @@
   },
   {
    "id": "935c3c71855bee59",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-08-05T11:00:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -49,7 +49,7 @@
   },
   {
    "id": "e3f8e1251799754f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-08-06T08:00:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -69,7 +69,7 @@
   },
   {
    "id": "70ecde563b1d620b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-08-06T11:00:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -89,7 +89,7 @@
   },
   {
    "id": "b3f437727e79015f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-08-07T08:00:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -117,7 +117,7 @@
   },
   {
    "id": "8cf76b87dbecf91b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-08-07T11:00:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -138,7 +138,7 @@
   },
   {
    "id": "557d748568e84219",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-08-08T11:00:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

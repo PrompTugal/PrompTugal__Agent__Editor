@@ -3,11 +3,11 @@
  "week": "2026-W37",
  "count": 11,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "9b30d9d214c0d2aa",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-07T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -25,7 +25,7 @@
   },
   {
    "id": "04df405efb4219a3",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-07T11:18:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -46,7 +46,7 @@
   },
   {
    "id": "1b9fcad176054bd8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-07T12:55:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -64,7 +64,7 @@
   },
   {
    "id": "1ea18ab7ab4ac3b4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-07T12:56:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -85,7 +85,7 @@
   },
   {
    "id": "2f929a63fcdb8928",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-07T13:00:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -108,7 +108,7 @@
   },
   {
    "id": "100a48a40f6c4622",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-09T10:06:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -127,7 +127,7 @@
   },
   {
    "id": "eb555ceb662603ec",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-09T10:43:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -146,7 +146,7 @@
   },
   {
    "id": "f0cb83d43e669628",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-10T11:19:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -170,7 +170,7 @@
   },
   {
    "id": "3d28e806f0eb08bc",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-10T11:25:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -192,7 +192,7 @@
   },
   {
    "id": "629b512e07b21064",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-10T14:22:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -214,7 +214,7 @@
   },
   {
    "id": "8e17fe68e44e404d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-11T14:02:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

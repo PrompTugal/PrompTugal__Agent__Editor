@@ -3,11 +3,12 @@
  "week": "2026-W09",
  "count": 22,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "327019845af0a910",
-   "title_held": true,
+   "title": "Concretizados trabalhos de conservação nas Extensões de Saúde de Valverde e de Évora",
+   "url": "https://www.cm-evora.pt/concretizados-trabalhos-de-conservacao-nas-extensoes-de-saude-de-valverde-e-de-evora/",
    "date": "2026-02-24T12:01:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "d9cceeee95ac2f20",
-   "title_held": true,
+   "title": "Assembleia Municipal de Évora realiza uma sessão no dia 27 de fevereiro de 2026",
+   "url": "https://www.cm-evora.pt/assembleia-municipal-de-evora-realiza-uma-sessao-no-dia-27-de-fevereiro-de-2026/",
    "date": "2026-02-24T12:10:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -39,7 +41,8 @@
   },
   {
    "id": "3832367c21698f4a",
-   "title_held": true,
+   "title": "𝗔́𝗿𝗲𝗮𝘀 𝗱𝗲 𝗶𝗻𝗳𝗹𝘂𝗲̂𝗻𝗰𝗶𝗮 𝗱𝗼𝘀 𝗲𝘀𝘁𝗮𝗯𝗲𝗹𝗲𝗰𝗶𝗺𝗲𝗻𝘁𝗼𝘀 𝗱𝗲 𝗲𝗱𝘂𝗰𝗮𝗰̧𝗮̃𝗼 𝗲 𝗲𝗻𝘀𝗶𝗻𝗼 𝗱𝗲 𝗘́𝘃𝗼𝗿𝗮",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%94%f0%9d%97%bf%f0%9d%97%b2%f0%9d%97%ae%f0%9d%98%80-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%b6%f0%9d%97%bb%f0%9d%97%b3%f0%9d%97%b9%f0%9d%98%82%f0%9d%97%b2%cc%82%f0%9d%97%bb%f0%9d%97%b0/",
    "date": "2026-02-24T17:49:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -53,7 +56,8 @@
   },
   {
    "id": "3f809543eb2e1a6c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/agua-inteligente-sistemas-resilientes-tema-de-debate-em-evora/",
    "date": "2026-02-25T11:22:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -69,7 +73,8 @@
   },
   {
    "id": "06fdda281056f12e",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/esta-manha-carlos-zorrinho-marcou-presenca-na-capxperience/",
    "date": "2026-02-25T11:24:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -83,7 +88,8 @@
   },
   {
    "id": "ad7ce33830793204",
-   "title_held": true,
+   "title": "Feira de S. João 2026 regressa a Évora entre 23 de junho e 5 de julho",
+   "url": "https://www.cm-evora.pt/feira-de-s-joao-2026-regressa-a-evora-entre-23-de-junho-e-5-de-julho/",
    "date": "2026-02-25T13:10:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -97,7 +103,8 @@
   },
   {
    "id": "d684a9e1e28e6c6c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/o-evora-youth-fest-esta-de-regresso-nos-dias-05-e-06-de-marco-a-arena-d-evora/",
    "date": "2026-02-25T15:37:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -111,7 +118,8 @@
   },
   {
    "id": "ccd69785af8fdfd5",
-   "title_held": true,
+   "title": "Aberto concurso de requalificação do Rossio de São Brás",
+   "url": "https://www.cm-evora.pt/aberto-concurso-de-requalificacao-do-rossio-de-sao-bras/",
    "date": "2026-02-25T15:48:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -127,7 +135,8 @@
   },
   {
    "id": "57cfc2d55d6cb4f1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/comunicado-recolha-de-residuos-solidos-urbanos-atualizacao/",
    "date": "2026-02-25T16:06:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -143,7 +152,8 @@
   },
   {
    "id": "ddbc85638c7c9999",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/autarca-de-evora-apresenta-balanco-e-perspetivas-de-mandato-em-entrevista-a-radio-campanario/",
    "date": "2026-02-26T10:56:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -157,7 +167,8 @@
   },
   {
    "id": "9f4ea2586758da56",
-   "title_held": true,
+   "title": "CONCURSO para Seleção de 5 Jovens eborenses para participação na “Conferência Internacional da Juventude pela Paz no Futuro IYCPF”, Évora 2 a 7 Agosto 2026",
+   "url": "https://www.cm-evora.pt/concurso-para-selecao-de-5-jovens-eborenses-para-participacao-na-conferencia-internacional-da-juventude-pela-paz-no-futuro-iycpf-evora-2-a-7-agosto-2026/",
    "date": "2026-02-26T14:54:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -173,7 +184,8 @@
   },
   {
    "id": "883763db85b1ed3a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-volta-a-mexer-se-com-o-desafio-pela-saude/",
    "date": "2026-02-26T14:54:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -189,7 +201,8 @@
   },
   {
    "id": "635c3d310885d897",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-celebra-o-mes-da-juventude-em-marco-com-dezenas-de-atividades/",
    "date": "2026-02-26T17:40:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -203,7 +216,8 @@
   },
   {
    "id": "dd7f90983fad48c4",
-   "title_held": true,
+   "title": "CCDR Autarquias",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-autarquias-janeiro-fevereiro-2026/",
    "date": "2026-02-27T10:14:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -216,7 +230,8 @@
   },
   {
    "id": "fdfd9153164d6938",
-   "title_held": true,
+   "title": "Recolha gratuita de equipamentos elétricos e eletrónicos",
+   "url": "https://www.cm-evora.pt/recolha-gratuita-de-equipamentos-eletricos-e-eletronicos/",
    "date": "2026-02-27T12:53:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -230,7 +245,8 @@
   },
   {
    "id": "2e5f113b54ea2e74",
-   "title_held": true,
+   "title": "Período para apresentação de candidaturas ao RIECS 2026",
+   "url": "https://www.ccdr-a.gov.pt/periodo-para-apresentacao-de-candidaturas-ao-riecs-2026/",
    "date": "2026-02-27T15:51:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -246,7 +262,8 @@
   },
   {
    "id": "3d68120e76a7a6bf",
-   "title_held": true,
+   "title": "RIECS 2026",
+   "url": "https://www.ccdr-a.gov.pt/riecs-2026/",
    "date": "2026-02-27T15:53:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -257,7 +274,8 @@
   },
   {
    "id": "ab604c3d0e3d29bd",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/tomada-de-posse-dos-presidentes-das-ccdr-em-evora/",
    "date": "2026-02-27T17:05:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -274,7 +292,8 @@
   },
   {
    "id": "03466c1f33118d59",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/em-intervencao-na-concertacao-territorial-carlos-zorrinho-defendeu-papel-de-evora-como-a-capital-europeia-ao-sul/",
    "date": "2026-02-27T17:09:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -288,7 +307,8 @@
   },
   {
    "id": "bfec0380f1036b0e",
-   "title_held": true,
+   "title": "𝗘́𝘃𝗼𝗿𝗮 𝘁𝗿𝗮𝗻𝘀𝗳𝗼𝗿𝗺𝗮𝗱𝗮 𝗲𝗺 𝗷𝗼𝗴𝗼!",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%98%f0%9d%98%83%f0%9d%97%bc%f0%9d%97%bf%f0%9d%97%ae-%f0%9d%98%81%f0%9d%97%bf%f0%9d%97%ae%f0%9d%97%bb%f0%9d%98%80%f0%9d%97%b3%f0%9d%97%bc%f0%9d%97%bf%f0%9d%97%ba%f0%9d%97%ae%f0%9d%97%b1/",
    "date": "2026-02-28T10:00:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -302,7 +322,8 @@
   },
   {
    "id": "24c5b5c6ce544248",
-   "title_held": true,
+   "title": "Comunicado",
+   "url": "https://www.cm-evora.pt/comunicado/",
    "date": "2026-02-28T11:38:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -316,7 +337,8 @@
   },
   {
    "id": "6fbc571cb0a02f33",
-   "title_held": true,
+   "title": "Comunicado – Corte do abastecimento de água",
+   "url": "https://www.cm-evora.pt/comunicado-corte-do-abastecimento-de-agua/",
    "date": "2026-02-28T14:05:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

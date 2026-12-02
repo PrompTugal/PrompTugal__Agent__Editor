@@ -3,11 +3,12 @@
  "week": "2026-W25",
  "count": 4,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "89c84ea1941deeb6",
-   "title_held": true,
+   "title": "Caminhada juntou comunidade do IPC para promover estilos de vida saudáveis",
+   "url": "https://www.ipc.pt/artigos/250578/",
    "date": "2026-06-15T15:35:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "4c929791a7163ade",
-   "title_held": true,
+   "title": "Gelatina inovadora para hidratação de gatos doentes ou em viagem vence Poliempreende",
+   "url": "https://www.ipc.pt/artigos/gelatina-inovadora-para-hidratacao-de-gatos-doentes-ou-em-viagem-vence-poliempreende/",
    "date": "2026-06-16T11:46:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "90aa25bec3ac838e",
-   "title_held": true,
+   "title": "Atividade dá a conhecer plantas invasoras junto de estudantes do 2.º Ciclo",
+   "url": "https://www.ipc.pt/artigos/atividade-da-a-conhecer-plantas-invasoras-junto-de-estudantes-do-2-o-ciclo/",
    "date": "2026-06-16T13:46:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -53,7 +56,8 @@
   },
   {
    "id": "7c621740a861baba",
-   "title_held": true,
+   "title": "Politécnico de Coimbra promoveu semana dedicada à cooperação internacional",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-promoveu-semana-dedicada-a-cooperacao-internacional/",
    "date": "2026-06-19T16:57:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

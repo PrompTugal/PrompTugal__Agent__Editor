@@ -3,11 +3,12 @@
  "week": "2026-W23",
  "count": 1,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "42b1142e59c66f2c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/sas-e-associacoes-de-estudantes-do-ipc-visitam-obras-das-novas-residencias-em-oliveira-do-hospital-e-no-campus-da-esac/",
    "date": "2026-06-05T11:15:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

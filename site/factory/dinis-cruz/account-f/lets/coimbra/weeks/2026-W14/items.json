@@ -3,11 +3,12 @@
  "week": "2026-W14",
  "count": 2,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "246677f1fad57c1f",
-   "title_held": true,
+   "title": "Submissão de resumos até dia 10 de abril para Encontro de Pedagogia",
+   "url": "https://www.ipc.pt/artigos/submissao-de-resumos-ate-dia-10-de-abril-para-encontro-de-pedagogia/",
    "date": "2026-04-01T11:26:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "f82ecd8a1bf7ba78",
-   "title_held": true,
+   "title": "Politécnico de Coimbra abre candidaturas para o UNIgreen Innovation Challenge",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-abre-candidaturas-para-o-unigreen-innovation-challenge/",
    "date": "2026-04-01T15:36:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

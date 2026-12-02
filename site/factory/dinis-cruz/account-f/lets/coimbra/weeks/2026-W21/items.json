@@ -3,11 +3,12 @@
  "week": "2026-W21",
  "count": 7,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "514046c049337cb8",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/equipa-de-futebol-7-feminino-homenageada-pelo-ipc/",
    "date": "2026-05-18T18:19:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "fd155118c7bba487",
-   "title_held": true,
+   "title": "Projetos de investigação e desenvolvimento apresentados no “Portugal Smart Cities Summit 2026”",
+   "url": "https://www.ipc.pt/artigos/ipc-mostra-projetos-de-investigacao-e-desenvolvimento-no-portugal-smart-cities-summit-2026/",
    "date": "2026-05-19T16:52:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "a8fefcad6624cdad",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/queima-boa-e-queima-segura-campanha-de-sensibilizacao-durante-a-queima-das-fitas/",
    "date": "2026-05-19T16:55:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -52,7 +55,8 @@
   },
   {
    "id": "704b694165e06cc9",
-   "title_held": true,
+   "title": "Passeio de bicicleta junta comunidade académica",
+   "url": "https://www.ipc.pt/artigos/passeio-de-bicicleta-junta-comunidade-academica/",
    "date": "2026-05-21T10:31:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -68,7 +72,8 @@
   },
   {
    "id": "4453b7ec6e8d0dbd",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/249193/",
    "date": "2026-05-21T15:59:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -82,7 +87,8 @@
   },
   {
    "id": "4a02984cbb16460d",
-   "title_held": true,
+   "title": "Equipas do IPC conquistam prémios na Euroweek’2026 na Polónia",
+   "url": "https://www.ipc.pt/artigos/equipas-do-ipc-conquistam-premios-na-euroweek2026-na-polonia/",
    "date": "2026-05-21T16:40:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -98,7 +104,8 @@
   },
   {
    "id": "b224f3c0e06ab0f0",
-   "title_held": true,
+   "title": "Prémios do Politécnico de Coimbra 2026",
+   "url": "https://www.ipc.pt/artigos/premios-do-politecnico-de-coimbra-2026-candidaturas-abertas-ate-15-de-junho/",
    "date": "2026-05-22T14:33:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

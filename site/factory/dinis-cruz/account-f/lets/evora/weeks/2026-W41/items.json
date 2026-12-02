@@ -3,11 +3,12 @@
  "week": "2026-W41",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "05924474cda92b05",
-   "title_held": true,
+   "title": "𝗠𝗮𝗿𝘁𝗶𝗺 𝗦𝗼𝘂𝘀𝗮 𝗧𝗮𝘃𝗮𝗿𝗲𝘀 𝗮𝗽𝗿𝗲𝘀𝗲𝗻𝘁𝗼𝘂 ‘𝗣𝗼𝗻𝘁𝗼 𝗱𝗲 𝗙𝘂𝗴𝗮’ 𝗻𝗼 𝗧𝗲𝗮𝘁𝗿𝗼 𝗚𝗮𝗿𝗰𝗶𝗮 𝗱𝗲 𝗥𝗲𝘀𝗲𝗻𝗱𝗲",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a0%f0%9d%97%ae%f0%9d%97%bf%f0%9d%98%81%f0%9d%97%b6%f0%9d%97%ba-%f0%9d%97%a6%f0%9d%97%bc%f0%9d%98%82%f0%9d%98%80%f0%9d%97%ae-%f0%9d%97%a7%f0%9d%97%ae%f0%9d%98%83%f0%9d%97%ae%f0%9d%97%bf/",
    "date": "2026-10-06T09:57:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "32c3af637c07d446",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promove-debate-sobre-seguranca-alimentar-e-nutricional-na-regiao/",
    "date": "2026-10-07T09:41:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "24e209d8c7a6576c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-fortemente-empenhada-na-acao-climatica-ao-nivel-local/",
    "date": "2026-10-09T14:08:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W26",
  "count": 4,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "fde17b8cfff4b287",
-   "title_held": true,
+   "title": "Politécnico de Coimbra homenageia os diplomados do ano letivo 2024/2025",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-homenageia-os-diplomados-do-ano-letivo-2024-2025/",
    "date": "2026-06-22T17:40:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "ded18ecb9c189da7",
-   "title_held": true,
+   "title": "Projeto INOV3P: balanço de um Centro de Excelência em Inovação Pedagógica",
+   "url": "https://www.ipc.pt/artigos/projeto-inov3p_balanco/",
    "date": "2026-06-24T16:05:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "92c5a14f8a0a0247",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/quintas-academicas-com-alumni-ep-3-goncalo-santos/",
    "date": "2026-06-25T22:33:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -51,7 +54,8 @@
   },
   {
    "id": "87a9780c36f6c8f6",
-   "title_held": true,
+   "title": "IPC reforça compromisso com a qualidade através de parceria com a RIQUAL",
+   "url": "https://www.ipc.pt/artigos/ipc-reforca-compromisso-com-a-qualidade-atraves-de-nova-parceria-com-a-riqual/",
    "date": "2026-06-26T23:41:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

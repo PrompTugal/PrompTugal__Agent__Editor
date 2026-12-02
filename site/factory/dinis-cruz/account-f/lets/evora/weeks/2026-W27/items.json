@@ -3,11 +3,12 @@
  "week": "2026-W27",
  "count": 11,
  "tech": 2,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "7260cd89bddd4b59",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-e-gnr-certificam-militares-como-tecnicos-de-instalacoes-eletricas-de-nivel-iv/",
    "date": "2026-06-30T09:13:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "fc8535e1895227a3",
-   "title_held": true,
+   "title": "Europa realça plataforma AKIS Portugal",
+   "url": "https://www.ccdr-a.gov.pt/europa-realca-plataforma-akis-portugal/",
    "date": "2026-06-30T10:59:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -41,7 +43,8 @@
   },
   {
    "id": "98a96a717a2b9229",
-   "title_held": true,
+   "title": "Republicação do aviso de concurso para modernização das escolas públicas",
+   "url": "https://www.ccdr-a.gov.pt/republicacao-do-aviso-de-concurso-para-modernizacao-das-escolas-publicas/",
    "date": "2026-06-30T12:57:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -58,7 +61,8 @@
   },
   {
    "id": "8ceebcea98901317",
-   "title_held": true,
+   "title": "CCDR Alentejo promoveu, durante o mês de junho, ações de esclarecimentos dirigidas às freguesias",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promoveu-durante-o-mes-de-junho-acoes-de-esclarecimentos-dirigidas-as-freguesias/",
    "date": "2026-06-30T15:29:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -75,7 +79,8 @@
   },
   {
    "id": "e37a4a5121d132ea",
-   "title_held": true,
+   "title": "AVISO N.º 01/2026",
+   "url": "https://www.ccdr-a.gov.pt/aviso-n-o-01-2026-programa-escolas-modernizacao-dos-estabelecimentos-publicos-de-ensino-dos-2-o-e-3-o-ciclos-e-do-secundario/",
    "date": "2026-07-01T10:09:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -91,7 +96,8 @@
   },
   {
    "id": "573a99c1add90905",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/nobel-da-literatura-olga-tokarczuk-visitou-evora/",
    "date": "2026-07-01T13:43:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -105,7 +111,8 @@
   },
   {
    "id": "7296f5561bb09e9f",
-   "title_held": true,
+   "title": "Vice-Presidente da CCDR Alentejo marca presença na inauguração da exposição “Entretanto”",
+   "url": "https://www.ccdr-a.gov.pt/vice-presidente-da-ccdr-alentejo-marca-presenca-na-inauguracao-da-exposicao-entretanto/",
    "date": "2026-07-01T15:20:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -123,7 +130,8 @@
   },
   {
    "id": "4baea764083e2bd6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-visita-complexo-da-repsol-em-sines-e-destaca-projetos-estrategicos-para-a-regiao/",
    "date": "2026-07-01T16:23:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -138,7 +146,8 @@
   },
   {
    "id": "45fbd377f9c806bf",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/projeto-poctep-first-art-contribui-para-descoberta-publicada-na-revista-nature-communications/",
    "date": "2026-07-02T09:04:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -155,7 +164,8 @@
   },
   {
    "id": "9175672db35ac25d",
-   "title_held": true,
+   "title": "Colaboração entre entidades da administração publica do Alentejo permitem certificação profissional de trabalhadores",
+   "url": "https://www.ccdr-a.gov.pt/colaboracao-entre-entidades-da-administracao-publica-do-alentejo-permitem-certificacao-profissional-de-trabalhadores/",
    "date": "2026-07-02T10:50:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -170,7 +180,8 @@
   },
   {
    "id": "3c9f9824ce04dc9b",
-   "title_held": true,
+   "title": "Alentejo 2030 prepara investimento de 22,4 milhões de euros para expandir a conectividade digital na região",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-2030-prepara-investimento-de-224-milhoes-de-euros-para-expandir-a-conectividade-digital-na-regiao/",
    "date": "2026-07-03T16:19:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W26",
  "count": 24,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "d14a44798e6a592d",
-   "title_held": true,
+   "title": "XII Congresso Nacional de Geologia reúne especialistas nacionais e internacionais em Évora",
+   "url": "https://www.cm-evora.pt/xii-congresso-nacional-de-geologia-reune-especialistas-nacionais-e-internacionais-em-evora/",
    "date": "2026-06-22T09:25:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "123e3470f70ef6bc",
-   "title_held": true,
+   "title": "Assembleia Municipal de Évora realiza sessão no dia 26 de junho de 2026",
+   "url": "https://www.cm-evora.pt/assembleia-municipal-de-evora-realiza-sessao-no-dia-26-de-junho-de-2026/",
    "date": "2026-06-22T10:27:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "51d11b9609b3b78d",
-   "title_held": true,
+   "title": "Escola de S. Mamede em festa com a recriação de uma “cocaria”",
+   "url": "https://www.cm-evora.pt/escola-de-s-mamede-em-festa-com-a-recriacao-de-uma-cocaria/",
    "date": "2026-06-22T11:11:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -51,7 +54,8 @@
   },
   {
    "id": "1812ef1c25a0a121",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-destaca-papel-estrategico-do-observatorio-para-a-transicao-justa-do-alentejo-litoral/",
    "date": "2026-06-22T11:23:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -68,7 +72,8 @@
   },
   {
    "id": "8b4a97958870d89a",
-   "title_held": true,
+   "title": "Aí está a Feira de S. João 2026. São 13 dias de festa entre 23 de junho e 05 de julho",
+   "url": "https://www.cm-evora.pt/ai-esta-a-feira-de-s-joao-2026-sao-13-dias-de-festa-entre-23-de-junho-e-05-de-julho/",
    "date": "2026-06-22T13:57:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -83,7 +88,8 @@
   },
   {
    "id": "ab6d5e890c616f3b",
-   "title_held": true,
+   "title": "𝗦𝗲𝘀𝘀𝗮̃𝗼 𝗣𝘂́𝗯𝗹𝗶𝗰𝗮 𝗱𝗲 𝗔𝗽𝗿𝗲𝘀𝗲𝗻𝘁𝗮𝗰̧𝗮̃𝗼 𝗱𝗮 𝗽𝗿𝗼𝗽𝗼𝘀𝘁𝗮 𝗱𝗮 𝟰.ª 𝗿𝗲𝘃𝗶𝘀𝗮̃𝗼 𝗱𝗼 𝗣𝗹𝗮𝗻𝗼 𝗱𝗲 𝗨𝗿𝗯𝗮𝗻𝗶𝘇𝗮𝗰̧𝗮̃𝗼 𝗱𝗲 𝗘́𝘃𝗼𝗿𝗮",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a6%f0%9d%97%b2%f0%9d%98%80%f0%9d%98%80%f0%9d%97%ae%cc%83%f0%9d%97%bc-%f0%9d%97%a3%f0%9d%98%82%f0%9d%97%af%f0%9d%97%b9%f0%9d%97%b6%f0%9d%97%b0%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%b2/",
    "date": "2026-06-22T15:00:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -97,7 +103,8 @@
   },
   {
    "id": "bea27cef958e142a",
-   "title_held": true,
+   "title": "Nova edição de Évora à Mesa valoriza a gastronomia e o património do concelho",
+   "url": "https://www.cm-evora.pt/nova-edicao-de-evora-a-mesa-valoriza-a-gastronomia-e-o-patrimonio-do-concelho/",
    "date": "2026-06-22T19:36:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -113,7 +120,8 @@
   },
   {
    "id": "3821a72687f0f4fb",
-   "title_held": true,
+   "title": "Évora apresenta proposta da 4.ª revisão do Plano de Urbanização",
+   "url": "https://www.cm-evora.pt/evora-apresenta-proposta-da-4-a-revisao-do-plano-de-urbanizacao/",
    "date": "2026-06-23T09:11:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -127,7 +135,8 @@
   },
   {
    "id": "eb5e8f392c22faba",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 25 de junho de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-25-de-junho-de-2026/",
    "date": "2026-06-23T10:07:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -143,7 +152,8 @@
   },
   {
    "id": "b107090d9d117984",
-   "title_held": true,
+   "title": "Está oficialmente inaugurada a Feira de São João 2026",
+   "url": "https://www.cm-evora.pt/esta-oficialmente-inaugurada-a-feira-de-sao-joao-2026/",
    "date": "2026-06-23T16:40:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -157,7 +167,8 @@
   },
   {
    "id": "63f5630d888d0a40",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/fan-zone-de-evora-vibra-com-goleada-lusa/",
    "date": "2026-06-23T20:40:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -171,7 +182,8 @@
   },
   {
    "id": "85d433943678b2a4",
-   "title_held": true,
+   "title": "𝗙𝗲𝗶𝗿𝗮 𝗱𝗲 𝗦𝗮̃𝗼 𝗝𝗼𝗮̃𝗼 𝟮𝟬𝟮𝟲 𝗮𝗯𝗿𝗶𝘂 𝗽𝗼𝗿𝘁𝗮𝘀 𝗲 𝗿𝗲𝗳𝗼𝗿𝗰̧𝗮 𝗮𝗺𝗯𝗶𝗰̧𝗮̃𝗼 𝗱𝗲 𝗮𝗳𝗶𝗿𝗺𝗮𝗿 𝗘́𝘃𝗼𝗿𝗮 𝗰𝗼𝗺𝗼 “𝗖𝗮𝗽𝗶𝘁𝗮𝗹 𝗘𝘂𝗿𝗼𝗽𝗲𝗶𝗮 𝗮𝗼 𝗦𝘂𝗹”",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%99%f0%9d%97%b2%f0%9d%97%b6%f0%9d%97%bf%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%a6%f0%9d%97%ae%cc%83%f0%9d%97%bc-%f0%9d%97%9d%f0%9d%97%bc%f0%9d%97%ae%cc%83%f0%9d%97%bc-%f0%9d%9f%ae/",
    "date": "2026-06-24T09:01:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -185,7 +197,8 @@
   },
   {
    "id": "da2b15c917dc8708",
-   "title_held": true,
+   "title": "𝗗𝗲𝘀𝗳𝗶𝗹𝗲 𝗶𝗻𝗮𝘂𝗴𝘂𝗿𝗮𝗹 𝗱𝗼 𝗘𝘀𝗽𝗮𝗰̧𝗼 𝗘𝗱𝘂𝗰𝗮𝗰̧𝗮̃𝗼 𝗿𝗲𝘂𝗻𝗶𝘂 𝗰𝗲𝗻𝘁𝗲𝗻𝗮𝘀 𝗱𝗲 𝗽𝗮𝗿𝘁𝗶𝗰𝗶𝗽𝗮𝗻𝘁𝗲𝘀 𝗻𝗮 𝗙𝗲𝗶𝗿𝗮 𝗱𝗲 𝗦𝗮̃𝗼 𝗝𝗼𝗮̃𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%97%f0%9d%97%b2%f0%9d%98%80%f0%9d%97%b3%f0%9d%97%b6%f0%9d%97%b9%f0%9d%97%b2-%f0%9d%97%b6%f0%9d%97%bb%f0%9d%97%ae%f0%9d%98%82%f0%9d%97%b4%f0%9d%98%82%f0%9d%97%bf%f0%9d%97%ae%f0%9d%97%b9/",
    "date": "2026-06-24T10:01:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -199,7 +212,8 @@
   },
   {
    "id": "9789614e0c2a22a4",
-   "title_held": true,
+   "title": "𝗖𝗮𝗿𝗼𝗹𝗶𝗻𝗮 𝗱𝗲 𝗗𝗲𝘂𝘀 𝗶𝗻𝗮𝘂𝗴𝘂𝗿𝗼𝘂 𝗼 𝗰𝗮𝗿𝘁𝗮𝘇 𝗱𝗲 𝗲𝘀𝗽𝗲𝘁𝗮́𝗰𝘂𝗹𝗼𝘀 𝗱𝗮 𝗙𝗲𝗶𝗿𝗮 𝗱𝗲 𝗦. 𝗝𝗼𝗮̃𝗼 𝟮𝟬𝟮𝟲",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%96%f0%9d%97%ae%f0%9d%97%bf%f0%9d%97%bc%f0%9d%97%b9%f0%9d%97%b6%f0%9d%97%bb%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%97%f0%9d%97%b2%f0%9d%98%82%f0%9d%98%80-%f0%9d%97%b6%f0%9d%97%bb/",
    "date": "2026-06-24T11:34:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -213,7 +227,8 @@
   },
   {
    "id": "f6274b0c5a159e3f",
-   "title_held": true,
+   "title": "𝟭𝟬.º 𝗦𝗮𝗿𝗮𝘂 𝗖𝗶𝗱𝗮𝗱𝗲 𝗱𝗲 𝗘́𝘃𝗼𝗿𝗮 𝗺𝗮𝗿𝗰𝗮 𝗮𝗿𝗿𝗮𝗻𝗾𝘂𝗲 𝗱𝗼 𝘀𝗲𝗴𝘂𝗻𝗱𝗼 𝗱𝗶𝗮 𝗱𝗮 𝗙𝗲𝗶𝗿𝗮 𝗱𝗲 𝗦. 𝗝𝗼𝗮̃𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%9f%ad%f0%9d%9f%ac-o-%f0%9d%97%a6%f0%9d%97%ae%f0%9d%97%bf%f0%9d%97%ae%f0%9d%98%82-%f0%9d%97%96%f0%9d%97%b6%f0%9d%97%b1%f0%9d%97%ae%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%98/",
    "date": "2026-06-25T10:28:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -227,7 +242,8 @@
   },
   {
    "id": "206eb52efe1e50e4",
-   "title_held": true,
+   "title": "𝗔𝘁𝗶𝘃𝗶𝗱𝗮𝗱𝗲𝘀 𝗱𝗲 𝗘𝗻𝗿𝗶𝗾𝘂𝗲𝗰𝗶𝗺𝗲𝗻𝘁𝗼 𝗖𝘂𝗿𝗿𝗶𝗰𝘂𝗹𝗮𝗿 𝗲𝗺 𝗳𝗲𝘀𝘁𝗮 𝗻𝗮 𝗙𝗲𝗶𝗿𝗮 𝗱𝗲 𝗦. 𝗝𝗼𝗮̃𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%94%f0%9d%98%81%f0%9d%97%b6%f0%9d%98%83%f0%9d%97%b6%f0%9d%97%b1%f0%9d%97%ae%f0%9d%97%b1%f0%9d%97%b2%f0%9d%98%80-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%98%f0%9d%97%bb%f0%9d%97%bf%f0%9d%97%b6/",
    "date": "2026-06-25T11:02:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -241,7 +257,8 @@
   },
   {
    "id": "f7a67d4560307910",
-   "title_held": true,
+   "title": "IBM reúne em Évora",
+   "url": "https://www.cm-evora.pt/ibm-reune-em-evora/",
    "date": "2026-06-25T11:08:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -255,7 +272,8 @@
   },
   {
    "id": "f723a6f4eb693c09",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-apresenta-sistema-de-monitorizacao-da-estrategia-regional-de-especializacao-inteligente/",
    "date": "2026-06-25T11:35:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -270,7 +288,8 @@
   },
   {
    "id": "25cbf1101acfdeaf",
-   "title_held": true,
+   "title": "𝗖𝗲𝗹𝗶𝗻𝗮 𝗱𝗮 𝗣𝗶𝗲𝗱𝗮𝗱𝗲 𝗲𝗻𝗰𝗮𝗻𝘁𝗼𝘂 𝗼 𝗽𝘂́𝗯𝗹𝗶𝗰𝗼 𝗻𝗼 𝗣𝗮𝗹𝗰𝗼 𝗣𝗿𝗶𝗻𝗰𝗶𝗽𝗮𝗹 𝗱𝗮 𝗙𝗲𝗶𝗿𝗮 𝗱𝗲 𝗦. 𝗝𝗼𝗮̃𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%96%f0%9d%97%b2%f0%9d%97%b9%f0%9d%97%b6%f0%9d%97%bb%f0%9d%97%ae-%f0%9d%97%b1%f0%9d%97%ae-%f0%9d%97%a3%f0%9d%97%b6%f0%9d%97%b2%f0%9d%97%b1%f0%9d%97%ae%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%b2/",
    "date": "2026-06-25T13:30:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -284,7 +303,8 @@
   },
   {
    "id": "30128e9cadf32372",
-   "title_held": true,
+   "title": "𝗝𝗼𝗴𝗼 𝗲𝗻𝘁𝗿𝗲 𝗕𝗿𝗮𝘀𝗶𝗹 𝗲 𝗘𝘀𝗰𝗼́𝗰𝗶𝗮 𝘃𝗶𝘃𝗶𝗱𝗼 𝗲𝗺 𝗮𝗺𝗯𝗶𝗲𝗻𝘁𝗲 𝗱𝗲 𝗳𝗲𝘀𝘁𝗮 𝗻𝗮 𝗙𝗮𝗻 𝗭𝗼𝗻𝗲 𝗱𝗮 𝗙𝗲𝗶𝗿𝗮 𝗱𝗲 𝗦. 𝗝𝗼𝗮̃𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%9d%f0%9d%97%bc%f0%9d%97%b4%f0%9d%97%bc-%f0%9d%97%b2%f0%9d%97%bb%f0%9d%98%81%f0%9d%97%bf%f0%9d%97%b2-%f0%9d%97%95%f0%9d%97%bf%f0%9d%97%ae%f0%9d%98%80%f0%9d%97%b6%f0%9d%97%b9-%f0%9d%97%b2/",
    "date": "2026-06-25T14:24:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -298,7 +318,8 @@
   },
   {
    "id": "fc63a46219b0429a",
-   "title_held": true,
+   "title": "Música e tradição cigana animaram o Jardim Público na Feira de São João 2026",
+   "url": "https://www.cm-evora.pt/musica-e-tradicao-cigana-animaram-o-jardim-publico-na-feira-de-sao-joao-2026/",
    "date": "2026-06-26T07:00:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -314,7 +335,8 @@
   },
   {
    "id": "7a062cdfd28c108f",
-   "title_held": true,
+   "title": "𝗣𝗹𝗮𝗻𝗼 𝗱𝗲 𝗨𝗿𝗯𝗮𝗻𝗶𝘇𝗮𝗰̧𝗮̃𝗼 𝗱𝗲 𝗘́𝘃𝗼𝗿𝗮: 𝗖𝗼𝗻𝗵𝗲𝗰𝗲𝗿, 𝗣𝗮𝗿𝘁𝗶𝗰𝗶𝗽𝗮𝗿 𝗲 𝗖𝗼𝗻𝘀𝘁𝗿𝘂𝗶𝗿 𝗼 𝗙𝘂𝘁𝘂𝗿𝗼",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%a3%f0%9d%97%b9%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%bc-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%a8%f0%9d%97%bf%f0%9d%97%af%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%b6%f0%9d%98%87%f0%9d%97%ae%f0%9d%97%b0%cc%a7/",
    "date": "2026-06-26T07:00:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -328,7 +350,8 @@
   },
   {
    "id": "116006d4bd0ef8b0",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/marcha-popular-de-nossa-senhora-de-machede-animou-a-feira-de-sao-joao/",
    "date": "2026-06-26T07:42:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -342,7 +365,8 @@
   },
   {
    "id": "cbc71e6207390473",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-25-de-junho-de-2026-camara-de-evora-submeteu-ao-banco-europeu-de-investimento-o-financiamento-a-100-da-empreitada-de-reabilitacao-da-escola-eb-2-3-conde-de-vilalva/",
    "date": "2026-06-26T10:58:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

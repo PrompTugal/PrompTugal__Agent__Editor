@@ -3,11 +3,11 @@
  "week": "2026-W31",
  "count": 13,
  "tech": 5,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "b95e4dffd0b4fdb6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -28,7 +28,8 @@
   },
   {
    "id": "1a0a04a4b4eb15b3",
-   "title_held": true,
+   "title": "Secretário de Estado do Ambiente encerra na CCDR LVT ciclo de reuniões sobre a Estratégia TERRA+",
+   "url": "https://www.ccdr-lvt.pt/2026/07/secretario-de-estado-do-ambiente-encerra-na-ccdr-lvt-ciclo-de-reunioes-sobre-a-estrategia-terra/",
    "date": "2026-07-27T07:08:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -46,7 +47,7 @@
   },
   {
    "id": "96136574b5f109d6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-27T10:07:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -69,7 +70,7 @@
   },
   {
    "id": "897b8acae48d4ca6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-27T10:11:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -90,7 +91,7 @@
   },
   {
    "id": "f3d5a72d8c3a712f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-27T11:01:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -110,7 +111,7 @@
   },
   {
    "id": "77f31c9d066cb93a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-27T11:25:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -130,7 +131,7 @@
   },
   {
    "id": "069b83be91499e80",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-27T11:38:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -152,7 +153,7 @@
   },
   {
    "id": "836a71e3ed363421",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-28T09:00:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -181,7 +182,7 @@
   },
   {
    "id": "7e07ed18831ecef4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-28T13:33:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -201,7 +202,8 @@
   },
   {
    "id": "777ae8c9bfa41952",
-   "title_held": true,
+   "title": "LVT +Cultura ultrapassa 1 milhão de euros de apoio a 222 associações culturais",
+   "url": "https://www.ccdr-lvt.pt/2026/07/lvt-cultura-ultrapassa-1-milhao-de-euros-de-apoio-a-222-associacoes-culturais/",
    "date": "2026-07-29T10:05:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -219,7 +221,8 @@
   },
   {
    "id": "862afb2a6b010547",
-   "title_held": true,
+   "title": "Segunda reunião da Comissão Consultiva do PROT LOVT inicia construção do modelo territorial",
+   "url": "https://www.ccdr-lvt.pt/2026/07/segunda-reuniao-da-comissao-consultiva-do-prot-lovt-inicia-construcao-do-modelo-territorial/",
    "date": "2026-07-30T12:04:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -234,7 +237,7 @@
   },
   {
    "id": "3b1a78a500a7ad46",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-30T16:46:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -258,7 +261,8 @@
   },
   {
    "id": "c544d478eb097867",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/08/calamidades-2026-aberto-o-periodo-de-candidaturas-ao-fundo-de-emergencia-municipal/",
    "date": "2026-08-01T08:59:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",

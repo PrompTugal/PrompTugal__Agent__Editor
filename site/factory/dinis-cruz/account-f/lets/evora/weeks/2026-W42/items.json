@@ -3,11 +3,12 @@
  "week": "2026-W42",
  "count": 14,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "24488620fc54c99a",
-   "title_held": true,
+   "title": "DRYAD reúne parceiros europeus em Évora para debater soluções inovadoras de adaptação às alterações climáticas",
+   "url": "https://www.ccdr-a.gov.pt/dryad-reune-parceiros-europeus-em-evora-para-debater-solucoes-inovadoras-de-adaptacao-as-alteracoes-climaticas/",
    "date": "2026-10-12T09:38:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -22,7 +23,8 @@
   },
   {
    "id": "d68b3fef7d6c17ea",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/exposicao-havera-eleicoes-inaugura-a-15-de-outubro-em-evora/",
    "date": "2026-10-12T10:14:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -40,7 +42,8 @@
   },
   {
    "id": "073f9c15b1530d61",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/circular-minds-reune-parceiros-europeus-em-evora-para-debater-a-implementacao-da-economia-circular/",
    "date": "2026-10-12T13:55:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -57,7 +60,8 @@
   },
   {
    "id": "1b6725b4ed76f3df",
-   "title_held": true,
+   "title": "Câmara de Évora realiza reunião pública no dia 15 de outubro de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-reuniao-publica-no-dia-15-de-outubro-de-2026/",
    "date": "2026-10-13T08:32:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -73,7 +77,8 @@
   },
   {
    "id": "da237562d81949e0",
-   "title_held": true,
+   "title": "Projeto DigitAldeas",
+   "url": "https://www.ccdr-a.gov.pt/projeto-digitaldeas/",
    "date": "2026-10-13T09:38:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -90,7 +95,8 @@
   },
   {
    "id": "4c47beedd676c1e3",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/projeto-heprestone/",
    "date": "2026-10-13T09:47:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -106,7 +112,8 @@
   },
   {
    "id": "06fe112abd9698f6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/observalagunas-2026-leva-a-natureza-a-ciencia-e-a-descoberta-a-reserva-natural-das-lagoas-de-santo-andre-e-da-sancha/",
    "date": "2026-10-13T11:39:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -123,7 +130,8 @@
   },
   {
    "id": "a8e68504cf1982b4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-entrega-titulos-digitais-de-implantacao-a-projetos-estrategicos-na-zils-em-sines/",
    "date": "2026-10-14T15:08:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -140,7 +148,8 @@
   },
   {
    "id": "1070b7f87813a77c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/marca-do-patrimonio-europeu-pre-selecao-para-2027/",
    "date": "2026-10-14T15:37:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -156,7 +165,8 @@
   },
   {
    "id": "c76c337ff9db330c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-2030-reune-comunidades-intermunicipais-para-reforcar-execucao-e-assegurar-cumprimento-das-metas-anuais/",
    "date": "2026-10-15T15:54:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -173,7 +183,8 @@
   },
   {
    "id": "d1c332138ae3f65b",
-   "title_held": true,
+   "title": "Inovar hoje para nutrir o amanhã | CCDR Alentejo associa-se ao Dia Mundial da Alimentação 2026",
+   "url": "https://www.ccdr-a.gov.pt/inovar-hoje-para-nutrir-o-amanha-ccdr-alentejo-associa-se-ao-dia-mundial-da-alimentacao-2026/",
    "date": "2026-10-16T10:36:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -190,7 +201,8 @@
   },
   {
    "id": "09f56ba60f960cce",
-   "title_held": true,
+   "title": "Câmara Municipal de Évora recebe tractor florestal com braço articulado, diverso material de proteção civil e uma viatura ligeira para combate a incêndios",
+   "url": "https://www.cm-evora.pt/camara-municipal-de-evora-recebe-tractor-florestal-com-braco-articulado-diverso-material-de-protecao-civil-e-uma-viatura-ligeira-para-combate-a-incendios/",
    "date": "2026-10-16T11:43:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -207,7 +219,8 @@
   },
   {
    "id": "7eedea33aa31e975",
-   "title_held": true,
+   "title": "“Meia de Évora” aproxima-se dos três mil inscritos. Preços voltam a subir em novembro",
+   "url": "https://www.cm-evora.pt/meia-de-evora-aproxima-se-dos-tres-mil-inscritos-precos-voltam-a-subir-em-novembro/",
    "date": "2026-10-16T13:18:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -221,7 +234,8 @@
   },
   {
    "id": "ef124a0bcc26f8ed",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/grupo-caminheiros-de-evora-festejou-14o-aniversario-com-convivio-fraterno/",
    "date": "2026-10-18T16:15:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

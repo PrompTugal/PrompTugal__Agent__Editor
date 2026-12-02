@@ -3,11 +3,12 @@
  "week": "2026-W02",
  "count": 29,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "98a6cb667bd16fb7",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/teatro-nacional-sao-joao-assinala-dia-de-reis-com-concertos-de-pedro-burmester/",
    "title_pending": true,
    "date": "2026-01-05T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -21,7 +22,8 @@
   },
   {
    "id": "bff3b8d0c8e27a7e",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/maior-comunidade-energetica-do-pais-ja-esta-em-funcionamento/",
    "title_pending": true,
    "date": "2026-01-05T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -33,7 +35,8 @@
   },
   {
    "id": "933b2a7a1029bf4a",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/instituto-portuense-abre-caminho-para-tratamentos-personalizados-contra-tumores-pediatricos/",
    "title_pending": true,
    "date": "2026-01-05T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -45,7 +48,8 @@
   },
   {
    "id": "4f40d6168b58bd8c",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/selecao-nacional-regressa-ao-batalha-com-filmes-sobre-crescimento-identidade-e-fronteiras/",
    "title_pending": true,
    "date": "2026-01-05T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -57,7 +61,8 @@
   },
   {
    "id": "f0b75bc2e51d9591",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/programa-x-novo-traz-os-cineastas-ben-rivers-e-matias-pineiro-ao-batalha/",
    "title_pending": true,
    "date": "2026-01-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -69,7 +74,8 @@
   },
   {
    "id": "ebc624f3c320f3f6",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/candidaturas-abertas-para-o-programa-de-patrocinio-a-atletas-de-alta-competicao/",
    "title_pending": true,
    "date": "2026-01-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -83,7 +89,8 @@
   },
   {
    "id": "86174e0db6566ebd",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/evento/politica-reuniao-do-executivo-municipal-6-janeiro-2026/",
    "title_pending": true,
    "date": "2026-01-06T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -97,7 +104,8 @@
   },
   {
    "id": "dca7cc479187641b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/capacitacao-em-mediacao-intercultural-aproxima-servicos-publicos-e-comunidades-migrantes-e-ciganas/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -112,7 +120,8 @@
   },
   {
    "id": "295ae822bc11cbee",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/mais-hortas-leva-agricultura-biologica-e-alimentacao-saudavel-a-sete-novas-instituicoes/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -126,7 +135,8 @@
   },
   {
    "id": "6746198d67efe683",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/autarquia-reafirma-apoio-a-intervencao-de-reconstrucao-da-dignidade-habitacional/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -138,7 +148,8 @@
   },
   {
    "id": "660acce2e2c98556",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/atualizacao-da-tarifa-mantem-agua-do-porto-como-a-mais-baixa-para-familias-na-area-metropolitana/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -153,7 +164,8 @@
   },
   {
    "id": "f5e90a6c633ae701",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/museu-romantico-e-reservatorio-acolhem-experiencias-musicais-com-sons-do-porto-e-do-mundo/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -167,7 +179,8 @@
   },
   {
    "id": "775b9bc62ddc10ef",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/para-manter-a-tradicao-pacos-do-concelho-abrem-se-as-janeiras-e-a-coesao/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -179,7 +192,8 @@
   },
   {
    "id": "a3af13c70f9c6fcb",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/fonoteca-municipal-arranca-o-ano-com-mais-propostas-de-audicao-coletiva/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -193,7 +207,8 @@
   },
   {
    "id": "946eab8413d67fb8",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/novo-nucleo-de-planeamento-e-intervencao-reforca-rede-de-resposta-a-pessoas-em-situacao-de-sem-abrigo/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -205,7 +220,8 @@
   },
   {
    "id": "f69fc723b4990c3d",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/tedxporto-regressa-a-alfandega-e-convida-o-publico-a-observar-o-invisivel/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -217,7 +233,8 @@
   },
   {
    "id": "f2c0e0e9f7d5aec3",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/evento/concerto-rui-tinoco/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -229,7 +246,8 @@
   },
   {
    "id": "142c69de136cd0ae",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/evento/festival-janeiras/",
    "title_pending": true,
    "date": "2026-01-07T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -243,7 +261,8 @@
   },
   {
    "id": "c64f8b3b0da57a4a",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/serralves-recebe-encontro-nacional-das-agencias-de-energia-e-ambiente/",
    "title_pending": true,
    "date": "2026-01-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -257,7 +276,8 @@
   },
   {
    "id": "d413badbd4698dd9",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/batalha-centro-de-cinema-recebeu-mais-de-62-mil-espectadores-ao-longo-de-2025/",
    "title_pending": true,
    "date": "2026-01-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -271,7 +291,8 @@
   },
   {
    "id": "a889f4528e86b603",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/stcp-reforca-ligacao-entre-a-baixa-do-porto-e-a-zona-maritima-de-gaia/",
    "title_pending": true,
    "date": "2026-01-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -283,7 +304,8 @@
   },
   {
    "id": "63e3505787f2b22f",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/maior-e-mais-antiga-magnolia-da-cidade-classificada-como-exemplar-de-interesse-publico/",
    "title_pending": true,
    "date": "2026-01-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -295,7 +317,8 @@
   },
   {
    "id": "2a71a52e3784586c",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-atinge-classificacao-maxima-do-carbon-disclosure-projet-em-2025/",
    "title_pending": true,
    "date": "2026-01-08T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -307,7 +330,8 @@
   },
   {
    "id": "142e17ee77898326",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/matines-regressam-ao-batalha-com-ciclo-dedicado-ao-thriller-e-a-memoria/",
    "title_pending": true,
    "date": "2026-01-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -319,7 +343,8 @@
   },
   {
    "id": "a4db0e744fb727df",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/livraria-lello-celebra-120-anos-com-entrada-livre-e-surpresas-para-os-visitantes/",
    "title_pending": true,
    "date": "2026-01-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -331,7 +356,8 @@
   },
   {
    "id": "ee969ba39e7ac472",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/rede-best-of-club-reforcada-com-novos-agentes-de-enoturismo-premiados/",
    "title_pending": true,
    "date": "2026-01-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -345,7 +371,8 @@
   },
   {
    "id": "0acc410c270cfb8f",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/nova-curta-de-eloy-dominguez-seren-reflete-sobre-a-vida-clandestina-durante-a-ditadura/",
    "title_pending": true,
    "date": "2026-01-09T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -357,7 +384,8 @@
   },
   {
    "id": "cd296dc073bfe498",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/mais-de-nove-mil-pessoas-inscritas-para-votar-em-mobilidade-no-domingo/",
    "title_pending": true,
    "date": "2026-01-10T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -371,7 +399,8 @@
   },
   {
    "id": "8600b62f3620a17b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/festival-de-cinema-indiejunior-regressa-ao-porto-a-26-de-janeiro/",
    "title_pending": true,
    "date": "2026-01-11T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",

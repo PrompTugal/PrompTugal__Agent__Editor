@@ -3,11 +3,12 @@
  "week": "2026-W29",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "2a150e9103689c8a",
-   "title_held": true,
+   "title": "IPC estabelece parceria com a TAPSi para promover mobilidade urbana sustentável e inovação",
+   "url": "https://www.ipc.pt/artigos/ipc-estabelece-parceria-com-a-tapsi-para-promover-mobilidade-urbana-sustentavel-e-inovacao/",
    "date": "2026-07-13T10:47:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -25,7 +26,8 @@
   },
   {
    "id": "3b4844efc7d5d42e",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/ipc-recebe-visita-institucional-da-universidade-de-santa-cruz-do-sul-brasil/",
    "date": "2026-07-16T14:39:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -39,7 +41,8 @@
   },
   {
    "id": "0d39566c90175b28",
-   "title_held": true,
+   "title": "IPC e TalentMatches assinam protocolo para reforçar empregabilidade dos estudantes",
+   "url": "https://www.ipc.pt/artigos/ipc-e-talentmatches-assinam-protocolo-para-reforcar-empregabilidade-dos-estudantes/",
    "date": "2026-07-16T15:10:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

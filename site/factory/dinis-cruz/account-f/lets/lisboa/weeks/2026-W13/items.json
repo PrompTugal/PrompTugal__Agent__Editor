@@ -3,11 +3,11 @@
  "week": "2026-W13",
  "count": 26,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "69a048e3f6990239",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -26,7 +26,7 @@
   },
   {
    "id": "576bc36c9ee14c56",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -42,7 +42,7 @@
   },
   {
    "id": "499b6abf4a8e415e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-23T09:51:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -62,7 +62,7 @@
   },
   {
    "id": "9fde3b3619b649f7",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-23T10:46:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -82,7 +82,8 @@
   },
   {
    "id": "4b57ad8dc47e0244",
-   "title_held": true,
+   "title": "Prorrogação dos adiantamentos até 40% com garantia no Portugal 2030",
+   "url": "https://www.ccdr-lvt.pt/2026/03/prorrogacao-dos-adiantamentos-ate-40-com-garantia-no-portugal-2030/",
    "date": "2026-03-23T11:20:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -97,7 +98,7 @@
   },
   {
    "id": "451a91db7bc2f86e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-23T11:51:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -119,7 +120,7 @@
   },
   {
    "id": "401343042be43d64",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-23T15:08:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -139,7 +140,8 @@
   },
   {
    "id": "1830e7c7fa1ee771",
-   "title_held": true,
+   "title": "CCDR LVT abre candidaturas do programa LVT +Cultura com reforço de verba",
+   "url": "https://www.ccdr-lvt.pt/2026/03/ccdr-lvt-abre-candidaturas-do-programa-lvt-cultura-com-reforco-de-verba/",
    "date": "2026-03-23T18:00:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -159,7 +161,7 @@
   },
   {
    "id": "b06f9994dec51706",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -182,7 +184,7 @@
   },
   {
    "id": "d28b3ed809cedbef",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -202,7 +204,7 @@
   },
   {
    "id": "0367d5eaea3b66ca",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-25T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -220,7 +222,7 @@
   },
   {
    "id": "6ba913ce876c3211",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-25T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -239,7 +241,7 @@
   },
   {
    "id": "2f6b7ea472fb2497",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-25T00:30:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -260,7 +262,7 @@
   },
   {
    "id": "61ea07f46b0da194",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-25T10:28:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -280,7 +282,8 @@
   },
   {
    "id": "cae3d344a19ae79f",
-   "title_held": true,
+   "title": "Conselho Regional valida proposta da CCDR LVT para o PTRR com 196 projetos estruturantes",
+   "url": "https://www.ccdr-lvt.pt/2026/03/conselho-regional-valida-proposta-da-ccdr-lvt-para-o-ptrr-com-187-projetos-estruturantes/",
    "date": "2026-03-25T12:26:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -304,7 +307,8 @@
   },
   {
    "id": "1c892e859683556a",
-   "title_held": true,
+   "title": "Presidente da CCDR LVT partilha visão estratégica sobre o futuro da região em aula na Universidade Católica",
+   "url": "https://www.ccdr-lvt.pt/2026/03/presidente-da-ccdr-lvt-partilha-visao-estrategica-sobre-o-futuro-da-regiao-em-aula-na-universidade-catolica/",
    "date": "2026-03-25T12:35:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -328,7 +332,7 @@
   },
   {
    "id": "fc2eb966b48a9155",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -346,7 +350,7 @@
   },
   {
    "id": "9414ac74d500d473",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-26T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -366,7 +370,8 @@
   },
   {
    "id": "6b15ec0f8624309b",
-   "title_held": true,
+   "title": "Primeira reunião da Comissão Consultiva do PROT LOVT decorreu em Santarém",
+   "url": "https://www.ccdr-lvt.pt/2026/03/primeira-reuniao-da-comissao-consultiva-do-prot-lovt-decorreu-em-santarem/",
    "date": "2026-03-26T10:49:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -382,7 +387,7 @@
   },
   {
    "id": "8582069cd6057d24",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-26T16:09:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -403,7 +408,7 @@
   },
   {
    "id": "1abb69e9a50e4654",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-26T16:18:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -429,7 +434,7 @@
   },
   {
    "id": "aa47f0ab3cb48578",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-27T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -448,7 +453,8 @@
   },
   {
    "id": "d0cc6f43455d4860",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/03/lisboa-2030-lanca-aviso-de-5-milhoes-para-equipamentos-tecnologicos-step-com-candidaturas-ate-8-maio/",
    "date": "2026-03-27T11:46:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -469,7 +475,7 @@
   },
   {
    "id": "7da21b72ec31e18f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-27T16:50:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -488,7 +494,7 @@
   },
   {
    "id": "befe1538493c0931",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-27T17:29:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -507,7 +513,7 @@
   },
   {
    "id": "8cb65cee3859c18b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-03-28T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

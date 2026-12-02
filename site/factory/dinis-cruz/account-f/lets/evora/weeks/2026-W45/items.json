@@ -3,11 +3,12 @@
  "week": "2026-W45",
  "count": 9,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "dd9fc934c5631650",
-   "title_held": true,
+   "title": "CCDR Alentejo promoveu conferência internacional sobre património e alterações climáticas",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promoveu-conferencia-internacional-sobre-patrimonio-e-alteracoes-climaticas/",
    "date": "2026-11-02T12:15:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -25,7 +26,8 @@
   },
   {
    "id": "45da1f582b98bbe2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promove-acao-de-esclarecimento-sobre-as-alteracoes-ao-codigo-dos-contratos-publicos/",
    "date": "2026-11-02T17:02:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -42,7 +44,8 @@
   },
   {
    "id": "b8a5b27da7f9a7ed",
-   "title_held": true,
+   "title": "OCS Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/ocs-regiao-alentejo-aniversarios-novembro-2026/",
    "date": "2026-11-04T09:20:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -57,7 +60,8 @@
   },
   {
    "id": "9b1ba78bd68b3e2e",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-reforca-proximidade-ao-territorio-com-uma-visita-institucional-ao-concelho-de-campo-maior/",
    "date": "2026-11-04T10:39:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -74,7 +78,8 @@
   },
   {
    "id": "41467dbec810ed6f",
-   "title_held": true,
+   "title": "CCDR Alentejo visita territórios educativos do concelho de Beja",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-visita-territorios-educativos-do-concelho-de-beja/",
    "date": "2026-11-04T10:48:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -92,7 +97,8 @@
   },
   {
    "id": "df558137cd929bac",
-   "title_held": true,
+   "title": "Câmara de Évora assinou protocolos na área da saúde para melhorar qualidade de vida de munícipes",
+   "url": "https://www.cm-evora.pt/camara-de-evora-assinou-protocolos-na-area-da-saude-para-melhorar-qualidade-de-vida-de-municipes-3/",
    "date": "2026-11-04T14:27:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -109,7 +115,8 @@
   },
   {
    "id": "22bbbefa2d8be570",
-   "title_held": true,
+   "title": "Município de Évora assinala “Dia Internacional para a erradicação da Pobreza”",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-assinala-dia-internacional-para-a-erradicacao-da-pobreza/",
    "date": "2026-11-04T16:02:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -126,7 +133,8 @@
   },
   {
    "id": "8f00fb4b7c693bfc",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-presente-no-laboratorio-iberico-de-cooperacao-cultural-nos-territorios-de-baixa-densidade/",
    "date": "2026-11-05T16:59:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -144,7 +152,8 @@
   },
   {
    "id": "582e6fcc8cb572bd",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-integra-comissao-de-acompanhamento-da-estrategia-terra/",
    "date": "2026-11-06T17:06:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

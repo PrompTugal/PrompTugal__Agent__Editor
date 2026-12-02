@@ -3,11 +3,12 @@
  "week": "2026-W37",
  "count": 8,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "cdad8fbeb1963a9a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-participou-na-abertura-da-v-conferencia-manuel-ferreira-patricio-em-campo-maior/",
    "date": "2026-09-07T15:47:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -22,7 +23,8 @@
   },
   {
    "id": "f2c937e10994c4b8",
-   "title_held": true,
+   "title": "Assembleia Municipal de Évora reúne no dia 10 de setembro de 2026",
+   "url": "https://www.cm-evora.pt/assembleia-municipal-de-evora-reune-no-dia-10-de-setembro-de-2026/",
    "date": "2026-09-08T08:10:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "c767868f253b6648",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/paco-dos-henriques-assinala-marca-do-patrimonio-europeu/",
    "date": "2026-09-08T14:14:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -55,7 +58,8 @@
   },
   {
    "id": "bdbd29a344f27df8",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-visao-estrategica-de-mertola-na-inauguracao-do-novo-centro-escolar/",
    "date": "2026-09-08T16:20:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -70,7 +74,8 @@
   },
   {
    "id": "42a55532a4b0e186",
-   "title_held": true,
+   "title": "Plano de Urbanização de Évora (PUÉ) em discussão pública até 12 de outubro",
+   "url": "https://www.cm-evora.pt/plano-de-urbanizacao-de-evora-pue-em-discussao-publica-ate-12-de-outubro/",
    "date": "2026-09-08T17:46:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -84,7 +89,8 @@
   },
   {
    "id": "f3b81daf34522a3b",
-   "title_held": true,
+   "title": "Partilha de experiências e convívio marcou o 1º Encontro de Voluntários do Programa V Jovem Évora",
+   "url": "https://www.cm-evora.pt/partilha-de-experiencias-e-convivio-marcou-o-1o-encontro-de-voluntarios-do-programa-v-jovem-evora/",
    "date": "2026-09-10T10:11:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -98,7 +104,8 @@
   },
   {
    "id": "32dc15c366e94204",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-participa-na-inauguracao-da-nova-subestacao-arregota-em-grandola/",
    "date": "2026-09-10T15:57:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -113,7 +120,8 @@
   },
   {
    "id": "373f2f3a845d551a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-apresenta-projeto-espaco-natureza-do-alentejo-na-quinta-da-malagueira/",
    "date": "2026-09-11T10:04:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

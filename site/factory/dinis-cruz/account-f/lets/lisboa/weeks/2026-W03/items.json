@@ -3,11 +3,11 @@
  "week": "2026-W03",
  "count": 21,
  "tech": 6,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "3b32ea9a59dc3f75",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-12T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -23,7 +23,7 @@
   },
   {
    "id": "339373a65f1fcbec",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-12T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -46,7 +46,7 @@
   },
   {
    "id": "7ec66adc4e693672",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-12T10:17:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -69,7 +69,7 @@
   },
   {
    "id": "37185176f49b53ae",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-12T10:52:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -95,7 +95,7 @@
   },
   {
    "id": "9e13f93cb168a50b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-13T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -117,7 +117,7 @@
   },
   {
    "id": "17ae9bebe9428b4e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-13T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -137,7 +137,7 @@
   },
   {
    "id": "7266fd660a745b45",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-13T10:32:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -156,7 +156,7 @@
   },
   {
    "id": "b58d772a775a50a1",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-13T11:54:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -177,7 +177,7 @@
   },
   {
    "id": "7065876366ad44db",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-14T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -198,7 +198,7 @@
   },
   {
    "id": "b83987c00a12966f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-14T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -214,7 +214,7 @@
   },
   {
    "id": "ad8669f7ad9a9cac",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-14T09:00:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -234,7 +234,7 @@
   },
   {
    "id": "57067cbd45e1c890",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-14T15:16:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -253,7 +253,7 @@
   },
   {
    "id": "db8a785a1f5e34c5",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-15T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -270,7 +270,7 @@
   },
   {
    "id": "84a25e9b48ce7516",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-15T13:20:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -292,7 +292,7 @@
   },
   {
    "id": "c204b3cd236026be",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-15T16:49:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -312,7 +312,8 @@
   },
   {
    "id": "2beb4b22519ee4d5",
-   "title_held": true,
+   "title": "Ciclo de capacitação da CCDR LVT envolve 175 agentes culturais da Lezíria do Tejo",
+   "url": "https://www.ccdr-lvt.pt/2026/01/ciclo-de-capacitacao-da-ccdr-lvt-envolve-175-agentes-culturais-da-leziria-do-tejo/",
    "date": "2026-01-15T17:56:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -331,7 +332,8 @@
   },
   {
    "id": "3b7d48adba1c4c5a",
-   "title_held": true,
+   "title": "LISBOA2030 prossegue com forte compromisso para 2026",
+   "url": "https://www.ccdr-lvt.pt/2026/01/lisboa2030-prossegue-com-forte-compromisso-para-2026/",
    "date": "2026-01-15T18:08:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -348,7 +350,7 @@
   },
   {
    "id": "e7e9f5627952b697",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -367,7 +369,7 @@
   },
   {
    "id": "99dd014a44f40890",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-16T09:56:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -388,7 +390,7 @@
   },
   {
    "id": "9c318ba4f2c1f0ba",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-16T11:53:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -409,7 +411,7 @@
   },
   {
    "id": "54627cfd46d1d658",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-01-16T16:18:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

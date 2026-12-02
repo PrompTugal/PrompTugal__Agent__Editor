@@ -3,11 +3,12 @@
  "week": "2026-W44",
  "count": 5,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "589ebe0b8fd91d0d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/horse-buddy-abre-inscricoes-para-a-3-a-edicao-estudantes-da-upcoimbra-podem-experimentar-atividades-com-cavalos/",
    "date": "2026-10-26T10:35:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "0118e38a68d469d1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/caminhada-upcoimbra-steps-for-health-reune-35-participantes-entre-o-mondego-e-o-choupal/",
    "date": "2026-10-26T17:20:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "cc7314b6f2b08289",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/quintas-academicas-com-alumni-ep-7/",
    "date": "2026-10-29T15:56:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -51,7 +54,8 @@
   },
   {
    "id": "4ecb6a7d6dc52456",
-   "title_held": true,
+   "title": "UPCoimbra participa na iniciativa INATEL Longevidade+ e promove envelhecimento ativo na comunidade",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-participa-na-iniciativa-inatel-longevidade-e-promove-envelhecimento-ativo-na-comunidade/",
    "date": "2026-10-30T00:19:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -65,7 +69,8 @@
   },
   {
    "id": "a7adbce84544e994",
-   "title_held": true,
+   "title": "Estudantes da UPCoimbra destacam-se na UNIgreen com prémios internacionais e eleição para a liderança estudantil",
+   "url": "https://www.ipc.pt/artigos/estudantes-da-upcoimbra-distinguidos-unigreen/",
    "date": "2026-10-30T14:58:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

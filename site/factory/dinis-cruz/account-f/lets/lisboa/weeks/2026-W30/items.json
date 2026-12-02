@@ -3,11 +3,11 @@
  "week": "2026-W30",
  "count": 18,
  "tech": 6,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "fbf1651efa6ce65d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-20T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -29,7 +29,7 @@
   },
   {
    "id": "bb2004c4dd7ad5cb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-20T09:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -48,7 +48,8 @@
   },
   {
    "id": "31b3d29d0abbb405",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/4-a-convocatoria-interreg-sudoe-projetos-estruturantes-prorrogacao-do-prazo-de-submissao-de-candidaturas/",
    "date": "2026-07-20T11:47:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -65,7 +66,7 @@
   },
   {
    "id": "9693f79d68f37ad8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-20T12:34:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -84,7 +85,7 @@
   },
   {
    "id": "e87e8c5543ab2112",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-20T13:05:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -110,7 +111,7 @@
   },
   {
    "id": "d666ffe3d14dd7bd",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-21T12:07:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -127,7 +128,7 @@
   },
   {
    "id": "eddc18b2fb5c8735",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-21T14:34:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -150,7 +151,7 @@
   },
   {
    "id": "71a9fa69b469ec8e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-21T14:36:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -170,7 +171,7 @@
   },
   {
    "id": "b84707f4d28e2974",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-21T15:05:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -192,7 +193,7 @@
   },
   {
    "id": "18974e876a240c7c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-22T10:01:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -213,7 +214,7 @@
   },
   {
    "id": "53ed51619c89789f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-22T14:50:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -239,7 +240,7 @@
   },
   {
    "id": "b999715d21e74c74",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-23T09:31:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -256,7 +257,8 @@
   },
   {
    "id": "40e65b10cd9445c6",
-   "title_held": true,
+   "title": "Abertas candidaturas ao apoio à prevenção do fogo bacteriano em pomares de pereira",
+   "url": "https://www.ccdr-lvt.pt/2026/07/abertas-candidaturas-ao-apoio-a-prevencao-do-fogo-bacteriano-em-pomares-de-pereira/",
    "date": "2026-07-23T09:37:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -274,7 +276,8 @@
   },
   {
    "id": "5388762f7ca4cb55",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/aviso-procedimento-concursal-1-assistente-tecnico-para-a-unidade-de-investimento-na-agricultura-e-pescas-uiap-oe202607-0389/",
    "date": "2026-07-23T11:25:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -292,7 +295,7 @@
   },
   {
    "id": "ebf553a457c273c7",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -310,7 +313,7 @@
   },
   {
    "id": "e081b3dcfe0bf3eb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -326,7 +329,7 @@
   },
   {
    "id": "8af90d66cd537341",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-24T11:32:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -346,7 +349,7 @@
   },
   {
    "id": "cf838808df1a02ac",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-24T15:27:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

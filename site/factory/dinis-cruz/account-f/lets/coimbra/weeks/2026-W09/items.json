@@ -3,11 +3,12 @@
  "week": "2026-W09",
  "count": 4,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "e4880a0dac978033",
-   "title_held": true,
+   "title": "Capacitar cerca de 80 dirigentes associativos para reforçar integração dos estudantes",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-capacita-cerca-de-80-dirigentes-associativos-para-reforcar-integracao-dos-estudantes/",
    "date": "2026-02-25T11:59:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "591476c93a697fda",
-   "title_held": true,
+   "title": "Politécnico de Coimbra desafia comunidade académica a ser audaz e empreendedora",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-desafia-comunidade-academica-a-ser-audaz-e-empreendedora/",
    "date": "2026-02-26T16:47:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -39,7 +41,8 @@
   },
   {
    "id": "c298ad20b51bfdc6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/politecnico-de-coimbra-conquista-duas-medalhas-no-campeonato-nacional-universitario-de-karate/",
    "date": "2026-02-27T18:14:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -53,7 +56,8 @@
   },
   {
    "id": "d1f0745b1e361625",
-   "title_held": true,
+   "title": "Novo Doutoramento em Ciências do Desporto acreditado pela A3ES",
+   "url": "https://www.ipc.pt/artigos/novo-doutoramento-em-ciencias-do-desporto-acreditado-pela-a3es/",
    "date": "2026-02-27T18:19:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

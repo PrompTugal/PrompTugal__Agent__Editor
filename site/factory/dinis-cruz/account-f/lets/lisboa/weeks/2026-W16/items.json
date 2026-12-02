@@ -3,11 +3,11 @@
  "week": "2026-W16",
  "count": 20,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "6a43f973e46896be",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-13T09:53:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -24,7 +24,8 @@
   },
   {
    "id": "d84685f5d3cb56d4",
-   "title_held": true,
+   "title": "CCDR LVT associa-se a programa gratuito de literacia financeira para trabalhadores de PME",
+   "url": "https://www.ccdr-lvt.pt/2026/04/ccdr-lvt-associa-se-a-programa-gratuito-de-literacia-financeira-para-trabalhadores-de-pme/",
    "date": "2026-04-13T13:19:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -41,7 +42,7 @@
   },
   {
    "id": "f6b12ad3ab6f4e9f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-13T14:26:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -65,7 +66,8 @@
   },
   {
    "id": "51258a214fee93e6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/04/aviso-procedimento-concursal-1-assistente-tecnico-para-a-unidade-de-gestao-administrativa-financeira-e-de-recursos-humanos-ugafrh/",
    "date": "2026-04-13T14:55:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -81,7 +83,7 @@
   },
   {
    "id": "4812705b89586cc6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-14T09:00:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -99,7 +101,7 @@
   },
   {
    "id": "c60674895699ea50",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-15T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -118,7 +120,7 @@
   },
   {
    "id": "109ef1bf80b7c702",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-15T09:23:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -141,7 +143,7 @@
   },
   {
    "id": "13fff46a16ee60d1",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-15T15:02:16.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -161,7 +163,7 @@
   },
   {
    "id": "b82e20e79a7520e2",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-16T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -177,7 +179,7 @@
   },
   {
    "id": "3b52f575617e4f86",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-16T08:14:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -200,7 +202,7 @@
   },
   {
    "id": "754bbdb2f7fa91ee",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-16T09:20:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -219,7 +221,7 @@
   },
   {
    "id": "9b5411f0c693b0a1",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-16T09:28:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -238,7 +240,7 @@
   },
   {
    "id": "0ea9ce6f83e08b9b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-16T16:12:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -259,7 +261,7 @@
   },
   {
    "id": "1b8d5e46f1a6c8df",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-17T09:00:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -276,7 +278,7 @@
   },
   {
    "id": "17c7180c5a76fc1f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-17T10:57:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -295,7 +297,7 @@
   },
   {
    "id": "a0fa130a8b81cb20",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-17T13:41:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -316,7 +318,7 @@
   },
   {
    "id": "82cab2c0db7aac7f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-17T14:08:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -340,7 +342,8 @@
   },
   {
    "id": "5fecc8dccf735c55",
-   "title_held": true,
+   "title": "CCDR LVT participa em reunião organizada pelo Ministro da Educação com entidades regionais do setor",
+   "url": "https://www.ccdr-lvt.pt/2026/04/ccdr-lvt-participa-em-reuniao-organizada-pelo-ministro-da-educacao-com-entidades-regionais-do-setor/",
    "date": "2026-04-17T14:32:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -358,7 +361,8 @@
   },
   {
    "id": "5ae3b7bc94388865",
-   "title_held": true,
+   "title": "CCDR LVT apresenta nova edição do programa LVT +Cultura em Óbidos",
+   "url": "https://www.ccdr-lvt.pt/2026/04/ccdr-lvt-apresenta-nova-edicao-do-programa-lvt-cultura-em-obidos/",
    "date": "2026-04-17T14:54:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -376,7 +380,7 @@
   },
   {
    "id": "7cb62bc42fa53cb8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-04-17T15:47:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W48",
  "count": 4,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "5c4eebe423245a78",
-   "title_held": true,
+   "title": "UPCoimbra recebe representantes de instituições de ensino superior brasileiras no âmbito do PROGIES 2026",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-recebe-gestores-de-instituicoes-de-ensino-superior-brasileiras-no-ambito-do-progies-2026/",
    "date": "2026-11-27T12:34:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "c0013bf687696e67",
-   "title_held": true,
+   "title": "Docente da UPCoimbra integra painel de especialistas do projeto AGE-it",
+   "url": "https://www.ipc.pt/artigos/docente-da-upcoimbra-integra-painel-de-especialistas-do-projeto-age-it/",
    "date": "2026-11-27T12:49:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "bea1928e72a70fb3",
-   "title_held": true,
+   "title": "81 estudantes-atletas distinguidos na III Gala do Desporto",
+   "url": "https://www.ipc.pt/artigos/81-estudantes-atletas-distinguidos-na-iii-gala-do-desporto/",
    "date": "2026-11-27T16:05:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -53,7 +56,8 @@
   },
   {
    "id": "62c512b74355dfa2",
-   "title_held": true,
+   "title": "UPCoimbra assinala o UNIgreen Day com ação de arborização",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-assinala-o-unigreen-day-com-acao-de-arborizacao/",
    "date": "2026-11-29T12:39:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

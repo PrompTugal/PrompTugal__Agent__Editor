@@ -3,11 +3,12 @@
  "week": "2026-W30",
  "count": 14,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "34a11da3dbdc05b6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/dia-nacional-da-doacao-de-orgaos-e-transplantacao-20-de-julho/",
    "date": "2026-07-21T08:32:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "70df5d732b34ddbd",
-   "title_held": true,
+   "title": "Câmara de Évora realiza a reunião pública no dia 23 de julho de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-a-reuniao-publica-no-dia-23-de-julho-de-2026/",
    "date": "2026-07-21T08:38:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "8bd6e48f6abee9e1",
-   "title_held": true,
+   "title": "Publicada alteração ao regime de apoios extraordinários na sequência da tempestade Kristin",
+   "url": "https://www.ccdr-a.gov.pt/publicada-alteracao-ao-regime-de-apoios-extraordinarios-na-sequencia-da-tempestade-kristin/",
    "date": "2026-07-21T10:39:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -52,7 +55,8 @@
   },
   {
    "id": "5812f4cbbbf86efb",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-marcou-presenca-no-8-o-coloquio-hortofruticola/",
    "date": "2026-07-21T14:42:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -67,7 +71,8 @@
   },
   {
    "id": "0550b175398a232d",
-   "title_held": true,
+   "title": "Município de Évora assume gestão da Casa das Sementes para criar espaço cultural",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-assume-gestao-da-casa-das-sementes-para-criar-espaco-cultural/",
    "date": "2026-07-21T16:53:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -84,7 +89,8 @@
   },
   {
    "id": "5ee455721c358f88",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/roberto-grilo-acompanha-apresentacao-do-cabo-submarino-nuvem-ja-amarrado-em-sines/",
    "date": "2026-07-22T12:56:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -99,7 +105,8 @@
   },
   {
    "id": "0b94d407ffd350f4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-presente-na-inauguracao-da-rede-de-rega-do-xevora-em-campo-maior/",
    "date": "2026-07-22T14:43:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -114,7 +121,8 @@
   },
   {
    "id": "3a028e54b5a32342",
-   "title_held": true,
+   "title": "Estratégia TERRA+ reúne parceiros regionais para reforçar a cooperação na gestão sustentável de recursos",
+   "url": "https://www.ccdr-a.gov.pt/estrategia-terra-reune-parceiros-regionais-para-reforcar-a-cooperacao-na-gestao-sustentavel-de-recursos/",
    "date": "2026-07-22T16:02:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -132,7 +140,8 @@
   },
   {
    "id": "1ec69925e05da922",
-   "title_held": true,
+   "title": "Município de Évora reforça frota de recolha de resíduos com duas novas viaturas",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-reforca-frota-de-recolha-de-residuos-com-duas-novas-viaturas/",
    "date": "2026-07-23T13:25:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -149,7 +158,8 @@
   },
   {
    "id": "e8d9d62b43be1094",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/cantes-do-vagar-levam-o-cante-alentejano-a-casa-de-burgos/",
    "date": "2026-07-23T14:14:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -164,7 +174,8 @@
   },
   {
    "id": "5298e6a9eded368c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/emissao-de-parecer-referente-ao-programa-setorial-das-zonas-de-aceleracao-da-implantacao-de-energias-renovaveis-pszaer/",
    "date": "2026-07-23T15:05:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -180,7 +191,8 @@
   },
   {
    "id": "ecc5dcb90c458a44",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promove-sessao-de-trabalho-sobre-as-zonas-de-aceleracao-da-implantacao-de-energias-renovaveis/",
    "date": "2026-07-23T16:10:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -198,7 +210,8 @@
   },
   {
    "id": "687606e39aca827f",
-   "title_held": true,
+   "title": "Câmara de Évora candidatou a construção da 1ª fase do novo Canil Municipal",
+   "url": "https://www.cm-evora.pt/camara-de-evora-candidatou-a-construcao-da-1a-fase-do-novo-canil-municipal/",
    "date": "2026-07-24T11:21:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -214,7 +227,8 @@
   },
   {
    "id": "921b7d89d39fac2d",
-   "title_held": true,
+   "title": "Alentejo 2030 promove reunião de acompanhamento do Programa Regional",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-2030-promove-reuniao-de-acompanhamento-do-programa-regional/",
    "date": "2026-07-24T15:59:16.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

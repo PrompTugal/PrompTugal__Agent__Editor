@@ -3,11 +3,12 @@
  "week": "2026-W11",
  "count": 15,
  "tech": 2,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "aaea736c7969df2f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-sauda-designacao-de-autarcas-do-alentejo-para-o-comite-das-regioes-da-uniao-europeia/",
    "date": "2026-03-09T13:41:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "808e57d949a148d7",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/abandono-de-residuos-perigosos-na-via-publica/",
    "date": "2026-03-09T14:25:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -40,7 +42,8 @@
   },
   {
    "id": "f704bd8b3a196841",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-nomeado-membro-do-comite-das-regioes-da-uniao-europeia/",
    "date": "2026-03-09T14:53:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "50ba2b3527357e7a",
-   "title_held": true,
+   "title": "Alentejo, PATRIMÓNIOS",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-patrimonios-visitas-guiadas-ao-patrimonio-no-alentejo-4/",
    "date": "2026-03-10T09:28:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -71,7 +75,8 @@
   },
   {
    "id": "ed2cae337205bc02",
-   "title_held": true,
+   "title": "CCDR Alentejo emite título digital de instalação para unidade de produção de baterias de lítio da CALB em Sines",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-emite-titulo-digital-de-instalacao-para-unidade-de-producao-de-baterias-de-litio-da-calb-em-sines/",
    "date": "2026-03-10T10:59:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -89,7 +94,8 @@
   },
   {
    "id": "42ba10ba36829456",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/vereadora-da-camara-municipal-de-evora-carmen-carvalheira-marcou-presenca-na-sessao-de-abertura-do-encontro-contratos-locais-de-desenvolvimento-social-de-quinta-geracao-clds-5g/",
    "date": "2026-03-11T10:36:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -106,7 +112,8 @@
   },
   {
    "id": "15669743b643940a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/chef-afonso-dantas-conquista-estrela-michelin-para-evora/",
    "date": "2026-03-11T11:05:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -120,7 +127,8 @@
   },
   {
    "id": "8a75853384049886",
-   "title_held": true,
+   "title": "CLASE aprova Plano de Ação 2026",
+   "url": "https://www.cm-evora.pt/clase-aprova-plano-de-acao-2026/",
    "date": "2026-03-11T16:13:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -135,7 +143,8 @@
   },
   {
    "id": "4df716a64c234fb3",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-participou-na-abertura-do-tedxevora-e-apelou-a-reprogramar-o-futuro-da-cidade/",
    "date": "2026-03-12T11:52:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -149,7 +158,8 @@
   },
   {
    "id": "6bff4fe0a3ea9be5",
-   "title_held": true,
+   "title": "A Feira Medieval de Évora inaugurou hoje e prolonga-se até domingo dia 15",
+   "url": "https://www.cm-evora.pt/a-feira-medieval-de-evora-inaugurou-hoje-e-prolonga-se-ate-domingo-dia-15/",
    "date": "2026-03-12T15:50:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -163,7 +173,8 @@
   },
   {
    "id": "d6f56872ec577fb5",
-   "title_held": true,
+   "title": "Évora e Olinda vão iniciar processo de geminação",
+   "url": "https://www.cm-evora.pt/evora-e-olinda-vao-iniciar-processo-de-geminacao/",
    "date": "2026-03-12T18:24:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -177,7 +188,8 @@
   },
   {
    "id": "9248ce2c11f4c08a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/presidente-da-camara-de-evora-encerrou-primeiro-dia-das-jornadas-internacionais-do-hospital-veterinario-muralha-que-juntam-mais-de-mil-participantes/",
    "date": "2026-03-13T11:56:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -194,7 +206,8 @@
   },
   {
    "id": "59a5621247c3e9f5",
-   "title_held": true,
+   "title": "REPARAR ÉVORA",
+   "url": "https://www.cm-evora.pt/reparar-evora-2/",
    "date": "2026-03-13T14:26:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -208,7 +221,8 @@
   },
   {
    "id": "badbd47dfd2294db",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/comboio-literario-liga-lisboa-a-evora-numa-viagem-que-celebra-a-literatura-e-o-territorio/",
    "date": "2026-03-13T15:09:27.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -222,7 +236,8 @@
   },
   {
    "id": "82fc68f3e5933bb0",
-   "title_held": true,
+   "title": "Visita institucional ao Alamal avalia danos provocados pelas recentes tempestades",
+   "url": "https://www.ccdr-a.gov.pt/visita-institucional-ao-alamal-avalia-danos-provocados-pelas-recentes-tempestades/",
    "date": "2026-03-13T16:43:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

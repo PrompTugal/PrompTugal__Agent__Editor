@@ -3,11 +3,12 @@
  "week": "2026-W47",
  "count": 6,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "ec6e2268b51b7485",
-   "title_held": true,
+   "title": "Projeto apresentado por docente da UPCoimbra utiliza inteligência artificial para apoiar alunos migrantes na sala de aula",
+   "url": "https://www.ipc.pt/artigos/projeto-apresentado-por-docente-da-upcoimbra-utiliza-inteligencia-artificial-para-apoiar-alunos-migrantes-na-sala-de-aula/",
    "date": "2026-11-17T11:10:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -25,7 +26,8 @@
   },
   {
    "id": "5188657c19dfc50b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/horse-buddy-regressa-a-esac-para-promover-a-saude-mental-e-o-bem-estar-dos-estudantes/",
    "date": "2026-11-17T13:28:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -42,7 +44,8 @@
   },
   {
    "id": "fc7d037d05fc4af3",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/centro-cultural-penedo-da-saudade-debate-inclusao-e-igualdade-de-oportunidades-no-ensino-superior/",
    "date": "2026-11-18T11:06:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -59,7 +62,8 @@
   },
   {
    "id": "94e2fcf1c9c3ed05",
-   "title_held": true,
+   "title": "Candidaturas abertas para concurso de ideias “@GIR pelo Território” até dia 22 de novembro",
+   "url": "https://www.ipc.pt/artigos/candidaturas-abertas-para-concurso-de-ideias-gir-pelo-territorio-ate-dia-22-de-novembro/",
    "date": "2026-11-18T12:41:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -75,7 +79,8 @@
   },
   {
    "id": "8e6eea963bc8ae5d",
-   "title_held": true,
+   "title": "UPCoimbra abre as portas à ciência com atividades nas seis escolas",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-abre-as-portas-a-ciencia-com-atividades-nas-seis-escolas/",
    "date": "2026-11-19T13:10:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -91,7 +96,8 @@
   },
   {
    "id": "372d8e7bf63f463d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/universidade-politecnica-de-coimbra-distinguida-com-o-selo-estudante-atleta-2026-2028/",
    "date": "2026-11-20T17:08:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

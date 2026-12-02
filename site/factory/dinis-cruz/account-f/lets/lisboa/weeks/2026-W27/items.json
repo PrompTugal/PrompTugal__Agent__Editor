@@ -3,11 +3,11 @@
  "week": "2026-W27",
  "count": 28,
  "tech": 4,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "0e365a76fe245123",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -27,7 +27,7 @@
   },
   {
    "id": "20a49a03497474ff",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -44,7 +44,7 @@
   },
   {
    "id": "d4bab3c2eb8385eb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -58,7 +58,7 @@
   },
   {
    "id": "b6fa2358d3bc7469",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -76,7 +76,8 @@
   },
   {
    "id": "ace7d387d95fe85d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-de-recrutamento-por-mobilidade-1-tecnico-superior-para-a-unidade-de-ambiente-conservacao-da-natureza-e-biodiversidade-ref-a-a-oe202606-1701/",
    "date": "2026-06-29T17:07:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -95,7 +96,8 @@
   },
   {
    "id": "28ce97ba8cb2b915",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/06/aviso-procedimento-de-recrutamento-por-mobilidade-1-tecnico-superior-para-a-divisao-de-conservacao-da-natureza-e-licenciamento-ambiental-da-unidade-de-ambiente-conservacao-da-natureza-e-biodivers/",
    "date": "2026-06-30T13:04:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -115,7 +117,7 @@
   },
   {
    "id": "5973bf74d2fabc70",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-06-30T13:17:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -143,7 +145,8 @@
   },
   {
    "id": "bb8e7879b526da2d",
-   "title_held": true,
+   "title": "CCDR LVT acompanha apresentação dos novos autocarros elétricos da Lezíria do Tejo",
+   "url": "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-acompanha-apresentacao-dos-novos-autocarros-eletricos-da-leziria-do-tejo/",
    "date": "2026-06-30T13:35:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -162,7 +165,8 @@
   },
   {
    "id": "5a721bc2b6229405",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/aviso-procedimento-de-recrutamento-por-mobilidade-1-tecnico-superior-para-a-divisao-de-conservacao-da-natureza-e-licenciamento-ambiental-da-unidade-de-ambiente-conservacao-da-natureza-e-biodivers-2/",
    "date": "2026-07-01T08:02:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -183,7 +187,8 @@
   },
   {
    "id": "0b12ce25f57c3687",
-   "title_held": true,
+   "title": "Terminou o prazo do aviso de concurso para modernização de escolas públicas",
+   "url": "https://www.ccdr-lvt.pt/2026/07/terminou-o-prazo-do-aviso-de-concurso-para-modernizacao-de-escolas-publicas/",
    "date": "2026-07-01T12:06:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -201,7 +206,8 @@
   },
   {
    "id": "50396876ea3b8f7f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/webinars-match-sudoe-apoiam-procura-de-parceiros-para-projetos-estruturantes/",
    "date": "2026-07-01T13:06:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -216,7 +222,8 @@
   },
   {
    "id": "40aeef1acaba868c",
-   "title_held": true,
+   "title": "CCDR LVT acolhe novos trabalhadores da área da educação",
+   "url": "https://www.ccdr-lvt.pt/2026/07/ccdr-lvt-acolhe-novos-trabalhadores-da-area-da-educacao/",
    "date": "2026-07-01T16:57:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -235,7 +242,7 @@
   },
   {
    "id": "a13d2e56a8f49293",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -253,7 +260,7 @@
   },
   {
    "id": "b5f312c86ab9854f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -270,7 +277,7 @@
   },
   {
    "id": "c6df23f85dca79e0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -295,7 +302,8 @@
   },
   {
    "id": "c24406f06f49c6dd",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/presidente-da-ccdr-lvt-defende-peninsula-de-setubal-como-territorio-estrategico-nacional/",
    "date": "2026-07-02T10:10:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -313,7 +321,7 @@
   },
   {
    "id": "699315e33c3005bb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-02T10:20:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -329,7 +337,7 @@
   },
   {
    "id": "1680eb3438921fdc",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-02T10:59:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -351,7 +359,7 @@
   },
   {
    "id": "329ab60c47b73eea",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-02T14:00:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -382,7 +390,7 @@
   },
   {
    "id": "f00210ebf1f8c9d6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-02T17:00:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -401,7 +409,8 @@
   },
   {
    "id": "3ed5afd2af90fe2c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/07/abertura-do-aviso-no-01-2026-programa-escolas-para-modernizacao-dos-estabelecimentos-publicos-de-ensino-dos-2o-e-3o-ciclos-e-do-ensino-secundario/",
    "date": "2026-07-02T17:54:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -418,7 +427,8 @@
   },
   {
    "id": "ead17e95d156e858",
-   "title_held": true,
+   "title": "Alteração do prazo de validade da habilitação como aplicador de produtos fitofarmacêuticos",
+   "url": "https://www.ccdr-lvt.pt/2026/07/alteracao-do-prazo-de-validade-da-habilitacao-como-aplicador-de-produtos-fitofarmaceuticos/",
    "date": "2026-07-03T15:19:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -435,7 +445,7 @@
   },
   {
    "id": "f2647a0d3530db0c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-04T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -454,7 +464,7 @@
   },
   {
    "id": "db946aef81a208e9",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-04T09:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -475,7 +485,7 @@
   },
   {
    "id": "f7b574c8abce0c76",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-04T14:00:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -496,7 +506,7 @@
   },
   {
    "id": "19754d33961e42af",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-05T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -515,7 +525,7 @@
   },
   {
    "id": "0bf034f1f7c760f2",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-05T09:00:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -538,7 +548,7 @@
   },
   {
    "id": "a62c5c63a5f51149",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-07-05T14:00:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

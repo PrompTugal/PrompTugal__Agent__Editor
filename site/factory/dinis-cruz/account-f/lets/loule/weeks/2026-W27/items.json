@@ -3,11 +3,12 @@
  "week": "2026-W27",
  "count": 1,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "977983381796eeee",
-   "title_held": true,
+   "title": "PROJETO DIBEST DEIXA LEGADO DE INOVAÇÃO, DIGITALIZAÇÃO E COOPERAÇÃO NO ALGARVE",
+   "url": "https://nera.pt/noticias/projeto-dibest-deixa-legado-de-inovacao-digitalizacao-e-cooperacao-no-algarve",
    "date": "2026-07-02T16:34:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.nera.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W28",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "1008519ae7fc0a82",
-   "title_held": true,
+   "title": "Estudantes de todo o país mergulham no “Mundo IPC” com o arranque da Academia Politécnico 4me",
+   "url": "https://www.ipc.pt/artigos/estudantes-de-todo-o-pais-mergulham-no-mundo-ipc-com-o-arranque-da-academia-politecnico-4me/",
    "date": "2026-07-07T17:38:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "2e53e04e98aec164",
-   "title_held": true,
+   "title": "Instituto Politécnico de Coimbra e Universidade de Málaga reforçam cooperação científica internacional",
+   "url": "https://www.ipc.pt/artigos/instituto-politecnico-de-coimbra-e-universidade-de-malaga-reforcam-cooperacao-cientifica-internacional/",
    "date": "2026-07-10T22:29:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "55e0f0d003c96a2d",
-   "title_held": true,
+   "title": "Ministro da Educação, Ciência e Inovação inaugura obras de renovação das Residências R1 e R2 do Politécnico de Coimbra",
+   "url": "https://www.ipc.pt/artigos/ministro-da-educacao-ciencia-e-inovacao-inaugura-obras-de-renovacao-das-residencias-r1-e-r2-do-politecnico-de-coimbra/",
    "date": "2026-07-11T17:36:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

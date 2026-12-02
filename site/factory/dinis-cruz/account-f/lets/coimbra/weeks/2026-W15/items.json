@@ -3,11 +3,12 @@
  "week": "2026-W15",
  "count": 4,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "1e113fff4ab4c8fd",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/248082/",
    "date": "2026-04-07T16:48:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "ae95c16c827f1118",
-   "title_held": true,
+   "title": "4.ª edição do “Job Summit IPC & Science2Business”",
+   "url": "https://www.ipc.pt/artigos/4-a-edicao-do-job-summit-ipc-science2business/",
    "date": "2026-04-09T15:08:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "055504e497830e68",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/apresentadas-as-equipas-presentes-nas-fases-finais-dos-campeonatos-nacionais-universitarios-2026/",
    "date": "2026-04-09T16:59:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -52,7 +55,8 @@
   },
   {
    "id": "a502e68001c8d428",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/denso-mostra-cultural-destaca-identidade-e-diversidade-artistica-da-regiao-metropolitana-de-coimbra/",
    "date": "2026-04-10T11:17:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

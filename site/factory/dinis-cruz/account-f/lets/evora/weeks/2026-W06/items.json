@@ -3,11 +3,12 @@
  "week": "2026-W06",
  "count": 14,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "63b0fd6a23c10730",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/biblioteca-publica-de-evora-acolheu-apresentacao-do-livro-sobre-o-jesuita-fernao-cardim/",
    "date": "2026-02-02T12:22:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "2a6cb5857785bee2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-recebe-o-governador-do-distrito-1960-do-rotary-international-no-ambito-da-visita-anual/",
    "date": "2026-02-02T14:54:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -40,7 +42,8 @@
   },
   {
    "id": "11cebcf6bcbce326",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/brincas-e-desfile-animam-o-carnaval-em-evora/",
    "date": "2026-02-02T14:55:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "585c88815739803b",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 5 de fevereiro",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-5-de-fevereiro/",
    "date": "2026-02-03T09:22:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -70,7 +74,8 @@
   },
   {
    "id": "022a4d6677acf9db",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/depressao-claudia-reconhecida-como-fenomeno-climaterico-adverso/",
    "date": "2026-02-04T10:19:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -87,7 +92,8 @@
   },
   {
    "id": "29a820f5b3c6aac6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/estado-da-rede-viaria-do-concelho-de-evora/",
    "date": "2026-02-04T11:26:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -101,7 +107,8 @@
   },
   {
    "id": "b1ae8ec45a1fdfaa",
-   "title_held": true,
+   "title": "Missão e atribuições",
+   "url": "https://www.ccdr-a.gov.pt/missao-e-atribuicoes/",
    "date": "2026-02-04T14:55:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -117,7 +124,8 @@
   },
   {
    "id": "3fa16eddbddb4eb6",
-   "title_held": true,
+   "title": "Bem-vindo ao portal da CCDR Alentejo, I.P.",
+   "url": "https://www.ccdr-a.gov.pt/bem-vindo-ao-portal-da-ccdr-alentejo-i-p/",
    "date": "2026-02-05T12:28:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -133,7 +141,8 @@
   },
   {
    "id": "7ee05fccdebeed87",
-   "title_held": true,
+   "title": "Intempéries na Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/intemperies-alentejo/",
    "date": "2026-02-05T19:39:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -147,7 +156,8 @@
   },
   {
    "id": "1b40e6c1cd103564",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/milao-cortina-2026-comeca-hoje-jose-cabeca-leva-evora-aos-jogos-olimpicos-de-inverno/",
    "date": "2026-02-06T09:35:17.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -161,7 +171,8 @@
   },
   {
    "id": "c5c75d35da7c116c",
-   "title_held": true,
+   "title": "Calamidades na Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/calamidades-na-regiao-alentejo/",
    "date": "2026-02-06T12:01:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -175,7 +186,8 @@
   },
   {
    "id": "2efb28433daffe77",
-   "title_held": true,
+   "title": "Em reunião pública de Câmara de 5 de fevereiro de 2026: Câmara de Évora aprova projeto da 1ª fase da requalificação do Rossio de S. Brás, um investimento de 4,1 milhões de euros assegurado pelo PRR",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-camara-de-5-de-fevereiro-de-2026-camara-de-evora-aprova-projeto-da-1a-fase-da-requalificacao-do-rossio-de-s-bras-um-investimento-de-41-milhoes-de-euros-assegurado-pelo-prr/",
    "date": "2026-02-06T14:17:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -192,7 +204,8 @@
   },
   {
    "id": "11ae255f54be29d6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/peticao-publica-para-instituicao-do-dia-nacional-do-vagar-foi-apresentada-nos-pacos-do-concelho/",
    "date": "2026-02-06T15:41:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -206,7 +219,8 @@
   },
   {
    "id": "190c5faa115bfd83",
-   "title_held": true,
+   "title": "𝗜𝗻𝘀𝘁𝗮𝗹𝗮𝗰̧𝗮̃𝗼 𝗱𝗲 𝗮𝗿𝘁𝗲 𝘂𝗿𝗯𝗮𝗻𝗮 𝗻𝗮 𝗣𝗿𝗮𝗰̧𝗮 𝗱𝗲 𝗚𝗶𝗿𝗮𝗹𝗱𝗼 𝗱𝗮́ 𝗯𝗮𝗹𝗮𝗻𝗰̧𝗼 𝗮 𝗘́𝘃𝗼𝗿𝗮_𝟮𝟳",
+   "url": "https://www.cm-evora.pt/%f0%9d%97%9c%f0%9d%97%bb%f0%9d%98%80%f0%9d%98%81%f0%9d%97%ae%f0%9d%97%b9%f0%9d%97%ae%f0%9d%97%b0%cc%a7%f0%9d%97%ae%cc%83%f0%9d%97%bc-%f0%9d%97%b1%f0%9d%97%b2-%f0%9d%97%ae%f0%9d%97%bf%f0%9d%98%81/",
    "date": "2026-02-06T18:16:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

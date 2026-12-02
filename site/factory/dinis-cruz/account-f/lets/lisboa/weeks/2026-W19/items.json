@@ -3,11 +3,11 @@
  "week": "2026-W19",
  "count": 29,
  "tech": 7,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "65c4bdbe1aeed9b0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-04T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -27,7 +27,7 @@
   },
   {
    "id": "0c0e38a9d0617823",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-04T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -45,7 +45,7 @@
   },
   {
    "id": "b0afcb32cfeb7069",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-04T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -67,7 +67,7 @@
   },
   {
    "id": "2c714af378643c68",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-04T10:30:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -88,7 +88,7 @@
   },
   {
    "id": "b3a0d95724803078",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-04T10:35:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -106,7 +106,7 @@
   },
   {
    "id": "7f37d8788be24225",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-05T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -127,7 +127,7 @@
   },
   {
    "id": "d4904f5e57927469",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-05T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -145,7 +145,7 @@
   },
   {
    "id": "6fe360e539f5972f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-05T12:28:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -168,7 +168,7 @@
   },
   {
    "id": "972ab2b741dd90ac",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-05T14:07:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -192,7 +192,7 @@
   },
   {
    "id": "b5528b7d48e76c56",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-05T14:14:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -216,7 +216,7 @@
   },
   {
    "id": "9cf14d5f450a821e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-05T14:35:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -236,7 +236,7 @@
   },
   {
    "id": "02f7e3c3de602d07",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-05T17:51:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -256,7 +256,8 @@
   },
   {
    "id": "a0c1a8825d696e78",
-   "title_held": true,
+   "title": "MAR2030 Mais Próximo: CCDR LVT coorganiza sessão pública de esclarecimento em Peniche",
+   "url": "https://www.ccdr-lvt.pt/2026/05/mar2030-mais-proximo-ccdr-lvt-coorganiza-sessao-publica-de-esclarecimento-em-peniche/",
    "date": "2026-05-05T18:19:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -272,7 +273,7 @@
   },
   {
    "id": "6506a279c95130df",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-06T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -292,7 +293,7 @@
   },
   {
    "id": "d7186e25e6d8277c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-06T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -308,7 +309,7 @@
   },
   {
    "id": "7933d3c8fc2fd372",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-06T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -326,7 +327,7 @@
   },
   {
    "id": "9f8ac994ed567f37",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-06T09:30:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -347,7 +348,8 @@
   },
   {
    "id": "6f8840ea66ffc52e",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/05/interreg-sudoe-lanca-duas-ultimas-convocatorias-de-projetos/",
    "date": "2026-05-06T14:15:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -362,7 +364,7 @@
   },
   {
    "id": "53dd375acf11208a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-07T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -382,7 +384,7 @@
   },
   {
    "id": "c85e07cd8d5ab86b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-07T10:34:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -410,7 +412,7 @@
   },
   {
    "id": "c02ffa89e43c2473",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-08T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -427,7 +429,7 @@
   },
   {
    "id": "d6d005c2cf84a24c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-08T10:38:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -446,7 +448,7 @@
   },
   {
    "id": "07a6d4f78d88ac79",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-08T13:52:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -465,7 +467,8 @@
   },
   {
    "id": "6d1f2742859f9c24",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/05/nota-informativa-e-de-esclarecimento/",
    "date": "2026-05-08T18:23:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -480,7 +483,7 @@
   },
   {
    "id": "b72c2a0b45d81786",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -500,7 +503,7 @@
   },
   {
    "id": "a97865579f84d60f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -518,7 +521,7 @@
   },
   {
    "id": "31cd2764caaeb7a4",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-05-09T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -533,7 +536,8 @@
   },
   {
    "id": "01480d308fd83d73",
-   "title_held": true,
+   "title": "Dia da Europa: uma união de valores, investimento e futuro",
+   "url": "https://www.ccdr-lvt.pt/2026/05/dia-da-europa-uma-uniao-de-valores-investimento-e-futuro/",
    "date": "2026-05-09T07:36:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -551,7 +555,8 @@
   },
   {
    "id": "ed789a2d43486e0f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/05/ccdr-lvt-participa-na-inauguracao-da-representacao-permanente-do-oeste-e-vale-do-tejo-em-bruxelas/",
    "date": "2026-05-09T09:28:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",

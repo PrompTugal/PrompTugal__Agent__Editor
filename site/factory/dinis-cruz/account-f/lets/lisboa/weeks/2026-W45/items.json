@@ -3,11 +3,11 @@
  "week": "2026-W45",
  "count": 18,
  "tech": 5,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "3c6e302226f98315",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -28,7 +28,7 @@
   },
   {
    "id": "891968a1a5661240",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-02T12:00:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -52,7 +52,7 @@
   },
   {
    "id": "f48444055290da70",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-02T14:33:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -72,7 +72,7 @@
   },
   {
    "id": "ca74199857e5575e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-03T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -88,7 +88,7 @@
   },
   {
    "id": "3c38fbd2097a1ac8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-03T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -106,7 +106,8 @@
   },
   {
    "id": "756f502722b036b7",
-   "title_held": true,
+   "title": "CCDR LVT assinala Dia AKIS com webinar sobre sistemas alimentares circulares na AML",
+   "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-assinala-dia-akis-com-webinar-sobre-sistemas-alimentares-circulares-na-aml/",
    "date": "2026-11-03T18:28:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -125,7 +126,7 @@
   },
   {
    "id": "fad9e7e1ab606c4e",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-04T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -143,7 +144,8 @@
   },
   {
    "id": "7fd5f1bf6544a676",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://unicornfactorylisboa.com/newsletter/",
    "title_pending": true,
    "date": "2026-11-05T12:06:16.000Z",
    "date_kind": "sitemap_lastmod",
@@ -155,7 +157,7 @@
   },
   {
    "id": "c83347bce378409d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-05T13:32:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -176,7 +178,8 @@
   },
   {
    "id": "d64c68c1ecb5616b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/11/teresa-almeida-defende-papel-das-regioes-na-futura-macrorregiao-do-atlantico/",
    "date": "2026-11-05T15:12:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -201,7 +204,7 @@
   },
   {
    "id": "226222dfe16bec5d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-05T15:24:46.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -223,7 +226,7 @@
   },
   {
    "id": "1e7b1af77862f5e8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-05T16:15:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -246,7 +249,7 @@
   },
   {
    "id": "a418fbc319029c77",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-05T16:23:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -267,7 +270,7 @@
   },
   {
    "id": "5484228e042facce",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-06T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -283,7 +286,7 @@
   },
   {
    "id": "40ff75d0cfb63704",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-06T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -302,7 +305,8 @@
   },
   {
    "id": "b7b5de264dd1e75b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/11/aberta-a-adesao-a-rede-portuguesa-saber-fazer/",
    "date": "2026-11-06T12:33:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -316,7 +320,7 @@
   },
   {
    "id": "f6a793de19e2c160",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-06T14:44:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -337,7 +341,7 @@
   },
   {
    "id": "9626912cb6fd7b8d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-11-06T14:47:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

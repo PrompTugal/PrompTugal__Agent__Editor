@@ -3,11 +3,12 @@
  "week": "2026-W23",
  "count": 17,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "d954037e6053deff",
-   "title_held": true,
+   "title": "O Teatro Garcia de Resende iluminou-se de laranja",
+   "url": "https://www.cm-evora.pt/o-teatro-garcia-de-resende-iluminou-se-de-laranja/",
    "date": "2026-06-01T08:12:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "a0daae2b4c464a80",
-   "title_held": true,
+   "title": "OCS Região Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/ocs-regiao-alentejo-aniversarios-junho-2026/",
    "date": "2026-06-01T08:24:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "edb8df8a063fbb49",
-   "title_held": true,
+   "title": "TRAILS4SOIL promove agricultura sustentável com participação ativa da CCDR Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/trails4soil-promove-agricultura-sustentavel-com-participacao-ativa-da-ccdr-alentejo/",
    "date": "2026-06-01T09:06:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -58,7 +61,8 @@
   },
   {
    "id": "ab777261f3380f63",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/bairro-comercial-digital-de-evora-apresenta-novas-ferramentas-e-identidade-visual/",
    "date": "2026-06-01T10:51:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -74,7 +78,8 @@
   },
   {
    "id": "907609e754fe73fb",
-   "title_held": true,
+   "title": "CCDR Alentejo reforça prioridades ambientais com Governo",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-reforca-prioridades-ambientais-com-governo/",
    "date": "2026-06-01T10:58:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -92,7 +97,8 @@
   },
   {
    "id": "161ff3a192b30b06",
-   "title_held": true,
+   "title": "Presidente da CCDR Alentejo presente na inauguração da Santiagro 2026",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-presente-na-inauguracao-da-santiagro-2026/",
    "date": "2026-06-01T15:39:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -109,7 +115,8 @@
   },
   {
    "id": "97ef45afe1b268b8",
-   "title_held": true,
+   "title": "CCDR Alentejo acolheu a inauguração da exposição só a noite arde",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-acolheu-a-inauguracao-da-exposicao-so-a-noite-arde-cartazes-serigrafados-do-cinema-fora-dos-leoes-2014-2024/",
    "date": "2026-06-02T07:59:24.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -127,7 +134,8 @@
   },
   {
    "id": "d39193c2e8272a2a",
-   "title_held": true,
+   "title": "Dia Mundial da Criança festejado em Évora",
+   "url": "https://www.cm-evora.pt/dia-mundial-da-crianca-festejado-em-evora/",
    "date": "2026-06-02T10:46:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -141,7 +149,8 @@
   },
   {
    "id": "88ac45cfc7dfd22b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-reforca-aposta-no-setor-aeronautico-com-visita-de-carlos-zorrinho-a-air-dream-college/",
    "date": "2026-06-02T12:52:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -155,7 +164,8 @@
   },
   {
    "id": "60a142cf640a40e3",
-   "title_held": true,
+   "title": "CCDR Alentejo inaugura exposição “A Geologia e os seus segredos” em parceria com escolas de Évora",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-inaugura-exposicao-a-geologia-e-os-seus-segredos-em-parceria-com-escolas-de-evora/",
    "date": "2026-06-02T14:27:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -173,7 +183,8 @@
   },
   {
    "id": "d9ea5f6948c44544",
-   "title_held": true,
+   "title": "Município de Évora recebeu manual de estimulação cognitiva desenvolvido por parceiros de Portugal e Espanha",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-recebeu-manual-de-estimulacao-cognitiva-desenvolvido-por-parceiros-de-portugal-e-espanha/",
    "date": "2026-06-02T15:44:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -189,7 +200,8 @@
   },
   {
    "id": "cb947b487e6d11b4",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/projeto-nos-propomos-mostrou-o-empenho-dos-jovens-na-melhoria-de-evora/",
    "date": "2026-06-02T15:46:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -203,7 +215,8 @@
   },
   {
    "id": "6e71a5431cb9b77f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-importancia-de-solucoes-integradas-para-a-habitacao-em-seminario-em-portalegre/",
    "date": "2026-06-02T16:14:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -218,7 +231,8 @@
   },
   {
    "id": "6ecd6ca8876d6702",
-   "title_held": true,
+   "title": "II Jornadas da Saúde promovem reflexão sobre os desafios do setor",
+   "url": "https://www.cm-evora.pt/ii-jornadas-da-saude-promovem-reflexao-sobre-os-desafios-do-setor/",
    "date": "2026-06-03T11:25:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -234,7 +248,8 @@
   },
   {
    "id": "7b7156d2962029cf",
-   "title_held": true,
+   "title": "Presidente da Câmara de Évora recebeu novo reitor da Universidade e aborda projetos de cooperação",
+   "url": "https://www.cm-evora.pt/presidente-da-camara-de-evora-recebeu-novo-reitor-da-universidade-e-aborda-projetos-de-cooperacao/",
    "date": "2026-06-03T11:32:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -250,7 +265,8 @@
   },
   {
    "id": "c9eb56b9a648a4c8",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-apoiou-o-v-meeting-cidade-de-evora-vi-memorial-ricardo-ribeiro/",
    "date": "2026-06-04T19:17:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -266,7 +282,8 @@
   },
   {
    "id": "3c1aff09b6d4de89",
-   "title_held": true,
+   "title": "Livro ‘O Poder da Cultura’",
+   "url": "https://www.cm-evora.pt/livro-o-poder-da-cultura-de-antonio-pinto-ribeiro-apresentado-na-biblioteca-publica-de-evora/",
    "date": "2026-06-05T18:17:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

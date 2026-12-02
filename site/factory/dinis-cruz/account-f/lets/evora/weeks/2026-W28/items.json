@@ -3,11 +3,12 @@
  "week": "2026-W28",
  "count": 11,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "6249f5e15a116f95",
-   "title_held": true,
+   "title": "CCDR Alentejo acolheu ação de capacitação sobre governação integrada promovida no âmbito de projeto da OCDE",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-acolheu-acao-de-capacitacao-sobre-governacao-integrada-promovida-no-ambito-de-projeto-da-ocde/",
    "date": "2026-07-07T16:16:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "c6105dba7458f8a7",
-   "title_held": true,
+   "title": "Câmara de Évora realiza reunião pública no dia 9 de julho de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-reuniao-publica-no-dia-9-de-julho-de-2026/",
    "date": "2026-07-09T11:14:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -40,7 +42,8 @@
   },
   {
    "id": "90a76616f27f61b7",
-   "title_held": true,
+   "title": "Conselho Municipal de Educação de Évora tomou posse no dia 2 de julho",
+   "url": "https://www.cm-evora.pt/conselho-municipal-de-educacao-de-evora-tomou-posse-no-dia-2-de-julho/",
    "date": "2026-07-09T11:30:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -57,7 +60,8 @@
   },
   {
    "id": "2e30d1f2c8575ca6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/antonio-carrapato-revela-segredos-da-muralha-de-evora-em-exposicao-de-fotografia-no-palacio-de-d-manuel/",
    "date": "2026-07-09T12:44:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -73,7 +77,8 @@
   },
   {
    "id": "985c04afa9f147cb",
-   "title_held": true,
+   "title": "CCDR Alentejo acolheu reunião de acompanhamento do projeto HEPRESTONE na Casa de Burgos",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-acolheu-reuniao-de-acompanhamento-do-projeto-heprestone-na-casa-de-burgos/",
    "date": "2026-07-09T14:00:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -90,7 +95,8 @@
   },
   {
    "id": "a5e5de837f7ab0ab",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-participa-em-debate-sobre-o-valor-da-agua-e-a-politica-de-precos-em-portugal/",
    "date": "2026-07-09T15:44:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -107,7 +113,8 @@
   },
   {
    "id": "50f33395e5ce362b",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-reforca-em-bruxelas-a-defesa-de-uma-macro-regiao-atlantica/",
    "date": "2026-07-10T10:08:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -122,7 +129,8 @@
   },
   {
    "id": "c2650eaf64e0331f",
-   "title_held": true,
+   "title": "Em reunião pública de 9 de julho: Requalificação e renaturalização do Rossio de S. Brás obteve financiamento a 100% e as verbas não poderiam ser aplicadas noutro projeto ou intervenção camarária",
+   "url": "https://www.cm-evora.pt/em-reuniao-publica-de-9-de-julho-requalificacao-e-renaturalizacao-do-rossio-de-s-bras-obteve-financiamento-a-100-e-as-verbas-nao-poderiam-ser-aplicadas-noutro-projeto-ou-intervencao-camararia/",
    "date": "2026-07-10T11:42:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -138,7 +146,8 @@
   },
   {
    "id": "6d8996371de221bb",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/vice-presidente-da-ccdr-alentejo-marciano-lopes-participa-na-conferencia-caminhos-de-consenso-e-compromisso-para-a-saude-em-portugal/",
    "date": "2026-07-10T13:02:32.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -156,7 +165,8 @@
   },
   {
    "id": "b7116f17337c3a87",
-   "title_held": true,
+   "title": "Câmara Municipal de Évora reforça resposta estrutural para melhorar a limpeza urbana no concelho",
+   "url": "https://www.cm-evora.pt/camara-municipal-de-evora-reforca-resposta-estrutural-para-melhorar-a-limpeza-urbana-no-concelho/",
    "date": "2026-07-10T14:53:51.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -172,7 +182,8 @@
   },
   {
    "id": "d2066bc6d1457986",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-participou-em-encontro-luso-chines-na-universidade-de-evora/",
    "date": "2026-07-10T16:03:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

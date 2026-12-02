@@ -3,11 +3,12 @@
  "week": "2026-W35",
  "count": 9,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "0a603de99651b1a9",
-   "title_held": true,
+   "title": "Geminação entre Évora e Chartres (França) traz exposição de pintura à Igreja de São Vicente",
+   "url": "https://www.cm-evora.pt/geminacao-entre-evora-e-chartres-franca-traz-exposicao-de-pintura-a-igreja-de-sao-vicente/",
    "date": "2026-08-24T10:23:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "cc2b6c691d755e52",
-   "title_held": true,
+   "title": "26 anos a celebrar a Natureza!",
+   "url": "https://www.ccdr-a.gov.pt/26-anos-a-celebrar-a-natureza/",
    "date": "2026-08-24T14:14:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "c7e065b43b21ee37",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-reforca-acompanhamento-de-projetos-prr-para-garantir-concretizacao-de-investimentos-prioritarios-no-alentejo/",
    "date": "2026-08-24T14:57:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -55,7 +58,8 @@
   },
   {
    "id": "3c8ceb509053f91a",
-   "title_held": true,
+   "title": "Câmara de Évora dá as boas-vindas aos novos estudantes da Universidade",
+   "url": "https://www.cm-evora.pt/camara-de-evora-da-as-boas-vindas-aos-novos-estudantes-da-universidade/",
    "date": "2026-08-25T16:35:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -72,7 +76,8 @@
   },
   {
    "id": "81910392db667db6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-a-feira-do-crato-como-exemplo-de-valorizacao-dos-produtos-endogenos-e-projecao-internacional-do-alentejo/",
    "date": "2026-08-26T19:11:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -87,7 +92,8 @@
   },
   {
    "id": "011f1e8b8a917b4e",
-   "title_held": true,
+   "title": "Exposição PINTURA DE JERÓNIMA inaugurada na Igreja de São Vicente",
+   "url": "https://www.cm-evora.pt/exposicao-pintura-de-jeronima-inaugurada-na-igreja-de-sao-vicente/",
    "date": "2026-08-27T10:06:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -103,7 +109,8 @@
   },
   {
    "id": "0d06bdfa46464437",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-realiza-ciclo-regional-de-sessoes-sobre-a-orquestra-regional-em-grandola-beja-e-portalegre/",
    "date": "2026-08-27T14:08:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -120,7 +127,8 @@
   },
   {
    "id": "4e117a67bec654c7",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-importancia-de-novos-investimentos-turisticos-no-alto-alentejo/",
    "date": "2026-08-27T14:40:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -137,7 +145,8 @@
   },
   {
    "id": "40398faeaabc80dc",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/instalacao-de-monoblocos-permite-arranque-das-aulas-em-seguranca-na-escola-basica-do-chafariz-del-rei/",
    "date": "2026-08-27T16:42:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W34",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "a15f8bd46b165bbe",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-resposta-concertada-as-cheias-de-alcacer-do-sal-na-assinatura-de-apoio-de-900-mil-euros-para-realojamento-na-barrosinha/",
    "date": "2026-08-19T16:30:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -22,7 +23,8 @@
   },
   {
    "id": "fbd3b13c0863c1f7",
-   "title_held": true,
+   "title": "Évora acolheu cerimónias de trasladação dos restos mortais de bispos e figuras eclesiásticas timorenses",
+   "url": "https://www.cm-evora.pt/evora-acolheu-cerimonias-de-trasladacao-dos-restos-mortais-de-bispos-e-figuras-eclesiasticas-timorenses/",
    "date": "2026-08-19T17:00:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -36,7 +38,8 @@
   },
   {
    "id": "604fa49598d254b5",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/inscricoes-abertas-meia-de-evora-muda-de-cenario-e-de-ambicao-com-nova-partida-junto-ao-aqueduto-da-agua-de-prata/",
    "date": "2026-08-21T11:32:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

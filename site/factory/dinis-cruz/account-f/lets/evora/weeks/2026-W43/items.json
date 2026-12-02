@@ -3,11 +3,12 @@
  "week": "2026-W43",
  "count": 13,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "c404999c31b747e6",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/sessao-extraordinaria-da-assembleia-municipal-de-evora-agendada-para-22-de-outubro-de-2026/",
    "date": "2026-10-19T10:29:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "d7d1f4a107620a73",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-acompanhou-visita-do-ministro-da-agricultura-e-mar-a-maporal/",
    "date": "2026-10-19T14:58:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -41,7 +43,8 @@
   },
   {
    "id": "d686319e8b227842",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/exposicao-havera-eleicoes-inaugurada-na-ccdr-alentejo-relembra-as-primeiras-eleicoes-livres-em-portugal/",
    "date": "2026-10-19T16:13:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -59,7 +62,8 @@
   },
   {
    "id": "af9b62007db6b8d0",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/consulta-publica-para-a-preparacao-da-futura-estrategia-maritima-e-macrorregional-do-atlantico/",
    "date": "2026-10-20T08:41:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -76,7 +80,8 @@
   },
   {
    "id": "cad20a0b2fa4ff47",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-acolhe-assinatura-do-compromisso-regional-para-o-reforco-da-protecao-civil-da-prevencao-e-da-resiliencia-territorial/",
    "date": "2026-10-20T14:57:12.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -93,7 +98,8 @@
   },
   {
    "id": "d3a35f7eaf79c61e",
-   "title_held": true,
+   "title": "Évora reúne especialistas para debater a proteção do património histórico perante as alterações climáticas",
+   "url": "https://www.ccdr-a.gov.pt/evora-reune-especialistas-para-debater-a-protecao-do-patrimonio-historico-perante-as-alteracoes-climaticas/",
    "date": "2026-10-21T10:21:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -110,7 +116,8 @@
   },
   {
    "id": "db2cc52f6e8ee6b2",
-   "title_held": true,
+   "title": "A OBSERVALAGUNAS 2026 foi um sucesso!",
+   "url": "https://www.ccdr-a.gov.pt/a-observalagunas-2026-foi-um-sucesso/",
    "date": "2026-10-21T11:05:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -125,7 +132,8 @@
   },
   {
    "id": "b623f593d0f30562",
-   "title_held": true,
+   "title": "Presidente da CCDR Alentejo marcou presença na inauguração da primeira fase da requalificação da Mata Municipal de Estremoz",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-marcou-presenca-na-inauguracao-da-primeira-fase-da-requalificacao-da-mata-municipal-de-estremoz/",
    "date": "2026-10-21T14:13:25.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -142,7 +150,8 @@
   },
   {
    "id": "a3b624c55bd41d4a",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/presidente-da-ccdr-alentejo-visitou-alter-do-chao/",
    "date": "2026-10-21T15:09:42.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -159,7 +168,8 @@
   },
   {
    "id": "df62a7bcd7560919",
-   "title_held": true,
+   "title": "Alentejo 2030 promove reunião de acompanhamento da Capital Europeia da Cultura Évora 2027",
+   "url": "https://www.ccdr-a.gov.pt/alentejo-2030-promove-reuniao-de-acompanhamento-da-capital-europeia-da-cultura-evora-2027/",
    "date": "2026-10-21T16:12:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -176,7 +186,8 @@
   },
   {
    "id": "25f37012d0a7895d",
-   "title_held": true,
+   "title": "CCDR Alentejo marca presença no lançamento da iniciativa “A Fronteira da Cultura”",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-marca-presenca-no-lancamento-da-iniciativa-a-fronteira-da-cultura/",
    "date": "2026-10-22T11:17:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -194,7 +205,8 @@
   },
   {
    "id": "166213fe6c362b81",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promove-encontro-regional-sobre-seguranca-alimentar-e-nutricional-em-evora/",
    "date": "2026-10-22T15:55:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -211,7 +223,8 @@
   },
   {
    "id": "cca9d9b883b76414",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/assembleia-municipal-de-evora-aprovou-medidas-de-reprogramacao-orcamental-na-empreitada-de-requalificacao-e-renaturalizacao-do-rossio-de-s-bras/",
    "date": "2026-10-23T14:16:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

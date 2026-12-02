@@ -3,11 +3,12 @@
  "week": "2026-W39",
  "count": 10,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "ee9b21490a842b6e",
-   "title_held": true,
+   "title": "Assembleia Municipal de Évora reúne a 25 de setembro, na Azaruja",
+   "url": "https://www.cm-evora.pt/assembleia-municipal-de-evora-reune-a-25-de-setembro-na-azaruja/",
    "date": "2026-09-21T13:06:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "61836c10e9da5a54",
-   "title_held": true,
+   "title": "PROGRAMA “CASARIO BRANCO” PROMOVE CONSERVAÇÃO DE FACHADAS NO CENTRO HISTÓRICO DE ÉVORA",
+   "url": "https://www.cm-evora.pt/programa-casario-branco-promove-conservacao-de-fachadas-no-centro-historico-de-evora/",
    "date": "2026-09-22T09:42:49.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "3641611d13689730",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-associa-se-ao-programa-casario-branco-para-a-valorizacao-do-centro-historico-de-evora/",
    "date": "2026-09-22T13:35:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "89e5fb55600fb3b1",
-   "title_held": true,
+   "title": "Assinatura do contrato para construção das infraestruturas hidráulicas de abastecimento à ETA da Póvoa reforça aposta na segurança hídrica do Alto Alentejo",
+   "url": "https://www.ccdr-a.gov.pt/assinatura-do-contrato-para-construcao-das-infraestruturas-hidraulicas-de-abastecimento-a-eta-da-povoa-reforca-aposta-na-seguranca-hidrica-do-alto-alentejo/",
    "date": "2026-09-22T15:46:59.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -69,7 +73,8 @@
   },
   {
    "id": "d10030bb2a47479c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/camara-de-evora-atribui-nome-de-tulio-espanca-a-sala-no-edificio-dos-pacos-do-concelho/",
    "date": "2026-09-23T09:24:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -85,7 +90,8 @@
   },
   {
    "id": "6ad2543e24e26586",
-   "title_held": true,
+   "title": "Município avança com trabalhos de limpeza e conservação das muralhas",
+   "url": "https://www.cm-evora.pt/municipio-avanca-com-trabalhos-de-limpeza-e-conservacao-das-muralhas/",
    "date": "2026-09-23T15:14:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -101,7 +107,8 @@
   },
   {
    "id": "5deb5b45c58d8f62",
-   "title_held": true,
+   "title": "CCDR Alentejo participa no Encontro Regional “AIMA em Rede” em Sines",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-participa-no-encontro-regional-aima-em-rede-em-sines/",
    "date": "2026-09-24T13:30:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -118,7 +125,8 @@
   },
   {
    "id": "ef401f57e6df3427",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-defende-a-inteligencia-artificial-como-instrumento-de-desenvolvimento-territorial-na-q-day-conference/",
    "date": "2026-09-24T15:55:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -135,7 +143,8 @@
   },
   {
    "id": "e0f9126aff58cd0f",
-   "title_held": true,
+   "title": "Comissão de Cogestão do Parque Natural da Serra de São Mamede reúne em Marvão",
+   "url": "https://www.ccdr-a.gov.pt/comissao-de-cogestao-do-parque-natural-da-serra-de-sao-mamede-reune-em-marvao/",
    "date": "2026-09-25T15:32:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -150,7 +159,8 @@
   },
   {
    "id": "b442994850c34e89",
-   "title_held": true,
+   "title": "Noite Europeia dos Investigadores ofereceu ciência à população em Évora",
+   "url": "https://www.cm-evora.pt/noite-europeia-dos-investigadores-ofereceu-ciencia-a-populacao-em-evora/",
    "date": "2026-09-25T20:00:23.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

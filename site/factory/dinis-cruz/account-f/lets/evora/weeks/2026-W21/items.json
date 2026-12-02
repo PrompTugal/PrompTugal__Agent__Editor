@@ -3,11 +3,12 @@
  "week": "2026-W21",
  "count": 24,
  "tech": 2,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "3d87b6cb21ce1354",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-marca-presenca-no-seminario-do-projeto-vidas-ativas-5g/",
    "date": "2026-05-18T10:09:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -23,7 +24,8 @@
   },
   {
    "id": "de0bc638aec1df04",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/caminhada-cromoneta-reuniu-familias-no-concelho-e-ja-tem-proximas-datas-marcadas/",
    "date": "2026-05-18T11:00:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "821cd8a12af0840c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-presente-na-sessao-do-mar2030-em-faro-com-participacao-da-vice-presidente-helena-cavaco/",
    "date": "2026-05-18T14:04:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "8f31beeba4aa2076",
-   "title_held": true,
+   "title": "Município de Évora destaca “sentido de missão” das equipas da limpeza urbana",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-destaca-sentido-de-missao-das-equipas-da-limpeza-urbana/",
    "date": "2026-05-18T20:08:18.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -70,7 +74,8 @@
   },
   {
    "id": "94a112e2f5cc2033",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-congratula-atletas-e-dirigentes-do-gdr-canaviais-pelos-resultados-no-campeonato-regional/",
    "date": "2026-05-19T06:57:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -86,7 +91,8 @@
   },
   {
    "id": "33536fef34889cbf",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/encerramento-temporario-das-salas-de-parcelario/",
    "date": "2026-05-19T09:20:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -101,7 +107,8 @@
   },
   {
    "id": "2add02a0d47a3812",
-   "title_held": true,
+   "title": "Série “Casa Abrigo” mobiliza reflexão em Évora sobre violência doméstica e papel dos profissionais de saúde",
+   "url": "https://www.cm-evora.pt/serie-casa-abrigo-mobiliza-reflexao-em-evora-sobre-violencia-domestica-e-papel-dos-profissionais-de-saude/",
    "date": "2026-05-19T11:38:55.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -117,7 +124,8 @@
   },
   {
    "id": "6236c82bda040be6",
-   "title_held": true,
+   "title": "Cartazes serigrafados do Cinema-fora-dos Leões (2014-2024)",
+   "url": "https://www.ccdr-a.gov.pt/cartazes-serigrafados-do-cinema-fora-dos-leoes-2014-2024/",
    "date": "2026-05-20T08:05:50.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -134,7 +142,8 @@
   },
   {
    "id": "aca3e186e5b59eab",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/marciano-lopes-destaca-desafios-da-transformacao-na-saude-em-encontro-de-lideres-da-ulsac/",
    "date": "2026-05-20T10:11:30.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -151,7 +160,8 @@
   },
   {
    "id": "8b9e3ec930c55f69",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-governacao-inteligente-em-iniciativa-sobre-territorios-inteligentes-em-campo-maior/",
    "date": "2026-05-20T13:52:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -168,7 +178,8 @@
   },
   {
    "id": "15d54e280f152e8e",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/orquestra-geracao-evora-planicies-enche-a-praca-do-giraldo-de-musica/",
    "date": "2026-05-20T14:38:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -184,7 +195,8 @@
   },
   {
    "id": "1881cf74f030402e",
-   "title_held": true,
+   "title": "CCDR Alentejo promove reunião técnica no âmbito dos apoios destinados à recuperação de habitação própria e permanente",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promove-reuniao-tecnica-no-ambito-dos-apoios-destinados-a-recuperacao-de-habitacao-propria-e-permanente-calamidades/",
    "date": "2026-05-21T08:15:01.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -201,7 +213,8 @@
   },
   {
    "id": "2fb4d58d8c69e808",
-   "title_held": true,
+   "title": "Presidente da Câmara de Évora destaca cooperação e redes europeias como motor do desenvolvimento",
+   "url": "https://www.cm-evora.pt/presidente-da-camara-de-evora-destaca-cooperacao-e-redes-europeias-como-motor-do-desenvolvimento/",
    "date": "2026-05-21T10:58:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -217,7 +230,8 @@
   },
   {
    "id": "2726e52a791b7225",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/presidente-da-camara-visita-o-agrupamento-manuel-ferreira-patricio-no-dia-da-ciencia-divertida/",
    "date": "2026-05-21T11:47:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -234,7 +248,8 @@
   },
   {
    "id": "40cd03e546b1c8df",
-   "title_held": true,
+   "title": "Évora brinda ao vinho, ao turismo e à afirmação nacional dos grandes eventos",
+   "url": "https://www.cm-evora.pt/evora-brinda-ao-vinho-ao-turismo-e-a-afirmacao-nacional-dos-grandes-eventos/",
    "date": "2026-05-22T09:05:21.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -250,7 +265,8 @@
   },
   {
    "id": "a91beb569e520d24",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evora-acolheu-seminario-sobre-aerodromos-heliportos-e-pistas-ultraleves/",
    "date": "2026-05-22T11:45:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -264,7 +280,8 @@
   },
   {
    "id": "abbe727c45c2976c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/plazas-europa/",
    "date": "2026-05-22T12:30:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -281,7 +298,8 @@
   },
   {
    "id": "454055b5b917965c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/carlos-zorrinho-alerta-para-pressao-sobre-ecossistemas-e-defende-confianca-na-ciencia/",
    "date": "2026-05-22T14:08:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -297,7 +315,8 @@
   },
   {
    "id": "5d5e5a38eadc9fb8",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/cachopo-acolhe-conselho-consultivo-do-iti-agua-e-ecossistemas-de-paisagem/",
    "date": "2026-05-22T15:02:35.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -314,7 +333,8 @@
   },
   {
    "id": "c3587808e40a3099",
-   "title_held": true,
+   "title": "Câmara Municipal de Évora promove campanha de remoção de veículos abandonados",
+   "url": "https://www.cm-evora.pt/camara-municipal-de-evora-promove-campanha-de-remocao-de-veiculos-abandonados/",
    "date": "2026-05-22T15:39:58.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -330,7 +350,8 @@
   },
   {
    "id": "f9e428aeb416f261",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/municipio-de-evora-apresenta-nova-fase-da-plataforma-epaper-dedicada-ao-atendimento-online/",
    "date": "2026-05-22T20:23:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -347,7 +368,8 @@
   },
   {
    "id": "2df4123f25874aa1",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/evorawine-e-aquecimento-para-a-capital-europeia-da-cultura-diz-carlos-zorrinho/",
    "date": "2026-05-22T20:34:09.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -363,7 +385,8 @@
   },
   {
    "id": "1675c21450feb1fc",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/caminhada-para-o-futuro-reune-dezenas-de-participantes-ate-as-obras-do-novo-hospital-central-do-alentejo/",
    "date": "2026-05-23T14:58:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -379,7 +402,8 @@
   },
   {
    "id": "7a94911a474df259",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/parabens-campeas/",
    "date": "2026-05-23T21:28:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",

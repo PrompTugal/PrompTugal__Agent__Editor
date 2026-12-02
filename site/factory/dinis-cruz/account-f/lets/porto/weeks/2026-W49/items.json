@@ -3,11 +3,12 @@
  "week": "2026-W49",
  "count": 14,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "46e212c5a564e52b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/ja-estao-abertas-as-inscricoes-para-o-bairros-com-futuro/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -19,7 +20,8 @@
   },
   {
    "id": "9abf1c9409539c1f",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-promove-conferencia-internacional-nos-30-anos-da-classificacao-de-patrimonio-mundial-da-unesco/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -33,7 +35,8 @@
   },
   {
    "id": "a3b28759006c8c78",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/rua-da-restauracao-cortada-ao-transito-para-montagem-de-estrutura-do-futuro-elevador-do-palacio-de-cristal/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -45,7 +48,8 @@
   },
   {
    "id": "83f62a3b498a76b8",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/sinos-das-igrejas-do-centro-historico-ecoam-em-unissono-para-celebrar-os-30-anos-do-porto-patrimonio-mundial/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -59,7 +63,8 @@
   },
   {
    "id": "8fe7a11a49ca3f03",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/stcp-reforca-servico-em-campanha-com-novo-percurso-na-linha-404/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -73,7 +78,8 @@
   },
   {
    "id": "64f725308922b75a",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/feira-de-carreira-conecta-talentos-a-oportunidades-no-mercado-de-trabalho/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -85,7 +91,8 @@
   },
   {
    "id": "8bff445746c49477",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/associacao-para-o-planeamento-da-familia-vence-premio-manuel-antonio-da-mota/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -99,7 +106,8 @@
   },
   {
    "id": "a79e814b6aa0d6b1",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/mil-drones-iluminaram-o-ceu-sobre-o-rio-douro/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -113,7 +121,8 @@
   },
   {
    "id": "9bccedbe28917210",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/municipio-recebe-cinco-habitacoes-para-integrar-o-mercado-de-arrendamento-acessivel/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -127,7 +136,8 @@
   },
   {
    "id": "08174bbebbb6e39b",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-serve-de-exemplo-as-politicas-publicas-na-resposta-de-pernoita-para-pessoas-em-situacao-de-sem-abrigo/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -139,7 +149,8 @@
   },
   {
    "id": "3067431fa16b37bb",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/conselho-local-de-acao-social-reune-com-a-secretaria-de-estado/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -151,7 +162,8 @@
   },
   {
    "id": "80dabb0f2a1b20c5",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/evento/politica-reuniao-da-assembleia-municipal-12-dezembro-2026/",
    "title_pending": true,
    "date": "2026-11-30T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -165,7 +177,8 @@
   },
   {
    "id": "8c397640d20fd670",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/porto-e-finalista-na-categoria-de-cidade-vibrante-do-premio-european-capitals-of-small-retail-2027/",
    "title_pending": true,
    "date": "2026-12-01T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",
@@ -179,7 +192,8 @@
   },
   {
    "id": "368d0ea8e716766d",
-   "title_held": true,
+   "title_held": "no title (sitemap)",
+   "url": "https://www.porto.pt/pt/noticia/centenas-de-pessoas-participaram-em-rastreios-por-um-porto-sem-diabetes/",
    "title_pending": true,
    "date": "2026-12-01T00:00:00.000Z",
    "date_kind": "sitemap_lastmod",

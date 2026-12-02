@@ -3,11 +3,12 @@
  "week": "2026-W44",
  "count": 12,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "3cfbffae77c2ad5c",
-   "title_held": true,
+   "title": "Trabalho para melhoria do sucesso escolar apresentado no Conselho Municipal de Educação de Évora",
+   "url": "https://www.cm-evora.pt/trabalho-para-melhoria-do-sucesso-escolar-apresentado-no-conselho-municipal-de-educacao-de-evora/",
    "date": "2026-10-26T10:40:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "2ec322ffda4e88e1",
-   "title_held": true,
+   "title": "Câmara de Évora realiza uma reunião pública no dia 29 de outubro de 2026",
+   "url": "https://www.cm-evora.pt/camara-de-evora-realiza-uma-reuniao-publica-no-dia-29-de-outubro-de-2026/",
    "date": "2026-10-26T12:20:11.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -40,7 +42,8 @@
   },
   {
    "id": "bc0b2c5f24a7f86c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-promove-iniciativa-dedicada-ao-tapete-de-arraiolos-no-ambito-do-dia-internacional-do-patrimonio-cultural-imaterial/",
    "date": "2026-10-27T15:26:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -58,7 +61,8 @@
   },
   {
    "id": "08c371a52fe06246",
-   "title_held": true,
+   "title": "Fórum Estratégico Regional do Alentejo adiado para 2 de dezembro",
+   "url": "https://www.ccdr-a.gov.pt/forum-estrategico-regional-do-alentejo-adiado-para-2-de-dezembro/",
    "date": "2026-10-28T15:43:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -73,7 +77,8 @@
   },
   {
    "id": "e52c322dfa550033",
-   "title_held": true,
+   "title": "CCDR Alentejo, I.P. celebra marco histórico no Centro Qualifica AP com a certificação de 30 trabalhadores e 160% de execução do projeto PRR",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-i-p-celebra-marco-historico-no-centro-qualifica-ap-com-a-certificacao-de-30-trabalhadores-e-160-de-execucao-do-projeto-prr/",
    "date": "2026-10-28T16:00:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -91,7 +96,8 @@
   },
   {
    "id": "af6ced64e2019ed8",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-a.gov.pt/conservacao-da-natureza/",
    "date": "2026-10-30T10:35:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -107,7 +113,8 @@
   },
   {
    "id": "fdc4a89d04fbb073",
-   "title_held": true,
+   "title": "Vizinhos abrilhantam noite de passagem de ano no Rossio de São Brás",
+   "url": "https://www.cm-evora.pt/vizinhos-abrilhantam-noite-de-passagem-de-ano-no-rossio-de-sao-bras/",
    "date": "2026-10-30T13:11:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -121,7 +128,8 @@
   },
   {
    "id": "2078ebc001946ee6",
-   "title_held": true,
+   "title": "Évora prepara uma nova etapa de desenvolvimento após um primeiro ano de mandato marcado por desafios exigentes",
+   "url": "https://www.cm-evora.pt/evora-prepara-uma-nova-etapa-de-desenvolvimento-apos-um-primeiro-ano-de-mandato-marcado-por-desafios-exigentes/",
    "date": "2026-10-30T13:22:03.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -135,7 +143,8 @@
   },
   {
    "id": "eb04beaa653409f6",
-   "title_held": true,
+   "title": "CCDR Alentejo defende maior participação das regiões e uma cooperação transfronteiriça orientada para resultados",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-defende-maior-participacao-das-regioes-e-uma-cooperacao-transfronteirica-orientada-para-resultados/",
    "date": "2026-10-30T15:16:19.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -152,7 +161,8 @@
   },
   {
    "id": "56bd8aaa4f780f84",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.cm-evora.pt/centro-municipal-de-recolha-temporaria-de-volumosos-entra-em-funcionamento-a-partir-de-4-de-novembro-junto-ao-largo-de-machede-velho/",
    "date": "2026-10-30T15:26:48.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.cm-evora.pt",
@@ -168,7 +178,8 @@
   },
   {
    "id": "d18affaf86d270ac",
-   "title_held": true,
+   "title": "CCDR Alentejo recebe parceiros europeus do projeto GRACE no Polo de Inovação de Serpa",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebe-parceiros-europeus-do-projeto-grace-no-polo-de-inovacao-de-serpa/",
    "date": "2026-10-30T16:34:05.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",
@@ -186,7 +197,8 @@
   },
   {
    "id": "8b9444fa0aef5e3c",
-   "title_held": true,
+   "title": "CCDR Alentejo acolheu sessão de apresentação do novo ciclo EEA Grants 2021-2028",
+   "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-acolheu-sessao-de-apresentacao-do-novo-ciclo-eea-grants-2021-2028/",
    "date": "2026-10-30T17:15:14.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-a.gov.pt",

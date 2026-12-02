@@ -3,11 +3,12 @@
  "week": "2026-W35",
  "count": 3,
  "tech": 0,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "1f25a2fbec447968",
-   "title_held": true,
+   "title": "Universidade Politécnica de Coimbra reforça apoios sociais e reduz custo da refeição social para 2,40 euros",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-reforca-apoios-sociais-e-reduz-custo-refeicao-social/",
    "date": "2026-08-25T17:58:36.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "e4ee6b862c458996",
-   "title_held": true,
+   "title": "Universidade Politécnica de Coimbra conclui 15 projetos de eficiência energética apoiados pelo PRR",
+   "url": "https://www.ipc.pt/artigos/universidade-politecnica-de-coimbra-conclui-15-projetos-de-eficiencia-energetica-apoiados-pelo-prr/",
    "date": "2026-08-27T09:36:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "221d56c8cd230124",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/quintas-academicas-com-alumni-ep-5-pedro-fadiga/",
    "date": "2026-08-27T17:17:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",

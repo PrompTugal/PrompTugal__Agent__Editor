@@ -3,11 +3,12 @@
  "week": "2026-W46",
  "count": 5,
  "tech": 2,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "e6aec608a02dbae5",
-   "title_held": true,
+   "title": "NATURE & NAUTIC SESSIONS ENCERRA CICLO DEDICADO À INTERNACIONALIZAÇÃO",
+   "url": "https://nera.pt/noticias/nature-nautic-sessions-encerra-ciclo-dedicado-a-internacionalizacao",
    "date": "2026-11-09T13:34:31.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.nera.pt",
@@ -22,7 +23,8 @@
   },
   {
    "id": "1fba3f8ca6fcba6c",
-   "title_held": true,
+   "title": "NERA ENCERRA INSTALAÇÕES A 11 DE NOVEMBRO DEVIDO ÀS CONDIÇÕES METEOROLÓGICAS",
+   "url": "https://nera.pt/noticias/nera-encerra-instalacoes-a-11-de-novembro-devido-as-condicoes-meteorologicas",
    "date": "2026-11-10T16:32:28.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.nera.pt",
@@ -37,7 +39,8 @@
   },
   {
    "id": "92b172f81b9c9916",
-   "title_held": true,
+   "title": "INTREPIDA PRO PROMOVEU LUNCH & LEARN SOBRE FERRAMENTAS DE IA",
+   "url": "https://nera.pt/noticias/intrepida-pro-promoveu-lunch-learn-sobre-ferramentas-de-ia",
    "date": "2026-11-11T09:49:57.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.nera.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "df46227f550a6cc0",
-   "title_held": true,
+   "title": "PROJETO AGROBOTICS-DITWINS DISPONIBILIZA CATÁLOGO DE LIVING LABS",
+   "url": "https://nera.pt/noticias/agrobotics-ditwins-disponibiliza-catalogo-de-living-labs",
    "date": "2026-11-11T14:03:53.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.nera.pt",
@@ -71,7 +75,8 @@
   },
   {
    "id": "11997c91fa993759",
-   "title_held": true,
+   "title": "CONCURSO INOVA ALGARVE + DIVERSIFICAR JÁ TEM VENCEDOR NA CATEGORIA ECONOMIA DO MAR",
+   "url": "https://nera.pt/noticias/concurso-inova-algarve-diversificar-ja-tem-vencedor-na-categoria-economia-do-mar",
    "date": "2026-11-13T17:51:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.nera.pt",

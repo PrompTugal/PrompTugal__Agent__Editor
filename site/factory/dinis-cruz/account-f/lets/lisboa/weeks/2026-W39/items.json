@@ -3,11 +3,12 @@
  "week": "2026-W39",
  "count": 23,
  "tech": 5,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "ad318aaa555e305c",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/09/ccdr-lvt-promove-reunioes-do-grupo-de-coordenacao-territorial-no-ambito-do-prot-lisboa-oeste-e-vale-do-tejo-2/",
    "date": "2026-09-21T09:40:06.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -24,7 +25,8 @@
   },
   {
    "id": "6f4c0841d8561aba",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/09/aviso-procedimento-de-recrutamento-por-mobilidade-1-tecnico-superior-para-a-unidade-de-fiscalizacao-controlo-e-transparencia-oe202609-0615/",
    "date": "2026-09-21T09:44:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -41,7 +43,7 @@
   },
   {
    "id": "764ef26c6220a38b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -58,7 +60,7 @@
   },
   {
    "id": "30f06bad702dddc6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -78,7 +80,7 @@
   },
   {
    "id": "af033938a646fa78",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -99,7 +101,7 @@
   },
   {
    "id": "a72335d928e6e670",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-22T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -118,7 +120,7 @@
   },
   {
    "id": "a084e2a4707c6d3f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-22T12:33:56.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -140,7 +142,7 @@
   },
   {
    "id": "3d3f3dca36bee1cb",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -158,7 +160,7 @@
   },
   {
    "id": "f00ed976b59b6bd6",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-23T14:12:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -180,7 +182,8 @@
   },
   {
    "id": "2e383c9b342ec85d",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/09/ccdr-lvt-dinamiza-sessoes-descentralizadas-das-subcomissoes-tematicas-do-prot-lovt/",
    "date": "2026-09-23T16:22:20.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -197,7 +200,7 @@
   },
   {
    "id": "83a1b7b3e4e5a592",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -214,7 +217,7 @@
   },
   {
    "id": "bec7a61b5bd990d5",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -233,7 +236,7 @@
   },
   {
    "id": "d15d07942014e038",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -252,7 +255,7 @@
   },
   {
    "id": "fcb9c5bf281815ad",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-24T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -271,7 +274,7 @@
   },
   {
    "id": "27a673baf19bef70",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-24T13:50:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -294,7 +297,7 @@
   },
   {
    "id": "b2985dc7e25d2f46",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-24T13:53:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -316,7 +319,7 @@
   },
   {
    "id": "f47ae320a656bc0b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-25T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -335,7 +338,7 @@
   },
   {
    "id": "6829d7b454bf64ea",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-25T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -353,7 +356,7 @@
   },
   {
    "id": "fa376a23b0e56f24",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-25T13:07:10.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -373,7 +376,7 @@
   },
   {
    "id": "7256277f3765789a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-25T13:32:45.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -397,7 +400,7 @@
   },
   {
    "id": "47818f8cbaf4f37b",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-25T13:39:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -417,7 +420,7 @@
   },
   {
    "id": "c77b11a521da05a0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-25T15:31:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -437,7 +440,7 @@
   },
   {
    "id": "cc8477d7e746a08a",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-27T10:00:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",

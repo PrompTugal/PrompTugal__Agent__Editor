@@ -3,11 +3,11 @@
  "week": "2026-W40",
  "count": 34,
  "tech": 8,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "73ea7cdbe5f3a36c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-28T11:19:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -28,7 +28,7 @@
   },
   {
    "id": "a70994bb99995719",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-28T11:24:54.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -48,7 +48,7 @@
   },
   {
    "id": "881b1e6f7f59d9ca",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-28T13:45:47.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -76,7 +76,8 @@
   },
   {
    "id": "13945be5949286a2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/09/aviso-procedimento-concursal-3-tecnicos-superiores-para-a-unidade-de-investimento-na-agricultura-e-pescas-uiap-oe202609-0804/",
    "date": "2026-09-28T15:22:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -97,7 +98,8 @@
   },
   {
    "id": "6b273acae69cdda9",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/09/aviso-procedimento-concursal-1-tecnico-superior-para-a-unidade-agroalimentar-e-licenciamentos-ual-oe202609-0806/",
    "date": "2026-09-28T17:07:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -111,7 +113,7 @@
   },
   {
    "id": "822ad575a9fc896f",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-28T22:22:41.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -135,7 +137,7 @@
   },
   {
    "id": "d38892638e687c94",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -156,7 +158,7 @@
   },
   {
    "id": "cfe4dd03a3e3ba26",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -177,7 +179,7 @@
   },
   {
    "id": "9802ec0f1e431e56",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -195,7 +197,7 @@
   },
   {
    "id": "0807ea5e16257b87",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -212,7 +214,7 @@
   },
   {
    "id": "6214f9a280dc22bf",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-29T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -232,7 +234,8 @@
   },
   {
    "id": "f82f75d5ce572d1c",
-   "title_held": true,
+   "title": "CCDR LVT destaca proximidade e alinhamento das políticas públicas no Fórum Smart Villages",
+   "url": "https://www.ccdr-lvt.pt/2026/09/ccdr-lvt-destaca-proximidade-e-alinhamento-das-politicas-publicas-no-forum-smart-villages/",
    "date": "2026-09-29T09:08:33.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -250,7 +253,7 @@
   },
   {
    "id": "dfccf81589c2c1f7",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-29T13:45:39.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -271,7 +274,8 @@
   },
   {
    "id": "1451795ebfa8983f",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/09/aviso-procedimento-concursal-1-assistente-tecnico-para-a-unidade-de-investimento-na-agricultura-e-pescas-uiap-oe202609-0903/",
    "date": "2026-09-29T16:29:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -289,7 +293,7 @@
   },
   {
    "id": "f852b4fddaaa113d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-30T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -307,7 +311,7 @@
   },
   {
    "id": "2544fa57d5a788c8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-30T07:40:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -327,7 +331,7 @@
   },
   {
    "id": "dab338e24edac418",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-09-30T14:28:07.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -344,7 +348,8 @@
   },
   {
    "id": "f8d37a2c083b49b5",
-   "title_held": true,
+   "title": "Presidente da CCDR LVT participa em missão à China para promover investimento e cooperação",
+   "url": "https://www.ccdr-lvt.pt/2026/09/presidente-da-ccdr-lvt-participa-em-missao-a-china-para-promover-investimento-e-cooperacao/",
    "date": "2026-09-30T15:23:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -363,7 +368,7 @@
   },
   {
    "id": "f75bfde2956af765",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-01T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -379,7 +384,7 @@
   },
   {
    "id": "96e09a17d3b46c7c",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-01T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -400,7 +405,7 @@
   },
   {
    "id": "84855698b291cbfa",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-01T08:06:43.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -419,7 +424,7 @@
   },
   {
    "id": "eb33b123370b21be",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-01T09:34:26.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -438,7 +443,7 @@
   },
   {
    "id": "fde133fd7f5d614d",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-01T10:58:22.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -458,7 +463,7 @@
   },
   {
    "id": "779ee75623b67bc8",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-01T11:34:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -479,7 +484,7 @@
   },
   {
    "id": "dd0c981050699d31",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-01T13:25:04.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -503,7 +508,7 @@
   },
   {
    "id": "832fbd18c70a4f29",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-01T15:11:08.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -521,7 +526,7 @@
   },
   {
    "id": "98a66ce3d0061911",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -539,7 +544,7 @@
   },
   {
    "id": "d2598154203475ac",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -559,7 +564,7 @@
   },
   {
    "id": "1c90574741d10fa0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-02T00:00:00.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -578,7 +583,7 @@
   },
   {
    "id": "5d9546f71ea5fec1",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-02T09:11:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -603,7 +608,7 @@
   },
   {
    "id": "7c003d0827c1a2fa",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-02T09:12:40.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -625,7 +630,7 @@
   },
   {
    "id": "0a7e1156180fefc0",
-   "title_held": true,
+   "title_held": "rights class C",
    "date": "2026-10-02T09:22:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "tecnico.ulisboa.pt",
@@ -645,7 +650,8 @@
   },
   {
    "id": "135e9215fb6335a3",
-   "title_held": true,
+   "title": "CCDR LVT associa-se ao Festival Conecta",
+   "url": "https://www.ccdr-lvt.pt/2026/10/ccdr-lvt-associa-se-ao-festival-conecta-o-nosso-bairro/",
    "date": "2026-10-02T10:56:15.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",
@@ -663,7 +669,8 @@
   },
   {
    "id": "8b6ac3254973faf2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ccdr-lvt.pt/2026/10/aviso-procedimento-de-recrutamento-por-mobilidade-1-tecnico-superior-para-a-divisao-de-gestao-financeira-e-de-controlo-orcamental-oe202610-006/",
    "date": "2026-10-02T16:04:29.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ccdr-lvt.pt",

@@ -3,11 +3,12 @@
  "week": "2026-W40",
  "count": 8,
  "tech": 1,
- "note": "titles and URLs held back from this public repository until Dinis decides (a title can name a private person); id is the first 16 hex of the sha256 of the URL",
+ "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
    "id": "15591216fe087187",
-   "title_held": true,
+   "title": "UPCoimbra recebe visita internacional do projeto FISSH",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-recebe-visita-internacional-do-projeto-fissh/",
    "date": "2026-09-28T12:12:02.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -21,7 +22,8 @@
   },
   {
    "id": "2ef0711cd2cc149b",
-   "title_held": true,
+   "title": "UPCoimbra dedica Dia da Ação Social à saúde mental e bem-estar dos estudantes",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-dedica-dia-da-acao-social-a-saude-mental-e-bem-estar-dos-estudantes/",
    "date": "2026-09-28T12:32:38.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -38,7 +40,8 @@
   },
   {
    "id": "723815677387a401",
-   "title_held": true,
+   "title": "“Sente a Ciência” levou investigação para junto da comunidade em Cantanhede",
+   "url": "https://www.ipc.pt/artigos/sente-a-ciencia-levou-investigacao-para-junto-da-comunidade-em-cantanhede/",
    "date": "2026-09-28T15:17:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -54,7 +57,8 @@
   },
   {
    "id": "64a355cde206292e",
-   "title_held": true,
+   "title": "EcoPedalada juntou comunidade académica da Universidade Politécnica de Coimbra",
+   "url": "https://www.ipc.pt/artigos/ecopedalada-juntou-comunidade-academica-da-universidade-politecnica-de-coimbra/",
    "date": "2026-09-29T13:28:52.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -68,7 +72,8 @@
   },
   {
    "id": "5f37ad9cefb0dd39",
-   "title_held": true,
+   "title": "UPCoimbra propõe à UC criação de consórcio para reforçar ensino superior na Região Centro",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-propoe-a-uc-criacao-de-consorcio-para-reforcar-ensino-superior-na-regiao-centro/",
    "date": "2026-09-29T14:12:44.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -84,7 +89,8 @@
   },
   {
    "id": "916a5375b5bdd3ab",
-   "title_held": true,
+   "title": "UPCoimbra coloca 533 novos estudantes na 2.ª fase do Concurso Nacional de Acesso",
+   "url": "https://www.ipc.pt/artigos/upcoimbra-coloca-533-novos-estudantes-na-2-a-fase-do-concurso-nacional-de-acesso/",
    "date": "2026-09-30T11:42:34.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -100,7 +106,8 @@
   },
   {
    "id": "42057be8f2509d30",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/2fase_matriculas-dos-novos-estudantes-da-universidade-politecnica-de-coimbra-copy/",
    "date": "2026-10-01T09:51:37.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
@@ -116,7 +123,8 @@
   },
   {
    "id": "4cc76e7de91e60b2",
-   "title_held": true,
+   "title_held": "may name a person; held for review",
+   "url": "https://www.ipc.pt/artigos/servicos-de-acao-social-da-upcoimbra-distinguidos-na-area-da-transformacao-digital/",
    "date": "2026-10-01T16:07:13.000Z",
    "date_kind": "feed_pubdate",
    "source": "www.ipc.pt",
