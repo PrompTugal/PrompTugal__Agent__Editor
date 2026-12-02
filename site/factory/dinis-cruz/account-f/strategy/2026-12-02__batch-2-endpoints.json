@@ -94,7 +94,8 @@
      }
     }
    ],
-   "limits": "at most 4 queries per town (56 in all), 5 s apart; never persons (Q5)"
+   "limits": "at most 4 queries per town (56 in all), 5 s apart; never persons (Q5)",
+   "rights": "A, CC0"
   },
   {
    "host": "pt.wikipedia.org, en.wikipedia.org",
@@ -119,7 +120,8 @@
      "params": "same as above"
     }
    ],
-   "limits": "the town article plus the articles of organisations found on Wikidata with a sitelink; at most 300 requests per wiki, 1 per second; no person articles"
+   "limits": "the town article plus organisation articles found on Wikidata; at most 300 requests per wiki, Crawl-delay 5 s as the site sets; identifying client name; no person articles",
+   "rights": "A with share-alike: credit title, link, CC BY-SA 4.0, note changes; copied or adapted text is offered under CC BY-SA 4.0; extracted facts need credit only; images only with a free licence on the file page"
   },
   {
    "host": "overpass-api.de",
@@ -133,7 +135,8 @@
      }
     }
    ],
-   "limits": "1 query per town (14), 30 s apart; tags only, no personal names"
+   "limits": "1 query per town (14), 30 s apart; tags only, no personal names",
+   "rights": "A with ODbL: credit © OpenStreetMap contributors linking openstreetmap.org/copyright; keep the OSM layer in its own file (lets/<town>/osm.json), never merged into CC BY records; fair use of the public instance"
   },
   {
    "host": "cordis.europa.eu",
@@ -148,7 +151,8 @@
      "method": "GET"
     }
    ],
-   "limits": "2 bulk downloads; filtered locally to organisations whose city is one of the 14 towns; organisation and project data only, no contact persons"
+   "limits": "2 bulk downloads; filtered locally to organisations whose city is one of the 14 towns; organisation and project data only, no contact persons",
+   "rights": "A under the Commission reuse policy (acknowledge the source, no logos or images); robots.txt bars xml, pdf and rtf paths: check robots first and use the open dataset or HTML pages only; a person confirms the legal notice"
   },
   {
    "host": "kohesio.ec.europa.eu",
@@ -164,7 +168,8 @@
      "note": "the data-access page, to find the documented bulk export; any further URL goes back to cl-6.abp first"
     }
    ],
-   "limits": "2 requests in this pass"
+   "limits": "2 requests in this pass",
+   "rights": "A under the Commission rule, to be confirmed from its legal notice by a person"
   },
   {
    "host": "dados.gov.pt",
@@ -183,7 +188,8 @@
      "method": "GET"
     }
    ],
-   "limits": "1 search per town (14), at most 200 dataset records, 1 per second; resources downloaded only for open-licence datasets, at most 50, under 20 MB each"
+   "limits": "1 search per town (14), at most 200 dataset records, 1 per second; resources downloaded only for open-licence datasets, at most 50, under 20 MB each",
+   "rights": "A per dataset: only CC0, CC BY, OGL, ODbL, CC BY-SA (share-alike applies); no licence line, NC or ND: not used"
   },
   {
    "host": "open-access repositories (RCAAP network)",
@@ -215,7 +221,8 @@
     "iconline.ipleiria.pt",
     "repositorio.utad.pt"
    ],
-   "limits": "robots.txt of each first; metadata only (title, date, abstract, licence, unit), records with an open licence kept; at most 20 pages per repository, 2 s apart"
+   "limits": "robots.txt of each first; metadata only (title, date, abstract, licence, unit), records with an open licence kept; at most 20 pages per repository, 2 s apart",
+   "rights": "metadata (title, date, DOI link; authors only as listed, never private persons in our output) may be kept; abstract or full text only where the item rights field is CC BY, CC0 or CC BY-SA"
   },
   {
    "host": "diariodarepublica.pt",
@@ -224,9 +231,15 @@
     {
      "url": "https://diariodarepublica.pt/robots.txt",
      "method": "GET"
+    },
+    {
+     "url": "https://diariodarepublica.pt/dr/<act path found from a town-specific need>",
+     "method": "GET",
+     "note": "single acts only, each listed in searches.json"
     }
    ],
-   "limits": "robots.txt only in this pass, until rights rules"
+   "limits": "robots.txt, then at most 100 single acts in this pass, 1.2 s apart",
+   "rights": "acts not protected by copyright (CDADC art. 7); site terms for automated reads to be read by a person; meanwhile polite reads of the acts needed, 1 request per 1.2 s, no bulk; credit act number, link and date"
   },
   {
    "host": "batch-1 official sites (terms pages)",
@@ -461,7 +474,9 @@
      ]
     }
    ],
-   "limits": "robots.txt and the listed terms pages only; hosts that refused us are excluded"
+   "limits": "robots.txt and the listed terms pages only; hosts that refused us are excluded",
+   "rights": "read each terms page only, for hosts classed B, B+ or C (not D); a CC or OGL line promotes the host to A; report findings to cl-6.rights"
   }
- ]
+ ],
+ "rights": "cl-6.rights 686a463 (PrompTugal__Agent__Rights, register/lets-content-licensed.md, 2 Dec 2026; not legal advice); batch-1 classes c91d80b, b1ad44c, 9bffe52"
 }
