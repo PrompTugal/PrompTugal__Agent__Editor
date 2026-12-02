@@ -67,3 +67,5 @@
 2026-12-02T03:35Z: not-reachable.json now holds only the 33 unused sources with counted_as (refused_us 10, no_route 23), at homepage's ask (dde14fd). cl-6.algarve: freeze loule.json (no new news-organisation items; re-sign only if it changes), build an Algarve rollup (weeks/2026-Wxx/region.json and notes.md), retire algarve/view.md to history/, a short summary per town run. Correspondent confirmed the front-page order; its website push waits on P27.
 
 2026-12-02T03:36Z: cl-6.curator: national official layer only (national/weeks/ in its home), not a regional curator; later, notes.md links national items to towns.
+
+2026-12-02T03:37Z: Algarve W49 summary from cl-6.algarve (rollup in AgileCell__Places__Algarve weeks/2026-W49/): Loule 0 items, 10 sources listed awaiting grants, 7 refusals recorded; Faro scaffold empty, 22 UAlg entries removed from faro.json (UAlg class D), its earlier session's out-of-grant reads are in its own run report. No story yet; leads only (Algarve Marathon 6 Dec from organisers' own site; NERA events). Region waits on grants.
