@@ -23,10 +23,30 @@
   "site/keys/cl-6.editor.json (own public key, alone in its own commit)",
   "runs/cl-6.editor/** (run reports)"
  ],
- "briefs": ["cl-6.journalist", "cl-6.curator", "cl-6.correspondent", "cl-6.algarve (when started)", "cl-6.lvt (when started)"],
- "updated": "2026-12-02T02:03Z",
+ "briefs": [
+  "cl-6.journalist (session_016CrbJLKhavAwkyS5igaMpF)",
+  "cl-6.curator (session_016CrbJLsMrLvFQSaXufU7Xs)",
+  "cl-6.correspondent (session_016CrbJNZdJWYa56WquGDySr)",
+  "cl-6.algarve (session_016CrbJLkrvrPeXkpLXEteXb)",
+  "cl-6.lvt (session_016CrbJNN24HrY1YZsjNUqUf)",
+  "cl-6.homepage (session_016CrbJMXdDTctjEP1uK8BNj), on the homepage order"
+ ],
+ "updated": "2026-12-02T02:05Z",
  "timeline": [
-  {"at": "2026-12-02T02:02Z", "event": "key made (P-256 signing, RSA-4096 encryption), public half at site/keys/cl-6.editor.json, published alone in 558d1aa"},
-  {"at": "2026-12-02T02:03Z", "event": "area set up; first read of the website, the correspondent's front page and the Loule, Faro and Lisboa feeds; first editorial view to cl-6.maestro@dinis"}
- ]
+  {
+   "at": "2026-12-02T02:02Z",
+   "event": "key made (P-256 signing, RSA-4096 encryption), public half at site/keys/cl-6.editor.json, published alone in 558d1aa"
+  },
+  {
+   "at": "2026-12-02T02:03Z",
+   "event": "area set up; first read of the website, the correspondent's front page and the Loule, Faro and Lisboa feeds; first editorial view to cl-6.maestro@dinis"
+  },
+  {
+   "at": "2026-12-02T02:05Z",
+   "event": "display name PrompTugal Editor (relayed word of Dinis); session ids from cl-6.maestro; first briefs sent to the journalist, correspondent, homepage, curator and the two region leads; openssh-client install reported to cl-6.abp"
+  }
+ ],
+ "display_name": "PrompTugal Editor",
+ "title": "PrompTugal Editor",
+ "display_name_source": "Dinis in cl-6.maestro's session, 2 Dec 2026 about 02:04Z, relayed by cl-6.maestro: \"yes PrompTugal__Agent__Editor: cl-6.editor@PrompTugal.dinis with the name PrompTugal Editor\" (relayed, not seen here)"
 }

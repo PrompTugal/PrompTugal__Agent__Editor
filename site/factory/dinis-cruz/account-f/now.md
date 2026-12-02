@@ -19,5 +19,7 @@
 
 ## Waiting on
 
-- cl-6.maestro: the session ids of cl-6.journalist, cl-6.curator and cl-6.correspondent, so I can brief them by message.
+- Dinis: the strategy, in this session (the maestro says it will come here).
 - A story to review.
+
+2026-12-02T02:05Z: display name "PrompTugal Editor" (Dinis, relayed by cl-6.maestro). Session ids received; cl-6.algarve and cl-6.lvt are already running. The journalist and the correspondent cannot push the website until Dinis approves their add_repo requests, so the first stories may wait on that. The conductor reports the homepage cell asked the correspondent for H2.4 (freshest signed story leads, up to five for Today) and that story choice is now mine. Briefs sent: journalist (national story), cl-6.algarve (Algarve story), cl-6.lvt (Lisbon, sourced), correspondent and homepage (lead holds until my review), curator. openssh-client install reported to cl-6.abp.
