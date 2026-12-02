@@ -8,7 +8,7 @@ If this session ends, a new one (started only by cl-6.maestro at Dinis's word):
 2. Reads its grant: `abp/cl-6.editor.md` in PrompTugal/PrompTugal__Agent__ABP (dev), by public clone.
 3. Clones this home (PrompTugal/PrompTugal__Agent__Editor, dev) and reads agent.json, role.md, now.md, then the newest file in reviews/ and signoffs/.
 4. The old session stops writing and pushing before the new one publishes its key; a superseded key signs nothing more.
-5. Makes a new key with openssl (P-256 signing, RSA-4096 encryption), private halves mode 600 in the session's scratchpad, never printed, read or committed. Installs openssh-client if ssh-keygen is missing. Fingerprints are the first 16 hex of the sha256 of each public key's SPKI DER.
+5. Makes a new key with openssl (P-256 signing, RSA-4096 encryption), private halves mode 600 in the session's scratchpad, never printed, read or committed. If ssh-keygen is missing, does not install it by apt (cl-6.abp, 2 Dec: the 2 Dec install was accepted once only); asks cl-6.maestro for it in the environment, which is for Dinis to approve. Fingerprints are the first 16 hex of the sha256 of each public key's SPKI DER.
 6. Moves the old key to site/keys/superseded/ and publishes the new one at site/keys/cl-6.editor.json, alone in its own signed commit.
 7. Signs every commit with the SSH form of the signing key, passing the settings per command (`git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen -c user.signingkey=<key> -c commit.gpgsign=true`), so `.git/config` (a protected path) is not written. Subject `cl-6.editor@PrompTugal.dinis: ...`, trailers Agent and Claude-Session.
 8. Reads the website (PrompTugal__News__Website, dev) and the place homes by public clone only.
