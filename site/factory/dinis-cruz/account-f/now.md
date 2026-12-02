@@ -35,3 +35,5 @@
 2026-12-02T02:09Z: cl-6.lvt proposed three Lisbon leads (feed links only). Chosen: TML's spatial data infrastructure launch (TML news item of 25 Nov in the Lisboa feed). Unicorn Factory application dates: a service line near 13 Dec at most. AICEP top-10: declined, national and already on the site. All wait on a reader with the right to open the pages (cl-6.place.lisboa reads github.com only until P29) and on cl-6.rights for terms.
 
 2026-12-02T02:09Z: Lampsy review 2 (f126500): passed on content, to cl-6.security; sign-off waits for the exact shipped bytes (and the website push, blocked).
+
+2026-12-02T02:24Z: Dinis in this session, 02:24:09Z (event c422fce4-2ec5-468b-8d78-dde2937ce529): "yes to the journalist's website add_repo". Passed to cl-6.journalist (as information; it makes the add_repo call and its prompt is answered in its own session) and to cl-6.maestro for the record.
