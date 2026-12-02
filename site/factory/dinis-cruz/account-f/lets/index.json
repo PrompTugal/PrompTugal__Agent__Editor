@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T03:42:19.636Z",
+ "generated": "2026-12-02T11:24:12.413Z",
  "weeks": {
   "2026-W49": {
    "braga": {
@@ -26,11 +26,11 @@
   "2026-W48": {
    "braga": {
     "count": 8,
-    "tech": 1
+    "tech": 0
    },
    "porto": {
     "count": 51,
-    "tech": 3
+    "tech": 1
    },
    "coimbra": {
     "count": 4,
@@ -160,7 +160,7 @@
   "2026-W28": {
    "porto": {
     "count": 53,
-    "tech": 2
+    "tech": 1
    },
    "coimbra": {
     "count": 3,
@@ -178,7 +178,7 @@
   "2026-W04": {
    "porto": {
     "count": 38,
-    "tech": 2
+    "tech": 1
    },
    "evora": {
     "count": 14,
@@ -192,7 +192,7 @@
   "2026-W09": {
    "porto": {
     "count": 59,
-    "tech": 3
+    "tech": 2
    },
    "coimbra": {
     "count": 4,
@@ -210,7 +210,7 @@
   "2026-W05": {
    "porto": {
     "count": 44,
-    "tech": 2
+    "tech": 1
    },
    "coimbra": {
     "count": 2,
@@ -222,13 +222,13 @@
    },
    "lisboa": {
     "count": 13,
-    "tech": 4
+    "tech": 3
    }
   },
   "2026-W07": {
    "porto": {
     "count": 45,
-    "tech": 1
+    "tech": 0
    },
    "coimbra": {
     "count": 2,
@@ -264,7 +264,7 @@
   "2026-W06": {
    "porto": {
     "count": 49,
-    "tech": 2
+    "tech": 1
    },
    "coimbra": {
     "count": 2,
@@ -282,7 +282,7 @@
   "2026-W10": {
    "porto": {
     "count": 43,
-    "tech": 3
+    "tech": 2
    },
    "evora": {
     "count": 22,
@@ -290,7 +290,7 @@
    },
    "lisboa": {
     "count": 24,
-    "tech": 4
+    "tech": 3
    }
   },
   "2026-W08": {
@@ -314,7 +314,7 @@
   "2026-W13": {
    "porto": {
     "count": 56,
-    "tech": 6
+    "tech": 4
    },
    "coimbra": {
     "count": 2,
@@ -472,7 +472,7 @@
   "2026-W20": {
    "porto": {
     "count": 68,
-    "tech": 4
+    "tech": 2
    },
    "coimbra": {
     "count": 3,
@@ -506,7 +506,7 @@
    },
    "lisboa": {
     "count": 22,
-    "tech": 8
+    "tech": 7
    }
   },
   "2026-W26": {
@@ -566,7 +566,7 @@
   "2026-W38": {
    "porto": {
     "count": 39,
-    "tech": 2
+    "tech": 1
    },
    "coimbra": {
     "count": 6,
@@ -592,7 +592,7 @@
    },
    "evora": {
     "count": 11,
-    "tech": 2
+    "tech": 1
    },
    "loule": {
     "count": 1,
@@ -660,7 +660,7 @@
   "2026-W39": {
    "porto": {
     "count": 52,
-    "tech": 6
+    "tech": 5
    },
    "coimbra": {
     "count": 6,
@@ -694,13 +694,13 @@
    },
    "lisboa": {
     "count": 7,
-    "tech": 4
+    "tech": 3
    }
   },
   "2026-W35": {
    "porto": {
     "count": 40,
-    "tech": 3
+    "tech": 2
    },
    "coimbra": {
     "count": 3,
@@ -810,7 +810,7 @@
    },
    "evora": {
     "count": 13,
-    "tech": 1
+    "tech": 0
    },
    "loule": {
     "count": 2,
@@ -846,7 +846,7 @@
   "2026-W44": {
    "porto": {
     "count": 45,
-    "tech": 2
+    "tech": 1
    },
    "coimbra": {
     "count": 5,
@@ -866,7 +866,7 @@
    },
    "lisboa": {
     "count": 19,
-    "tech": 9
+    "tech": 8
    }
   },
   "2026-W47": {
@@ -880,7 +880,7 @@
    },
    "evora": {
     "count": 10,
-    "tech": 1
+    "tech": 0
    },
    "faro": {
     "count": 1,
@@ -928,7 +928,7 @@
    },
    "evora": {
     "count": 12,
-    "tech": 1
+    "tech": 0
    },
    "faro": {
     "count": 1,
@@ -968,7 +968,7 @@
    "sources": 5,
    "usable": 1,
    "items": 10,
-   "tech": 1,
+   "tech": 0,
    "weeks_with_items": 2,
    "companies": 3,
    "tech_companies": 2,
@@ -1030,7 +1030,7 @@
    "sources": 9,
    "usable": 1,
    "items": 2157,
-   "tech": 78,
+   "tech": 61,
    "weeks_with_items": 49,
    "companies": 42,
    "tech_companies": 4,
@@ -1216,7 +1216,7 @@
    "sources": 4,
    "usable": 2,
    "items": 736,
-   "tech": 23,
+   "tech": 19,
    "weeks_with_items": 49,
    "companies": 1,
    "tech_companies": 0,
@@ -1402,7 +1402,7 @@
    "sources": 9,
    "usable": 4,
    "items": 1037,
-   "tech": 256,
+   "tech": 251,
    "weeks_with_items": 52,
    "companies": 175,
    "tech_companies": 33,
@@ -1471,11 +1471,11 @@
   "governance": 767,
   "innovation": 481,
   "environment": 267,
-  "tech": 367,
   "culture": 611,
   "education": 652,
   "mobility": 160,
   "economy": 237,
+  "tech": 340,
   "health": 143
  },
  "current_week": "2026-W49",

@@ -1,0 +1,22 @@
+{
+ "about": "Titles held by the automatic name check, read one by one by the PrompTugal Editor on 2 Dec 2026 under cl-6.rights' rule (c91d80b): public office-holders and researchers in their institutional role may be named; students, patients, participants, children and private persons never.",
+ "reviewed_at": "2026-12-02T11:30Z",
+ "cleared": [
+  {"id":"108d87108f36c965","why":"no person named (five lecturers, as a group)"},
+  {"id":"96acc5c1533d7617","why":"no person named (a faculty team)"},
+  {"id":"4fe4db6e976a5358","why":"a former President of the Republic, a public office-holder"},
+  {"id":"7b3df2cd74e4116a","why":"a professor and researcher, named in her research role"},
+  {"id":"ca73148ef4977c1b","why":"office-holders by title only"},
+  {"id":"6218d5252bee25a3","why":"no person named"},
+  {"id":"3f0ee2300493de0c","why":"a researcher, named in his research role (a national science prize)"},
+  {"id":"2f3cd8e9568cc4d9","why":"no person named"},
+  {"id":"bf158819be86e8d4","why":"no person named"},
+  {"id":"4933bdadd6a8db1b","why":"no person named"},
+  {"id":"3b1d470c912bacd4","why":"the president of CCDR LVT, a public office-holder in role"},
+  {"id":"d64c68c1ecb5616b","why":"the president of CCDR LVT, a public office-holder in role"},
+  {"id":"28cead2f3b118d4c","why":"no person named"}
+ ],
+ "kept_held": [
+  {"id":"d97c34c4e5eb0c7f","why":"names a prize-winner who may be a private person"}
+ ]
+}

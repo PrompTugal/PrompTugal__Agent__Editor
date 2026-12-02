@@ -2,7 +2,7 @@
  "town": "braga",
  "week": "2026-W48",
  "count": 8,
- "tech": 1,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
@@ -21,7 +21,7 @@
   },
   {
    "id": "6218d5252bee25a3",
-   "title_held": "may name a person; held for review",
+   "title": "Braga assinala Dia Internacional para a Eliminação da Violência contra as Mulheres com programação cultural",
    "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23648",
    "date": "2026-11-23T00:00:00.000Z",
    "date_kind": "feed_pubdate",
@@ -29,10 +29,9 @@
    "source_name": "Câmara Municipal de Braga",
    "source_type": "council",
    "topics": [
-    "tech",
     "culture"
    ],
-   "tech": true
+   "tech": false
   },
   {
    "id": "f8e7321c2206607a",

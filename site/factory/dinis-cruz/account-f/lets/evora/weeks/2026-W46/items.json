@@ -2,7 +2,7 @@
  "town": "evora",
  "week": "2026-W46",
  "count": 12,
- "tech": 1,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
@@ -203,11 +203,10 @@
     "Notícias"
    ],
    "topics": [
-    "tech",
     "culture",
     "governance"
    ],
-   "tech": true
+   "tech": false
   }
  ]
 }

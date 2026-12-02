@@ -2,7 +2,7 @@
  "town": "lisboa",
  "week": "2026-W10",
  "count": 24,
- "tech": 4,
+ "tech": 3,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
@@ -440,10 +440,8 @@
     "Jantar Solidário Alumni",
     "Plataforma Técnico Alumni"
    ],
-   "topics": [
-    "tech"
-   ],
-   "tech": true
+   "topics": [],
+   "tech": false
   },
   {
    "id": "b507d550821a3800",

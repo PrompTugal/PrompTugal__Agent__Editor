@@ -2,7 +2,7 @@
  "town": "evora",
  "week": "2026-W47",
  "count": 10,
- "tech": 1,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
   {
@@ -143,7 +143,7 @@
   },
   {
    "id": "2f3cd8e9568cc4d9",
-   "title_held": "may name a person; held for review",
+   "title": "Programação da Capital Europeia da Cultura",
    "url": "https://www.cm-evora.pt/programacao-da-capital-europeia-da-cultura-evora-27-integra-858-artistas-220-projetos-e-6-375-sessoes-oriundas-de-40-paises/",
    "date": "2026-11-19T11:07:57.000Z",
    "date_kind": "feed_pubdate",
@@ -154,10 +154,9 @@
     "Notícias"
    ],
    "topics": [
-    "tech",
     "culture"
    ],
-   "tech": true
+   "tech": false
   },
   {
    "id": "5c4a4c2745a6df6f",
