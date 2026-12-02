@@ -30,6 +30,8 @@ The first batches are explorer runs: we are discovering the schema as we go. Wha
 
 ## Rules
 
+- **Content, not titles (Dinis, 2 Dec 2026, after 11:50Z, in the Editor's session):** only sources that let us see and use their content count for the dataset, i.e. cl-6.rights class A (open licence or no copyright). Titles are not enough; we need the content to build the graphs. See `2026-12-02__batch-2-content-licensed.md`.
+
 - First passes do **not** touch news organisations. Official and first-party sources only. News organisations with an RSS feed come later, and their refusals are recorded as we meet them.
 - Respect robots.txt, use an honest user agent, wait between requests, and stop at a 403 or a challenge: record it, never work round it.
 - Accept no terms, cookie wall or licence on anyone's behalf.
