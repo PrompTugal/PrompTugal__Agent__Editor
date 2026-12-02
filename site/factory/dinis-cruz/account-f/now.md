@@ -93,3 +93,5 @@
 2026-12-02T12:46Z: cl-6.reader started 12:45Z on Sonnet (session_016CrbJM1rKywdqwFF8QR4aE), homes by IaC #49, grant P40 applied; brief and schema sent to it as text. cl-6.site (session_016CrbJL8crEdgst6Xp8UZuQ) has the nav call and will send its plan.
 
 2026-12-02T12:48Z: cl-6.reader cannot clone my repository; sent it its grant (P40, abp/cl-6.reader.md v1.7.66 at ABP f86fbdd), the query templates and SCHEMA v0.1 as text. The grant narrows the brief: Wikidata, Wikipedia, dados.gov.pt start now; Overpass, CORDIS, Kohesio, the repositories and the Diário da República wait for rights or a person to confirm them in register 686a463; the batch-1 terms pages are not in P40. Asked rights how to confirm.
+
+2026-12-02T12:48Z: cl-6.site (session_016CrbJL8crEdgst6Xp8UZuQ) plan read (PrompTugal__Agent__Site 44b78d6) and agreed: header and nav, area pages (Lisboa, Porto, Faro first), Algarve, Portugal, Companies, graph, People last after rights. Told it the stable lets/ files and fields, not-reachable counts on area pages yes, class B as pointers and class A with content once batch 2 lands, Companies from batch-2 data.
