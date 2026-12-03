@@ -37,3 +37,7 @@ Every commit is signed, so this is also the historical record: what we found, wh
 1. A private, encrypted store (the SG/Send vault Dinis named) for raw and licence-restricted material: the 57 MB of loaded originals now, and the Wikidata extract and dataset files later. Public GitHub keeps only what may be published, plus hashes that point into the vault.
 2. cl-6.collection owns the vault and the loading. The Editor, reader and scouts write what they load into it rather than into session scratchpads.
 3. Until then, the scratchpad material is at risk. It needs a grant for someone to move it into the vault before this session ends.
+
+## Update, 01:25Z 3 Dec: moved into a vault
+
+At Dinis's word, the Editor created an SG/Send vault (id `9m3pidg7`, server dev.send.sgraph.ai) and pushed the scratchpad material into it: raw/, full/, items/, MANIFEST.sha256 and a README, 679 data files. A fresh clone from the server was checked against the manifest: every file matched. The vault key is held privately, not in this repository; it goes to cl-6.collection when that agent starts, and to Dinis on request.
