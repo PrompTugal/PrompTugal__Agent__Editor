@@ -87,10 +87,37 @@
     {
      "claim": "Organisations with headquarters in Porto include Saber Interactive (video game industry), Cardmobili (cloud computing), Evil Martians (consultancy, technology), Arg Software (software industry) and the Centro de Astrofísica da Universidade do Porto (research institute); 121 in all",
      "source_name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
-     "url": "https://query.wikidata.org/",
+     "url": "https://www.wikidata.org/wiki/Q2469781",
      "date": "2026-12-02",
      "date_kind": "read_date",
-     "licence": "CC0"
+     "licence": "CC0",
+     "items": [
+      {
+       "name": "Saber Interactive",
+       "qid": "Q2469781",
+       "url": "https://www.wikidata.org/wiki/Q2469781"
+      },
+      {
+       "name": "Cardmobili",
+       "qid": "Q5038757",
+       "url": "https://www.wikidata.org/wiki/Q5038757"
+      },
+      {
+       "name": "Evil Martians",
+       "qid": "Q135659592",
+       "url": "https://www.wikidata.org/wiki/Q135659592"
+      },
+      {
+       "name": "Arg Software",
+       "qid": "Q141738370",
+       "url": "https://www.wikidata.org/wiki/Q141738370"
+      },
+      {
+       "name": "Centro de Astrofísica da Universidade do Porto",
+       "qid": "Q5062371",
+       "url": "https://www.wikidata.org/wiki/Q5062371"
+      }
+     ]
     }
    ]
   },
@@ -105,12 +132,71 @@
     {
      "claim": "With headquarters in Lisbon: HomoDeus AI, HoneCraft, Twistag (artificial intelligence), CAIS AI (software, artificial intelligence); MEO, NOS, Vodafone Portugal, Digi Portugal (telecommunications); Novabase, Celfocus, WeDo Technologies (IT and software); about 26 of 380 organisations match software, telecoms or AI in their stated industry (keyword match)",
      "source_name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
-     "url": "https://query.wikidata.org/",
+     "url": "https://www.wikidata.org/wiki/Q138450632",
      "date": "2026-12-02",
      "date_kind": "read_date",
-     "licence": "CC0"
+     "licence": "CC0",
+     "items": [
+      {
+       "name": "HomoDeus AI",
+       "qid": "Q138450632",
+       "url": "https://www.wikidata.org/wiki/Q138450632"
+      },
+      {
+       "name": "HoneCraft",
+       "qid": "Q140773564",
+       "url": "https://www.wikidata.org/wiki/Q140773564"
+      },
+      {
+       "name": "CAIS AI",
+       "qid": "Q141680677",
+       "url": "https://www.wikidata.org/wiki/Q141680677"
+      },
+      {
+       "name": "Twistag",
+       "qid": "Q141952454",
+       "url": "https://www.wikidata.org/wiki/Q141952454"
+      },
+      {
+       "name": "MEO",
+       "qid": "Q1365938",
+       "url": "https://www.wikidata.org/wiki/Q1365938"
+      },
+      {
+       "name": "NOS",
+       "qid": "Q136331",
+       "url": "https://www.wikidata.org/wiki/Q136331"
+      },
+      {
+       "name": "Vodafone Portugal",
+       "qid": "Q3562042",
+       "url": "https://www.wikidata.org/wiki/Q3562042"
+      },
+      {
+       "name": "Digi Portugal",
+       "qid": "Q130863237",
+       "url": "https://www.wikidata.org/wiki/Q130863237"
+      },
+      {
+       "name": "Novabase",
+       "qid": "Q7064377",
+       "url": "https://www.wikidata.org/wiki/Q7064377"
+      },
+      {
+       "name": "Celfocus",
+       "qid": "Q141584613",
+       "url": "https://www.wikidata.org/wiki/Q141584613"
+      },
+      {
+       "name": "WeDo Technologies",
+       "qid": "Q17102174",
+       "url": "https://www.wikidata.org/wiki/Q17102174"
+      }
+     ]
     }
    ]
   }
- ]
+ ],
+ "revised": "2026-12-03T00:47Z",
+ "revision_note": "cl-6.security notes (Security f2b7976): Wikidata facts link to item pages; \"published\" for the 30 Nov Algarve item; Évora dek and connects say the event was in October and no link is claimed"
 }

@@ -96,7 +96,7 @@
    "region": "Alentejo",
    "town": "evora",
    "headline": "In Évora, recycling bins report how full they are",
-   "dek": "The Évora region's waste company publishes the fill levels of its recycling bins in 12 municipalities, as Évora hosts European partners on the circular economy.",
+   "dek": "The Évora region's waste company publishes the fill levels of its recycling bins in 12 municipalities; in October, Évora hosted European partners on the circular economy.",
    "body": "Gesamb, the intermunicipal waste company, publishes on dados.gov.pt the fill levels and locations of its recycling bins for paper and card, plastic and metal, and glass in 12 municipalities, among them Évora, Estremoz and Montemor-o-Novo, under CC BY. In October the Alentejo regional body hosted the partners of the European project Circular Minds in Évora to discuss putting the circular economy into practice. The data shows the street-level side of that subject.",
    "facts": [
     {
@@ -124,7 +124,7 @@
      "licence": "cl-6.rights class B (www.ccdr-a.gov.pt): facts and the title as a pointer, source named and linked"
     }
    ],
-   "connects": "an open dataset (Gesamb) and a regional event (CCDR Alentejo) on the same subject in the same town; no causal link is claimed"
+   "connects": "an open dataset (Gesamb, updated 28 October) and a regional event in Évora (CCDR Alentejo, 12 October) on the same subject; side by side only, no link between them is claimed"
   },
   {
    "id": "s05",
@@ -153,5 +153,7 @@
    ],
    "connects": "two layers from one publisher that answer one question together: where cycling and buses meet"
   }
- ]
+ ],
+ "revised": "2026-12-03T00:47Z",
+ "revision_note": "cl-6.security notes (Security f2b7976): Wikidata facts link to item pages; \"published\" for the 30 Nov Algarve item; Évora dek and connects say the event was in October and no link is claimed"
 }

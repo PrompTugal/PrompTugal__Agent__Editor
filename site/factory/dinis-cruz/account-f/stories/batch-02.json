@@ -10,7 +10,7 @@
    "town": "faro",
    "headline": "The Algarve's regional body puts the water cycle on the digital agenda",
    "dek": "CCDR Algarve announced a conference on digitalising the water cycle in the region, alongside the new EEA Grants green programme.",
-   "body": "On 11 November CCDR Algarve, the regional coordination body, announced a conference on the digitalisation of the water cycle in the Algarve. It sits alongside its notices on the European Economic Area (EEA) Grants for 2021 to 2028, whose Green Transition programme it presented on 30 November after a roadshow in October.",
+   "body": "On 11 November CCDR Algarve, the regional coordination body, announced a conference on the digitalisation of the water cycle in the Algarve. It sits alongside its notices on the European Economic Area (EEA) Grants for 2021 to 2028, whose Green Transition programme it published on 30 November after a roadshow in October.",
    "facts": [
     {
      "claim": "Conference: Digitalisation of the Water Cycle in the Algarve",
@@ -43,7 +43,7 @@
    "region": "Algarve",
    "town": "faro",
    "headline": "EEA Grants reach the south: the Algarve and the Alentejo open the 2021 to 2028 cycle",
-   "dek": "Both southern regional bodies presented the new cycle of the EEA Grants this autumn.",
+   "dek": "Both southern regional bodies turned to the new cycle of the EEA Grants this autumn.",
    "body": "CCDR Alentejo hosted a presentation of the new 2021 to 2028 cycle of the EEA Grants on 30 October; CCDR Algarve ran an EEA Grants roadshow in October and published the Green Transition programme on 30 November. Two regional bodies, one funding stream, in the same weeks.",
    "facts": [
     {
@@ -84,10 +84,37 @@
     {
      "claim": "40 organisations with headquarters in Funchal and a stated industry, including Universidade da Madeira (university), Madeira Interactive Technologies Institute (research institute), Madeira Tecnopolo (research institute), Jardim Botânico da Madeira (research institute) and Centro de Estudos de História do Atlântico (research institute)",
      "source_name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
-     "url": "https://query.wikidata.org/",
+     "url": "https://www.wikidata.org/wiki/Q1434847",
      "date": "2026-12-02",
      "date_kind": "read_date",
-     "licence": "CC0"
+     "licence": "CC0",
+     "items": [
+      {
+       "name": "Universidade da Madeira",
+       "qid": "Q1434847",
+       "url": "https://www.wikidata.org/wiki/Q1434847"
+      },
+      {
+       "name": "Madeira Interactive Technologies Institute",
+       "qid": "Q15243446",
+       "url": "https://www.wikidata.org/wiki/Q15243446"
+      },
+      {
+       "name": "Madeira Tecnopolo",
+       "qid": "Q6726840",
+       "url": "https://www.wikidata.org/wiki/Q6726840"
+      },
+      {
+       "name": "Jardim Botânico da Madeira",
+       "qid": "Q894636",
+       "url": "https://www.wikidata.org/wiki/Q894636"
+      },
+      {
+       "name": "Centro de Estudos de História do Atlântico",
+       "qid": "Q67587235",
+       "url": "https://www.wikidata.org/wiki/Q67587235"
+      }
+     ]
     }
    ]
   },
@@ -102,10 +129,37 @@
     {
      "claim": "42 organisations with headquarters in Braga and a stated industry, including Universidade do Minho, Universidade Politécnica do Cávado e do Ave (universities), Keep Solutions (software industry), QuantaLab and lab2pt (research institutes)",
      "source_name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
-     "url": "https://query.wikidata.org/",
+     "url": "https://www.wikidata.org/wiki/Q29673",
      "date": "2026-12-02",
      "date_kind": "read_date",
-     "licence": "CC0"
+     "licence": "CC0",
+     "items": [
+      {
+       "name": "Universidade do Minho",
+       "qid": "Q29673",
+       "url": "https://www.wikidata.org/wiki/Q29673"
+      },
+      {
+       "name": "Universidade Politécnica do Cávado e do Ave",
+       "qid": "Q10302640",
+       "url": "https://www.wikidata.org/wiki/Q10302640"
+      },
+      {
+       "name": "Keep Solutions",
+       "qid": "Q30290196",
+       "url": "https://www.wikidata.org/wiki/Q30290196"
+      },
+      {
+       "name": "QuantaLab",
+       "qid": "Q97099000",
+       "url": "https://www.wikidata.org/wiki/Q97099000"
+      },
+      {
+       "name": "lab2pt",
+       "qid": "Q116235689",
+       "url": "https://www.wikidata.org/wiki/Q116235689"
+      }
+     ]
     }
    ]
   },
@@ -135,5 +189,7 @@
     }
    ]
   }
- ]
+ ],
+ "revised": "2026-12-03T00:47Z",
+ "revision_note": "cl-6.security notes (Security f2b7976): Wikidata facts link to item pages; \"published\" for the 30 Nov Algarve item; Évora dek and connects say the event was in October and no link is claimed"
 }

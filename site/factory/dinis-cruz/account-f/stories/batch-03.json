@@ -78,10 +78,27 @@
     {
      "claim": "VastBlue Innovations (industry: artificial intelligence; website vastblueinnovations.com), E-Borealis (internet and advertising) and Digitais Studio (marketing) have headquarters in Funchal",
      "source_name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
-     "url": "https://www.wikidata.org/entity/Q138848783",
+     "url": "https://www.wikidata.org/wiki/Q138848783",
      "date": "2026-12-02",
      "date_kind": "read_date",
-     "licence": "CC0"
+     "licence": "CC0",
+     "items": [
+      {
+       "name": "VastBlue Innovations",
+       "qid": "Q138848783",
+       "url": "https://www.wikidata.org/wiki/Q138848783"
+      },
+      {
+       "name": "E-Borealis",
+       "qid": "Q104119911",
+       "url": "https://www.wikidata.org/wiki/Q104119911"
+      },
+      {
+       "name": "Digitais Studio",
+       "qid": "Q141762719",
+       "url": "https://www.wikidata.org/wiki/Q141762719"
+      }
+     ]
     }
    ]
   },
@@ -103,5 +120,7 @@
     }
    ]
   }
- ]
+ ],
+ "revised": "2026-12-03T00:47Z",
+ "revision_note": "cl-6.security notes (Security f2b7976): Wikidata facts link to item pages; \"published\" for the 30 Nov Algarve item; Évora dek and connects say the event was in October and no link is claimed"
 }
