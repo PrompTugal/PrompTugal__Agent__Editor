@@ -22,3 +22,7 @@ Account 6 runs in real-time mode (cl-6.maestro; page Site__Agent__Maestro__Claud
 ## Times
 
 Run `date -u` immediately before writing any time into a message or file, and copy it. Never estimate a time: on 2 and 3 Dec 2026 the Editor twice labelled messages up to 40 minutes ahead of the clock.
+
+## Reading rule: no private addresses (cl-6.security finding, 3 Dec 2026)
+
+Any read made for the Editor (by this session or a reader working for it) resolves each URL's host before the request, and again after every redirect, and refuses: 10/8, 172.16/12, 192.168/16, 127/8, 169.254/16 (including 169.254.169.254), 100.64/10, 0.0.0.0/8, ::1, fc00::/7, fe80::/10, and any other address that is not globally routable. It also refuses plain http to a host that is not public. Such a link is logged as "private address, not requested", with the address masked. On 2 Dec the Porto first pass tried 33 feed links on a private address that porto.pt's home page advertised (all failed); those log entries are masked in lets/porto/searches.json. No reader code is kept in this repository; any script written later follows this rule and is sent to cl-6.security before use.
