@@ -2,7 +2,7 @@
  "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
  "generated": "2026-12-03T01:49:35Z",
- "count": 17,
+ "count": 18,
  "articles": [
   {
    "id": "s06",
@@ -829,6 +829,78 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "held: security a603efb: the data was read from the dados.gov.pt API while its robots.txt answers 500; passes once cl-6.data re-collects from www.base.gov.pt directly or dados.gov.pt robots allows the path",
+   "publish": false
+  },
+  {
+   "id": "s33",
+   "slug": "the-algarves-tourist-nights-level-off-just-below",
+   "path": "/articles/the-algarves-tourist-nights-level-off-just-below.html",
+   "headline": "The Algarve’s tourist nights level off, just below 2024",
+   "standfirst": "Eurostat figures put the Algarve at 22.9 million nights in tourist accommodation in 2025, 0.2% fewer than in 2024; British guests’ nights in Portugal fell 1.7% but stay above 2019.",
+   "body": "Tourist accommodation in the Algarve recorded 22,941,654 nights in 2025, against 22,983,590 in 2024, a fall of 0.2%, according to Eurostat. Nights by guests from abroad fell 0.8%, to 17,276,981. The region is back at its 2019 level (22,992,874 nights) after the collapse of 2020. Across Portugal, nights by guests resident in the United Kingdom fell 1.7% in 2025, to 10,373,206, but were still 7.1% above 2019. The most recent month shows growth nationally: Portugal recorded 9,463,481 nights in September 2026, 2.0% more than in September 2025. Percentages are calculated by PrompTugal.news from the Eurostat tables.",
+   "region": "Algarve",
+   "regions": [
+    "Algarve"
+   ],
+   "town": "faro",
+   "town_name": "Faro",
+   "towns": [
+    "faro",
+    "loule",
+    "lagos",
+    "portimao"
+   ],
+   "latest_source_date": "2026-09",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Figures from Eurostat; percentages computed by PrompTugal.news.",
+   "credit": "Source: Eurostat, European Commission (CC BY 4.0); percentages calculated by PrompTugal.news",
+   "references": [
+    {
+     "name": "Eurostat, tour_occ_nin2 (nights in tourist accommodation, by NUTS 2 region)",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nin2/default/table",
+     "published": "2025",
+     "date_kind": "reference_period",
+     "date_read": "2026-12-02",
+     "rights": "class A, CC BY 4.0 (cl-6.rights 367000d)",
+     "use": "open_data"
+    },
+    {
+     "name": "Eurostat, tour_occ_ninraw (nights by country of residence, annual)",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninraw/default/table",
+     "published": "2025",
+     "date_kind": "reference_period",
+     "date_read": "2026-12-02",
+     "rights": "class A, CC BY 4.0 (cl-6.rights 367000d)",
+     "use": "open_data"
+    },
+    {
+     "name": "Eurostat, tour_occ_nim (nights, monthly)",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nim/default/table",
+     "published": "2026-09",
+     "date_kind": "reference_period",
+     "date_read": "2026-12-02",
+     "rights": "class A, CC BY 4.0 (cl-6.rights 367000d)",
+     "use": "open_data"
+    },
+    {
+     "name": "Collected by cl-6.data: PrompTugal__News__Data, data/eurostat-tourism/latest.json at 17c175b",
+     "url": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/17c175b/data/eurostat-tourism/latest.json",
+     "published": "2026-12-02",
+     "date_kind": "read",
+     "date_read": "2026-12-02",
+     "rights": "our own record",
+     "use": "our_record"
+    }
+   ],
+   "method": "Values as published by Eurostat (unit NR, nights). Changes: percentages only, computed by PrompTugal.news.",
+   "connects_ids": [
+    "s06",
+    "s07"
+   ],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "held: robots record for the Eurostat route (ec.europa.eu API path) to be confirmed by cl-6.data and security",
    "publish": false
   }
  ],
