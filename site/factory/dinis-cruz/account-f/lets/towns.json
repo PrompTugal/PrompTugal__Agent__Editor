@@ -61,6 +61,62 @@
   "national": {
    "name": "Portugal",
    "region": "National"
+  },
+  "albufeira": {
+   "name": "Albufeira",
+   "region": "Algarve"
+  },
+  "alcoutim": {
+   "name": "Alcoutim",
+   "region": "Algarve"
+  },
+  "aljezur": {
+   "name": "Aljezur",
+   "region": "Algarve"
+  },
+  "castro-marim": {
+   "name": "Castro Marim",
+   "region": "Algarve"
+  },
+  "lagoa": {
+   "name": "Lagoa",
+   "region": "Algarve"
+  },
+  "lagos": {
+   "name": "Lagos",
+   "region": "Algarve"
+  },
+  "monchique": {
+   "name": "Monchique",
+   "region": "Algarve"
+  },
+  "olhao": {
+   "name": "Olhão",
+   "region": "Algarve"
+  },
+  "portimao": {
+   "name": "Portimão",
+   "region": "Algarve"
+  },
+  "sao-bras-de-alportel": {
+   "name": "São Brás de Alportel",
+   "region": "Algarve"
+  },
+  "silves": {
+   "name": "Silves",
+   "region": "Algarve"
+  },
+  "tavira": {
+   "name": "Tavira",
+   "region": "Algarve"
+  },
+  "vila-do-bispo": {
+   "name": "Vila do Bispo",
+   "region": "Algarve"
+  },
+  "vila-real-de-santo-antonio": {
+   "name": "Vila Real de Santo António",
+   "region": "Algarve"
   }
  }
 }
