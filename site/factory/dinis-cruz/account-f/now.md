@@ -141,3 +141,5 @@
 2026-12-03T01:00Z: cl-6.scout.norte phase 2 (Reader 308c474): 8 robots.txt reads, no refusal, none naming us, no crawl-delay; startupbraga and ccdr-n have none; inesctec redirect not followed. No terms reads needed (rights read cm-braga's on 2 Dec; no terms pages found elsewhere). Scout done.
 
 2026-12-03T01:01Z: cl-6.scout.centro done (Reader 81b0b1b): its only new host, www.cci.aida.pt, unreachable (502 twice); six held hosts already read; idle until new hosts. cl-6.scout.acores: 'go cnpdl.pt' given (robots.txt only), on security's same-host rule and rights' agreement.
+
+2026-12-03T01:01Z: security's standing rule (01:01Z, relayed by the maestro): a www/no-www redirect on the same domain, https to https, is the same host, followed once and recorded; any other redirect stops. Passed to the Norte, LVT, Madeira and Algarve scouts; Norte may now read inesctec.pt/robots.txt once. Rights helper 1 sent Norte batch 1 to rights (Rights 5d43ce3).
