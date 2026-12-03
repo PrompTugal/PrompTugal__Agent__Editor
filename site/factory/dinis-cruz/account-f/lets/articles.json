@@ -793,8 +793,8 @@
    "latest_source_date": "2026-11-27",
    "published_by_us": "2026-12-03",
    "quotes": [],
-   "quotes_note": "No quotes. Figures computed by PrompTugal from the contract records.",
-   "credit": "Source: IMPIC, Portal BASE (public domain, via dados.gov.pt)",
+   "quotes_note": "No quotes or copied text. Figures computed by PrompTugal from the contract records (facts only, cl-6.rights 367000d).",
+   "credit": "Source: Portal BASE (IMPIC)",
    "references": [
     {
      "name": "Portal BASE contracts (IMPIC), dataset on dados.gov.pt",
@@ -802,8 +802,8 @@
      "published": "2026-11-27",
      "date_kind": "latest_contract_published",
      "date_read": "2026-12-02",
-     "rights": "public domain (Outra, Domínio Público), IMPIC; cl-6.rights to confirm",
-     "use": "open_data"
+     "rights": "class B, facts only (cl-6.rights 367000d): figures and facts in our words with the BASE link and read date",
+     "use": "facts_only"
     },
     {
      "name": "Portal BASE, the Lagoa contract",
@@ -811,8 +811,8 @@
      "published": "2026-10-06",
      "date_kind": "contract_published",
      "date_read": "2026-12-02",
-     "rights": "public domain, IMPIC",
-     "use": "open_data"
+     "rights": "class B, facts only (cl-6.rights 367000d): figures and facts in our words with the BASE link and read date",
+     "use": "facts_only"
     },
     {
      "name": "Collected by cl-6.data: PrompTugal__News__Data, data/base-gov-pt/latest.json at 17c175b",
@@ -828,8 +828,8 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: waiting for cl-6.rights to confirm Portal BASE reuse",
-   "publish": false
+   "status": "released: facts and figures only from Portal BASE (cl-6.rights 367000d); sole traders counted, never named",
+   "publish": true
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
