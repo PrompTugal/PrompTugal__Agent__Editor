@@ -832,8 +832,8 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: security a603efb: the data was read from the dados.gov.pt API while its robots.txt answers 500; passes once cl-6.data re-collects from www.base.gov.pt directly or dados.gov.pt robots allows the path",
-   "publish": false
+   "status": "released: route cleared by Dinis ruling on dados.gov.pt (security a5e2222), text passed (security b958708)",
+   "publish": true
   },
   {
    "id": "s33",
@@ -907,6 +907,7 @@
   "lead": "s27",
   "order": [
    "s27",
+   "s32",
    "s33",
    "s31",
    "s07",
