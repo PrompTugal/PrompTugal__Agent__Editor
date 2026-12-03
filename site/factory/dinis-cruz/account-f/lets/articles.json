@@ -1621,6 +1621,72 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true
+  },
+  {
+   "id": "s34",
+   "slug": "finish-top-post-quantum-steps-by-2031-ncsc",
+   "path": "/articles/finish-top-post-quantum-steps-by-2031-ncsc.html",
+   "headline": "Finish top post-quantum steps by 2031, NCSC tells critical systems",
+   "standfirst": "The NCSC says organisations with valuable data, critical systems or complex technical dependencies should complete their highest-priority post-quantum migration actions by 1 January 2031.",
+   "body": "The National Cyber Security Centre (NCSC) said on 2 December that organisations should treat its timeline for moving to post-quantum cryptography as a call for urgent action. It said a US advisory, which it describes as discussing a threat to some forms of cryptography now in use, supports that advice. The advice is aimed at organisations with high-value data, those running critical systems and those with complex technical dependencies. The NCSC asks them to work to its timelines and, in particular, to complete the highest-priority actions by 1 January 2031. Keeping to these deadlines, it says, will significantly raise the likelihood that systems are protected from potential threats. A day earlier, the NCSC published a statement on recent research into cryptography. It described the work as significant in theory but not a threat to the standardised post-quantum algorithms now deployed, and said its advice to organisations preparing for the transition is unchanged.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "national",
+   "town_name": null,
+   "latest_source_date": "2026-12-02",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from two NCSC publications, summarised in our own words.",
+   "credit": "Source: National Cyber Security Centre (NCSC). Contains public sector information licensed under the Open Government Licence v3.0. Changes: summarised in our own words.",
+   "references": [
+    {
+     "name": "National Cyber Security Centre (NCSC)",
+     "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+     "published": "2026-12-02",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-03",
+     "use": "credited",
+     "rights": "OGL v3.0 (cl-6.rights, per cl-6.london)",
+     "licence": "OGL v3.0",
+     "licence_id": "OGL-UK-3.0",
+     "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+     "note": "NCSC advises urgent action on migration to post-quantum cryptography"
+    },
+    {
+     "name": "National Cyber Security Centre (NCSC)",
+     "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+     "published": "2026-12-01",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-03",
+     "use": "credited",
+     "rights": "OGL v3.0 (cl-6.rights, per cl-6.london)",
+     "licence": "OGL v3.0",
+     "licence_id": "OGL-UK-3.0",
+     "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+     "note": "NCSC statement on recent post-quantum cryptography research"
+    },
+    {
+     "name": "PrompTugal.news data record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Cyber/blob/6a46480/data/feeds/ncsc/2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Collected by cl-6.cyber: NCSC news feed and item pages read 2026-12-03 12:27Z to 12:34Z"
+    }
+   ],
+   "method": "Summarised from two NCSC news items (2 and 1 December 2026), read on 3 December by cl-6.cyber; no figures computed, no other sources. The US advisory is not named because its primary source was not read.",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": null,
+   "status": "draft: written by cl-6.cyber (session_016CrbJNBhSPBgzoVUbFCASU), edited by cl-6.editor; waiting on cl-6.security's text pass and cl-6.website's clearance of region International",
+   "publish": false,
+   "news_date": "2026-12-02",
+   "news_date_kind": "feed_pubdate",
+   "news_date_note": "NCSC news feed pubDate: Wed, 02 Dec 2026 12:00:00 +0000 (cl-6.cyber record, 6a46480)."
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
