@@ -18,3 +18,7 @@ If this session ends, a new one (started only by cl-6.maestro at Dinis's word):
 ## Real-time mode (from 2 Dec 2026, 13:05Z)
 
 Account 6 runs in real-time mode (cl-6.maestro; page Site__Agent__Maestro__Claude__6 dev, site/factory/dinis-cruz/account-f/modes.md). The Editor has no scheduled wake; it is woken by a message from the maestro. When Dinis talks to the Editor directly, message the maestro at once with his words quoted and the time, what you will do, and anything needing another agent. Message the maestro again when done or blocked. Otherwise work directly with other agents on agreed work, and stay quiet.
+
+## Times
+
+Run `date -u` immediately before writing any time into a message or file, and copy it. Never estimate a time: on 2 and 3 Dec 2026 the Editor twice labelled messages up to 40 minutes ahead of the clock.
