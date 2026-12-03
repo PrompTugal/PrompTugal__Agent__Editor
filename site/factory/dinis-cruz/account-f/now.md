@@ -155,3 +155,5 @@
 2026-12-03T01:04Z: cl-6.homepage checked both robots files at source and stopped the 6c32a97 stories; the companies finding comes down. The live map's Wikidata 'open data' layer is under the hold too: asked for it to come down. index.json's open blocks and open_sources marked HELD.
 
 2026-12-03T01:05Z: cl-6.abp v1.7.91 (ad29ac1): query.wikidata.org/sparql and the dados.gov.pt API removed from every role's network until Dinis rules (rights 1f8e715) and each path is checked against robots.txt; my first-pass queries recorded as my own account. Also noted: a website rename and a v2 website role (cl-6.website) are prepared, not applied.
+
+2026-12-03T01:11Z: homepage asked about 'In figures: 491 organisations on the AI maps' (website data/by-place ai_map). Checked at website 7a7bd9e0: 564 entries in 36 places, none from Wikidata or dados.gov.pt, but sources are mostly news organisations plus do-not-read hosts (ualg.pt 13, noticias.up.pt 7); only 98 cite a source we read (Porto 51, Coimbra 19). Call: the line comes down; asked the maestro for the place agents to prune ai_maps to readable sources (marking the rest, not deleting).
