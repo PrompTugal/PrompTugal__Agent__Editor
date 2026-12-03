@@ -1,8 +1,8 @@
 {
  "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
- "generated": "2026-12-03T01:28Z",
- "count": 11,
+ "generated": "2026-12-03T01:49:35Z",
+ "count": 16,
  "articles": [
   {
    "id": "s06",
@@ -439,9 +439,209 @@
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: all reference hosts stay (d77e0f4)"
+  },
+  {
+   "id": "s27",
+   "slug": "evoras-2027-budget-is-rejected-as-the-city",
+   "path": "/articles/evoras-2027-budget-is-rejected-as-the-city.html",
+   "headline": "Évora's 2027 budget is rejected as the city marks 40 years of World Heritage",
+   "standfirst": "In the last week of November, Évora council's plans and budget for 2027 were rejected, days after the city celebrated four decades on the World Heritage list.",
+   "body": "Évora council reported on 30 November that its plans and budget for 2027 had been rejected. In the same week the city marked 40 years as a UNESCO World Heritage site, with an international meeting at the Teatro Garcia de Resende on 26 November. The two are reported side by side; no link between them is claimed. The council's own notices are the source for both.",
+   "region": "Alentejo",
+   "town": "evora",
+   "latest_source_date": "2026-11-30",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes, titles or images: facts only from www.cm-evora.pt.",
+   "credit": null,
+   "references": [
+    {
+     "name": "Câmara Municipal de Évora",
+     "url": "https://www.cm-evora.pt/opcoes-do-plano-e-orcamento-2027-para-evora-rejeitadas/",
+     "published": "2026-11-30",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    },
+    {
+     "name": "Câmara Municipal de Évora",
+     "url": "https://www.cm-evora.pt/evora-celebra-40-anos-de-patrimonio-mundial-com-encontro-internacional-no-teatro-garcia-de-resende/",
+     "published": "2026-11-26",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    }
+   ],
+   "connects": "the same council, the same week: a budget vote and an anniversary",
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
+  },
+  {
+   "id": "s28",
+   "slug": "university-of-lisbon-climbs-into-europes-top-25",
+   "path": "/articles/university-of-lisbon-climbs-into-europes-top-25.html",
+   "headline": "University of Lisbon climbs into Europe's top 25 for spinout value",
+   "standfirst": "The University of Lisbon says it has risen eight places in a European ranking of universities that create value through spinout companies.",
+   "body": "The University of Lisbon reported on 20 November that it has climbed eight places and entered the European top 25 of universities that create the most value through spinouts, the companies founded on its research. It follows the university's own report, on 25 November, that it is the country's most entrepreneurial university for the second year running (story s18). Source: www.ulisboa.pt.",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "latest_source_date": "2026-11-20",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes.",
+   "credit": "Source: www.ulisboa.pt",
+   "references": [
+    {
+     "name": "Universidade de Lisboa",
+     "url": "https://www.ulisboa.pt/noticia/ulisboa-sobe-oito-lugares-e-entra-no-top-25-europeu-das-universidades-que-mais-valor-criam",
+     "published": "2026-11-20",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B+ (stays, cl-6.rights d77e0f4; journalistic use, credited)",
+     "use": "credited",
+     "what_it_says": "The University of Lisbon rose eight places and entered the European top 25 of universities creating value through spinouts"
+    }
+   ],
+   "connects": "s18: the same university, the same theme of academic start-ups",
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
+  },
+  {
+   "id": "s29",
+   "slug": "braga-gives-a-week-to-soil-and-opens",
+   "path": "/articles/braga-gives-a-week-to-soil-and-opens.html",
+   "headline": "Braga gives a week to soil, and opens its Christmas season",
+   "standfirst": "Braga council has a Soil Week from 2 to 5 December, and its Christmas programme began on 1 December.",
+   "body": "Braga council announced on 25 November a Soil Week from 2 to 5 December, and on 27 November that its Christmas programme, 'Braga é Natal', would begin on 1 December, alongside a call to shop locally over the season. It follows the council's micro-forest and the national recognition of its teaching farm (story s24).",
+   "region": "Norte",
+   "town": "braga",
+   "latest_source_date": "2026-11-27",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes, titles or images: facts only from www.cm-braga.pt.",
+   "credit": null,
+   "references": [
+    {
+     "name": "Câmara Municipal de Braga",
+     "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23669",
+     "published": "2026-11-25",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    },
+    {
+     "name": "Câmara Municipal de Braga",
+     "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23684",
+     "published": "2026-11-27",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    },
+    {
+     "name": "Câmara Municipal de Braga",
+     "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23686",
+     "published": "2026-11-27",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    }
+   ],
+   "connects": "s24: Braga council on soil, forest and environmental education",
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
+  },
+  {
+   "id": "s30",
+   "slug": "coimbra-polytechnic-hosts-brazilian-universities-and-plants-trees",
+   "path": "/articles/coimbra-polytechnic-hosts-brazilian-universities-and-plants-trees.html",
+   "headline": "Coimbra Polytechnic hosts Brazilian universities, and plants trees for UNIgreen Day",
+   "standfirst": "The Polytechnic University of Coimbra received representatives of Brazilian higher education institutions and marked UNIgreen Day with tree planting.",
+   "body": "The Polytechnic University of Coimbra (UPCoimbra) reported on 27 November that it received representatives of Brazilian higher education institutions under the PROGIES 2026 programme, and on 29 November that it marked UNIgreen Day with tree planting. Both continue threads from earlier this month: its work with Brazil (story s10) and its students' prizes at UNIgreen (story s26).",
+   "region": "Centro",
+   "town": "coimbra",
+   "latest_source_date": "2026-11-29",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes, titles or images: facts only from www.ipc.pt.",
+   "credit": null,
+   "references": [
+    {
+     "name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/upcoimbra-recebe-gestores-de-instituicoes-de-ensino-superior-brasileiras-no-ambito-do-progies-2026/",
+     "published": "2026-11-27",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    },
+    {
+     "name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/upcoimbra-assinala-o-unigreen-day-com-acao-de-arborizacao/",
+     "published": "2026-11-29",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    }
+   ],
+   "connects": "s10 (Brazil) and s26 (UNIgreen): the same polytechnic, two running threads",
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
+  },
+  {
+   "id": "s31",
+   "slug": "lisbon-and-tagus-valley-climate-in-tomar-a",
+   "path": "/articles/lisbon-and-tagus-valley-climate-in-tomar-a.html",
+   "headline": "Lisbon and Tagus Valley: climate in Tomar, a regional plan in Sintra, music funding open",
+   "standfirst": "The region's coordination body met on climate change in Tomar, hosted its regional plan committee in Sintra, and opened a music funding call.",
+   "body": "CCDR LVT, the Lisbon and Tagus Valley regional body, reported on 26 November that Sintra hosted the third meeting of the advisory committee for the regional land-use plan (PROT LOVT); on 30 November that it held an internal meeting in Tomar focused on climate change and the region's future; and on 1 December that applications for its LVT +Música call are open until 31 December.",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "latest_source_date": "2026-12-01",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes, titles or images: facts only from www.ccdr-lvt.pt.",
+   "credit": null,
+   "references": [
+    {
+     "name": "CCDR LVT",
+     "url": "https://www.ccdr-lvt.pt/2026/11/sintra-acolhe-a-3-a-reuniao-da-comissao-consultiva-do-prot-lovt/",
+     "published": "2026-11-26",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    },
+    {
+     "name": "CCDR LVT",
+     "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-promove-encontro-interno-em-tomar-com-foco-nas-alteracoes-climaticas-e-no-futuro-da-regiao/",
+     "published": "2026-11-30",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    },
+    {
+     "name": "CCDR LVT",
+     "url": "https://www.ccdr-lvt.pt/2026/12/lvt-musica-candidaturas-abertas-ate-31-de-dezembro/",
+     "published": "2026-12-01",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec, cl-6.decisions 0a24835)",
+     "use": "facts_only"
+    }
+   ],
+   "connects": "s25: the same regional body, from waste and food to climate and planning",
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
   }
  ],
- "status": "RELEASED: all 11. Dinis on 3 Dec: \"yes, facts in our own words with a link are fine\" for hosts out under cl-6.rights d77e0f4. From those hosts we use facts restated in our own words with a link only: no copied text, titles, quotes or images.",
+ "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
  "held_since": "2026-12-03T01:33:56Z",
  "rights_ruling": "cl-6.rights d77e0f4"
 }
