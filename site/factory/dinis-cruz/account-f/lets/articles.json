@@ -991,7 +991,8 @@
      "note": "dados.gov.pt (Portugal open data portal), publisher Arquivo.pt",
      "via": "dados.gov.pt",
      "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)",
+     "rights_note": "Licence: CC BY (as stated by Arquivo.pt; deed link). Covers Arquivo.pt’s own metadata and statistics only. Archived pages belong to their original owners and are not reproduced here."
     },
     {
      "name": "PrompTugal.news reader record",
