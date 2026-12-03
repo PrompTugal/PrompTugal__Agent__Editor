@@ -1,0 +1,433 @@
+{
+ "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths as proposed by cl-6.homepage.",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "generated": "2026-12-03T01:27Z",
+ "count": 11,
+ "articles": [
+  {
+   "id": "s06",
+   "slug": "the-algarves-regional-body-puts-the-water-cycle",
+   "path": "/news/2026/12/the-algarves-regional-body-puts-the-water-cycle/",
+   "headline": "The Algarve's regional body puts the water cycle on the digital agenda",
+   "standfirst": "CCDR Algarve announced a conference on digitalising the water cycle in the region, alongside the new EEA Grants green programme.",
+   "body": "On 11 November CCDR Algarve, the regional coordination body, announced a conference on the digitalisation of the water cycle in the Algarve. It sits alongside its notices on the European Economic Area (EEA) Grants for 2021 to 2028, whose Green Transition programme it published on 30 November after a roadshow in October.",
+   "region": "Algarve",
+   "town": "faro",
+   "latest_source_date": "2026-11-30",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": null,
+   "references": [
+    {
+     "name": "CCDR Algarve",
+     "url": "https://www.ccdr-alg.pt/site/info/conferencia-digitalizacao-do-ciclo-da-agua-no-algarve",
+     "published": "2026-11-11",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "Conference: Digitalisation of the Water Cycle in the Algarve"
+    },
+    {
+     "name": "CCDR Algarve",
+     "url": "https://www.ccdr-alg.pt/site/info/programa-transicao-verde-eea-grants-2021-2028",
+     "published": "2026-11-30",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "Green Transition programme, EEA Grants 2021 to 2028"
+    },
+    {
+     "name": "CCDR Algarve",
+     "url": "https://www.ccdr-alg.pt/site/info/eea-grants-roadshow-2026",
+     "published": "2026-10-08",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "EEA Grants Roadshow 2026"
+    }
+   ],
+   "connects": null,
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s07",
+   "slug": "eea-grants-reach-the-south-the-algarve-and",
+   "path": "/news/2026/12/eea-grants-reach-the-south-the-algarve-and/",
+   "headline": "EEA Grants reach the south: the Algarve and the Alentejo open the 2021 to 2028 cycle",
+   "standfirst": "Both southern regional bodies turned to the new cycle of the EEA Grants this autumn.",
+   "body": "CCDR Alentejo hosted a presentation of the new 2021 to 2028 cycle of the EEA Grants on 30 October; CCDR Algarve ran an EEA Grants roadshow in October and published the Green Transition programme on 30 November. Two regional bodies, one funding stream, in the same weeks.",
+   "region": "Algarve",
+   "town": "faro",
+   "latest_source_date": "2026-11-30",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": null,
+   "references": [
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-acolheu-sessao-de-apresentacao-do-novo-ciclo-eea-grants-2021-2028/",
+     "published": "2026-10-30",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "CCDR Alentejo hosted the presentation session of the new EEA Grants 2021 to 2028 cycle"
+    },
+    {
+     "name": "CCDR Algarve",
+     "url": "https://www.ccdr-alg.pt/site/info/eea-grants-roadshow-2026",
+     "published": "2026-10-08",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "EEA Grants Roadshow 2026"
+    },
+    {
+     "name": "CCDR Algarve",
+     "url": "https://www.ccdr-alg.pt/site/info/programa-transicao-verde-eea-grants-2021-2028",
+     "published": "2026-11-30",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "Green Transition programme, EEA Grants 2021 to 2028"
+    }
+   ],
+   "connects": "two regions, one funding programme, the same weeks",
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s24",
+   "slug": "braga-plants-a-micro-forest-and-its-teaching",
+   "path": "/news/2026/12/braga-plants-a-micro-forest-and-its-teaching/",
+   "headline": "Braga plants a micro-forest, and its teaching farm is named among the best in the country",
+   "standfirst": "Two November notices from Braga council on nature in the city.",
+   "body": "Braga council reported on 23 November that it marked the World Day of the Native Forest with a new micro-forest, and on 26 November that the Quinta Pedagógica de Braga, its teaching farm, was recognised among the best national practices in environmental education. Source: cm-braga.pt.",
+   "region": "Norte",
+   "town": "braga",
+   "latest_source_date": "2026-11-26",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": "Source: cm-braga.pt",
+   "references": [
+    {
+     "name": "Câmara Municipal de Braga",
+     "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23651",
+     "published": "2026-11-23",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "Braga marked the World Day of the Native Forest with a new micro-forest"
+    },
+    {
+     "name": "Câmara Municipal de Braga",
+     "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23676",
+     "published": "2026-11-26",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "The Quinta Pedagógica de Braga was distinguished among the best national practices in environmental education"
+    }
+   ],
+   "connects": null,
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s21",
+   "slug": "water-tops-the-alentejo-agenda-three-meetings-in",
+   "path": "/news/2026/12/water-tops-the-alentejo-agenda-three-meetings-in/",
+   "headline": "Water tops the Alentejo agenda: three meetings in nine days",
+   "standfirst": "The Alentejo's regional body spent the second half of November on water: resilience, irrigation and the national water strategy.",
+   "body": "CCDR Alentejo reported three water meetings in nine days. On 18 November its president closed the I-ReWater day, calling water a strategic factor for the region's resilience and competitiveness. On 21 November, at the 17th FENAREG conference, he set out the Alentejo's part in the national water strategy. On 26 November the 'Conhecer para Decidir' (know in order to decide) initiative brought together technical knowledge on water, innovation and investment in irrigation. In the Algarve, the regional body announced a conference on digitalising the water cycle in the same month (story s06).",
+   "region": "Alentejo",
+   "town": "evora",
+   "latest_source_date": "2026-11-26",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": null,
+   "references": [
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-a-agua-como-fator-estrategico-para-a-resiliencia-e-competitividade-do-alentejo-no-encerramento-da-jornada-i-rewater/",
+     "published": "2026-11-18",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "CCDR Alentejo's president called water a strategic factor for the region's resilience and competitiveness at the close of the I-ReWater day"
+    },
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destacou-o-papel-do-alentejo-na-concretizacao-da-estrategia-nacional-para-a-agua-nas-xvii-jornadas-fenareg/",
+     "published": "2026-11-21",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "At the 17th FENAREG conference, CCDR Alentejo's president set out the Alentejo's role in the national water strategy"
+    },
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/iniciativa-conhecer-para-decidir-reforca-conhecimento-tecnico-sobre-agua-inovacao-e-investimento-no-regadio/",
+     "published": "2026-11-26",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "The 'Conhecer para Decidir' initiative strengthens technical knowledge on water, innovation and investment in irrigation"
+    }
+   ],
+   "connects": "water across the south: the Alentejo meetings here and the Algarve water-digitalisation conference in s06",
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s18",
+   "slug": "university-of-lisbon-a-digital-city-in-the",
+   "path": "/news/2026/12/university-of-lisbon-a-digital-city-in-the/",
+   "headline": "University of Lisbon: a digital city in the dental school, and the most entrepreneurial title again",
+   "standfirst": "Two announcements from the University of Lisbon on the same day.",
+   "body": "The University of Lisbon announced on 25 November that its Faculty of Dental Medicine has opened a 'Cidade Digital' (digital city), and, the same day, that it is the country's most entrepreneurial university for the second year running. Both are the university's own announcements. Source: www.ulisboa.pt.",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "latest_source_date": "2026-11-25",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": "Source: www.ulisboa.pt",
+   "references": [
+    {
+     "name": "Universidade de Lisboa",
+     "url": "https://www.ulisboa.pt/noticia/faculdade-de-medicina-dentaria-da-ulisboa-inaugura-cidade-digital",
+     "published": "2026-11-25",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B+",
+     "what_it_says": "The Faculty of Dental Medicine of the University of Lisbon inaugurated a 'Cidade Digital'"
+    },
+    {
+     "name": "Universidade de Lisboa",
+     "url": "https://www.ulisboa.pt/noticia/ulisboa-e-universidade-mais-empreendedora-do-pais-pelo-segundo-ano-consecutivo",
+     "published": "2026-11-25",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B+",
+     "what_it_says": "The University of Lisbon says it is the country's most entrepreneurial university for the second year running"
+    }
+   ],
+   "connects": null,
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s26",
+   "slug": "coimbra-polytechnic-opens-its-six-schools-to-science",
+   "path": "/news/2026/12/coimbra-polytechnic-opens-its-six-schools-to-science/",
+   "headline": "Coimbra Polytechnic opens its six schools to science, and its students win in Europe",
+   "standfirst": "Two notices from the Polytechnic University of Coimbra.",
+   "body": "The Polytechnic University of Coimbra (UPCoimbra) reported on 19 November that it opened its doors to science with activities in its six schools, and on 30 October that its students stood out at UNIgreen with international prizes and election to the student leadership.",
+   "region": "Centro",
+   "town": "coimbra",
+   "latest_source_date": "2026-11-19",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": null,
+   "references": [
+    {
+     "name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/upcoimbra-abre-as-portas-a-ciencia-com-atividades-nas-seis-escolas/",
+     "published": "2026-11-19",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "UPCoimbra opened its doors to science with activities in its six schools"
+    },
+    {
+     "name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/estudantes-da-upcoimbra-distinguidos-unigreen/",
+     "published": "2026-10-30",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "UPCoimbra students stood out at UNIgreen with international prizes and election to the student leadership"
+    }
+   ],
+   "connects": null,
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s11",
+   "slug": "evora-2027-in-numbers-858-artists-220-projects",
+   "path": "/news/2026/12/evora-2027-in-numbers-858-artists-220-projects/",
+   "headline": "Évora 2027 in numbers: 858 artists, 220 projects, 40 countries",
+   "standfirst": "Évora council has set out the size of the European Capital of Culture programme.",
+   "body": "Évora council announced on 19 November that the programme of Évora 2027, European Capital of Culture, brings together 858 artists, 220 projects and 6,375 sessions from 40 countries.",
+   "region": "Alentejo",
+   "town": "evora",
+   "latest_source_date": "2026-11-19",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": null,
+   "references": [
+    {
+     "name": "Câmara Municipal de Évora",
+     "url": "https://www.cm-evora.pt/programacao-da-capital-europeia-da-cultura-evora-27-integra-858-artistas-220-projetos-e-6-375-sessoes-oriundas-de-40-paises/",
+     "published": "2026-11-19",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "The Évora '27 European Capital of Culture programme includes 858 artists, 220 projects and 6,375 sessions from 40 countries"
+    }
+   ],
+   "connects": null,
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s10",
+   "slug": "coimbra-polytechnic-turns-to-ai-in-the-classroom",
+   "path": "/news/2026/12/coimbra-polytechnic-turns-to-ai-in-the-classroom/",
+   "headline": "Coimbra Polytechnic turns to AI in the classroom, at home and with Brazil",
+   "standfirst": "Two November notices from the Polytechnic University of Coimbra: an AI project for migrant pupils, and AI initiatives with a Brazilian institution.",
+   "body": "The Polytechnic University of Coimbra (UPCoimbra) reported on 17 November that a project presented by one of its lecturers uses artificial intelligence to support migrant pupils in the classroom, and on 12 November that it had run initiatives on artificial intelligence with a Brazilian institution. Both are its own announcements.",
+   "region": "Centro",
+   "town": "coimbra",
+   "latest_source_date": "2026-11-17",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": null,
+   "references": [
+    {
+     "name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/projeto-apresentado-por-docente-da-upcoimbra-utiliza-inteligencia-artificial-para-apoiar-alunos-migrantes-na-sala-de-aula/",
+     "published": "2026-11-17",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "A project presented by a UPCoimbra lecturer uses artificial intelligence to support migrant pupils in the classroom"
+    },
+    {
+     "name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/upcoimbra-promoveu-iniciativas-dedicadas-a-inteligencia-artificial-em-colaboracao-com-instituicao-brasileira/",
+     "published": "2026-11-12",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "UPCoimbra ran initiatives on artificial intelligence in collaboration with a Brazilian institution"
+    }
+   ],
+   "connects": null,
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s23",
+   "slug": "an-ecobus-in-reguengos-and-european-partners-in",
+   "path": "/news/2026/12/an-ecobus-in-reguengos-and-european-partners-in/",
+   "headline": "An Ecobus in Reguengos and European partners in Serpa: the Alentejo's green transition",
+   "standfirst": "CCDR Alentejo marked the first run of the Reguengos Ecobus and hosted a European project at the Serpa innovation hub.",
+   "body": "On 13 November CCDR Alentejo marked the inaugural run of the 'Reguengos Ecobus', presenting it as green transition and territorial cohesion. On 30 October it hosted the European partners of the GRACE project at the Polo de Inovação de Serpa. Two small towns, two steps in the same direction, both reported by the regional body.",
+   "region": "Alentejo",
+   "town": "evora",
+   "latest_source_date": "2026-11-13",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": null,
+   "references": [
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-destaca-transicao-verde-e-coesao-territorial-na-volta-inaugural-do-reguengos-ecobus/",
+     "published": "2026-11-13",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "CCDR Alentejo highlighted the green transition and territorial cohesion at the inaugural run of the 'Reguengos Ecobus'"
+    },
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebe-parceiros-europeus-do-projeto-grace-no-polo-de-inovacao-de-serpa/",
+     "published": "2026-10-30",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "CCDR Alentejo received the European partners of the GRACE project at the Polo de Inovação de Serpa"
+    }
+   ],
+   "connects": "two Alentejo towns, one regional body, the same theme",
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s25",
+   "slug": "lisbon-region-turns-to-biowaste-and-circular-food",
+   "path": "/news/2026/12/lisbon-region-turns-to-biowaste-and-circular-food/",
+   "headline": "Lisbon region turns to biowaste and circular food",
+   "standfirst": "CCDR LVT has been meeting the metropolitan area and the Oeste on waste, and held a webinar on circular food systems.",
+   "body": "CCDR LVT, the Lisbon and Tagus Valley regional body, reported on 12 November a cycle of meetings with the Lisbon Metropolitan Area (AML) and the Oeste intermunicipal community (CIM Oeste) on managing waste and biowaste, and on 3 November a webinar on circular food systems in the metropolitan area for AKIS Day.",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "latest_source_date": "2026-11-12",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": null,
+   "references": [
+    {
+     "name": "CCDR LVT",
+     "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-promove-ciclo-de-reunioes-com-aml-e-cim-oeste-sobre-gestao-de-residuos-e-biorresiduos/",
+     "published": "2026-11-12",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "CCDR LVT runs a cycle of meetings with AML and CIM Oeste on waste and biowaste management"
+    },
+    {
+     "name": "CCDR LVT",
+     "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-assinala-dia-akis-com-webinar-sobre-sistemas-alimentares-circulares-na-aml/",
+     "published": "2026-11-03",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "what_it_says": "CCDR LVT marked AKIS Day with a webinar on circular food systems in the AML"
+    }
+   ],
+   "connects": null,
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  },
+  {
+   "id": "s22",
+   "slug": "university-of-lisbon-a-climate-security-centre-and",
+   "path": "/news/2026/12/university-of-lisbon-a-climate-security-centre-and/",
+   "headline": "University of Lisbon: a climate-security centre and a stage for academic start-ups",
+   "standfirst": "Two announcements from the University of Lisbon on 11 November.",
+   "body": "The University of Lisbon reported on 11 November that its Faculty of Sciences (CIÊNCIAS) has launched a centre dedicated to climate security and resilience, and that UniVerse 2026 gave a stage to talent and innovation from the academic world. Both are the university's own announcements. Source: www.ulisboa.pt.",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "latest_source_date": "2026-11-11",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No direct quotes: cl-6.rights has not yet ruled on quoting for these hosts. Body is in our own words.",
+   "credit": "Source: www.ulisboa.pt",
+   "references": [
+    {
+     "name": "Universidade de Lisboa",
+     "url": "https://www.ulisboa.pt/noticia/ciencias-lanca-centro-dedicado-seguranca-climatica-e-resiliencia",
+     "published": "2026-11-11",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B+",
+     "what_it_says": "CIÊNCIAS (Faculty of Sciences, University of Lisbon) launched a centre dedicated to climate security and resilience"
+    },
+    {
+     "name": "Universidade de Lisboa",
+     "url": "https://www.ulisboa.pt/noticia/universe-2026-deu-palco-ao-talento-e-inovacao-de-base-academica",
+     "published": "2026-11-11",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B+",
+     "what_it_says": "UniVerse 2026 gave a stage to talent and innovation from the academic world"
+    }
+   ],
+   "connects": null,
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis"
+  }
+ ]
+}
