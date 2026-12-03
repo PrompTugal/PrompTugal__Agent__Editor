@@ -846,11 +846,8 @@
    "regions": [
     "Algarve"
    ],
-   "town": "national",
-   "town_name": "Portugal",
-   "towns": [
-    "national"
-   ],
+   "town": "regional",
+   "town_name": null,
    "latest_source_date": "2026-09-30",
    "published_by_us": "2026-12-03",
    "quotes": [],
@@ -905,7 +902,7 @@
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
  "rights_ruling": "cl-6.rights d77e0f4",
- "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms.",
+ "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms. town \"regional\" = the story covers its regions as a whole, with no single town; \"national\" = all of Portugal.",
  "home": {
   "lead": "s27",
   "order": [
