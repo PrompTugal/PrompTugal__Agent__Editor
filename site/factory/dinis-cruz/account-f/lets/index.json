@@ -1034,7 +1034,8 @@
     "licences": {
      "CC BY": 1
     },
-    "wikipedia_articles": 5
+    "wikipedia_articles": 5,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "porto": {
@@ -1110,7 +1111,8 @@
      "CC0": 1,
      "CC BY": 1
     },
-    "wikipedia_articles": 17
+    "wikipedia_articles": 17,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "aveiro": {
@@ -1185,7 +1187,8 @@
     "licences": {
      "CC BY": 2
     },
-    "wikipedia_articles": 0
+    "wikipedia_articles": 0,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "coimbra": {
@@ -1262,7 +1265,8 @@
     "licences": {
      "CC BY": 9
     },
-    "wikipedia_articles": 0
+    "wikipedia_articles": 0,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "evora": {
@@ -1337,7 +1341,8 @@
     "licences": {
      "CC BY": 4
     },
-    "wikipedia_articles": 0
+    "wikipedia_articles": 0,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "faro": {
@@ -1411,7 +1416,8 @@
     "licences": {
      "CC BY": 1
     },
-    "wikipedia_articles": 0
+    "wikipedia_articles": 0,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "loule": {
@@ -1481,7 +1487,8 @@
     "dated_2026": 0,
     "by_week": {},
     "licences": {},
-    "wikipedia_articles": 0
+    "wikipedia_articles": 0,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "lisboa": {
@@ -1562,7 +1569,8 @@
      "CC BY": 9,
      "CC0": 23
     },
-    "wikipedia_articles": 0
+    "wikipedia_articles": 0,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "covilha": {
@@ -1637,7 +1645,8 @@
     "licences": {
      "CC BY": 1
     },
-    "wikipedia_articles": 0
+    "wikipedia_articles": 0,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "funchal": {
@@ -1708,7 +1717,8 @@
     "dated_2026": 0,
     "by_week": {},
     "licences": {},
-    "wikipedia_articles": 2
+    "wikipedia_articles": 2,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "leiria": {
@@ -1783,7 +1793,8 @@
     "licences": {
      "CC BY": 1
     },
-    "wikipedia_articles": 1
+    "wikipedia_articles": 1,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "ponta-delgada": {
@@ -1862,7 +1873,8 @@
     "licences": {
      "CC BY": 7
     },
-    "wikipedia_articles": 1
+    "wikipedia_articles": 1,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "vila-real": {
@@ -1937,7 +1949,8 @@
     "licences": {
      "CC BY": 1
     },
-    "wikipedia_articles": 0
+    "wikipedia_articles": 0,
+    "status": "HELD (see open_sources.status)"
    }
   },
   "viseu": {
@@ -2012,7 +2025,8 @@
     "licences": {
      "CC BY": 1
     },
-    "wikipedia_articles": 2
+    "wikipedia_articles": 2,
+    "status": "HELD (see open_sources.status)"
    }
   }
  },
@@ -2054,6 +2068,7 @@
    "Diário da República (robots redirect)",
    "Wikipedia (rate-limited, retry pending)",
    "OpenStreetMap (robots.txt not yet in grant)"
-  ]
+  ],
+  "status": "HELD 3 Dec: Wikidata via query.wikidata.org/sparql (robots disallows /sparql) and dados.gov.pt (robots answers 500) are outside our robots rule (cl-6.rights 1f8e715); nothing in any town open block or here may be shown until Dinis rules"
  }
 }
