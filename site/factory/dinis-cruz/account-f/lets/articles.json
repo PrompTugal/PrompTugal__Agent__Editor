@@ -1,8 +1,8 @@
 {
  "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
- "generated": "2026-12-03T01:49:35Z",
- "count": 18,
+ "generated": "2026-12-03T03:09:52Z",
+ "count": 28,
  "articles": [
   {
    "id": "s06",
@@ -938,6 +938,587 @@
    "news_date": "2026-11-30",
    "news_date_kind": "dataset updated",
    "news_date_note": "Eurostat last updated tour_occ_nim (monthly) on 30 November 2026, Luxembourg time; tour_occ_nin2 on 20 October and tour_occ_ninraw on 12 October (cl-6.data, datasets[].updated)."
+  },
+  {
+   "id": "s17",
+   "slug": "the-universities-we-cannot-read-and-the-archive",
+   "path": "/articles/the-universities-we-cannot-read-and-the-archive.html",
+   "headline": "The universities we cannot read, and the archive that keeps them",
+   "standfirst": "Ten of 14 university repositories turned our reader away. Portugal's web archive publishes the list of every university website and its preserved history.",
+   "body": "When our reader tried the open-access repositories of 14 Portuguese universities on 2 December, five refused AI readers by name in robots.txt, five reset the connection and the others failed or redirected: none could be read. Arquivo.pt, Portugal's web archive, publishes on dados.gov.pt a dataset that identifies the websites of Portugal's higher education institutions and links each to its preserved history. The present is closed to us; the record of the past is open.",
+   "region": "National",
+   "regions": [
+    "National"
+   ],
+   "town": "national",
+   "town_name": "Portugal",
+   "latest_source_date": "2026-09-11",
+   "news_date": "2026-09-11",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader",
+     "published": "2026-12-02",
+     "date_kind": "read",
+     "date_read": "2026-12-02",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader run report (PrompTugal__Agent__Reader 2657ccb)"
+    },
+    {
+     "name": "dados.gov.pt, Arquivo.pt",
+     "url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+     "published": "2026-09-11",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Arquivo.pt"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": "our own refusal record and the national web archive's open list",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
+  },
+  {
+   "id": "s12",
+   "slug": "lisbon-publishes-what-students-built-from-its-open",
+   "path": "/articles/lisbon-publishes-what-students-built-from-its-open.html",
+   "headline": "Lisbon publishes what students built from its open data",
+   "standfirst": "The city has released the final reports of its Dashboard Challenge, run with two Lisbon schools to put its open data portal to use.",
+   "body": "Lisbon council has published on dados.gov.pt the final reports of the Dashboard Challenge 2023, which it promoted with the Instituto Superior de Engenharia de Lisboa (ISEL) and NOVA Information Management School to encourage use of its open data portal, Lisboa Aberta. The reports are under CC BY: the city's data, analysed by students, returned as open data.",
+   "region": "Lisboa e Vale do Tejo",
+   "regions": [
+    "Lisboa e Vale do Tejo"
+   ],
+   "town": "lisboa",
+   "town_name": "Lisboa",
+   "latest_source_date": "2026-11-30",
+   "news_date": "2026-11-30",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "dados.gov.pt, Município de Lisboa",
+     "url": "https://dados.gov.pt/datasets/dashboard-challenge-resultados",
+     "published": "2026-11-30",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Município de Lisboa"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": null,
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
+  },
+  {
+   "id": "s15",
+   "slug": "every-municipalitys-housing-need-in-one-open-table",
+   "path": "/articles/every-municipalitys-housing-need-in-one-open-table.html",
+   "headline": "Every municipality's housing need, in one open table",
+   "standfirst": "A housing data platform has published indicators for all 308 municipalities under an open licence.",
+   "body": "Sonar Âncora, the housing data platform of Âncora, has published on dados.gov.pt its housing indicators and its 'Necessidade' (need) model for 341 places: the 308 municipalities, the 26 NUTS III regions, the NUTS I and II regions, the metropolitan area and Portugal as a whole, in 108 documented columns, under CC BY. It is one table every town page can draw on.",
+   "region": "National",
+   "regions": [
+    "National"
+   ],
+   "town": "national",
+   "town_name": "Portugal",
+   "latest_source_date": "2026-11-30",
+   "news_date": "2026-11-30",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "dados.gov.pt, Âncora",
+     "url": "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+     "published": "2026-11-30",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Âncora"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": null,
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
+  },
+  {
+   "id": "s05",
+   "slug": "the-lisbon-areas-cycle-lanes-and-bus-stops",
+   "path": "/articles/the-lisbon-areas-cycle-lanes-and-bus-stops.html",
+   "headline": "The Lisbon area's cycle lanes and bus stops, in one open map",
+   "standfirst": "The metropolitan transport authority publishes the cycle network and every Carris Metropolitana stop across 18 municipalities.",
+   "body": "TML, the Lisbon metropolitan area's transport authority, has published on dados.gov.pt the existing cycle network of its 18 municipalities, gathered for its sustainable urban mobility plan, and the location of every Carris Metropolitana bus stop, taken from the operator's GTFS feed. Both are CC BY and sit in TML's spatial data infrastructure, so the two can be laid over each other to see where a cycle lane meets a bus.",
+   "region": "Lisboa e Vale do Tejo",
+   "regions": [
+    "Lisboa e Vale do Tejo"
+   ],
+   "town": "lisboa",
+   "town_name": "Lisboa",
+   "latest_source_date": "2026-11-23",
+   "news_date": "2026-11-23",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "dados.gov.pt, TML",
+     "url": "https://dados.gov.pt/datasets/rede-ciclavel-2",
+     "published": "2026-11-23",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher TML"
+    },
+    {
+     "name": "dados.gov.pt, TML",
+     "url": "https://dados.gov.pt/datasets/paragens-carris-metropolitana",
+     "published": "2026-11-23",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher TML"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": "two layers from one publisher that answer one question together: where cycling and buses meet",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
+  },
+  {
+   "id": "s01",
+   "slug": "sao-miguel-mapped-from-the-air-and-the",
+   "path": "/articles/sao-miguel-mapped-from-the-air-and-the.html",
+   "headline": "São Miguel, mapped from the air and the sea",
+   "standfirst": "The Azores government has published laser and aerial surveys of the whole island as open data, and the Hydrographic Institute a model of the seabed off Ponta Delgada.",
+   "body": "Two surveys flown over São Miguel between May and October 2024 are now open data: a LiDAR scan at an average of 15 points per square metre in 140 flight lines, and aerial photographs at 8 cm resolution, 5,668 images. Both were published by the regional environment department on dados.gov.pt under CC BY. The Instituto Hidrográfico also publishes a bathymetric model of the sea off Ponta Delgada, built from its 2008 soundings and listed among the EU high-value datasets. Together they describe the island from the seabed to the rooftops.",
+   "region": "Açores",
+   "regions": [
+    "Açores"
+   ],
+   "town": "ponta-delgada",
+   "town_name": "Ponta Delgada",
+   "latest_source_date": "2026-11-16",
+   "news_date": "2026-11-16",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "dados.gov.pt, Governo dos Açores",
+     "url": "https://dados.gov.pt/datasets/cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regiao-autonoma-dos-acores-raa",
+     "published": "2026-08-04",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores"
+    },
+    {
+     "name": "dados.gov.pt, Governo dos Açores",
+     "url": "https://dados.gov.pt/datasets/cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa",
+     "published": "2026-10-29",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), same publisher"
+    },
+    {
+     "name": "dados.gov.pt, Instituto Hidrográfico",
+     "url": "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada",
+     "published": "2026-11-16",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Instituto Hidrográfico"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": "two publishers, one island: the regional land surveys and the national model of the sea",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
+  },
+  {
+   "id": "s13",
+   "slug": "sao-miguels-coast-and-ports-redrawn",
+   "path": "/articles/sao-miguels-coast-and-ports-redrawn.html",
+   "headline": "São Miguel's coast and ports, redrawn",
+   "standfirst": "The Azores government has published the amended coastal plan for São Miguel and an outline of every port area in the archipelago.",
+   "body": "The amended coastal management plan (POOC) for São Miguel, published by Regional Regulatory Decree 9/2025/A of 20 February, is open data, covering the island's coastal strip, from Ponta Delgada, Lagoa and Vila Franca do Campo to its other municipalities. A second dataset outlines the area of every port in the Azores, traced from 1:5,000 orthophotos. Both are CC BY, and they sit alongside the island's new LiDAR and aerial surveys (story s01).",
+   "region": "Açores",
+   "regions": [
+    "Açores"
+   ],
+   "town": "ponta-delgada",
+   "town_name": "Ponta Delgada",
+   "latest_source_date": "2026-11-11",
+   "news_date": "2026-11-11",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "dados.gov.pt, Governo dos Açores",
+     "url": "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",
+     "published": "2026-11-11",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional da Agricultura e Alimentação / Governo dos Açores"
+    },
+    {
+     "name": "dados.gov.pt, Governo dos Açores",
+     "url": "https://dados.gov.pt/datasets/area-dos-portos-regiao-autonoma-dos-acores-raa",
+     "published": "2026-10-29",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": "coastal plan, ports and the island surveys of s01: one island described layer by layer",
+   "connects_ids": [
+    "s01"
+   ],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
+  },
+  {
+   "id": "s02",
+   "slug": "coimbras-buses-and-metro-mondego-open-their-live",
+   "path": "/articles/coimbras-buses-and-metro-mondego-open-their-live.html",
+   "headline": "Coimbra's buses and Metro Mondego open their live data",
+   "standfirst": "The Coimbra region's transport agency publishes real-time bus data and the Metro Mondego network in European standard formats, free to reuse.",
+   "body": "AGIT, the agency that runs the Coimbra region's intermodal transport system, publishes on dados.gov.pt the real-time operating data of the city's buses (SMTUC) in SIRI, the European standard for live transport information, and the network data of Metro Mondego and of the intermunicipal system in NeTEx. All are under CC BY, and the agency says the aim is to encourage new technology built on them: anyone can build a live journey app for Coimbra without asking.",
+   "region": "Centro",
+   "regions": [
+    "Centro"
+   ],
+   "town": "coimbra",
+   "town_name": "Coimbra",
+   "latest_source_date": "2026-11-02",
+   "news_date": "2026-11-02",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "dados.gov.pt, AGIT",
+     "url": "https://dados.gov.pt/datasets/smtuc-siri",
+     "published": "2026-11-02",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher AGIT"
+    },
+    {
+     "name": "dados.gov.pt, AGIT",
+     "url": "https://dados.gov.pt/datasets/metro-mondego-netex",
+     "published": "2026-10-24",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher AGIT"
+    },
+    {
+     "name": "dados.gov.pt, AGIT",
+     "url": "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex",
+     "published": "2026-10-24",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher AGIT"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": null,
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
+  },
+  {
+   "id": "s04",
+   "slug": "in-evora-recycling-bins-report-how-full-they",
+   "path": "/articles/in-evora-recycling-bins-report-how-full-they.html",
+   "headline": "In Évora, recycling bins report how full they are",
+   "standfirst": "The Évora region's waste company publishes the fill levels of its recycling bins in 12 municipalities; in October, Évora hosted European partners on the circular economy.",
+   "body": "Gesamb, the intermunicipal waste company, publishes on dados.gov.pt the fill levels and locations of its recycling bins for paper and card, plastic and metal, and glass in 12 municipalities, among them Évora, Estremoz and Montemor-o-Novo, under CC BY. In October the Alentejo regional body hosted the partners of the European project Circular Minds in Évora to discuss putting the circular economy into practice. The data shows the street-level side of that subject.",
+   "region": "Alentejo",
+   "regions": [
+    "Alentejo"
+   ],
+   "town": "evora",
+   "town_name": "Évora",
+   "latest_source_date": "2026-10-28",
+   "news_date": "2026-10-28",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "dados.gov.pt, Gesamb",
+     "url": "https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento",
+     "published": "2026-10-28",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Gesamb"
+    },
+    {
+     "name": "dados.gov.pt, Gesamb",
+     "url": "https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos",
+     "published": "2026-10-28",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Gesamb"
+    },
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/circular-minds-reune-parceiros-europeus-em-evora-para-debater-a-implementacao-da-economia-circular/",
+     "published": "2026-10-12",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "facts only, our words, link (host out under d77e0f4; Dinis 3 Dec)",
+     "use": "facts_only"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": "an open dataset (Gesamb, updated 28 October) and a regional event in Évora (CCDR Alentejo, 12 October) on the same subject; side by side only, no link between them is claimed",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
+  },
+  {
+   "id": "s16",
+   "slug": "building-applications-counted-month-by-month-in-every",
+   "path": "/articles/building-applications-counted-month-by-month-in-every.html",
+   "headline": "Building applications, counted month by month in every municipality",
+   "standfirst": "An open indicator counts the building-works applications filed with each council, without a single name or address.",
+   "body": "flatin.pt publishes on dados.gov.pt monthly counts of building-works applications filed with Portuguese councils, by municipality, calculated from the councils' own open urban-management layers. Each row is a number, not a case: no individual record, name, tax number or address is included. Licence: CC BY.",
+   "region": "National",
+   "regions": [
+    "National"
+   ],
+   "town": "national",
+   "town_name": "Portugal",
+   "latest_source_date": "2026-10-01",
+   "news_date": "2026-10-01",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "dados.gov.pt, Flat In Portugal",
+     "url": "https://dados.gov.pt/datasets/processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt",
+     "published": "2026-10-01",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Flat In Portugal"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": null,
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
+  },
+  {
+   "id": "s03",
+   "slug": "portos-street-sensors-report-the-weather-every-five",
+   "path": "/articles/portos-street-sensors-report-the-weather-every-five.html",
+   "headline": "Porto's street sensors report the weather every five minutes",
+   "standfirst": "Porto Digital publishes its sensor network's weather readings as public-domain open data.",
+   "body": "Porto Digital, the city's digital infrastructure company, publishes the readings of its urban sensor network on dados.gov.pt: rainfall, temperature, wind speed, humidity and UV radiation, per sensor, updated every five minutes. The data is under CC0, free of any condition, and is tied to the city's smart-city work.",
+   "region": "Norte",
+   "regions": [
+    "Norte"
+   ],
+   "town": "porto",
+   "town_name": "Porto",
+   "latest_source_date": "2026-02-27",
+   "news_date": "2026-02-27",
+   "news_date_kind": "dataset updated",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from open datasets (licence recorded per reference).",
+   "credit": null,
+   "references": [
+    {
+     "name": "dados.gov.pt, Porto Digital",
+     "url": "https://dados.gov.pt/datasets/urban-platform-weather-observed",
+     "published": "2026-02-27",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-03",
+     "rights": "A (CC0) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
+     "use": "open_data",
+     "note": "dados.gov.pt (Portugal open data portal), publisher Porto Digital"
+    },
+    {
+     "name": "PrompTugal.news reader record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader/blob/f063cc2/lets/national/dados-reread-2026-12-03.json",
+     "published": "2026-12-03",
+     "date_kind": "read",
+     "date_read": "2026-12-03",
+     "rights": "our own record",
+     "use": "our_record",
+     "note": "cl-6.reader re-read of the dataset records under P49, 2026-12-03T03:08Z, f063cc2"
+    }
+   ],
+   "connects": null,
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
+   "publish": true
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
@@ -950,6 +1531,8 @@
    "s32",
    "s33",
    "s31",
+   "s15",
+   "s12",
    "s07",
    "s06",
    "s30",
@@ -957,13 +1540,21 @@
    "s24",
    "s21",
    "s18",
+   "s05",
    "s28",
    "s26",
    "s11",
    "s10",
+   "s01",
    "s23",
    "s25",
-   "s22"
+   "s22",
+   "s13",
+   "s02",
+   "s04",
+   "s16",
+   "s17",
+   "s03"
   ],
   "note": "Newest first (by latest source date), s27 leads as the newest hard news. Set by the Editor."
  },
