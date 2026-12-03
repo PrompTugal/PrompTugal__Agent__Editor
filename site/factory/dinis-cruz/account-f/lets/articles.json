@@ -971,14 +971,15 @@
      "note": "cl-6.reader run report (PrompTugal__Agent__Reader 2657ccb)"
     },
     {
-     "name": "dados.gov.pt, Arquivo.pt",
+     "name": "Arquivo.pt",
      "url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
      "published": "2026-09-11",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Arquivo.pt"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Arquivo.pt",
+     "via": "dados.gov.pt"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1020,14 +1021,15 @@
    "credit": null,
    "references": [
     {
-     "name": "dados.gov.pt, Município de Lisboa",
+     "name": "Município de Lisboa",
      "url": "https://dados.gov.pt/datasets/dashboard-challenge-resultados",
      "published": "2026-11-30",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Município de Lisboa"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Município de Lisboa",
+     "via": "dados.gov.pt"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1069,14 +1071,15 @@
    "credit": null,
    "references": [
     {
-     "name": "dados.gov.pt, Âncora",
+     "name": "Âncora",
      "url": "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
      "published": "2026-11-30",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Âncora"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Âncora",
+     "via": "dados.gov.pt"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1118,24 +1121,26 @@
    "credit": null,
    "references": [
     {
-     "name": "dados.gov.pt, TML",
+     "name": "TML",
      "url": "https://dados.gov.pt/datasets/rede-ciclavel-2",
      "published": "2026-11-23",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher TML"
+     "note": "dados.gov.pt (Portugal open data portal), publisher TML",
+     "via": "dados.gov.pt"
     },
     {
-     "name": "dados.gov.pt, TML",
+     "name": "TML",
      "url": "https://dados.gov.pt/datasets/paragens-carris-metropolitana",
      "published": "2026-11-23",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher TML"
+     "note": "dados.gov.pt (Portugal open data portal), publisher TML",
+     "via": "dados.gov.pt"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1177,34 +1182,37 @@
    "credit": null,
    "references": [
     {
-     "name": "dados.gov.pt, Governo dos Açores",
+     "name": "Governo dos Açores",
      "url": "https://dados.gov.pt/datasets/cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regiao-autonoma-dos-acores-raa",
      "published": "2026-08-04",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+     "via": "dados.gov.pt"
     },
     {
-     "name": "dados.gov.pt, Governo dos Açores",
+     "name": "Governo dos Açores",
      "url": "https://dados.gov.pt/datasets/cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa",
      "published": "2026-10-29",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), same publisher"
+     "note": "dados.gov.pt (Portugal open data portal), same publisher",
+     "via": "dados.gov.pt"
     },
     {
-     "name": "dados.gov.pt, Instituto Hidrográfico",
+     "name": "Instituto Hidrográfico",
      "url": "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada",
      "published": "2026-11-16",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Instituto Hidrográfico"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Instituto Hidrográfico",
+     "via": "dados.gov.pt"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1246,24 +1254,26 @@
    "credit": null,
    "references": [
     {
-     "name": "dados.gov.pt, Governo dos Açores",
+     "name": "Governo dos Açores",
      "url": "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",
      "published": "2026-11-11",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional da Agricultura e Alimentação / Governo dos Açores"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional da Agricultura e Alimentação / Governo dos Açores",
+     "via": "dados.gov.pt"
     },
     {
-     "name": "dados.gov.pt, Governo dos Açores",
+     "name": "Governo dos Açores",
      "url": "https://dados.gov.pt/datasets/area-dos-portos-regiao-autonoma-dos-acores-raa",
      "published": "2026-10-29",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+     "via": "dados.gov.pt"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1307,34 +1317,37 @@
    "credit": null,
    "references": [
     {
-     "name": "dados.gov.pt, AGIT",
+     "name": "AGIT",
      "url": "https://dados.gov.pt/datasets/smtuc-siri",
      "published": "2026-11-02",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher AGIT"
+     "note": "dados.gov.pt (Portugal open data portal), publisher AGIT",
+     "via": "dados.gov.pt"
     },
     {
-     "name": "dados.gov.pt, AGIT",
+     "name": "AGIT",
      "url": "https://dados.gov.pt/datasets/metro-mondego-netex",
      "published": "2026-10-24",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher AGIT"
+     "note": "dados.gov.pt (Portugal open data portal), publisher AGIT",
+     "via": "dados.gov.pt"
     },
     {
-     "name": "dados.gov.pt, AGIT",
+     "name": "AGIT",
      "url": "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex",
      "published": "2026-10-24",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher AGIT"
+     "note": "dados.gov.pt (Portugal open data portal), publisher AGIT",
+     "via": "dados.gov.pt"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1376,24 +1389,26 @@
    "credit": null,
    "references": [
     {
-     "name": "dados.gov.pt, Gesamb",
+     "name": "Gesamb",
      "url": "https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento",
      "published": "2026-10-28",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Gesamb"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Gesamb",
+     "via": "dados.gov.pt"
     },
     {
-     "name": "dados.gov.pt, Gesamb",
+     "name": "Gesamb",
      "url": "https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos",
      "published": "2026-10-28",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Gesamb"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Gesamb",
+     "via": "dados.gov.pt"
     },
     {
      "name": "CCDR Alentejo",
@@ -1444,14 +1459,15 @@
    "credit": null,
    "references": [
     {
-     "name": "dados.gov.pt, Flat In Portugal",
+     "name": "Flat In Portugal",
      "url": "https://dados.gov.pt/datasets/processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt",
      "published": "2026-10-01",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC BY) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Flat In Portugal"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Flat In Portugal",
+     "via": "dados.gov.pt"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1493,14 +1509,15 @@
    "credit": null,
    "references": [
     {
-     "name": "dados.gov.pt, Porto Digital",
+     "name": "Porto Digital",
      "url": "https://dados.gov.pt/datasets/urban-platform-weather-observed",
      "published": "2026-02-27",
      "date_kind": "dataset_modified",
      "date_read": "2026-12-03",
      "rights": "A (CC0) (licence re-read 2026-12-03, cl-6.reader f063cc2)",
      "use": "open_data",
-     "note": "dados.gov.pt (Portugal open data portal), publisher Porto Digital"
+     "note": "dados.gov.pt (Portugal open data portal), publisher Porto Digital",
+     "via": "dados.gov.pt"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1523,7 +1540,7 @@
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
  "rights_ruling": "cl-6.rights d77e0f4",
- "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms. town \"regional\" = the story covers its regions as a whole, with no single town; \"national\" = all of Portugal.",
+ "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms. town \"regional\" = the story covers its regions as a whole, with no single town; \"national\" = all of Portugal. via (optional): the portal a dataset was read through; name is the publisher.",
  "home": {
   "lead": "s27",
   "order": [
