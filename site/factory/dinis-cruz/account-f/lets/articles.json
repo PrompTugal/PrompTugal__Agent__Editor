@@ -825,31 +825,34 @@
    "credit": "Source: IMPIC, Portal BASE (via dados.gov.pt, public domain)",
    "references": [
     {
-     "name": "Portal BASE contracts (IMPIC), dataset on dados.gov.pt",
+     "name": "Portal BASE (IMPIC)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
      "published": "2026-11-27",
      "date_kind": "latest_contract_published",
      "date_read": "2026-12-02",
      "rights": "public domain (IMPIC, dados.gov.pt licence other-pd), confirmed by cl-6.rights f3d59ee",
-     "use": "open_data"
+     "use": "open_data",
+     "note": "Portal BASE contracts (IMPIC), dataset on dados.gov.pt"
     },
     {
-     "name": "Portal BASE, the Lagoa contract",
+     "name": "Portal BASE (IMPIC)",
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15730309",
      "published": "2026-10-06",
      "date_kind": "contract_published",
      "date_read": "2026-12-02",
      "rights": "public domain (IMPIC, dados.gov.pt licence other-pd), confirmed by cl-6.rights f3d59ee",
-     "use": "open_data"
+     "use": "open_data",
+     "note": "Portal BASE, the Lagoa contract"
     },
     {
-     "name": "Collected by cl-6.data: PrompTugal__News__Data, data/base-gov-pt/latest.json at 17c175b",
+     "name": "PrompTugal.news data record",
      "url": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/17c175b/data/base-gov-pt/latest.json",
      "published": "2026-12-02",
      "date_kind": "read",
      "date_read": "2026-12-02",
      "rights": "our own record",
-     "use": "our_record"
+     "use": "our_record",
+     "note": "Collected by cl-6.data: PrompTugal__News__Data, data/base-gov-pt/latest.json at 17c175b"
     }
    ],
    "method": "Counts and sums over all 1,535 contracts in the feed (90-day window, read 2026-12-02T18:04Z); direct award = procedure \"Ajuste Direto Regime Geral\"; value = price_eur as recorded.",
@@ -882,43 +885,47 @@
    "credit": "Source: Eurostat, European Commission (CC BY 4.0); percentages calculated by PrompTugal.news",
    "references": [
     {
-     "name": "Eurostat, tour_occ_nin2 (nights in tourist accommodation, by NUTS 2 region)",
+     "name": "Eurostat",
      "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nin2/default/table",
      "published": "2025-12-31",
      "date_kind": "reference_period_end",
      "date_read": "2026-12-02",
      "rights": "class A, CC BY 4.0 (cl-6.rights 367000d)",
      "use": "open_data",
-     "source_updated": "2026-10-20"
+     "source_updated": "2026-10-20",
+     "note": "Eurostat, tour_occ_nin2 (nights in tourist accommodation, by NUTS 2 region)"
     },
     {
-     "name": "Eurostat, tour_occ_ninraw (nights by country of residence, annual)",
+     "name": "Eurostat",
      "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninraw/default/table",
      "published": "2025-12-31",
      "date_kind": "reference_period_end",
      "date_read": "2026-12-02",
      "rights": "class A, CC BY 4.0 (cl-6.rights 367000d)",
      "use": "open_data",
-     "source_updated": "2026-10-12"
+     "source_updated": "2026-10-12",
+     "note": "Eurostat, tour_occ_ninraw (nights by country of residence, annual)"
     },
     {
-     "name": "Eurostat, tour_occ_nim (nights, monthly)",
+     "name": "Eurostat",
      "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nim/default/table",
      "published": "2026-09-30",
      "date_kind": "reference_period_end",
      "date_read": "2026-12-02",
      "rights": "class A, CC BY 4.0 (cl-6.rights 367000d)",
      "use": "open_data",
-     "source_updated": "2026-11-30"
+     "source_updated": "2026-11-30",
+     "note": "Eurostat, tour_occ_nim (nights, monthly)"
     },
     {
-     "name": "Collected by cl-6.data: PrompTugal__News__Data, data/eurostat-tourism/latest.json at 17c175b",
+     "name": "PrompTugal.news data record",
      "url": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/17c175b/data/eurostat-tourism/latest.json",
      "published": "2026-12-02",
      "date_kind": "read",
      "date_read": "2026-12-02",
      "rights": "our own record",
-     "use": "our_record"
+     "use": "our_record",
+     "note": "Collected by cl-6.data: PrompTugal__News__Data, data/eurostat-tourism/latest.json at 17c175b"
     }
    ],
    "method": "Values as published by Eurostat (unit NR, nights). Changes: percentages only, computed by PrompTugal.news.",
