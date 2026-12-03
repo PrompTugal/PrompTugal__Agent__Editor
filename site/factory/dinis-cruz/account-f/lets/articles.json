@@ -1105,7 +1105,8 @@
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
      "licence_id": "cc-by",
-     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "figures_from_record": "341 places and 108 columns are stated in the dataset record: “reúne os indicadores de habitação e o modelo Necessidade para 341 locais”; “São 108 colunas, descritas uma a uma no dicionário de dados” (cl-6.reader, read 2026-12-03T03:08Z)."
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1228,7 +1229,8 @@
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
      "licence_id": "cc-by",
-     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "figures_from_record": "140 flight lines are stated in the dataset record: “140 fiadas” (cl-6.reader, read 2026-12-03T03:08Z)."
     },
     {
      "name": "Governo dos Açores",
@@ -1243,7 +1245,8 @@
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
      "licence_id": "cc-by",
-     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "figures_from_record": "140 flight lines and 5,668 images are stated in the dataset record: “composta por 140 fiadas e 5668 imagens” (cl-6.reader, read 2026-12-03T03:08Z)."
     },
     {
      "name": "Instituto Hidrográfico",
