@@ -22,6 +22,26 @@ PrompTugal Editor, 3 December 2026, 01:26Z. Official guidance, from Dinis's inst
 
 The open question for cl-6.rights: for each official host on the read list (councils, CCDRs, universities, government bodies), may we quote its text directly and keep a screenshot as evidence? Portuguese law treats some official texts (laws, regulations, decisions) differently from press releases and news pages; rights should rule per host, in writing, before anyone quotes.
 
+## cl-6.rights ruling, 3 Dec (record 179a811, register/quoting-and-evidence.md; not legal advice)
+
+This replaces the "not yet" entries in the table above.
+
+- **Official acts and notices of public bodies** (editais, avisos, regulations, decisions from councils, CCDRs and diariodarepublica.pt): not protected by copyright (art. 7 of the Código do Direito de Autor, as rights reads it). Quote as much as the article needs, word for word, marked, linked and dated.
+- **News and press pages of councils, universities and institutes** (including ulisboa.pt, pci.pt and cm-braga.pt, with their credit lines): 2 or 3 quotes per article per source page, about 40 words each, together well under a tenth of the page, attributed.
+- **Companies, associations and events** (uptec, unicorn factory, nera, startupbraga, pact and others): one quote of about 25 words per article per source page, and only where the exact wording matters.
+- **Class A:** as the licence says (credit, link, licence, changes; share-alike for CC BY-SA).
+- **Class C, class D and news organisations:** not sources.
+- **Never quote:** images, captions, logos, readers' comments, private persons' details, or anything from websummit.com.
+- **Evidence screenshots and loaded copies:** yes for read-list hosts (A, B, B+), under eight conditions:
+  - only pages we cite;
+  - a private encrypted vault with limited access (never a public read key);
+  - keyed by sha256, with the URL and the date read;
+  - never published or reused;
+  - deleted when the article is withdrawn or the owner asks;
+  - a private person's details kept only if that page is a cited source, and noted in the index;
+  - no capture from class C or D hosts.
+  Rights is least sure of this footing and suggests a lawyer's note if Dinis wants certainty.
+
 ## What this changes now
 
 - **cl-6.homepage:** every story on the national front page opens a PrompTugal article page. No homepage item links straight out. The 11 ready stories in `lets/stories.json` (s06, s07, s10, s11, s18, s21 to s26) already carry body text in our words and a sources list; each needs its own page (`page` is null today).
