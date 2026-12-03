@@ -1,31 +1,10 @@
 {
  "town": "lisboa",
  "week": "2026-W31",
- "count": 13,
- "tech": 5,
+ "count": 4,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
-  {
-   "id": "b95e4dffd0b4fdb6",
-   "title_held": "rights class C",
-   "date": "2026-07-27T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "ELLIS Unit Lisbon",
-    "European Laboratory for Learning and Intelligent Systems (ELLIS)",
-    "Simpósio Doutoral",
-    "“Trustworthy AI”"
-   ],
-   "topics": [
-    "tech",
-    "education"
-   ],
-   "tech": true
-  },
   {
    "id": "1a0a04a4b4eb15b3",
    "title": "Secretário de Estado do Ambiente encerra na CCDR LVT ciclo de reuniões sobre a Estratégia TERRA+",
@@ -42,161 +21,6 @@
    "topics": [
     "environment",
     "governance"
-   ],
-   "tech": false
-  },
-  {
-   "id": "96136574b5f109d6",
-   "title_held": "rights class C",
-   "date": "2026-07-27T10:07:07.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Tecnologia",
-    "Notícias",
-    "Campus Oeiras",
-    "Data centers",
-    "Inteligência Artificial",
-    "Universidade de Lisboa"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "education"
-   ],
-   "tech": true
-  },
-  {
-   "id": "897b8acae48d4ca6",
-   "title_held": "rights class C",
-   "date": "2026-07-27T10:11:36.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Tecnologia",
-    "Notícias",
-    "Fusão Nuclear",
-    "Grupo de Plasmas e Fusão Nuclear (GoLP)",
-    "Instituto de Plasmas e Fusão Nuclear (IPFN)"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
-  },
-  {
-   "id": "f3d5a72d8c3a712f",
-   "title_held": "rights class C",
-   "date": "2026-07-27T11:01:58.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Departamento de Física",
-    "Laboratório de Física Experimental",
-    "Licenciatura em Engenharia Física Tecnológica (LEFT)"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "77f31c9d066cb93a",
-   "title_held": "rights class C",
-   "date": "2026-07-27T11:25:32.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "FAQtos",
-    "Prémio FAQtos"
-   ],
-   "topics": [
-    "innovation",
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "069b83be91499e80",
-   "title_held": "rights class C",
-   "date": "2026-07-27T11:38:01.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Engenharia Mecânica",
-    "IMechE Railway Challenge",
-    "ISTrain",
-    "Núcleos de Estudantes do Técnico"
-   ],
-   "topics": [
-    "education",
-    "mobility"
-   ],
-   "tech": false
-  },
-  {
-   "id": "836a71e3ed363421",
-   "title_held": "rights class C",
-   "date": "2026-07-28T09:00:03.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Tecnologia",
-    "Notícias",
-    "Antimatéria",
-    "Centro Europeu de Investigação Nuclear (CERN)",
-    "Consórcio",
-    "Física de Plasmas",
-    "Instituto de Plasmas e Fusão Nuclear (IPFN)",
-    "Instituto Max-Planck",
-    "União Europeia",
-    "Universidade da Califórnia (UCLA)",
-    "Universidade de Oxford",
-    "Universidade de Rochester",
-    "Universidade de Sorbonne"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
-  },
-  {
-   "id": "7e07ed18831ecef4",
-   "title_held": "rights class C",
-   "date": "2026-07-28T13:33:29.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Departamento de Engenharia Química",
-    "EstVerDEQ’2026"
-   ],
-   "topics": [
-    "innovation",
-    "education"
    ],
    "tech": false
   },
@@ -234,30 +58,6 @@
    ],
    "topics": [],
    "tech": false
-  },
-  {
-   "id": "3b1a78a500a7ad46",
-   "title_held": "rights class C",
-   "date": "2026-07-30T16:46:28.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Centro de Estudos de Gestão do Instituto Superior Técnico (CEGIST)",
-    "Departamento de Engenharia e Gestão (DEG)",
-    "Engenharia Biomédica",
-    "Fundação para a Ciência e a Tecnologia (FCT)",
-    "ranking da Universidade de Stanford"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "health"
-   ],
-   "tech": true
   },
   {
    "id": "c544d478eb097867",

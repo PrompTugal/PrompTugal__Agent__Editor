@@ -1,68 +1,10 @@
 {
  "town": "lisboa",
  "week": "2026-W10",
- "count": 24,
- "tech": 3,
+ "count": 6,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
-  {
-   "id": "d876576acfed310e",
-   "title_held": "rights class C",
-   "date": "2026-03-02T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Centro para a Inovação em Território Urbanismo e Arquitetura (CiTUA)",
-    "CiTUA-IST ARCH TALKS",
-    "“Casa das Canoas - restauro de um ícone da arquitetura moderna”"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "4aede3f23931f271",
-   "title_held": "rights class C",
-   "date": "2026-03-02T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Leonel Moura",
-    "“Inteligência Artificial: Manual de Sobrevivência”"
-   ],
-   "topics": [
-    "tech",
-    "culture"
-   ],
-   "tech": true
-  },
-  {
-   "id": "b9c5eb98da8d4791",
-   "title_held": "rights class C",
-   "date": "2026-03-02T00:56:04.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Núcleo de Estudantes de Engenharia Aeroespacial do Técnico (AeroTéc)",
-    "Semana Aeroespacial",
-    "Semanas das Carreiras do Técnico"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
   {
    "id": "1664ec75fece8a84",
    "title_held": "may name a person; held for review",
@@ -79,108 +21,6 @@
    "topics": [
     "governance"
    ],
-   "tech": false
-  },
-  {
-   "id": "a437ffddb733841d",
-   "title_held": "rights class C",
-   "date": "2026-03-03T12:22:40.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias",
-    "Concurso para Maiores de 23 anos (M23)",
-    "Universidade de Lisboa"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "634889df990e7ba4",
-   "title_held": "rights class C",
-   "date": "2026-03-03T16:21:27.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Campus Oeiras",
-    "JET – Jornadas Empresariais e Tecnológicas",
-    "Jornadas de Engenharia e Gestão Industrial (JEGI)",
-    "Semana Empresarial e Tecnológica (SET)",
-    "Semanas das Carreiras"
-   ],
-   "topics": [
-    "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "c524f57b8a34e54e",
-   "title_held": "rights class C",
-   "date": "2026-03-03T16:30:20.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Tecnologia",
-    "Notícias",
-    "Centro de Estudos em Inovação",
-    "Centro de Estudos em Inovação Tecnologia e Políticas de Desenvolvimento (IN+)",
-    "Cities Mission Board",
-    "União Europeia"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
-  },
-  {
-   "id": "ae75cbac75811cb3",
-   "title_held": "rights class C",
-   "date": "2026-03-03T17:12:35.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Fórum Mecânica",
-    "Jornadas de Engenharia Mecânica",
-    "MecanIST",
-    "Semanas das Carreiras"
-   ],
-   "topics": [
-    "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "381dec177079f771",
-   "title_held": "rights class C",
-   "date": "2026-03-03T17:42:03.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Ranking",
-    "RepScore",
-    "Reputação de Excelência"
-   ],
-   "topics": [],
    "tech": false
   },
   {
@@ -202,25 +42,6 @@
    "tech": false
   },
   {
-   "id": "87c722abd0900095",
-   "title_held": "rights class C",
-   "date": "2026-03-04T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "\"First Job Done Right: How to Make Smart Choices\"",
-    "Career Center",
-    "Career Training Workshops"
-   ],
-   "topics": [
-    "culture"
-   ],
-   "tech": false
-  },
-  {
    "id": "ec971505f48dd70b",
    "title_held": "may name a person; held for review",
    "url": "https://www.ccdr-lvt.pt/2026/03/aviso-procedimento-concursal-2-tecnicos-superiores-para-a-unidade-de-ordenamento-do-territorio/",
@@ -233,66 +54,6 @@
     "News"
    ],
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "ec89301b120c44c8",
-   "title_held": "rights class C",
-   "date": "2026-03-04T15:45:24.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Concurso Nacional de Acesso ao Ensino Superior (CNAES)",
-    "Ensino Secundário",
-    "Futurália",
-    "Licenciaturas (1.º Ciclo)"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "0e5184ecfd318be7",
-   "title_held": "rights class C",
-   "date": "2026-03-05T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "BNP Paribas",
-    "Career Center",
-    "“Meetup with a Company”"
-   ],
-   "topics": [
-    "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "735e8426354cf5cb",
-   "title_held": "rights class C",
-   "date": "2026-03-05T10:00:49.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "1.ª Fase de Candidaturas 2026/2027",
-    "Candidaturas",
-    "Candidaturas a mestrados"
-   ],
-   "topics": [
-    "education"
-   ],
    "tech": false
   },
   {
@@ -331,43 +92,6 @@
    "tech": false
   },
   {
-   "id": "dcd8b2a524c138b2",
-   "title_held": "rights class C",
-   "date": "2026-03-06T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "BEST Entrepreneurship Experience (BEE)",
-    "BEST Lisboa",
-    "Empreendedorismo"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "86b502639481e56f",
-   "title_held": "rights class C",
-   "date": "2026-03-06T10:46:39.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Dia Internacional da Mulher",
-    "Diversidade e Igualdade de Género",
-    "Núcleo de Bem-estar e Conciliação"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
    "id": "4853d864ee377262",
    "title_held": "may name a person; held for review",
    "url": "https://www.ccdr-lvt.pt/2026/03/aviso-procedimento-concursal-cargo-de-direcao-intermedia-de-2-o-grau-da-divisao-de-licenciamento-e-pareceres/",
@@ -380,86 +104,6 @@
     "News"
    ],
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "b21138d626bbed89",
-   "title_held": "rights class C",
-   "date": "2026-03-06T13:37:09.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Arte e Ciência",
-    "Inteligência Artificial",
-    "Leonel Moura"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "culture"
-   ],
-   "tech": true
-  },
-  {
-   "id": "08489acaf0eb6526",
-   "title_held": "rights class C",
-   "date": "2026-03-06T15:05:56.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Bolsa de Estudos Engenheiro Carlos Morais",
-    "Bolsas de Estudo",
-    "Bolsas de Mecenato"
-   ],
-   "topics": [
-    "innovation",
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "d0dab52a0074bf6d",
-   "title_held": "rights class C",
-   "date": "2026-03-07T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Departamento de Engenharia Química",
-    "Fundo Solidário Alumni Técnico",
-    "Jantar Solidário Alumni",
-    "Plataforma Técnico Alumni"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "b507d550821a3800",
-   "title_held": "rights class C",
-   "date": "2026-03-07T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Departamento de Engenharia de Recursos Minerais e Energéticos (DER)",
-    "Encontro Ciências e Engenharia da Terra"
-   ],
-   "topics": [
-    "innovation",
-    "education"
-   ],
    "tech": false
   }
  ]

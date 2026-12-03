@@ -19,8 +19,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 18,
-    "tech": 2
+    "count": 5,
+    "tech": 0
    }
   },
   "2026-W48": {
@@ -49,8 +49,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 36,
-    "tech": 7
+    "count": 17,
+    "tech": 1
    }
   },
   "2026-W34": {
@@ -67,8 +67,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 13,
-    "tech": 1
+    "count": 6,
+    "tech": 0
    }
   },
   "2026-W11": {
@@ -85,8 +85,8 @@
     "tech": 2
    },
    "lisboa": {
-    "count": 23,
-    "tech": 7
+    "count": 3,
+    "tech": 0
    }
   },
   "2026-W17": {
@@ -103,8 +103,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 25,
-    "tech": 4
+    "count": 2,
+    "tech": 0
    }
   },
   "2026-W02": {
@@ -121,8 +121,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 16,
-    "tech": 5
+    "count": 3,
+    "tech": 0
    }
   },
   "2026-W03": {
@@ -135,8 +135,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 21,
-    "tech": 6
+    "count": 2,
+    "tech": 0
    }
   },
   "2026-W01": {
@@ -153,7 +153,7 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 8,
+    "count": 3,
     "tech": 1
    }
   },
@@ -171,8 +171,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 26,
-    "tech": 11
+    "count": 6,
+    "tech": 1
    }
   },
   "2026-W04": {
@@ -185,8 +185,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 24,
-    "tech": 5
+    "count": 1,
+    "tech": 0
    }
   },
   "2026-W09": {
@@ -203,8 +203,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 29,
-    "tech": 6
+    "count": 4,
+    "tech": 0
    }
   },
   "2026-W05": {
@@ -221,8 +221,8 @@
     "tech": 1
    },
    "lisboa": {
-    "count": 13,
-    "tech": 3
+    "count": 2,
+    "tech": 0
    }
   },
   "2026-W07": {
@@ -239,8 +239,8 @@
     "tech": 1
    },
    "lisboa": {
-    "count": 14,
-    "tech": 4
+    "count": 2,
+    "tech": 1
    }
   },
   "2026-W23": {
@@ -257,8 +257,8 @@
     "tech": 1
    },
    "lisboa": {
-    "count": 24,
-    "tech": 3
+    "count": 12,
+    "tech": 0
    }
   },
   "2026-W06": {
@@ -275,8 +275,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 20,
-    "tech": 4
+    "count": 6,
+    "tech": 0
    }
   },
   "2026-W10": {
@@ -289,8 +289,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 24,
-    "tech": 3
+    "count": 6,
+    "tech": 0
    }
   },
   "2026-W08": {
@@ -307,8 +307,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 21,
-    "tech": 3
+    "count": 7,
+    "tech": 0
    }
   },
   "2026-W13": {
@@ -325,8 +325,8 @@
     "tech": 1
    },
    "lisboa": {
-    "count": 26,
-    "tech": 4
+    "count": 6,
+    "tech": 0
    }
   },
   "2026-W12": {
@@ -339,8 +339,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 28,
-    "tech": 7
+    "count": 4,
+    "tech": 0
    }
   },
   "2026-W16": {
@@ -357,8 +357,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 20,
-    "tech": 4
+    "count": 4,
+    "tech": 0
    }
   },
   "2026-W18": {
@@ -375,8 +375,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 22,
-    "tech": 8
+    "count": 3,
+    "tech": 0
    }
   },
   "2026-W14": {
@@ -393,8 +393,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 14,
-    "tech": 5
+    "count": 1,
+    "tech": 0
    }
   },
   "2026-W15": {
@@ -411,8 +411,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 18,
-    "tech": 4
+    "count": 5,
+    "tech": 0
    }
   },
   "2026-W22": {
@@ -427,10 +427,6 @@
    "evora": {
     "count": 23,
     "tech": 2
-   },
-   "lisboa": {
-    "count": 32,
-    "tech": 8
    }
   },
   "2026-W21": {
@@ -447,8 +443,8 @@
     "tech": 2
    },
    "lisboa": {
-    "count": 22,
-    "tech": 6
+    "count": 1,
+    "tech": 0
    }
   },
   "2026-W19": {
@@ -465,8 +461,8 @@
     "tech": 1
    },
    "lisboa": {
-    "count": 29,
-    "tech": 7
+    "count": 5,
+    "tech": 0
    }
   },
   "2026-W20": {
@@ -483,8 +479,8 @@
     "tech": 3
    },
    "lisboa": {
-    "count": 24,
-    "tech": 4
+    "count": 2,
+    "tech": 0
    }
   },
   "2026-W25": {
@@ -505,8 +501,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 22,
-    "tech": 7
+    "count": 5,
+    "tech": 0
    }
   },
   "2026-W26": {
@@ -523,8 +519,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 24,
-    "tech": 3
+    "count": 3,
+    "tech": 0
    }
   },
   "2026-W24": {
@@ -541,8 +537,8 @@
     "tech": 2
    },
    "lisboa": {
-    "count": 19,
-    "tech": 3
+    "count": 5,
+    "tech": 0
    }
   },
   "2026-W33": {
@@ -557,10 +553,6 @@
    "evora": {
     "count": 5,
     "tech": 0
-   },
-   "lisboa": {
-    "count": 3,
-    "tech": 1
    }
   },
   "2026-W38": {
@@ -577,8 +569,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 26,
-    "tech": 6
+    "count": 4,
+    "tech": 1
    }
   },
   "2026-W27": {
@@ -599,8 +591,8 @@
     "tech": 1
    },
    "lisboa": {
-    "count": 28,
-    "tech": 4
+    "count": 10,
+    "tech": 0
    }
   },
   "2026-W29": {
@@ -617,8 +609,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 14,
-    "tech": 4
+    "count": 3,
+    "tech": 0
    }
   },
   "2026-W30": {
@@ -635,8 +627,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 18,
-    "tech": 6
+    "count": 3,
+    "tech": 0
    }
   },
   "2026-W31": {
@@ -653,8 +645,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 13,
-    "tech": 5
+    "count": 4,
+    "tech": 0
    }
   },
   "2026-W39": {
@@ -675,8 +667,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 23,
-    "tech": 5
+    "count": 3,
+    "tech": 0
    }
   },
   "2026-W32": {
@@ -691,10 +683,6 @@
    "evora": {
     "count": 6,
     "tech": 0
-   },
-   "lisboa": {
-    "count": 7,
-    "tech": 3
    }
   },
   "2026-W35": {
@@ -711,7 +699,7 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 3,
+    "count": 1,
     "tech": 0
    }
   },
@@ -727,10 +715,6 @@
    "evora": {
     "count": 11,
     "tech": 0
-   },
-   "lisboa": {
-    "count": 15,
-    "tech": 7
    }
   },
   "2026-W37": {
@@ -745,10 +729,6 @@
    "evora": {
     "count": 8,
     "tech": 0
-   },
-   "lisboa": {
-    "count": 11,
-    "tech": 4
    }
   },
   "2026-W40": {
@@ -769,8 +749,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 34,
-    "tech": 8
+    "count": 7,
+    "tech": 0
    }
   },
   "2026-W41": {
@@ -795,8 +775,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 23,
-    "tech": 8
+    "count": 4,
+    "tech": 0
    }
   },
   "2026-W43": {
@@ -817,8 +797,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 21,
-    "tech": 3
+    "count": 8,
+    "tech": 0
    }
   },
   "2026-W42": {
@@ -839,8 +819,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 23,
-    "tech": 9
+    "count": 2,
+    "tech": 0
    }
   },
   "2026-W44": {
@@ -865,8 +845,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 19,
-    "tech": 8
+    "count": 2,
+    "tech": 0
    }
   },
   "2026-W47": {
@@ -891,8 +871,8 @@
     "tech": 0
    },
    "lisboa": {
-    "count": 37,
-    "tech": 10
+    "count": 15,
+    "tech": 0
    }
   },
   "2026-W45": {
@@ -913,8 +893,8 @@
     "tech": 1
    },
    "lisboa": {
-    "count": 18,
-    "tech": 5
+    "count": 4,
+    "tech": 0
    }
   },
   "2026-W46": {
@@ -939,28 +919,13 @@
     "tech": 2
    },
    "lisboa": {
-    "count": 40,
-    "tech": 9
-   }
-  },
-  "2026-W51": {
-   "lisboa": {
-    "count": 3,
+    "count": 18,
     "tech": 1
    }
   },
-  "2026-W50": {
-   "lisboa": {
-    "count": 2,
-    "tech": 0
-   }
-  },
-  "2026-W52": {
-   "lisboa": {
-    "count": 1,
-    "tech": 0
-   }
-  }
+  "2026-W51": {},
+  "2026-W50": {},
+  "2026-W52": {}
  },
  "towns": {
   "braga": {
@@ -1494,10 +1459,10 @@
   "lisboa": {
    "region": "Lisboa e Vale do Tejo",
    "sources": 9,
-   "usable": 4,
-   "items": 1037,
-   "tech": 251,
-   "weeks_with_items": 52,
+   "usable": 3,
+   "items": 219,
+   "tech": 6,
+   "weeks_with_items": 44,
    "companies": 175,
    "tech_companies": 33,
    "state_by_week": {
@@ -1522,7 +1487,7 @@
     "2026-W19": "items",
     "2026-W20": "items",
     "2026-W21": "items",
-    "2026-W22": "items",
+    "2026-W22": "no_items",
     "2026-W23": "items",
     "2026-W24": "items",
     "2026-W25": "items",
@@ -1532,12 +1497,12 @@
     "2026-W29": "items",
     "2026-W30": "items",
     "2026-W31": "items",
-    "2026-W32": "items",
-    "2026-W33": "items",
+    "2026-W32": "no_items",
+    "2026-W33": "no_items",
     "2026-W34": "items",
     "2026-W35": "items",
-    "2026-W36": "items",
-    "2026-W37": "items",
+    "2026-W36": "no_items",
+    "2026-W37": "no_items",
     "2026-W38": "items",
     "2026-W39": "items",
     "2026-W40": "items",
@@ -2070,5 +2035,6 @@
    "OpenStreetMap (robots.txt not yet in grant)"
   ],
   "status": "HELD 3 Dec: Wikidata via query.wikidata.org/sparql (robots disallows /sparql) and dados.gov.pt (robots answers 500) are outside our robots rule (cl-6.rights 1f8e715); nothing in any town open block or here may be shown until Dinis rules"
- }
+ },
+ "excluded_note": "tecnico.ulisboa.pt items removed 3 Dec (class C, on the do-not-read list under Dinis rule of 3 Dec)"
 }

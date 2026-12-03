@@ -1,69 +1,10 @@
 {
  "town": "lisboa",
  "week": "2026-W47",
- "count": 37,
- "tech": 10,
+ "count": 15,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
-  {
-   "id": "0a3ceb9e22a5d7c2",
-   "title_held": "rights class C",
-   "date": "2026-11-16T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Conselho Pedagógico",
-    "Programa Contigo+",
-    "“Hard Fun: Some Learnings from Olin College”"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "5503f6e01782b0db",
-   "title_held": "rights class C",
-   "date": "2026-11-16T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "ESTIEM Local Group Lisbon",
-    "Lean Six Sigma 'Green Belt'",
-    "Núcleo de Estudantes de Engenharia e Gestão Industrial (NEEGI)"
-   ],
-   "topics": [
-    "education",
-    "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "aee9aaa28b91c7b0",
-   "title_held": "rights class C",
-   "date": "2026-11-16T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Engenharia e Ciência Vão à Escola",
-    "Ensino Básico",
-    "Investigadores",
-    "Semana da Ciência e Tecnologia"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "education"
-   ],
-   "tech": true
-  },
   {
    "id": "78ffefdcb277a7f7",
    "title": "Imprensa da ULisboa publica, pela primeira vez em Portugal, “A Ideia de uma Universidade”",
@@ -116,87 +57,6 @@
    "tech": false
   },
   {
-   "id": "13d2eff5be8ed3b7",
-   "title_held": "rights class C",
-   "date": "2026-11-16T17:42:36.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Academia das Ciências de Lisboa",
-    "Instituto de Telecomunicações - IT",
-    "Sessão de homenagem"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
-  },
-  {
-   "id": "c0038cb470453718",
-   "title_held": "rights class C",
-   "date": "2026-11-17T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Alumni Técnico",
-    "Aniversário do Campus Oeiras",
-    "Campus Oeiras"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "bd70a8dd11d44c6a",
-   "title_held": "rights class C",
-   "date": "2026-11-17T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "TecInnov Brisa",
-    "Transferência de Tecnologia",
-    "workshop de co-criação"
-   ],
-   "topics": [
-    "tech"
-   ],
-   "tech": true
-  },
-  {
-   "id": "d161784503fbb8e1",
-   "title_held": "rights class C",
-   "date": "2026-11-17T11:09:55.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Licenciatura em Engenharia Aeroespacial",
-    "Mestrado em Engenharia Aeroespacial",
-    "Mestrado em Engenharia Eletrotécnica e de Computadores",
-    "Rede de Parceiros do Técnico",
-    "TecInnov TEKEVER"
-   ],
-   "topics": [
-    "tech",
-    "education",
-    "economy"
-   ],
-   "tech": true
-  },
-  {
    "id": "2dabed057bb36466",
    "title": "Investigadores portugueses lideram o planeamento do maior mapeamento do Universo realizado pelo telescópio Euclid",
    "url": "https://www.ulisboa.pt/noticia/investigadores-portugueses-lideram-o-planeamento-do-maior-mapeamento-do-universo-realizado",
@@ -206,25 +66,6 @@
    "source_name": "Universidade de Lisboa",
    "source_type": "university",
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "3a0953ea8c4382c8",
-   "title_held": "rights class C",
-   "date": "2026-11-17T16:28:05.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias",
-    "Aliança Unite!",
-    "projeto Ulisses"
-   ],
-   "topics": [
-    "education"
-   ],
    "tech": false
   },
   {
@@ -242,75 +83,6 @@
    ],
    "topics": [
     "education",
-    "culture"
-   ],
-   "tech": false
-  },
-  {
-   "id": "5043434b28215f94",
-   "title_held": "rights class C",
-   "date": "2026-11-18T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "\"Get to know Vodafone\"",
-    "Direcção de Transferência de Tecnologia"
-   ],
-   "topics": [
-    "tech"
-   ],
-   "tech": true
-  },
-  {
-   "id": "8c30f50d50e1de78",
-   "title_held": "rights class C",
-   "date": "2026-11-18T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Biblioteca do Instituto Superior Técnico (BIST)",
-    "“Pesquisa avançada: pesquise menos encontre mais”"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "642ccd1296c454f3",
-   "title_held": "rights class C",
-   "date": "2026-11-18T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "IP Talks",
-    "Núcleo de Propriedade Intelectual (NPI)",
-    "Pesquisa ao Estado da Técnica"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "47baf07ec40be19c",
-   "title_held": "rights class C",
-   "date": "2026-11-18T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Orquestra da Ópera na Academia e na Cidade",
-    "“Ondas de Música Turca”"
-   ],
-   "topics": [
     "culture"
    ],
    "tech": false
@@ -347,58 +119,6 @@
    "topics": [
     "governance"
    ],
-   "tech": false
-  },
-  {
-   "id": "fd825c2feda01c6b",
-   "title_held": "rights class C",
-   "date": "2026-11-19T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Exposição “Portuguese Bridges: A Tribute to Edgar Cardoso”",
-    "Museu de Engenharia Civil",
-    "“As primeiras estruturas pré-esforçadas em Portugal”"
-   ],
-   "topics": [
-    "culture"
-   ],
-   "tech": false
-  },
-  {
-   "id": "a3530895adf0cea1",
-   "title_held": "rights class C",
-   "date": "2026-11-19T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Career Center",
-    "Fundação Santander",
-    "Literacia Financeira"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "a693a701608c1f58",
-   "title_held": "rights class C",
-   "date": "2026-11-19T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Rede Alumni Técnico",
-    "Técnico Alumni Mentoring Program"
-   ],
-   "topics": [],
    "tech": false
   },
   {
@@ -458,91 +178,6 @@
    "tech": false
   },
   {
-   "id": "c132dacb01769702",
-   "title_held": "rights class C",
-   "date": "2026-11-19T13:02:49.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Engenharia Física e Tecnológica",
-    "FLASHGuard",
-    "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
-    "programa Lab2Market",
-    "Youth Start-Up Competition"
-   ],
-   "topics": [
-    "tech",
-    "education",
-    "culture"
-   ],
-   "tech": true
-  },
-  {
-   "id": "070240f015274287",
-   "title_held": "rights class C",
-   "date": "2026-11-20T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Ciclo de Seminários em Políticas Públicas para a Energia",
-    "Departamento de Engenharia Eletrotécnica e de Computadores",
-    "unidade curricular de Políticas Públicas para a Energia"
-   ],
-   "topics": [
-    "tech",
-    "environment"
-   ],
-   "tech": true
-  },
-  {
-   "id": "0372b071ea5f10d3",
-   "title_held": "rights class C",
-   "date": "2026-11-20T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Colégio Tropical da Universidade de Lisboa",
-    "Tropical Talks",
-    "“Researchers for the future”"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "3d9670442ea41d32",
-   "title_held": "rights class C",
-   "date": "2026-11-20T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Centro de Estudos de Gestão do Instituto Superior Técnico (CEGIST)",
-    "Melhor Saúde: Translating The 20 Recommendations Into Practice”",
-    "Rafael Miranda",
-    "Seminário CEGIST",
-    "“Mais Dados"
-   ],
-   "topics": [
-    "tech",
-    "health"
-   ],
-   "tech": true
-  },
-  {
    "id": "3f0ee2300493de0c",
    "title": "Henrique Leitão distinguido com o Grande Prémio Ciência Viva 2026",
    "url": "https://www.ulisboa.pt/noticia/henrique-leitao-distinguido-com-o-grande-premio-ciencia-viva-2026",
@@ -567,71 +202,6 @@
    "source_type": "university",
    "topics": [],
    "tech": false
-  },
-  {
-   "id": "6ed3ccfce8172495",
-   "title_held": "rights class C",
-   "date": "2026-11-20T15:56:33.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Bolsa Alumni",
-    "Campus Oeiras",
-    "Engenharia Eletrónica",
-    "Engenharia Informática e de Computadores",
-    "Técnico Venture Lab"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
-  },
-  {
-   "id": "d09a80e2b65f156e",
-   "title_held": "rights class C",
-   "date": "2026-11-20T16:58:09.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias"
-   ],
-   "topics": [
-    "education",
-    "mobility"
-   ],
-   "tech": false
-  },
-  {
-   "id": "e21b574335bf3fa3",
-   "title_held": "rights class C",
-   "date": "2026-11-20T17:01:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Tecnologia",
-    "Notícias",
-    "Engenharia e Ciência Vão à Escola",
-    "Ensino Básico",
-    "Investigadores",
-    "Semana da Ciência e Tecnologia",
-    "Unidades de investigação"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "education"
-   ],
-   "tech": true
   },
   {
    "id": "363744289bdbb9d4",

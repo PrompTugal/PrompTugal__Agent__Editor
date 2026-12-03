@@ -1,38 +1,10 @@
 {
  "town": "lisboa",
  "week": "2026-W43",
- "count": 21,
- "tech": 3,
+ "count": 8,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
-  {
-   "id": "4438f53a9563c3fd",
-   "title_held": "rights class C",
-   "date": "2026-10-19T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Associação dos Estudantes do Instituto Superior Técnico (AEIST)",
-    "Blue Food & Sustainable Aquaculture",
-    "Blue MedTech",
-    "Blue Power & Deep Tech",
-    "Chameleonic Infrastructures",
-    "DeepTec4 Ocean",
-    "Digital Ocean",
-    "Direção-Geral da Política do Mar",
-    "Maritime Defense & Security"
-   ],
-   "topics": [
-    "tech",
-    "education",
-    "environment",
-    "culture"
-   ],
-   "tech": true
-  },
   {
    "id": "ddee68ac359f258f",
    "title_held": "may name a person; held for review",
@@ -109,44 +81,6 @@
    "tech": false
   },
   {
-   "id": "e92a477d1380e2f9",
-   "title_held": "rights class C",
-   "date": "2026-10-20T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Colégio Food Farming and Forestry (F3)",
-    "redeAGRO",
-    "Universidade de Lisboa",
-    "“Resiliência face a catástrofes e eventos extremos no sistema agroalimentar”."
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "9da6ea3bf1b7f758",
-   "title_held": "rights class C",
-   "date": "2026-10-20T12:55:05.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias",
-    "Prémios ULisboa- RedeSAÚDE"
-   ],
-   "topics": [
-    "innovation",
-    "health",
-    "education"
-   ],
-   "tech": false
-  },
-  {
    "id": "5323aa916cdc11da",
    "title_held": "may name a person; held for review",
    "url": "https://www.ccdr-lvt.pt/2026/10/procedimento-concursal-2-tecnicos-superiores-para-a-unidade-de-educacao-ue-ref-a-c-oe202610-0646/",
@@ -164,105 +98,6 @@
    "topics": [
     "education"
    ],
-   "tech": false
-  },
-  {
-   "id": "fbd3578f17f4ab0c",
-   "title_held": "rights class C",
-   "date": "2026-10-20T15:53:24.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Bolsa Recursos+",
-    "Bolsas",
-    "Candidaturas",
-    "Concurso Nacional de Acesso ao Ensino Superior (CNAES)",
-    "Engenharia de Minas e Recursos Energéticos",
-    "Licenciatura"
-   ],
-   "topics": [
-    "innovation",
-    "education",
-    "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "9c05f526a66bad96",
-   "title_held": "rights class C",
-   "date": "2026-10-21T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "\"Resiliência dos Sistemas de Saúde: Infraestruturas Críticas em Contexto de Crise\"",
-    "Conferência Anual de Saúde Pública",
-    "redeSAÚDE",
-    "Universidade de Lisboa"
-   ],
-   "topics": [
-    "health"
-   ],
-   "tech": false
-  },
-  {
-   "id": "d38b2fee4b1e6970",
-   "title_held": "rights class C",
-   "date": "2026-10-21T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Biblioteca do Instituto Superior Técnico (BIST)",
-    "Programa Literacias",
-    "Webinar",
-    "“Descobre a Biblioteca do Técnico: toda a informação num só lugar”"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "94dacb87f2602c0c",
-   "title_held": "rights class C",
-   "date": "2026-10-21T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "CESAER",
-    "CESAER Annual Meetings",
-    "“Critical technologies for Europe: From excellence to capability”"
-   ],
-   "topics": [
-    "tech"
-   ],
-   "tech": true
-  },
-  {
-   "id": "2f7c583acbed5473",
-   "title_held": "rights class C",
-   "date": "2026-10-21T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Explica-me como se tivesse cinco anos",
-    "Hugo Magalhães",
-    "Instituto de Engenharia Mecânica (IDMEC)"
-   ],
-   "topics": [],
    "tech": false
   },
   {
@@ -300,113 +135,6 @@
    ],
    "topics": [
     "culture",
-    "mobility"
-   ],
-   "tech": false
-  },
-  {
-   "id": "d2763390666918dc",
-   "title_held": "rights class C",
-   "date": "2026-10-22T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Gender Balance@Técnico",
-    "Global STEM Women",
-    "STEM Women Congress Lisboa"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "d6363ecf7dcfeb1e",
-   "title_held": "rights class C",
-   "date": "2026-10-22T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Brian Pogue",
-    "Departamento de Física",
-    "IST Distinguished Lecture",
-    "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
-    "RTBEAMTECH"
-   ],
-   "topics": [
-    "culture"
-   ],
-   "tech": false
-  },
-  {
-   "id": "65cf924599509319",
-   "title_held": "rights class C",
-   "date": "2026-10-22T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Ciências da Vida Aplicadas",
-    "Ciências Exatas",
-    "Energia Ambiente e Mobilidade",
-    "Engenharia e Tecnologias de Produção",
-    "Gestão e Tecnologia de Empreendedorismo",
-    "Materiais Microtecnologia e Nanotecnologia",
-    "NInTec - Núcleo de Investigadores",
-    "NInTec Science Days",
-    "tecnologias da informação e comunicação"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "environment",
-    "mobility"
-   ],
-   "tech": true
-  },
-  {
-   "id": "af6195b1d2573842",
-   "title_held": "rights class C",
-   "date": "2026-10-23T11:47:21.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias",
-    "Bolsas de Doutoramento",
-    "PRISC – Portuguese Research Infrastructure of Scientific Collections",
-    "Universidade de Lisboa"
-   ],
-   "topics": [
-    "innovation",
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "e5a5e0e75ae0ec86",
-   "title_held": "rights class C",
-   "date": "2026-10-23T14:03:23.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Explica-me como se tivesse cinco anos",
-    "Ferrovia",
-    "Instituto de Engenharia Mecânica (IDMEC)"
-   ],
-   "topics": [
     "mobility"
    ],
    "tech": false

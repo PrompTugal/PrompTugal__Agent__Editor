@@ -1,56 +1,10 @@
 {
  "town": "lisboa",
  "week": "2026-W23",
- "count": 24,
- "tech": 3,
+ "count": 12,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
-  {
-   "id": "b519b199cc891553",
-   "title_held": "rights class C",
-   "date": "2026-06-01T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Fundação Santander",
-    "Prémios de Inovação e Empreendedorismo do Instituto Superior Técnico (I&E@Técnico)",
-    "Prémios “Start to Spark”",
-    "rojeto Integrador de 1.º ciclo (PIC1)"
-   ],
-   "topics": [
-    "innovation",
-    "culture"
-   ],
-   "tech": false
-  },
-  {
-   "id": "d14011849e24cd5f",
-   "title_held": "rights class C",
-   "date": "2026-06-01T09:53:03.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias",
-    "Bolsas de Estudo FINEST",
-    "Comissão de Finalistas FINEST91",
-    "Engenharia de Telecomunicações e Informática",
-    "Engenharia Eletrotécnica e de Computadores",
-    "Engenharia Informática e de Computadores",
-    "Núcleo de Desenvolvimento Académico (NDA)"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "education"
-   ],
-   "tech": true
-  },
   {
    "id": "423c8132de5d2230",
    "title_held": "may name a person; held for review",
@@ -86,43 +40,6 @@
     "Lisboa 2030"
    ],
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "e8929012b47e8706",
-   "title_held": "rights class C",
-   "date": "2026-06-02T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "CA2ECTécnico",
-    "Caixa Geral de Depósitos",
-    "Técnico Innovation Center"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "1f10ae5b42020191",
-   "title_held": "rights class C",
-   "date": "2026-06-02T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Junior Empresa do Instituto Superior Técnico (JUNITEC)",
-    "Unicorn Day"
-   ],
-   "topics": [
-    "economy"
-   ],
    "tech": false
   },
   {
@@ -225,65 +142,6 @@
    "tech": false
   },
   {
-   "id": "df495e1ddfa3a071",
-   "title_held": "rights class C",
-   "date": "2026-06-02T22:35:44.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Núcleos de Estudantes do Técnico",
-    "Projeto de Sustentabilidade Energética Móvel (PSEM)",
-    "Rollout"
-   ],
-   "topics": [
-    "education",
-    "environment"
-   ],
-   "tech": false
-  },
-  {
-   "id": "727d6aff5ed06084",
-   "title_held": "rights class C",
-   "date": "2026-06-03T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
-  },
-  {
-   "id": "e36a3abb041968d1",
-   "title_held": "rights class C",
-   "date": "2026-06-03T00:10:57.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Engenharia Geral",
-    "General Engineering",
-    "Licenciaturas (1.º Ciclo)",
-    "Oferta formativa"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
    "id": "0c80cbebf361006b",
    "title_held": "may name a person; held for review",
    "url": "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-reune-com-unidades-locais-de-saude-da-regiao-para-reforcar-articulacao-na-area-da-saude/",
@@ -371,104 +229,6 @@
     "Médio Tejo",
     "Oeste",
     "Presidência LVT"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "c45c2d64cff3d584",
-   "title_held": "rights class C",
-   "date": "2026-06-05T10:00:38.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Prémios de Inovação e Empreendedorismo do Instituto Superior Técnico",
-    "Prémios “Start to Spark”"
-   ],
-   "topics": [
-    "innovation",
-    "education",
-    "culture"
-   ],
-   "tech": false
-  },
-  {
-   "id": "451e44f4d29a5ce7",
-   "title_held": "rights class C",
-   "date": "2026-06-05T10:41:33.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Engenharia para todos",
-    "Festival Nacional STEAM Innovation",
-    "III Encontro dos Clubes de Ciência nas Escolas de Oeiras",
-    "Instituto de Engenharia de Sistemas e Computadores. Investigação e Desenvolvimento em Lisboa (INESC-ID)"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "culture"
-   ],
-   "tech": true
-  },
-  {
-   "id": "3382a53e2f6fd616",
-   "title_held": "rights class C",
-   "date": "2026-06-05T14:07:31.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Compromisso social",
-    "Diversidade e Igualdade de Género",
-    "Fórum iGen - Fórum Organizações para a Igualdade",
-    "Grupo Gender Balance@Técnico"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "14d0d0f713ee6e02",
-   "title_held": "rights class C",
-   "date": "2026-06-05T15:14:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Departamento de Engenharia Química do Técnico",
-    "Engenharia Química",
-    "Professores do Técnico",
-    "Special Issue"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "cbe33276e0ee0a7b",
-   "title_held": "rights class C",
-   "date": "2026-06-06T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Campus Oeiras",
-    "Dia da Criança",
-    "Famílias Tech"
    ],
    "topics": [],
    "tech": false

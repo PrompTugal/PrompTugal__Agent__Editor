@@ -1,77 +1,10 @@
 {
  "town": "lisboa",
  "week": "2026-W34",
- "count": 13,
- "tech": 1,
+ "count": 6,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
-  {
-   "id": "f9f7c156dbbd5760",
-   "title_held": "rights class C",
-   "date": "2026-08-17T08:00:18.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Concurso Nacional de Acesso ao Ensino Superior (CNAES)",
-    "Licenciaturas (1.º Ciclo)",
-    "Mestrados (2.º Ciclo)",
-    "Núcleo de Apoio ao Estudante (NAPE)",
-    "Primeiros Passos no Técnico",
-    "Semana de Acolhimento",
-    "Semana de Acolhimento 2026/2027"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "586f7be26e717221",
-   "title_held": "rights class C",
-   "date": "2026-08-18T13:35:55.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Departamento de Engenharia Química (DEQ) - IST",
-    "Estante Solidária",
-    "Núcleo de Sustentabilidade",
-    "Solidariedade",
-    "Sustentabilidade"
-   ],
-   "topics": [
-    "environment",
-    "culture"
-   ],
-   "tech": false
-  },
-  {
-   "id": "79e3531d925dd5f4",
-   "title_held": "rights class C",
-   "date": "2026-08-18T14:20:57.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias",
-    "Horários",
-    "Inscrições",
-    "Unidades Curriculares"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
   {
    "id": "c7500957c342b866",
    "title": "USA TODAY destaca Região de Lisboa e Vale do Tejo como polo de investimento e inovação",
@@ -90,28 +23,6 @@
     "economy"
    ],
    "tech": false
-  },
-  {
-   "id": "641a5b917fa02f12",
-   "title_held": "rights class C",
-   "date": "2026-08-20T14:15:43.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Estudantes do Técnico",
-    "Inteligência Artificial (IA)",
-    "Licenciatura em Engenharia e Gestão Industrial (LEGI)"
-   ],
-   "topics": [
-    "tech",
-    "education",
-    "economy"
-   ],
-   "tech": true
   },
   {
    "id": "3b53d2809de93443",
@@ -185,26 +96,6 @@
    "tech": false
   },
   {
-   "id": "e54700aa430c7eb2",
-   "title_held": "rights class C",
-   "date": "2026-08-21T10:46:11.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "\"Conceitos Fundamentais de Mecânica e Ondas\"",
-    "IST Press",
-    "João Seixas"
-   ],
-   "topics": [
-    "culture"
-   ],
-   "tech": false
-  },
-  {
    "id": "a626290d845c7a90",
    "title": "Presidente da CCDR LVT participa na abertura da Feira de São Bernardo",
    "url": "https://www.ccdr-lvt.pt/2026/08/presidente-da-ccdr-lvt-participa-na-abertura-da-feira-de-sao-bernardo/",
@@ -219,50 +110,6 @@
    ],
    "topics": [
     "governance"
-   ],
-   "tech": false
-  },
-  {
-   "id": "276ea83bd035e7c7",
-   "title_held": "rights class C",
-   "date": "2026-08-22T20:54:18.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Concurso Nacional de Acesso ao Ensino Superior",
-    "Licenciaturas (1.º Ciclo)",
-    "Oferta formativa",
-    "Semana de Acolhimento"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "52c67c1bd37d2cb2",
-   "title_held": "rights class C",
-   "date": "2026-08-22T23:16:27.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Doutoramentos (3.º Ciclo)",
-    "Licenciaturas (1.º Ciclo)",
-    "Mestrados (2.º Ciclo)",
-    "Novos Estudantes",
-    "Semana de Acolhimento",
-    "Semana de Acolhimento 2026/2027"
-   ],
-   "topics": [
-    "education"
    ],
    "tech": false
   }

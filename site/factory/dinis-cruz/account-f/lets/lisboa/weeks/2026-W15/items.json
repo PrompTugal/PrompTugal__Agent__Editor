@@ -1,43 +1,10 @@
 {
  "town": "lisboa",
  "week": "2026-W15",
- "count": 18,
- "tech": 4,
+ "count": 5,
+ "tech": 0,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
-  {
-   "id": "24a6f6f950362531",
-   "title_held": "rights class C",
-   "date": "2026-04-06T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Aula Experimental de Pilates",
-    "Campus Loures"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "a34570653e003463",
-   "title_held": "rights class C",
-   "date": "2026-04-06T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "Férias da Páscoa",
-    "Project X: Autonomia Sobre Rodas",
-    "ROB9-16"
-   ],
-   "topics": [],
-   "tech": false
-  },
   {
    "id": "95a0b3f5c430de91",
    "title": "CCDR LVT apresenta 3.ª edição do Programa LVT+Cultura em Óbidos",
@@ -54,26 +21,6 @@
    "topics": [
     "culture",
     "governance"
-   ],
-   "tech": false
-  },
-  {
-   "id": "87d9ae2f2db8b035",
-   "title_held": "rights class C",
-   "date": "2026-04-06T15:00:13.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Campus Loures",
-    "Departamento de Engenharia e Ciências Nucleares do Técnico",
-    "Laboratório de Proteção e Segurança Radiológica (LPSR)"
-   ],
-   "topics": [
-    "innovation"
    ],
    "tech": false
   },
@@ -98,81 +45,6 @@
    "tech": false
   },
   {
-   "id": "4cff89c0b6d6ed8b",
-   "title_held": "rights class C",
-   "date": "2026-04-07T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos",
-    "\"Zero-shot Benchmarking: Flexible and Scalable Automatic Evaluation of LLMs\"",
-    "Comunidade IST Spin-Off",
-    "José Pombal",
-    "Priberam Machine Learning Lunch Seminar"
-   ],
-   "topics": [
-    "tech"
-   ],
-   "tech": true
-  },
-  {
-   "id": "1a93e883d2f58365",
-   "title_held": "rights class C",
-   "date": "2026-04-07T14:59:09.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "BEST Entrepreneurship Experience (BEE)",
-    "BEST Lisboa"
-   ],
-   "topics": [
-    "innovation",
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "d9621f30b2eb0722",
-   "title_held": "rights class C",
-   "date": "2026-04-07T15:17:53.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Estudantes do Técnico",
-    "mercado de trabalho",
-    "Talent Bootcamp"
-   ],
-   "topics": [
-    "education",
-    "economy"
-   ],
-   "tech": false
-  },
-  {
-   "id": "6573ac2dbf48497c",
-   "title_held": "rights class C",
-   "date": "2026-04-08T00:00:00.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Eventos"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
    "id": "886396d913973b51",
    "title_held": "may name a person; held for review",
    "url": "https://www.ccdr-lvt.pt/2026/04/aviso-procedimento-concursal-1-assistente-tecnico-para-a-unidade-de-fiscalizacao-controlo-e-transparencia-ufct/",
@@ -186,112 +58,6 @@
     "avisos",
     "Recrutamento",
     "Recursos Humanos"
-   ],
-   "topics": [
-    "education"
-   ],
-   "tech": false
-  },
-  {
-   "id": "211cbd897e61989f",
-   "title_held": "rights class C",
-   "date": "2026-04-08T12:24:58.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "CESAER",
-    "Defesa",
-    "Espaço",
-    "Zita Martins"
-   ],
-   "topics": [],
-   "tech": false
-  },
-  {
-   "id": "1858d11f67eb6f89",
-   "title_held": "rights class C",
-   "date": "2026-04-08T13:00:23.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Assinatura de protocolo",
-    "Departamento de Engenharia e Gestão (DEG)",
-    "Prémios de Mérito",
-    "Rede de Parceiros do Técnico",
-    "Unidade curricular de Gestão"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "4ce8366c20b1a7b7",
-   "title_held": "rights class C",
-   "date": "2026-04-09T11:12:16.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Centro de Recursos Naturais e Ambiente (CERENA)",
-    "Ciências nas Férias",
-    "Departamento de Engenharia de Recursos Minerais e Energéticos (DER)",
-    "Engenharia de Minas e Recursos Energéticos",
-    "Laboratório de Geociências e Geotecnologias (GEOLAB)",
-    "Recursos +"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "education",
-    "environment"
-   ],
-   "tech": true
-  },
-  {
-   "id": "69e2b499c987133e",
-   "title_held": "rights class C",
-   "date": "2026-04-09T11:14:52.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Engenharia Informática e de Computadores",
-    "Prémio de distinção",
-    "Prémio Tágides 2025"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
-  },
-  {
-   "id": "9c75b20c7a3ed9c7",
-   "title_held": "rights class C",
-   "date": "2026-04-09T16:13:24.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias",
-    "\"Cooperação Científica num Mundo em Mudança\"",
-    "convite à submissão de contributos",
-    "Jornadas Científicas da Universidade de Lisboa"
    ],
    "topics": [
     "education"
@@ -333,28 +99,6 @@
     "education"
    ],
    "tech": false
-  },
-  {
-   "id": "1653efb7dfe29ed7",
-   "title_held": "rights class C",
-   "date": "2026-04-10T13:06:22.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Ciência e Tecnologia",
-    "Departamento de Bioengenharia",
-    "Diversidade e Igualdade de Género",
-    "Instituto de Bioengenharia e Biociência (iBB)",
-    "Nature Methods",
-    "proteínas intrinsecamente desordenadas"
-   ],
-   "topics": [
-    "tech",
-    "innovation"
-   ],
-   "tech": true
   }
  ]
 }

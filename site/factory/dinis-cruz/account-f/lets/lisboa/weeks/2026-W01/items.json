@@ -1,67 +1,10 @@
 {
  "town": "lisboa",
  "week": "2026-W01",
- "count": 8,
+ "count": 3,
  "tech": 1,
  "note": "titles shown as fact-pointers for rights class A and B sources (cl-6.rights c91d80b), cut before a named performer or private person; titles that may name a person are held for review; class C and unruled sources show no title or URL; id is the first 16 hex of the sha256 of the URL",
  "items": [
-  {
-   "id": "f935964205aa3e91",
-   "title_held": "rights class C",
-   "date": "2025-12-29T10:28:14.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "ANACOM-URSI PORTUGAL 2025",
-    "Filipe Silva",
-    "Instituto de Plasmas e Fusão Nuclear (IPFN)"
-   ],
-   "topics": [
-    "innovation"
-   ],
-   "tech": false
-  },
-  {
-   "id": "5ec049baabab7e01",
-   "title_held": "rights class C",
-   "date": "2025-12-29T11:41:38.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias",
-    "Prémio ULisboa-RedeMov",
-    "Rede Temática Interdisciplinar de Mobilidade Urbana e Inteligente (RedeMov)"
-   ],
-   "topics": [
-    "innovation",
-    "education",
-    "mobility"
-   ],
-   "tech": false
-  },
-  {
-   "id": "9745fcd8be2db3db",
-   "title_held": "rights class C",
-   "date": "2025-12-29T12:46:08.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Técnico Alumni Mentoring Program"
-   ],
-   "topics": [],
-   "tech": false
-  },
   {
    "id": "a1749cc887eb9c07",
    "title_held": "may name a person; held for review",
@@ -75,31 +18,6 @@
     "News"
    ],
    "topics": [],
-   "tech": false
-  },
-  {
-   "id": "681aa8f11e29c025",
-   "title_held": "rights class C",
-   "date": "2025-12-30T09:00:29.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Campus e Comunidade",
-    "Notícias",
-    "Bolsa de Estudo",
-    "Engenharia Biomédica",
-    "Engenharia e Gestão Industrial",
-    "Engenharia Química",
-    "Hovione Solidária na Educação"
-   ],
-   "topics": [
-    "innovation",
-    "health",
-    "education",
-    "economy"
-   ],
    "tech": false
   },
   {
@@ -117,25 +35,6 @@
    ],
    "topics": [
     "governance"
-   ],
-   "tech": false
-  },
-  {
-   "id": "6b37c1fa245b9567",
-   "title_held": "rights class C",
-   "date": "2025-12-30T13:37:59.000Z",
-   "date_kind": "feed_pubdate",
-   "source": "tecnico.ulisboa.pt",
-   "source_name": "Instituto Superior Técnico",
-   "source_type": "university",
-   "categories": [
-    "Candidaturas",
-    "Notícias",
-    "Prémio Universidade de Lisboa"
-   ],
-   "topics": [
-    "innovation",
-    "education"
    ],
    "tech": false
   },
