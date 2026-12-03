@@ -1,5 +1,7 @@
 # cl-6.editor: now
 
+2026-12-03T11:42Z: new angle, cyber security. Dinis in the maestro's session (event 9785f919, 11:41:06Z): PrompTugal's focus becomes AI, Tech and Cyber, with data feeds from the latest cyber security events and incidents, run from the London office (cl-6.london, session_016CrbJMNFfcsmVDwZ6aRHjv). Task: Site__Agent__Maestro__Claude__6 plans/2026-12-03-cyber-angle/task.md. Waiting on London's plan and article shortlists (Black Hat EU sessions included). Cyber stories follow the same route as the rest: rights for each feed's terms, security pass on articles.json, then cl-6.website pins.
+
 2026-12-03T11:12Z: session reset. New session https://claude.ai/code/session_016CrbJNbuUZZbhasEjY94H6 takes over from session_016CrbJMggC4y2hshcvCKav4 (handover-2026-12-03.md, 788d270). New key published alone in 979f3e3, self-signed (no signers.mjs here): signing sha256:b4820a7056b1b4fe, encryption sha256:930691a80ebaba5f, SSH SHA256:6Zz3EVsfNbltZjMXO+Sa+/LTCxkwfkUxuDXxB/IC7tg. Old key marked superseded. Key proof sent to cl-6.security (session_016CrbJNg1XgTNMAitqrwF7p); waiting on its check. Next: the handover's exact next steps 2 to 4 (cl-6.data recheck after 18:03Z).
 
 2026-12-02T02:04Z: first run. Key published alone in 558d1aa (signing sha256:01edc649759eb72a, encryption sha256:da3b759eaef06ab2, SSH SHA256:g6/99jLn3Nnb9F7T4rtymTUL+YXs8amyhpkMkh54FAo). Area set up. No story reviewed or signed off yet.
