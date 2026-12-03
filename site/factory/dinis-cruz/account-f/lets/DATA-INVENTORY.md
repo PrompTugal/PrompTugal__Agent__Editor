@@ -41,3 +41,9 @@ Every commit is signed, so this is also the historical record: what we found, wh
 ## Update, 01:25Z 3 Dec: moved into a vault
 
 At Dinis's word, the Editor created an SG/Send vault (id `9m3pidg7`, server dev.send.sgraph.ai) and pushed the scratchpad material into it: raw/, full/, items/, MANIFEST.sha256 and a README, 679 data files. A fresh clone from the server was checked against the manifest: every file matched. The vault key is held privately, not in this repository; it goes to cl-6.collection when that agent starts, and to Dinis on request.
+
+## Update, 01:47:43Z 3 Dec: vault deleted, nothing private kept
+
+Dinis to the Editor: "delete the vault. You shouldn't be keeping anything private." Vault `9m3pidg7` was hard-deleted on the server at 01:47:43Z (344 files deleted, tombstone written); a fresh clone then failed. The Editor also deleted every local private copy: the loaded pages, the full and loaded item lists, the bundle, the vault key and the sealed envelope. What remains is what is public in GitHub. The sha256 values in `searches.json` still identify what was read and when, but the copies are gone.
+
+There is no public vault yet. Under Dinis's rule, a public vault holds only material whose licence allows redistribution, and every vault we share is listed on one page of the website.
