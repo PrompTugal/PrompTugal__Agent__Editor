@@ -775,13 +775,13 @@
    "headline": "Half of council contracts in Lisbon and the Algarve were direct awards, but under a fifth of the money",
    "standfirst": "Of 1,535 contracts that Lisbon and the 16 Algarve councils published between 3 September and 27 November, 806 were direct awards, worth 18.6% of the total value.",
    "body": "Portal BASE, the public register of public contracts, lists 1,535 contracts published between 3 September and 27 November 2026 by Lisbon council and the 16 Algarve councils, worth €103.9 million in all, as recorded on the Portal BASE. 806 of them (53%) were direct awards (ajuste direto), together worth €19.3 million, or 18.6% of the value. In Lisbon, 228 of 332 contracts (69%) were direct awards, worth 25% of the city’s total; across the Algarve, 578 of 1,203 (48%), worth 16%. The largest single direct award in the period was €1,376,500 by Lagoa council, published on 6 October, for the design and construction of the Espaço Gamboa at the Convento de S. José. Direct award is one of the procedures the Public Contracts Code allows; these figures do not say whether any award was right or wrong. The counts and sums are computed by PrompTugal.news from the dataset; they are not IMPIC’s figures. Contracts with individuals are counted but not named. The copy of the dataset used was last updated by IMPIC on 29 November, so contracts published after that are not included.",
-   "region": "Algarve",
+   "region": "Lisboa e Vale do Tejo",
    "regions": [
-    "Algarve",
-    "Lisboa e Vale do Tejo"
+    "Lisboa e Vale do Tejo",
+    "Algarve"
    ],
-   "town": "national",
-   "town_name": "Lisboa and the Algarve",
+   "town": "lisboa",
+   "town_name": "Lisboa",
    "towns": [
     "lisboa",
     "faro",
@@ -828,7 +828,7 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: security to rule whether the dataset copy was obtained lawfully (dados.gov.pt robots.txt answers 500); rights confirmed reuse (f3d59ee)",
+   "status": "held: security a603efb: the data was read from the dados.gov.pt API while its robots.txt answers 500; passes once cl-6.data re-collects from www.base.gov.pt directly or dados.gov.pt robots allows the path",
    "publish": false
   }
  ],
