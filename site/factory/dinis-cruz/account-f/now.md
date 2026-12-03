@@ -143,3 +143,5 @@
 2026-12-03T01:01Z: cl-6.scout.centro done (Reader 81b0b1b): its only new host, www.cci.aida.pt, unreachable (502 twice); six held hosts already read; idle until new hosts. cl-6.scout.acores: 'go cnpdl.pt' given (robots.txt only), on security's same-host rule and rights' agreement.
 
 2026-12-03T01:01Z: security's standing rule (01:01Z, relayed by the maestro): a www/no-www redirect on the same domain, https to https, is the same host, followed once and recorded; any other redirect stops. Passed to the Norte, LVT, Madeira and Algarve scouts; Norte may now read inesctec.pt/robots.txt once. Rights helper 1 sent Norte batch 1 to rights (Rights 5d43ce3).
+
+2026-12-03T01:02Z: FINDING: Wikipedia robots.txt (* group) disallows /w/ and /api/; the reader used /w/api.php on 2 Dec (46 requests). Wikipedia marked PENDING in sources-we-read.json, retry held, the 13 answers not used; no story uses Wikipedia. dados.gov.pt robots.txt gave 500. Both put to cl-6.rights. Scouts: Madeira 7 hosts allow, 2 do not resolve (Reader 28cb62c); Algarve done (4c19c98); Açores cnpdl.pt allows; helpers sent Norte, Centro and Madeira drafts to rights. Madeira and Algarve done.

@@ -13,13 +13,15 @@
     "name": "dados.gov.pt",
     "host": "dados.gov.pt",
     "rights": "per dataset, open licences only (class A)",
-    "what": "open datasets by publisher or place"
+    "what": "open datasets by publisher or place",
+    "note": "robots.txt answered HTTP 500 on 3 Dec (scout); the API reads of 2 Dec stand, pending the view of cl-6.rights"
    },
    {
     "name": "Wikipedia (pt, en)",
     "host": "pt.wikipedia.org, en.wikipedia.org",
     "rights": "CC BY-SA 4.0 (class A)",
-    "what": "town and organisation articles, polite rate; retry waits for the About contact line"
+    "what": "town and organisation articles, polite rate; retry waits for the About contact line",
+    "status": "PENDING: robots.txt * group disallows /w/ and /api/ (cl-6.scout.algarve, 3 Dec, Reader 4c19c98); the reader used /w/api.php; held until cl-6.rights rules; the 13 answers kept are not used"
    }
   ],
   "official_class_B": [
