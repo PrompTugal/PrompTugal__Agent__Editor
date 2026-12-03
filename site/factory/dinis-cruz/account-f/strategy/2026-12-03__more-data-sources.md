@@ -19,6 +19,14 @@ cl-6.rights record 367000d (register/more-data-sources-1.md; not legal advice):
 - **Sole traders:** counted, never named, and never their tax number.
 - **Event pages (Lagos, Tavira, Teatro das Figuras):** facts only: date, place, kind and organiser, in our own words with a link. Never descriptions, images, prices or performer names.
 
+## Routes checked by cl-6.security (80d5453, robots re-read 02:09:42Z)
+
+- **Eurostat** (ec.europa.eu API): pass.
+- **AgendaLX:** closed. Its robots.txt disallows ClaudeBot, anthropic-ai and Claude-Web, so the 2 Dec read (421 events) is not used and is not read again.
+- **Lagos, Teatro das Figuras and Tavira event pages:** pass, facts only.
+- **Bluesky author feeds:** pass, for leads only. Keyword search stays refused and is not worked around.
+- **Portal BASE:** held. dados.gov.pt's robots.txt answers 500, and base.gov.pt refused us before. It needs dados.gov.pt's robots.txt to allow the paths, or IMPIC's written permission.
+
 ## How the Editor uses them
 
 - Contracts and tourism give numbers that can carry a story by themselves and connect to place stories (the same council in `lets/` and in BASE).
