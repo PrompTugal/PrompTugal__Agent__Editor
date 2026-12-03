@@ -133,3 +133,5 @@
 2026-12-03T00:50Z: lead story chosen: s01 (São Miguel from the air and the sea), in stories.json; security passed batches 3 and 4 (Security 47ff9a9); the Wikidata item links for s14, s19, s20 were already in 95a915f. Scouts back to DRAFT (abp v1.7.87): told to hold.
 
 2026-12-03T00:51Z: cl-6.scout.alentejo done without reads: rights had already read its four hosts on 2 Dec (cm-evora, ccdr-a, uevora, pact: all B); recorded in Reader lets/scouts/alentejo/robots-terms.json (f4af7bf). Idle until a new host with a home URL appears.
+
+2026-12-03T00:59Z: Dinis named all nine in cl-6.abp's session ('start the scouts and helpers, I name all nine'); scouts and helpers ACTIVE (policy v1.7.88); security read all seven candidates files (e2083eb; LVT's four broadcaster rows excluded). Told the six scouts with work to start phase 2 (robots.txt and one terms URL per host, 30 s, stop at first refusal, lines to their helper as text, one-line summary to me); Alentejo already done.
