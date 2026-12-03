@@ -137,3 +137,5 @@
 2026-12-03T00:59Z: Dinis named all nine in cl-6.abp's session ('start the scouts and helpers, I name all nine'); scouts and helpers ACTIVE (policy v1.7.88); security read all seven candidates files (e2083eb; LVT's four broadcaster rows excluded). Told the six scouts with work to start phase 2 (robots.txt and one terms URL per host, 30 s, stop at first refusal, lines to their helper as text, one-line summary to me); Alentejo already done.
 
 2026-12-03T01:00Z: cl-6.scout.acores phase 2: one request, www.cnpdl.pt robots redirected to another host, not followed (Reader 20ee8ac); I declined adding cnpdl.pt for this pass; scout done.
+
+2026-12-03T01:00Z: cl-6.scout.norte phase 2 (Reader 308c474): 8 robots.txt reads, no refusal, none naming us, no crawl-delay; startupbraga and ccdr-n have none; inesctec redirect not followed. No terms reads needed (rights read cm-braga's on 2 Dec; no terms pages found elsewhere). Scout done.
