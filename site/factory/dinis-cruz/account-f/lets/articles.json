@@ -240,7 +240,8 @@
      "date_kind": "feed_pubdate",
      "date_read": "2026-12-02",
      "rights": "B+",
-     "what_it_says": "The Faculty of Dental Medicine of the University of Lisbon inaugurated a 'Cidade Digital'"
+     "what_it_says": "The Faculty of Dental Medicine of the University of Lisbon inaugurated a 'Cidade Digital'",
+     "use": "credited"
     },
     {
      "name": "Universidade de Lisboa",
@@ -249,7 +250,8 @@
      "date_kind": "feed_pubdate",
      "date_read": "2026-12-02",
      "rights": "B+",
-     "what_it_says": "The University of Lisbon says it is the country's most entrepreneurial university for the second year running"
+     "what_it_says": "The University of Lisbon says it is the country's most entrepreneurial university for the second year running",
+     "use": "credited"
     }
    ],
    "connects": null,
@@ -501,7 +503,8 @@
      "date_kind": "feed_pubdate",
      "date_read": "2026-12-02",
      "rights": "B+",
-     "what_it_says": "CIÊNCIAS (Faculty of Sciences, University of Lisbon) launched a centre dedicated to climate security and resilience"
+     "what_it_says": "CIÊNCIAS (Faculty of Sciences, University of Lisbon) launched a centre dedicated to climate security and resilience",
+     "use": "credited"
     },
     {
      "name": "Universidade de Lisboa",
@@ -510,7 +513,8 @@
      "date_kind": "feed_pubdate",
      "date_read": "2026-12-02",
      "rights": "B+",
-     "what_it_says": "UniVerse 2026 gave a stage to talent and innovation from the academic world"
+     "what_it_says": "UniVerse 2026 gave a stage to talent and innovation from the academic world",
+     "use": "credited"
     }
    ],
    "connects": null,
