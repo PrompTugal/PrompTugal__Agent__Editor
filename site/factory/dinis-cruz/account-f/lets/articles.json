@@ -899,7 +899,8 @@
      "source_updated": "2026-10-20",
      "note": "Eurostat, tour_occ_nin2 (nights in tourist accommodation, by NUTS 2 region)",
      "licence": "CC BY 4.0",
-     "licence_source": "Eurostat copyright notice, cl-6.rights 367000d"
+     "licence_source": "Eurostat copyright notice, cl-6.rights 367000d",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "Eurostat",
@@ -912,7 +913,8 @@
      "source_updated": "2026-10-12",
      "note": "Eurostat, tour_occ_ninraw (nights by country of residence, annual)",
      "licence": "CC BY 4.0",
-     "licence_source": "Eurostat copyright notice, cl-6.rights 367000d"
+     "licence_source": "Eurostat copyright notice, cl-6.rights 367000d",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "Eurostat",
@@ -925,7 +927,8 @@
      "source_updated": "2026-11-30",
      "note": "Eurostat, tour_occ_nim (nights, monthly)",
      "licence": "CC BY 4.0",
-     "licence_source": "Eurostat copyright notice, cl-6.rights 367000d"
+     "licence_source": "Eurostat copyright notice, cl-6.rights 367000d",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "PrompTugal.news data record",
@@ -992,8 +995,9 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "rights_note": "Licence: CC BY (as stated by Arquivo.pt; deed link). Covers Arquivo.pt’s own metadata and statistics only. Archived pages belong to their original owners and are not reproduced here.",
-     "licence_id": "cc-by"
+     "rights_note": "Licence: CC BY (as stated by Arquivo.pt; https://creativecommons.org/licenses/by/4.0/). Covers Arquivo.pt’s own metadata and statistics only. Archived pages belong to their original owners and are not reproduced here.",
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1046,7 +1050,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1099,7 +1104,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1152,7 +1158,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "TML",
@@ -1166,7 +1173,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1219,7 +1227,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "Governo dos Açores",
@@ -1233,7 +1242,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "Instituto Hidrográfico",
@@ -1247,7 +1257,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1300,7 +1311,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "Governo dos Açores",
@@ -1314,7 +1326,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1369,7 +1382,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "AGIT",
@@ -1383,7 +1397,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "AGIT",
@@ -1397,7 +1412,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1450,7 +1466,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "Gesamb",
@@ -1464,7 +1481,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "CCDR Alentejo",
@@ -1526,7 +1544,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-by"
+     "licence_id": "cc-by",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1579,7 +1598,8 @@
      "via": "dados.gov.pt",
      "licence": "Creative Commons CCZero",
      "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
-     "licence_id": "cc-zero"
+     "licence_id": "cc-zero",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
      "name": "PrompTugal.news reader record",
