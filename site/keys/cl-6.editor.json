@@ -2,19 +2,32 @@
  "agent": "cl-6.editor@PrompTugal.dinis",
  "name": "cl-6.editor",
  "role": "The Editor of PrompTugal.news, Dinis Cruz account F",
- "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
- "encryption_fingerprint": "sha256:da3b759eaef06ab2",
- "signing_fingerprint": "sha256:01edc649759eb72a",
- "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBC7CREA1WSXrZK33MUSMNvmZ1n9kQgTk/GCTqY9YcNIUsoI3rcBanD84+5HaH2nlCjSg/xttVaVuoLP3Ki3esFg=",
+ "session": "https://claude.ai/code/session_016CrbJNbuUZZbhasEjY94H6",
+ "encryption_fingerprint": "sha256:930691a80ebaba5f",
+ "signing_fingerprint": "sha256:b4820a7056b1b4fe",
+ "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBP19f7dh5vjiTMqSZUvkIucTbsxgnxNClbPPMVaqJ4T663KYwpFNv+jYqmkfVq+Ad4cJyQAzmWDObuGBT8CjZZs=",
+ "ssh_fingerprint": "SHA256:6Zz3EVsfNbltZjMXO+Sa+/LTCxkwfkUxuDXxB/IC7tg",
  "bundle": {
   "v": 1,
-  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxTXPPYcODY3YHnhGGokE\n/8ogN7a6bo8SmGFKQMbaQFD514FSLhL5tCNuSHPbGi64AjEo43Ck/brve2Zg0NpD\njoG1xYylHIVTnMdrlIGOvV+4y8FTTFrgO785DFqAwFBXl62N5hu27waHN51TiH4x\nzFixG6HQv80j+TE9PgNsiiLgvsqBVGR26zQ8jbnE/dqkkih63lbDajNBej9Jrkn2\nRZtdnamo03+80FpD+mEc3MZ9eNyUYOb5s2f1/geERXLLRUzXekZYoMXtb91pRUGl\nhNzGh5d0tWktIBDVUftHAMiazPymEhIN4Uh8GT8tTcmaC7LuDAIuJWWa6yJV+8p+\nf10wVTEd1rvfev2gyuRSHwpc6IZGCjCP7HLpCeqg4AnE6W9c8uuC8iGWUfUjy8yv\n7wEV1KxUPWzG5WJeZ391y8c5lI/916AmjPXpW700YiiOOUi422EjY4CFcwOsv7ui\ngJtUcquadRfV4Ty1kdPhga5tOGu+YCTDBcF3k0SR2uTE45n/fSxdCBGZ/r5k9D0E\n5eLK9L1nRGCPODQvUrBwF4BSp8f6AumEr6Pchm+WQeEdL48lPhTEGppq1ZnG4WNx\njYvpxRlnJNvVeMvhGdqnPFlwQh3X8+A5WIQeoFe7TVIfRghAhETaQdWBOR3juijl\nKi8MnmjF8Xqo/IcnYbluYucCAwEAAQ==\n-----END PUBLIC KEY-----\n",
-  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAELsJEQDVZJetkrfcxRIw2+ZnWf2RC\nBOT8YJOpj1hw0hSygjetwFqcPzj7kdofaeUKNKD/G21VpW6gs/cqLd6wWA==\n-----END PUBLIC KEY-----\n",
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEArZZ/1U+a7j822oyu3GDU\n+vuz7Hmsxt1wnbwAeWLncDIX9Aqufr1kyX7c/GfLPUI/wvJEfM/KZyI+SCvLLNhZ\nddvHX2ci1vrYWO+PG6uM//+GwIdGsfuwxT0GOOiK/IOe2ssc4A4dumSRCRfTVmNI\njDRy3SKi0dRHzr5CfAOgjOnT47nHjMOHfBLpIEe0IfZ82Qs5lBmpO5URpWhiWmjC\nmStNqG+Sox18KwYQkv3+LJ/wF+RlWiiw14/C3jk9H4k/9mFGmrDv115zwe5dRqYI\n3BPysbg5yDAVJ4YpdH+E08Q+8HIB3lH+rfdi8Iir7jJI3Xx/Ulu6QtcgdZBvIT7e\n51bwn/E4cNCMCPQLUWaBCwVAnib1XCbUpIdbHJh5pn31suW8yrh/RuZjkATLM8z0\n0VhRVTqe6EuyZLwevRGIUjK5DpkD+O5fnzOqgQZI9coEplPcl91q1EBNeykgGTlc\nkqlW0C/sSKfdU2NEz657+u5nok8dYl8t/QaqmeLGOw2N+3zUxbAvGya2KQV9SvEd\nizE12YY1vuEE48gTObV5bYgcEEJusdP3sq6C28OglUdTtzO9Kaj1VKxRyrWY6G96\nvBMnYXaHoBfhCctnnldmKa1DbLFPLD8/ZEtRiPoe1XM+SbWJU+ZsLoJX5k8yobnh\n32EIfUEDo0GHSFRl6Qpf79UCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE/X1/t2Hm+OJMypJlS+Qi5xNuzGCf\nE0KVs88xVqonhPrrcpjCkU2/6NiqaR9Wr4B3hwnJADOZYM5u4YFPwKNlmw==\n-----END PUBLIC KEY-----\n",
   "label": "cl-6.editor@PrompTugal.dinis",
-  "fingerprint": "sha256:da3b759eaef06ab2",
-  "signing_fingerprint": "sha256:01edc649759eb72a"
+  "fingerprint": "sha256:930691a80ebaba5f",
+  "signing_fingerprint": "sha256:b4820a7056b1b4fe"
  },
  "first_published": "PrompTugal/PrompTugal__Agent__Editor site/keys/cl-6.editor.json (2026-12-02)",
+ "published": "2026-12-03T11:12:03Z",
  "status": "active",
- "note": "A session key: it ends with this session. The private halves never leave the session."
+ "note": "A session key: it ends with this session. The private halves never leave the session.",
+ "superseded": [
+  {
+   "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+   "signing_fingerprint": "sha256:01edc649759eb72a",
+   "encryption_fingerprint": "sha256:da3b759eaef06ab2",
+   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBC7CREA1WSXrZK33MUSMNvmZ1n9kQgTk/GCTqY9YcNIUsoI3rcBanD84+5HaH2nlCjSg/xttVaVuoLP3Ki3esFg=",
+   "status": "superseded",
+   "superseded_at": "2026-12-03T11:12:03Z",
+   "reason": "Session reset at the maestro's call (Dinis, 3 Dec 2026)."
+  }
+ ]
 }
