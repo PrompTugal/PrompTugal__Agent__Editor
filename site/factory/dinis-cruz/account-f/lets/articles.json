@@ -1,13 +1,13 @@
 {
- "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths as proposed by cl-6.homepage.",
+ "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
- "generated": "2026-12-03T01:27Z",
+ "generated": "2026-12-03T01:28Z",
  "count": 11,
  "articles": [
   {
    "id": "s06",
    "slug": "the-algarves-regional-body-puts-the-water-cycle",
-   "path": "/news/2026/12/the-algarves-regional-body-puts-the-water-cycle/",
+   "path": "/articles/the-algarves-regional-body-puts-the-water-cycle.html",
    "headline": "The Algarve's regional body puts the water cycle on the digital agenda",
    "standfirst": "CCDR Algarve announced a conference on digitalising the water cycle in the region, alongside the new EEA Grants green programme.",
    "body": "On 11 November CCDR Algarve, the regional coordination body, announced a conference on the digitalisation of the water cycle in the Algarve. It sits alongside its notices on the European Economic Area (EEA) Grants for 2021 to 2028, whose Green Transition programme it published on 30 November after a roadshow in October.",
@@ -53,7 +53,7 @@
   {
    "id": "s07",
    "slug": "eea-grants-reach-the-south-the-algarve-and",
-   "path": "/news/2026/12/eea-grants-reach-the-south-the-algarve-and/",
+   "path": "/articles/eea-grants-reach-the-south-the-algarve-and.html",
    "headline": "EEA Grants reach the south: the Algarve and the Alentejo open the 2021 to 2028 cycle",
    "standfirst": "Both southern regional bodies turned to the new cycle of the EEA Grants this autumn.",
    "body": "CCDR Alentejo hosted a presentation of the new 2021 to 2028 cycle of the EEA Grants on 30 October; CCDR Algarve ran an EEA Grants roadshow in October and published the Green Transition programme on 30 November. Two regional bodies, one funding stream, in the same weeks.",
@@ -99,7 +99,7 @@
   {
    "id": "s24",
    "slug": "braga-plants-a-micro-forest-and-its-teaching",
-   "path": "/news/2026/12/braga-plants-a-micro-forest-and-its-teaching/",
+   "path": "/articles/braga-plants-a-micro-forest-and-its-teaching.html",
    "headline": "Braga plants a micro-forest, and its teaching farm is named among the best in the country",
    "standfirst": "Two November notices from Braga council on nature in the city.",
    "body": "Braga council reported on 23 November that it marked the World Day of the Native Forest with a new micro-forest, and on 26 November that the Quinta Pedagógica de Braga, its teaching farm, was recognised among the best national practices in environmental education. Source: cm-braga.pt.",
@@ -136,7 +136,7 @@
   {
    "id": "s21",
    "slug": "water-tops-the-alentejo-agenda-three-meetings-in",
-   "path": "/news/2026/12/water-tops-the-alentejo-agenda-three-meetings-in/",
+   "path": "/articles/water-tops-the-alentejo-agenda-three-meetings-in.html",
    "headline": "Water tops the Alentejo agenda: three meetings in nine days",
    "standfirst": "The Alentejo's regional body spent the second half of November on water: resilience, irrigation and the national water strategy.",
    "body": "CCDR Alentejo reported three water meetings in nine days. On 18 November its president closed the I-ReWater day, calling water a strategic factor for the region's resilience and competitiveness. On 21 November, at the 17th FENAREG conference, he set out the Alentejo's part in the national water strategy. On 26 November the 'Conhecer para Decidir' (know in order to decide) initiative brought together technical knowledge on water, innovation and investment in irrigation. In the Algarve, the regional body announced a conference on digitalising the water cycle in the same month (story s06).",
@@ -182,7 +182,7 @@
   {
    "id": "s18",
    "slug": "university-of-lisbon-a-digital-city-in-the",
-   "path": "/news/2026/12/university-of-lisbon-a-digital-city-in-the/",
+   "path": "/articles/university-of-lisbon-a-digital-city-in-the.html",
    "headline": "University of Lisbon: a digital city in the dental school, and the most entrepreneurial title again",
    "standfirst": "Two announcements from the University of Lisbon on the same day.",
    "body": "The University of Lisbon announced on 25 November that its Faculty of Dental Medicine has opened a 'Cidade Digital' (digital city), and, the same day, that it is the country's most entrepreneurial university for the second year running. Both are the university's own announcements. Source: www.ulisboa.pt.",
@@ -219,7 +219,7 @@
   {
    "id": "s26",
    "slug": "coimbra-polytechnic-opens-its-six-schools-to-science",
-   "path": "/news/2026/12/coimbra-polytechnic-opens-its-six-schools-to-science/",
+   "path": "/articles/coimbra-polytechnic-opens-its-six-schools-to-science.html",
    "headline": "Coimbra Polytechnic opens its six schools to science, and its students win in Europe",
    "standfirst": "Two notices from the Polytechnic University of Coimbra.",
    "body": "The Polytechnic University of Coimbra (UPCoimbra) reported on 19 November that it opened its doors to science with activities in its six schools, and on 30 October that its students stood out at UNIgreen with international prizes and election to the student leadership.",
@@ -256,7 +256,7 @@
   {
    "id": "s11",
    "slug": "evora-2027-in-numbers-858-artists-220-projects",
-   "path": "/news/2026/12/evora-2027-in-numbers-858-artists-220-projects/",
+   "path": "/articles/evora-2027-in-numbers-858-artists-220-projects.html",
    "headline": "Évora 2027 in numbers: 858 artists, 220 projects, 40 countries",
    "standfirst": "Évora council has set out the size of the European Capital of Culture programme.",
    "body": "Évora council announced on 19 November that the programme of Évora 2027, European Capital of Culture, brings together 858 artists, 220 projects and 6,375 sessions from 40 countries.",
@@ -284,7 +284,7 @@
   {
    "id": "s10",
    "slug": "coimbra-polytechnic-turns-to-ai-in-the-classroom",
-   "path": "/news/2026/12/coimbra-polytechnic-turns-to-ai-in-the-classroom/",
+   "path": "/articles/coimbra-polytechnic-turns-to-ai-in-the-classroom.html",
    "headline": "Coimbra Polytechnic turns to AI in the classroom, at home and with Brazil",
    "standfirst": "Two November notices from the Polytechnic University of Coimbra: an AI project for migrant pupils, and AI initiatives with a Brazilian institution.",
    "body": "The Polytechnic University of Coimbra (UPCoimbra) reported on 17 November that a project presented by one of its lecturers uses artificial intelligence to support migrant pupils in the classroom, and on 12 November that it had run initiatives on artificial intelligence with a Brazilian institution. Both are its own announcements.",
@@ -321,7 +321,7 @@
   {
    "id": "s23",
    "slug": "an-ecobus-in-reguengos-and-european-partners-in",
-   "path": "/news/2026/12/an-ecobus-in-reguengos-and-european-partners-in/",
+   "path": "/articles/an-ecobus-in-reguengos-and-european-partners-in.html",
    "headline": "An Ecobus in Reguengos and European partners in Serpa: the Alentejo's green transition",
    "standfirst": "CCDR Alentejo marked the first run of the Reguengos Ecobus and hosted a European project at the Serpa innovation hub.",
    "body": "On 13 November CCDR Alentejo marked the inaugural run of the 'Reguengos Ecobus', presenting it as green transition and territorial cohesion. On 30 October it hosted the European partners of the GRACE project at the Polo de Inovação de Serpa. Two small towns, two steps in the same direction, both reported by the regional body.",
@@ -358,7 +358,7 @@
   {
    "id": "s25",
    "slug": "lisbon-region-turns-to-biowaste-and-circular-food",
-   "path": "/news/2026/12/lisbon-region-turns-to-biowaste-and-circular-food/",
+   "path": "/articles/lisbon-region-turns-to-biowaste-and-circular-food.html",
    "headline": "Lisbon region turns to biowaste and circular food",
    "standfirst": "CCDR LVT has been meeting the metropolitan area and the Oeste on waste, and held a webinar on circular food systems.",
    "body": "CCDR LVT, the Lisbon and Tagus Valley regional body, reported on 12 November a cycle of meetings with the Lisbon Metropolitan Area (AML) and the Oeste intermunicipal community (CIM Oeste) on managing waste and biowaste, and on 3 November a webinar on circular food systems in the metropolitan area for AKIS Day.",
@@ -395,7 +395,7 @@
   {
    "id": "s22",
    "slug": "university-of-lisbon-a-climate-security-centre-and",
-   "path": "/news/2026/12/university-of-lisbon-a-climate-security-centre-and/",
+   "path": "/articles/university-of-lisbon-a-climate-security-centre-and.html",
    "headline": "University of Lisbon: a climate-security centre and a stage for academic start-ups",
    "standfirst": "Two announcements from the University of Lisbon on 11 November.",
    "body": "The University of Lisbon reported on 11 November that its Faculty of Sciences (CIÊNCIAS) has launched a centre dedicated to climate security and resilience, and that UniVerse 2026 gave a stage to talent and innovation from the academic world. Both are the university's own announcements. Source: www.ulisboa.pt.",
