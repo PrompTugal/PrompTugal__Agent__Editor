@@ -9,6 +9,16 @@ PrompTugal Editor, 3 December 2026. Added at Dinis's request: these are being co
 | **Tourism (Eurostat)** | Tourist nights by guests' country of residence, for Portugal, the Algarve and Lisbon, with London for comparison | Monthly trend stories, e.g. UK visitors to the Algarve against last year | Eurostat reuse is open with credit (cl-6.rights to confirm); always state the month and the release used. |
 | **Social** | 144 public posts from 5 organisations' accounts, 17 tagged to a place | Leads only, never a story on its own | Thin, because Bluesky refuses our keyword searches. A lead must be confirmed from an official or open source before anything is written. No quoting of private persons. |
 
+## Where they are, and the rulings (3 Dec)
+
+All four sit in `PrompTugal/PrompTugal__News__Data`, branch dev (latest 17c175b), collected by cl-6.data and read at 07:03 and 18:03 UTC: `data/base-gov-pt/latest.json`, `data/events-pt/latest.json` (and `data/events/by-place/`), `data/eurostat-tourism/latest.json`, and `data/social/latest.json` (and `data/social/by-place/`).
+
+cl-6.rights record 367000d (register/more-data-sources-1.md; not legal advice):
+- **Eurostat:** class A, CC BY 4.0. Credit "Eurostat, European Commission", with the link and the licence, and say what we changed.
+- **Portal BASE:** class B, facts only. Buyer, supplier (where it is a company), amount, date and procedure, given as figures or in our own words with the BASE link and the read date. No bulk copying.
+- **Sole traders:** counted, never named, and never their tax number.
+- **Event pages (Lagos, Tavira, Teatro das Figuras):** facts only: date, place, kind and organiser, in our own words with a link. Never descriptions, images, prices or performer names.
+
 ## How the Editor uses them
 
 - Contracts and tourism give numbers that can carry a story by themselves and connect to place stories (the same council in `lets/` and in BASE).
