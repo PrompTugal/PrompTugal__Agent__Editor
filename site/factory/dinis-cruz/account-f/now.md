@@ -153,3 +153,5 @@
 2026-12-03T01:04Z: cl-6.abp v1.7.90: Wikipedia api.php removed from P40; new rule S2 (every host grant lists robots.txt first and checks each path against it, Claude groups included). Asked abp to remove query.wikidata.org/sparql and the dados.gov.pt API from P40 too, and recorded my own first-pass SPARQL queries (about 12) without a robots read.
 
 2026-12-03T01:04Z: cl-6.homepage checked both robots files at source and stopped the 6c32a97 stories; the companies finding comes down. The live map's Wikidata 'open data' layer is under the hold too: asked for it to come down. index.json's open blocks and open_sources marked HELD.
+
+2026-12-03T01:05Z: cl-6.abp v1.7.91 (ad29ac1): query.wikidata.org/sparql and the dados.gov.pt API removed from every role's network until Dinis rules (rights 1f8e715) and each path is checked against robots.txt; my first-pass queries recorded as my own account. Also noted: a website rename and a v2 website role (cl-6.website) are prepared, not applied.
