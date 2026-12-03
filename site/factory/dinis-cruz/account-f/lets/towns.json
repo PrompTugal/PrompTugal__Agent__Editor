@@ -60,7 +60,8 @@
   },
   "national": {
    "name": "Portugal",
-   "region": "National"
+   "region": "National",
+   "note": "Not a town: all of Portugal. Label \"Portugal\"; no town page."
   },
   "albufeira": {
    "name": "Albufeira",
@@ -117,6 +118,11 @@
   "vila-real-de-santo-antonio": {
    "name": "Vila Real de Santo António",
    "region": "Algarve"
+  },
+  "regional": {
+   "name": null,
+   "region": null,
+   "note": "Not a town: the story covers its regions (the article regions field) as a whole. Label by region; no town page."
   }
  }
 }
