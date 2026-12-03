@@ -828,8 +828,8 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: Portal BASE public domain, confirmed by cl-6.rights f3d59ee",
-   "publish": true
+   "status": "held: security to rule whether the dataset copy was obtained lawfully (dados.gov.pt robots.txt answers 500); rights confirmed reuse (f3d59ee)",
+   "publish": false
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
