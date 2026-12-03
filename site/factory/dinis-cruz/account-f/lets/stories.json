@@ -99,7 +99,8 @@
     ],
     "datasets": []
    },
-   "page": null
+   "page": null,
+   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s19",
@@ -160,7 +161,8 @@
     ],
     "datasets": []
    },
-   "page": null
+   "page": null,
+   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s17",
@@ -214,7 +216,8 @@
     ]
    },
    "connects": "our own refusal record and the national web archive's open list",
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s14",
@@ -263,7 +266,8 @@
     ],
     "datasets": []
    },
-   "page": null
+   "page": null,
+   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s09",
@@ -324,7 +328,8 @@
     ],
     "datasets": []
    },
-   "page": null
+   "page": null,
+   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s08",
@@ -385,7 +390,8 @@
     ],
     "datasets": []
    },
-   "page": null
+   "page": null,
+   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s15",
@@ -416,7 +422,8 @@
      "sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho"
     ]
    },
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s12",
@@ -447,7 +454,8 @@
      "dashboard-challenge-resultados"
     ]
    },
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s07",
@@ -495,7 +503,8 @@
     "datasets": []
    },
    "connects": "two regions, one funding programme, the same weeks",
-   "page": null
+   "page": null,
+   "status": "ready"
   },
   {
    "id": "s06",
@@ -541,7 +550,8 @@
     ],
     "datasets": []
    },
-   "page": null
+   "page": null,
+   "status": "ready"
   },
   {
    "id": "s18",
@@ -579,7 +589,8 @@
     "datasets": []
    },
    "credit": "Source: www.ulisboa.pt",
-   "page": null
+   "page": null,
+   "status": "ready"
   },
   {
    "id": "s05",
@@ -621,7 +632,8 @@
     ]
    },
    "connects": "two layers from one publisher that answer one question together: where cycling and buses meet",
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s11",
@@ -649,7 +661,8 @@
     ],
     "datasets": []
    },
-   "page": null
+   "page": null,
+   "status": "ready"
   },
   {
    "id": "s10",
@@ -686,7 +699,8 @@
     ],
     "datasets": []
    },
-   "page": null
+   "page": null,
+   "status": "ready"
   },
   {
    "id": "s01",
@@ -738,7 +752,8 @@
     ]
    },
    "connects": "two publishers, one island: the regional land surveys and the national model of the sea",
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s13",
@@ -780,7 +795,8 @@
     ]
    },
    "connects": "coastal plan, ports and the island surveys of s01: one island described layer by layer",
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s02",
@@ -831,7 +847,8 @@
      "sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex"
     ]
    },
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s04",
@@ -882,7 +899,8 @@
     ]
    },
    "connects": "an open dataset (Gesamb, updated 28 October) and a regional event in Évora (CCDR Alentejo, 12 October) on the same subject; side by side only, no link between them is claimed",
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s16",
@@ -913,7 +931,8 @@
      "processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt"
     ]
    },
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
    "id": "s03",
@@ -944,13 +963,16 @@
      "urban-platform-weather-observed"
     ]
    },
-   "page": null
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   }
  ],
  "lead": {
-  "id": "s01",
-  "why": "the most visual and most connected story: two publishers (regional government and Instituto Hidrográfico) describe one island from the seabed to the rooftops, links to s13, and opens the national front page away from Lisbon; the rest follow newest first",
+  "id": "s11",
+  "why": "the strongest story resting only on sources inside our rules (Évora council, class B); s01 is held with the dados.gov.pt stories",
   "chosen_by": "cl-6.editor",
-  "at": "2026-12-03T00:50Z"
- }
+  "at": "2026-12-03T01:03Z",
+  "previous": "s01 (held)"
+ },
+ "hold_note": "Stories marked HELD must not ship until Dinis rules on the Wikimedia and dados.gov.pt questions in cl-6.rights 1f8e715."
 }
