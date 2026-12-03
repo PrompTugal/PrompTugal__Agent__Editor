@@ -1,0 +1,107 @@
+{
+ "about": "Stories from sources we can read (lets/sources-we-read.json), written by the PrompTugal Editor in our own words; every fact with its source, link, date and licence. Datasets are dated by their last change on dados.gov.pt (date_kind dataset_modified), not as news of the day. Class B sources give facts as their titles state them; nothing beyond that is claimed.",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "written": "2026-12-03T00:46Z",
+ "batch": 3,
+ "stories": [
+  {
+   "id": "s11",
+   "region": "Alentejo",
+   "town": "evora",
+   "headline": "Évora 2027 in numbers: 858 artists, 220 projects, 40 countries",
+   "dek": "Évora council has set out the size of the European Capital of Culture programme.",
+   "body": "Évora council announced on 19 November that the programme of Évora 2027, European Capital of Culture, brings together 858 artists, 220 projects and 6,375 sessions from 40 countries.",
+   "facts": [
+    {
+     "claim": "The Évora '27 European Capital of Culture programme includes 858 artists, 220 projects and 6,375 sessions from 40 countries",
+     "source_name": "Câmara Municipal de Évora",
+     "url": "https://www.cm-evora.pt/programacao-da-capital-europeia-da-cultura-evora-27-integra-858-artistas-220-projetos-e-6-375-sessoes-oriundas-de-40-paises/",
+     "date": "2026-11-19",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.cm-evora.pt): facts and the title as a pointer, source named and linked"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "headline": "Lisbon publishes what students built from its open data",
+   "dek": "The city has released the final reports of its Dashboard Challenge, run with two Lisbon schools to put its open data portal to use.",
+   "body": "Lisbon council has published on dados.gov.pt the final reports of the Dashboard Challenge 2023, which it promoted with the Instituto Superior de Engenharia de Lisboa (ISEL) and NOVA Information Management School to encourage use of its open data portal, Lisboa Aberta. The reports are under CC BY: the city's data, analysed by students, returned as open data.",
+   "facts": [
+    {
+     "claim": "Final reports of the Dashboard Challenge 2023, promoted by Câmara Municipal de Lisboa, ISEL and NOVA IMS, to promote use of the Lisboa Aberta open data portal",
+     "source_name": "dados.gov.pt (Portugal open data portal), publisher Município de Lisboa",
+     "url": "https://dados.gov.pt/datasets/dashboard-challenge-resultados",
+     "date": "2026-11-30",
+     "date_kind": "dataset_modified",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "region": "Açores",
+   "town": "ponta-delgada",
+   "headline": "São Miguel's coast and ports, redrawn",
+   "dek": "The Azores government has published the amended coastal plan for São Miguel and an outline of every port area in the archipelago.",
+   "body": "The amended coastal management plan (POOC) for São Miguel, published by Regional Regulatory Decree 9/2025/A of 20 February, is open data, covering the island's coastal strip, from Ponta Delgada, Lagoa and Vila Franca do Campo to its other municipalities. A second dataset outlines the area of every port in the Azores, traced from 1:5,000 orthophotos. Both are CC BY, and they sit alongside the island's new LiDAR and aerial surveys (story s01).",
+   "facts": [
+    {
+     "claim": "Amendment of the POOC of São Miguel, published by Decreto Regulamentar Regional n.º 9/2025/A of 20 February; covers the coastal strip of São Miguel, including the municipalities of Ponta Delgada, Lagoa and Vila Franca do Campo",
+     "source_name": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional da Agricultura e Alimentação / Governo dos Açores",
+     "url": "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",
+     "date": "2026-11-11",
+     "date_kind": "dataset_modified",
+     "licence": "CC BY"
+    },
+    {
+     "claim": "Vector outline of port areas in the Azores, by photo-interpretation of 1:5,000 orthophotos",
+     "source_name": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+     "url": "https://dados.gov.pt/datasets/area-dos-portos-regiao-autonoma-dos-acores-raa",
+     "date": "2026-10-29",
+     "date_kind": "dataset_modified",
+     "licence": "CC BY"
+    }
+   ],
+   "connects": "coastal plan, ports and the island surveys of s01: one island described layer by layer"
+  },
+  {
+   "id": "s14",
+   "region": "Madeira",
+   "town": "funchal",
+   "headline": "An AI company on Funchal's map",
+   "dek": "Among the organisations Wikidata places in Funchal is VastBlue Innovations, listed in artificial intelligence.",
+   "body": "Wikidata lists VastBlue Innovations, with headquarters in Funchal and its industry given as artificial intelligence, alongside the internet company E-Borealis and Digitais Studio, a marketing firm. They sit in a Funchal list that is mostly banks, hotels, schools and sports clubs: a small digital cluster, as far as the open record shows.",
+   "facts": [
+    {
+     "claim": "VastBlue Innovations (industry: artificial intelligence; website vastblueinnovations.com), E-Borealis (internet and advertising) and Digitais Studio (marketing) have headquarters in Funchal",
+     "source_name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
+     "url": "https://www.wikidata.org/entity/Q138848783",
+     "date": "2026-12-02",
+     "date_kind": "read_date",
+     "licence": "CC0"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "region": "National",
+   "town": "national",
+   "headline": "Every municipality's housing need, in one open table",
+   "dek": "A housing data platform has published indicators for all 308 municipalities under an open licence.",
+   "body": "Sonar Âncora, the housing data platform of Âncora, has published on dados.gov.pt its housing indicators and its 'Necessidade' (need) model for 341 places: the 308 municipalities, the 26 NUTS III regions, the NUTS I and II regions, the metropolitan area and Portugal as a whole, in 108 documented columns, under CC BY. It is one table every town page can draw on.",
+   "facts": [
+    {
+     "claim": "Housing indicators and the Necessidade model for 341 places (308 municipalities, 26 NUTS III, NUTS I and II, the metropolitan area, Portugal), 108 columns",
+     "source_name": "dados.gov.pt (Portugal open data portal), publisher Âncora",
+     "url": "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+     "date": "2026-11-30",
+     "date_kind": "dataset_modified",
+     "licence": "CC BY"
+    }
+   ]
+  }
+ ]
+}
