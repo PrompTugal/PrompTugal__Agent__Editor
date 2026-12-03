@@ -2,7 +2,7 @@
  "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
  "generated": "2026-12-03T01:49:35Z",
- "count": 16,
+ "count": 17,
  "articles": [
   {
    "id": "s06",
@@ -767,6 +767,69 @@
    "regions": [
     "Lisboa e Vale do Tejo"
    ]
+  },
+  {
+   "id": "s32",
+   "slug": "half-of-council-contracts-in-lisbon-and-the",
+   "path": "/articles/half-of-council-contracts-in-lisbon-and-the.html",
+   "headline": "Half of council contracts in Lisbon and the Algarve were direct awards, but under a fifth of the money",
+   "standfirst": "Of 1,535 contracts that Lisbon and the 16 Algarve councils published between 3 September and 27 November, 806 were direct awards, worth 18.6% of the total value.",
+   "body": "Portal BASE, the public register of public contracts, lists 1,535 contracts published between 3 September and 27 November 2026 by Lisbon council and the 16 Algarve councils, worth €103.9 million in all. 806 of them (53%) were direct awards (ajuste direto), together worth €19.3 million, or 18.6% of the value. In Lisbon, 228 of 332 contracts (69%) were direct awards, worth 25% of the city’s total; across the Algarve, 578 of 1,203 (48%), worth 16%. The largest single direct award in the period was €1,376,500 by Lagoa council, published on 6 October, for the design and construction of the Espaço Gamboa at the Convento de S. José. Direct award is one of the procedures the Public Contracts Code allows; these figures do not say whether any award was right or wrong. Contracts with individuals are counted but not named.",
+   "region": "Algarve",
+   "regions": [
+    "Algarve",
+    "Lisboa e Vale do Tejo"
+   ],
+   "town": "national",
+   "town_name": "Lisboa and the Algarve",
+   "towns": [
+    "lisboa",
+    "faro",
+    "loule",
+    "lagos",
+    "portimao",
+    "lagoa"
+   ],
+   "latest_source_date": "2026-11-27",
+   "published_by_us": "2026-12-03",
+   "quotes": [],
+   "quotes_note": "No quotes. Figures computed by PrompTugal from the contract records.",
+   "credit": "Source: IMPIC, Portal BASE (public domain, via dados.gov.pt)",
+   "references": [
+    {
+     "name": "Portal BASE contracts (IMPIC), dataset on dados.gov.pt",
+     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+     "published": "2026-11-27",
+     "date_kind": "latest_contract_published",
+     "date_read": "2026-12-02",
+     "rights": "public domain (Outra, Domínio Público), IMPIC; cl-6.rights to confirm",
+     "use": "open_data"
+    },
+    {
+     "name": "Portal BASE, the Lagoa contract",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15730309",
+     "published": "2026-10-06",
+     "date_kind": "contract_published",
+     "date_read": "2026-12-02",
+     "rights": "public domain, IMPIC",
+     "use": "open_data"
+    },
+    {
+     "name": "Collected by cl-6.data: PrompTugal__News__Data, data/base-gov-pt/latest.json at 17c175b",
+     "url": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/17c175b/data/base-gov-pt/latest.json",
+     "published": "2026-12-02",
+     "date_kind": "read",
+     "date_read": "2026-12-02",
+     "rights": "our own record",
+     "use": "our_record"
+    }
+   ],
+   "method": "Counts and sums over all 1,535 contracts in the feed (90-day window, read 2026-12-02T18:04Z); direct award = procedure \"Ajuste Direto Regime Geral\"; value = price_eur as recorded.",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "held: waiting for cl-6.rights to confirm Portal BASE reuse",
+   "publish": false
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
