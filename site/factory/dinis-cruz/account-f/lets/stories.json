@@ -1,9 +1,300 @@
 {
  "about": "PrompTugal stories from sources we can read (lets/sources-we-read.json), written by the PrompTugal Editor; newest first. keys are what links two stories: organisations (Wikidata Q-ids), places (town ids as in index.json), datasets (dados.gov.pt ids); never a person.",
  "by": "cl-6.editor@PrompTugal.dinis",
- "generated": "2026-12-03T00:47Z",
- "count": 20,
+ "generated": "2026-12-03T01:15Z",
+ "count": 26,
  "stories": [
+  {
+   "id": "s08",
+   "headline": "Funchal's research map: a university, a tech institute and a science park",
+   "standfirst": "Wikidata lists 40 organisations with headquarters in Funchal; its research side is small but specific.",
+   "body": "On Wikidata, the open knowledge base, 40 organisations with a stated industry have their headquarters in Funchal. Among those listed as research institutes or universities are the Universidade da Madeira, the Madeira Interactive Technologies Institute and Madeira Tecnopolo, alongside the botanical garden's research side and a centre for Atlantic history. It is a first map, not a census: Wikidata covers only what volunteers have recorded.",
+   "region": "Madeira",
+   "town": "funchal",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
+     "url": "https://www.wikidata.org/wiki/Q1434847",
+     "date": "2026-12-02",
+     "date_kind": "read_date",
+     "date_read": "2026-12-02",
+     "rights": "A (CC0)",
+     "claim": "40 organisations with headquarters in Funchal and a stated industry, including Universidade da Madeira (university), Madeira Interactive Technologies Institute (research institute), Madeira Tecnopolo (research institute), Jardim Botânico da Madeira (research institute) and Centro de Estudos de História do Atlântico (research institute)",
+     "items": [
+      {
+       "name": "Universidade da Madeira",
+       "qid": "Q1434847",
+       "url": "https://www.wikidata.org/wiki/Q1434847"
+      },
+      {
+       "name": "Madeira Interactive Technologies Institute",
+       "qid": "Q15243446",
+       "url": "https://www.wikidata.org/wiki/Q15243446"
+      },
+      {
+       "name": "Madeira Tecnopolo",
+       "qid": "Q6726840",
+       "url": "https://www.wikidata.org/wiki/Q6726840"
+      },
+      {
+       "name": "Jardim Botânico da Madeira",
+       "qid": "Q894636",
+       "url": "https://www.wikidata.org/wiki/Q894636"
+      },
+      {
+       "name": "Centro de Estudos de História do Atlântico",
+       "qid": "Q67587235",
+       "url": "https://www.wikidata.org/wiki/Q67587235"
+      }
+     ]
+    }
+   ],
+   "keys": {
+    "orgs": [
+     "Q1434847",
+     "Q15243446",
+     "Q6726840",
+     "Q894636",
+     "Q67587235"
+    ],
+    "places": [
+     "funchal"
+    ],
+    "datasets": []
+   },
+   "page": null,
+   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+  },
+  {
+   "id": "s09",
+   "headline": "Braga's tech map, from the university to a software house",
+   "standfirst": "Wikidata lists 42 organisations in Braga; its tech and research side includes the University of Minho and a software company.",
+   "body": "Of the 42 organisations Wikidata lists with headquarters in Braga, the tech and research side includes the Universidade do Minho, the Universidade Politécnica do Cávado e do Ave (as Wikidata labels it), the software company Keep Solutions and research units such as QuantaLab and lab2pt. Braga council also publishes its own news feed, which we read for facts and titles.",
+   "region": "Norte",
+   "town": "braga",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
+     "url": "https://www.wikidata.org/wiki/Q29673",
+     "date": "2026-12-02",
+     "date_kind": "read_date",
+     "date_read": "2026-12-02",
+     "rights": "A (CC0)",
+     "claim": "42 organisations with headquarters in Braga and a stated industry, including Universidade do Minho, Universidade Politécnica do Cávado e do Ave (universities), Keep Solutions (software industry), QuantaLab and lab2pt (research institutes)",
+     "items": [
+      {
+       "name": "Universidade do Minho",
+       "qid": "Q29673",
+       "url": "https://www.wikidata.org/wiki/Q29673"
+      },
+      {
+       "name": "Universidade Politécnica do Cávado e do Ave",
+       "qid": "Q10302640",
+       "url": "https://www.wikidata.org/wiki/Q10302640"
+      },
+      {
+       "name": "Keep Solutions",
+       "qid": "Q30290196",
+       "url": "https://www.wikidata.org/wiki/Q30290196"
+      },
+      {
+       "name": "QuantaLab",
+       "qid": "Q97099000",
+       "url": "https://www.wikidata.org/wiki/Q97099000"
+      },
+      {
+       "name": "lab2pt",
+       "qid": "Q116235689",
+       "url": "https://www.wikidata.org/wiki/Q116235689"
+      }
+     ]
+    }
+   ],
+   "keys": {
+    "orgs": [
+     "Q29673",
+     "Q10302640",
+     "Q30290196",
+     "Q97099000",
+     "Q116235689"
+    ],
+    "places": [
+     "braga"
+    ],
+    "datasets": []
+   },
+   "page": null,
+   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+  },
+  {
+   "id": "s14",
+   "headline": "An AI company on Funchal's map",
+   "standfirst": "Among the organisations Wikidata places in Funchal is VastBlue Innovations, listed in artificial intelligence.",
+   "body": "Wikidata lists VastBlue Innovations, with headquarters in Funchal and its industry given as artificial intelligence, alongside the internet company E-Borealis and Digitais Studio, a marketing firm. They sit in a Funchal list that is mostly banks, hotels, schools and sports clubs: a small digital cluster, as far as the open record shows.",
+   "region": "Madeira",
+   "town": "funchal",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
+     "url": "https://www.wikidata.org/wiki/Q138848783",
+     "date": "2026-12-02",
+     "date_kind": "read_date",
+     "date_read": "2026-12-02",
+     "rights": "A (CC0)",
+     "claim": "VastBlue Innovations (industry: artificial intelligence; website vastblueinnovations.com), E-Borealis (internet and advertising) and Digitais Studio (marketing) have headquarters in Funchal",
+     "items": [
+      {
+       "name": "VastBlue Innovations",
+       "qid": "Q138848783",
+       "url": "https://www.wikidata.org/wiki/Q138848783"
+      },
+      {
+       "name": "E-Borealis",
+       "qid": "Q104119911",
+       "url": "https://www.wikidata.org/wiki/Q104119911"
+      },
+      {
+       "name": "Digitais Studio",
+       "qid": "Q141762719",
+       "url": "https://www.wikidata.org/wiki/Q141762719"
+      }
+     ]
+    }
+   ],
+   "keys": {
+    "orgs": [
+     "Q138848783",
+     "Q104119911",
+     "Q141762719"
+    ],
+    "places": [
+     "funchal"
+    ],
+    "datasets": []
+   },
+   "page": null,
+   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+  },
+  {
+   "id": "s17",
+   "headline": "The universities we cannot read, and the archive that keeps them",
+   "standfirst": "Ten of 14 university repositories turned our reader away. Portugal's web archive publishes the list of every university website and its preserved history.",
+   "body": "When our reader tried the open-access repositories of 14 Portuguese universities on 2 December, five refused AI readers by name in robots.txt, five reset the connection and the others failed or redirected: none could be read. Arquivo.pt, Portugal's web archive, publishes on dados.gov.pt a dataset that identifies the websites of Portugal's higher education institutions and links each to its preserved history. The present is closed to us; the record of the past is open.",
+   "region": "National",
+   "town": "national",
+   "date": "2026-12-02",
+   "date_note": "dataset dates are the last update on dados.gov.pt",
+   "sources": [
+    {
+     "name": "cl-6.reader run report (PrompTugal__Agent__Reader 2657ccb)",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader",
+     "date": "2026-12-02",
+     "date_kind": "read_date",
+     "date_read": "2026-12-02",
+     "rights": "our own record",
+     "claim": "Of 14 university repositories tried, 5 bar Claude or Anthropic by name in robots.txt, 5 reset the connection, 2 failed TLS verification and 2 redirected to other hosts"
+    },
+    {
+     "name": "dados.gov.pt (Portugal open data portal), publisher Arquivo.pt",
+     "url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+     "date": "2026-09-11",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-02",
+     "rights": "A (CC BY)",
+     "claim": "A dataset identifying the websites of higher education institutions in Portugal, with a link to their preserved history in Arquivo.pt"
+    }
+   ],
+   "keys": {
+    "orgs": [],
+    "places": [
+     "national",
+     "braga",
+     "porto",
+     "aveiro",
+     "coimbra",
+     "evora",
+     "faro",
+     "lisboa",
+     "covilha",
+     "funchal",
+     "ponta-delgada",
+     "viseu",
+     "leiria",
+     "vila-real"
+    ],
+    "datasets": [
+     "universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt"
+    ]
+   },
+   "connects": "our own refusal record and the national web archive's open list",
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+  },
+  {
+   "id": "s19",
+   "headline": "Porto's software and games names on the open record",
+   "standfirst": "Wikidata lists 121 organisations in Porto; its tech side runs from a video-game studio to cloud and software firms.",
+   "body": "Of the 121 organisations Wikidata lists with headquarters in Porto, those in technology include Saber Interactive (video games), Cardmobili (cloud computing), Evil Martians (technology consultancy) and Arg Software (software), next to research units such as the University of Porto's Centre for Astrophysics. It is a partial picture: Wikidata holds only what has been recorded there.",
+   "region": "Norte",
+   "town": "porto",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
+     "url": "https://www.wikidata.org/wiki/Q2469781",
+     "date": "2026-12-02",
+     "date_kind": "read_date",
+     "date_read": "2026-12-02",
+     "rights": "A (CC0)",
+     "claim": "Organisations with headquarters in Porto include Saber Interactive (video game industry), Cardmobili (cloud computing), Evil Martians (consultancy, technology), Arg Software (software industry) and the Centro de Astrofísica da Universidade do Porto (research institute); 121 in all",
+     "items": [
+      {
+       "name": "Saber Interactive",
+       "qid": "Q2469781",
+       "url": "https://www.wikidata.org/wiki/Q2469781"
+      },
+      {
+       "name": "Cardmobili",
+       "qid": "Q5038757",
+       "url": "https://www.wikidata.org/wiki/Q5038757"
+      },
+      {
+       "name": "Evil Martians",
+       "qid": "Q135659592",
+       "url": "https://www.wikidata.org/wiki/Q135659592"
+      },
+      {
+       "name": "Arg Software",
+       "qid": "Q141738370",
+       "url": "https://www.wikidata.org/wiki/Q141738370"
+      },
+      {
+       "name": "Centro de Astrofísica da Universidade do Porto",
+       "qid": "Q5062371",
+       "url": "https://www.wikidata.org/wiki/Q5062371"
+      }
+     ]
+    }
+   ],
+   "keys": {
+    "orgs": [
+     "Q2469781",
+     "Q5038757",
+     "Q135659592",
+     "Q141738370",
+     "Q5062371"
+    ],
+    "places": [
+     "porto"
+    ],
+    "datasets": []
+   },
+   "page": null,
+   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+  },
   {
    "id": "s20",
    "headline": "Lisbon's AI names, from start-ups to the telecoms giants",
@@ -103,359 +394,51 @@
    "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
   },
   {
-   "id": "s19",
-   "headline": "Porto's software and games names on the open record",
-   "standfirst": "Wikidata lists 121 organisations in Porto; its tech side runs from a video-game studio to cloud and software firms.",
-   "body": "Of the 121 organisations Wikidata lists with headquarters in Porto, those in technology include Saber Interactive (video games), Cardmobili (cloud computing), Evil Martians (technology consultancy) and Arg Software (software), next to research units such as the University of Porto's Centre for Astrophysics. It is a partial picture: Wikidata holds only what has been recorded there.",
-   "region": "Norte",
-   "town": "porto",
-   "date": "2026-12-02",
+   "id": "s06",
+   "headline": "The Algarve's regional body puts the water cycle on the digital agenda",
+   "standfirst": "CCDR Algarve announced a conference on digitalising the water cycle in the region, alongside the new EEA Grants green programme.",
+   "body": "On 11 November CCDR Algarve, the regional coordination body, announced a conference on the digitalisation of the water cycle in the Algarve. It sits alongside its notices on the European Economic Area (EEA) Grants for 2021 to 2028, whose Green Transition programme it published on 30 November after a roadshow in October.",
+   "region": "Algarve",
+   "town": "faro",
+   "date": "2026-11-30",
    "sources": [
     {
-     "name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
-     "url": "https://www.wikidata.org/wiki/Q2469781",
-     "date": "2026-12-02",
-     "date_kind": "read_date",
+     "name": "CCDR Algarve",
+     "url": "https://www.ccdr-alg.pt/site/info/conferencia-digitalizacao-do-ciclo-da-agua-no-algarve",
+     "date": "2026-11-11",
+     "date_kind": "feed_pubdate",
      "date_read": "2026-12-02",
-     "rights": "A (CC0)",
-     "claim": "Organisations with headquarters in Porto include Saber Interactive (video game industry), Cardmobili (cloud computing), Evil Martians (consultancy, technology), Arg Software (software industry) and the Centro de Astrofísica da Universidade do Porto (research institute); 121 in all",
-     "items": [
-      {
-       "name": "Saber Interactive",
-       "qid": "Q2469781",
-       "url": "https://www.wikidata.org/wiki/Q2469781"
-      },
-      {
-       "name": "Cardmobili",
-       "qid": "Q5038757",
-       "url": "https://www.wikidata.org/wiki/Q5038757"
-      },
-      {
-       "name": "Evil Martians",
-       "qid": "Q135659592",
-       "url": "https://www.wikidata.org/wiki/Q135659592"
-      },
-      {
-       "name": "Arg Software",
-       "qid": "Q141738370",
-       "url": "https://www.wikidata.org/wiki/Q141738370"
-      },
-      {
-       "name": "Centro de Astrofísica da Universidade do Porto",
-       "qid": "Q5062371",
-       "url": "https://www.wikidata.org/wiki/Q5062371"
-      }
-     ]
-    }
-   ],
-   "keys": {
-    "orgs": [
-     "Q2469781",
-     "Q5038757",
-     "Q135659592",
-     "Q141738370",
-     "Q5062371"
-    ],
-    "places": [
-     "porto"
-    ],
-    "datasets": []
-   },
-   "page": null,
-   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
-  },
-  {
-   "id": "s17",
-   "headline": "The universities we cannot read, and the archive that keeps them",
-   "standfirst": "Ten of 14 university repositories turned our reader away. Portugal's web archive publishes the list of every university website and its preserved history.",
-   "body": "When our reader tried the open-access repositories of 14 Portuguese universities on 2 December, five refused AI readers by name in robots.txt, five reset the connection and the others failed or redirected: none could be read. Arquivo.pt, Portugal's web archive, publishes on dados.gov.pt a dataset that identifies the websites of Portugal's higher education institutions and links each to its preserved history. The present is closed to us; the record of the past is open.",
-   "region": "National",
-   "town": "national",
-   "date": "2026-12-02",
-   "date_note": "dataset dates are the last update on dados.gov.pt",
-   "sources": [
-    {
-     "name": "cl-6.reader run report (PrompTugal__Agent__Reader 2657ccb)",
-     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Reader",
-     "date": "2026-12-02",
-     "date_kind": "read_date",
-     "date_read": "2026-12-02",
-     "rights": "our own record",
-     "claim": "Of 14 university repositories tried, 5 bar Claude or Anthropic by name in robots.txt, 5 reset the connection, 2 failed TLS verification and 2 redirected to other hosts"
+     "rights": "B",
+     "claim": "Conference: Digitalisation of the Water Cycle in the Algarve"
     },
     {
-     "name": "dados.gov.pt (Portugal open data portal), publisher Arquivo.pt",
-     "url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
-     "date": "2026-09-11",
-     "date_kind": "dataset_modified",
-     "date_read": "2026-12-02",
-     "rights": "A (CC BY)",
-     "claim": "A dataset identifying the websites of higher education institutions in Portugal, with a link to their preserved history in Arquivo.pt"
-    }
-   ],
-   "keys": {
-    "orgs": [],
-    "places": [
-     "national",
-     "braga",
-     "porto",
-     "aveiro",
-     "coimbra",
-     "evora",
-     "faro",
-     "lisboa",
-     "covilha",
-     "funchal",
-     "ponta-delgada",
-     "viseu",
-     "leiria",
-     "vila-real"
-    ],
-    "datasets": [
-     "universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt"
-    ]
-   },
-   "connects": "our own refusal record and the national web archive's open list",
-   "page": null,
-   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
-  },
-  {
-   "id": "s14",
-   "headline": "An AI company on Funchal's map",
-   "standfirst": "Among the organisations Wikidata places in Funchal is VastBlue Innovations, listed in artificial intelligence.",
-   "body": "Wikidata lists VastBlue Innovations, with headquarters in Funchal and its industry given as artificial intelligence, alongside the internet company E-Borealis and Digitais Studio, a marketing firm. They sit in a Funchal list that is mostly banks, hotels, schools and sports clubs: a small digital cluster, as far as the open record shows.",
-   "region": "Madeira",
-   "town": "funchal",
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
-     "url": "https://www.wikidata.org/wiki/Q138848783",
-     "date": "2026-12-02",
-     "date_kind": "read_date",
-     "date_read": "2026-12-02",
-     "rights": "A (CC0)",
-     "claim": "VastBlue Innovations (industry: artificial intelligence; website vastblueinnovations.com), E-Borealis (internet and advertising) and Digitais Studio (marketing) have headquarters in Funchal",
-     "items": [
-      {
-       "name": "VastBlue Innovations",
-       "qid": "Q138848783",
-       "url": "https://www.wikidata.org/wiki/Q138848783"
-      },
-      {
-       "name": "E-Borealis",
-       "qid": "Q104119911",
-       "url": "https://www.wikidata.org/wiki/Q104119911"
-      },
-      {
-       "name": "Digitais Studio",
-       "qid": "Q141762719",
-       "url": "https://www.wikidata.org/wiki/Q141762719"
-      }
-     ]
-    }
-   ],
-   "keys": {
-    "orgs": [
-     "Q138848783",
-     "Q104119911",
-     "Q141762719"
-    ],
-    "places": [
-     "funchal"
-    ],
-    "datasets": []
-   },
-   "page": null,
-   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
-  },
-  {
-   "id": "s09",
-   "headline": "Braga's tech map, from the university to a software house",
-   "standfirst": "Wikidata lists 42 organisations in Braga; its tech and research side includes the University of Minho and a software company.",
-   "body": "Of the 42 organisations Wikidata lists with headquarters in Braga, the tech and research side includes the Universidade do Minho, the Universidade Politécnica do Cávado e do Ave (as Wikidata labels it), the software company Keep Solutions and research units such as QuantaLab and lab2pt. Braga council also publishes its own news feed, which we read for facts and titles.",
-   "region": "Norte",
-   "town": "braga",
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
-     "url": "https://www.wikidata.org/wiki/Q29673",
-     "date": "2026-12-02",
-     "date_kind": "read_date",
-     "date_read": "2026-12-02",
-     "rights": "A (CC0)",
-     "claim": "42 organisations with headquarters in Braga and a stated industry, including Universidade do Minho, Universidade Politécnica do Cávado e do Ave (universities), Keep Solutions (software industry), QuantaLab and lab2pt (research institutes)",
-     "items": [
-      {
-       "name": "Universidade do Minho",
-       "qid": "Q29673",
-       "url": "https://www.wikidata.org/wiki/Q29673"
-      },
-      {
-       "name": "Universidade Politécnica do Cávado e do Ave",
-       "qid": "Q10302640",
-       "url": "https://www.wikidata.org/wiki/Q10302640"
-      },
-      {
-       "name": "Keep Solutions",
-       "qid": "Q30290196",
-       "url": "https://www.wikidata.org/wiki/Q30290196"
-      },
-      {
-       "name": "QuantaLab",
-       "qid": "Q97099000",
-       "url": "https://www.wikidata.org/wiki/Q97099000"
-      },
-      {
-       "name": "lab2pt",
-       "qid": "Q116235689",
-       "url": "https://www.wikidata.org/wiki/Q116235689"
-      }
-     ]
-    }
-   ],
-   "keys": {
-    "orgs": [
-     "Q29673",
-     "Q10302640",
-     "Q30290196",
-     "Q97099000",
-     "Q116235689"
-    ],
-    "places": [
-     "braga"
-    ],
-    "datasets": []
-   },
-   "page": null,
-   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
-  },
-  {
-   "id": "s08",
-   "headline": "Funchal's research map: a university, a tech institute and a science park",
-   "standfirst": "Wikidata lists 40 organisations with headquarters in Funchal; its research side is small but specific.",
-   "body": "On Wikidata, the open knowledge base, 40 organisations with a stated industry have their headquarters in Funchal. Among those listed as research institutes or universities are the Universidade da Madeira, the Madeira Interactive Technologies Institute and Madeira Tecnopolo, alongside the botanical garden's research side and a centre for Atlantic history. It is a first map, not a census: Wikidata covers only what volunteers have recorded.",
-   "region": "Madeira",
-   "town": "funchal",
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "name": "Wikidata (CC0), organisations with headquarters in the municipality and a stated industry, as read by cl-6.reader on 2 Dec 2026 (PrompTugal__Agent__Reader ccca606)",
-     "url": "https://www.wikidata.org/wiki/Q1434847",
-     "date": "2026-12-02",
-     "date_kind": "read_date",
-     "date_read": "2026-12-02",
-     "rights": "A (CC0)",
-     "claim": "40 organisations with headquarters in Funchal and a stated industry, including Universidade da Madeira (university), Madeira Interactive Technologies Institute (research institute), Madeira Tecnopolo (research institute), Jardim Botânico da Madeira (research institute) and Centro de Estudos de História do Atlântico (research institute)",
-     "items": [
-      {
-       "name": "Universidade da Madeira",
-       "qid": "Q1434847",
-       "url": "https://www.wikidata.org/wiki/Q1434847"
-      },
-      {
-       "name": "Madeira Interactive Technologies Institute",
-       "qid": "Q15243446",
-       "url": "https://www.wikidata.org/wiki/Q15243446"
-      },
-      {
-       "name": "Madeira Tecnopolo",
-       "qid": "Q6726840",
-       "url": "https://www.wikidata.org/wiki/Q6726840"
-      },
-      {
-       "name": "Jardim Botânico da Madeira",
-       "qid": "Q894636",
-       "url": "https://www.wikidata.org/wiki/Q894636"
-      },
-      {
-       "name": "Centro de Estudos de História do Atlântico",
-       "qid": "Q67587235",
-       "url": "https://www.wikidata.org/wiki/Q67587235"
-      }
-     ]
-    }
-   ],
-   "keys": {
-    "orgs": [
-     "Q1434847",
-     "Q15243446",
-     "Q6726840",
-     "Q894636",
-     "Q67587235"
-    ],
-    "places": [
-     "funchal"
-    ],
-    "datasets": []
-   },
-   "page": null,
-   "status": "HELD: Wikidata via query.wikidata.org/sparql, which robots.txt disallows for * (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
-  },
-  {
-   "id": "s15",
-   "headline": "Every municipality's housing need, in one open table",
-   "standfirst": "A housing data platform has published indicators for all 308 municipalities under an open licence.",
-   "body": "Sonar Âncora, the housing data platform of Âncora, has published on dados.gov.pt its housing indicators and its 'Necessidade' (need) model for 341 places: the 308 municipalities, the 26 NUTS III regions, the NUTS I and II regions, the metropolitan area and Portugal as a whole, in 108 documented columns, under CC BY. It is one table every town page can draw on.",
-   "region": "National",
-   "town": "national",
-   "date": "2026-11-30",
-   "date_note": "dataset dates are the last update on dados.gov.pt",
-   "sources": [
-    {
-     "name": "dados.gov.pt (Portugal open data portal), publisher Âncora",
-     "url": "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+     "name": "CCDR Algarve",
+     "url": "https://www.ccdr-alg.pt/site/info/programa-transicao-verde-eea-grants-2021-2028",
      "date": "2026-11-30",
-     "date_kind": "dataset_modified",
+     "date_kind": "feed_pubdate",
      "date_read": "2026-12-02",
-     "rights": "A (CC BY)",
-     "claim": "Housing indicators and the Necessidade model for 341 places (308 municipalities, 26 NUTS III, NUTS I and II, the metropolitan area, Portugal), 108 columns"
-    }
-   ],
-   "keys": {
-    "orgs": [],
-    "places": [
-     "national"
-    ],
-    "datasets": [
-     "sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho"
-    ]
-   },
-   "page": null,
-   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
-  },
-  {
-   "id": "s12",
-   "headline": "Lisbon publishes what students built from its open data",
-   "standfirst": "The city has released the final reports of its Dashboard Challenge, run with two Lisbon schools to put its open data portal to use.",
-   "body": "Lisbon council has published on dados.gov.pt the final reports of the Dashboard Challenge 2023, which it promoted with the Instituto Superior de Engenharia de Lisboa (ISEL) and NOVA Information Management School to encourage use of its open data portal, Lisboa Aberta. The reports are under CC BY: the city's data, analysed by students, returned as open data.",
-   "region": "Lisboa e Vale do Tejo",
-   "town": "lisboa",
-   "date": "2026-11-30",
-   "date_note": "dataset dates are the last update on dados.gov.pt",
-   "sources": [
+     "rights": "B",
+     "claim": "Green Transition programme, EEA Grants 2021 to 2028"
+    },
     {
-     "name": "dados.gov.pt (Portugal open data portal), publisher Município de Lisboa",
-     "url": "https://dados.gov.pt/datasets/dashboard-challenge-resultados",
-     "date": "2026-11-30",
-     "date_kind": "dataset_modified",
+     "name": "CCDR Algarve",
+     "url": "https://www.ccdr-alg.pt/site/info/eea-grants-roadshow-2026",
+     "date": "2026-10-08",
+     "date_kind": "feed_pubdate",
      "date_read": "2026-12-02",
-     "rights": "A (CC BY)",
-     "claim": "Final reports of the Dashboard Challenge 2023, promoted by Câmara Municipal de Lisboa, ISEL and NOVA IMS, to promote use of the Lisboa Aberta open data portal"
+     "rights": "B",
+     "claim": "EEA Grants Roadshow 2026"
     }
    ],
    "keys": {
     "orgs": [],
     "places": [
-     "lisboa"
+     "faro"
     ],
-    "datasets": [
-     "dashboard-challenge-resultados"
-    ]
+    "datasets": []
    },
    "page": null,
-   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+   "status": "ready"
   },
   {
    "id": "s07",
@@ -507,49 +490,154 @@
    "status": "ready"
   },
   {
-   "id": "s06",
-   "headline": "The Algarve's regional body puts the water cycle on the digital agenda",
-   "standfirst": "CCDR Algarve announced a conference on digitalising the water cycle in the region, alongside the new EEA Grants green programme.",
-   "body": "On 11 November CCDR Algarve, the regional coordination body, announced a conference on the digitalisation of the water cycle in the Algarve. It sits alongside its notices on the European Economic Area (EEA) Grants for 2021 to 2028, whose Green Transition programme it published on 30 November after a roadshow in October.",
-   "region": "Algarve",
-   "town": "faro",
+   "id": "s12",
+   "headline": "Lisbon publishes what students built from its open data",
+   "standfirst": "The city has released the final reports of its Dashboard Challenge, run with two Lisbon schools to put its open data portal to use.",
+   "body": "Lisbon council has published on dados.gov.pt the final reports of the Dashboard Challenge 2023, which it promoted with the Instituto Superior de Engenharia de Lisboa (ISEL) and NOVA Information Management School to encourage use of its open data portal, Lisboa Aberta. The reports are under CC BY: the city's data, analysed by students, returned as open data.",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
    "date": "2026-11-30",
+   "date_note": "dataset dates are the last update on dados.gov.pt",
    "sources": [
     {
-     "name": "CCDR Algarve",
-     "url": "https://www.ccdr-alg.pt/site/info/conferencia-digitalizacao-do-ciclo-da-agua-no-algarve",
-     "date": "2026-11-11",
-     "date_kind": "feed_pubdate",
-     "date_read": "2026-12-02",
-     "rights": "B",
-     "claim": "Conference: Digitalisation of the Water Cycle in the Algarve"
-    },
-    {
-     "name": "CCDR Algarve",
-     "url": "https://www.ccdr-alg.pt/site/info/programa-transicao-verde-eea-grants-2021-2028",
+     "name": "dados.gov.pt (Portugal open data portal), publisher Município de Lisboa",
+     "url": "https://dados.gov.pt/datasets/dashboard-challenge-resultados",
      "date": "2026-11-30",
-     "date_kind": "feed_pubdate",
+     "date_kind": "dataset_modified",
      "date_read": "2026-12-02",
-     "rights": "B",
-     "claim": "Green Transition programme, EEA Grants 2021 to 2028"
-    },
-    {
-     "name": "CCDR Algarve",
-     "url": "https://www.ccdr-alg.pt/site/info/eea-grants-roadshow-2026",
-     "date": "2026-10-08",
-     "date_kind": "feed_pubdate",
-     "date_read": "2026-12-02",
-     "rights": "B",
-     "claim": "EEA Grants Roadshow 2026"
+     "rights": "A (CC BY)",
+     "claim": "Final reports of the Dashboard Challenge 2023, promoted by Câmara Municipal de Lisboa, ISEL and NOVA IMS, to promote use of the Lisboa Aberta open data portal"
     }
    ],
    "keys": {
     "orgs": [],
     "places": [
+     "lisboa"
+    ],
+    "datasets": [
+     "dashboard-challenge-resultados"
+    ]
+   },
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+  },
+  {
+   "id": "s15",
+   "headline": "Every municipality's housing need, in one open table",
+   "standfirst": "A housing data platform has published indicators for all 308 municipalities under an open licence.",
+   "body": "Sonar Âncora, the housing data platform of Âncora, has published on dados.gov.pt its housing indicators and its 'Necessidade' (need) model for 341 places: the 308 municipalities, the 26 NUTS III regions, the NUTS I and II regions, the metropolitan area and Portugal as a whole, in 108 documented columns, under CC BY. It is one table every town page can draw on.",
+   "region": "National",
+   "town": "national",
+   "date": "2026-11-30",
+   "date_note": "dataset dates are the last update on dados.gov.pt",
+   "sources": [
+    {
+     "name": "dados.gov.pt (Portugal open data portal), publisher Âncora",
+     "url": "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+     "date": "2026-11-30",
+     "date_kind": "dataset_modified",
+     "date_read": "2026-12-02",
+     "rights": "A (CC BY)",
+     "claim": "Housing indicators and the Necessidade model for 341 places (308 municipalities, 26 NUTS III, NUTS I and II, the metropolitan area, Portugal), 108 columns"
+    }
+   ],
+   "keys": {
+    "orgs": [],
+    "places": [
+     "national"
+    ],
+    "datasets": [
+     "sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho"
+    ]
+   },
+   "page": null,
+   "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+  },
+  {
+   "id": "s24",
+   "headline": "Braga plants a micro-forest, and its teaching farm is named among the best in the country",
+   "standfirst": "Two November notices from Braga council on nature in the city.",
+   "body": "Braga council reported on 23 November that it marked the World Day of the Native Forest with a new micro-forest, and on 26 November that the Quinta Pedagógica de Braga, its teaching farm, was recognised among the best national practices in environmental education. Source: cm-braga.pt.",
+   "region": "Norte",
+   "town": "braga",
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "name": "Câmara Municipal de Braga",
+     "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23651",
+     "date": "2026-11-23",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "Braga marked the World Day of the Native Forest with a new micro-forest"
+    },
+    {
+     "name": "Câmara Municipal de Braga",
+     "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23676",
+     "date": "2026-11-26",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "The Quinta Pedagógica de Braga was distinguished among the best national practices in environmental education"
+    }
+   ],
+   "keys": {
+    "orgs": [],
+    "places": [
+     "braga"
+    ],
+    "datasets": []
+   },
+   "credit": "Source: cm-braga.pt",
+   "page": null,
+   "status": "ready"
+  },
+  {
+   "id": "s21",
+   "headline": "Water tops the Alentejo agenda: three meetings in nine days",
+   "standfirst": "The Alentejo's regional body spent the second half of November on water: resilience, irrigation and the national water strategy.",
+   "body": "CCDR Alentejo reported three water meetings in nine days. On 18 November its president closed the I-ReWater day, calling water a strategic factor for the region's resilience and competitiveness. On 21 November, at the 17th FENAREG conference, he set out the Alentejo's part in the national water strategy. On 26 November the 'Conhecer para Decidir' (know in order to decide) initiative brought together technical knowledge on water, innovation and investment in irrigation. In the Algarve, the regional body announced a conference on digitalising the water cycle in the same month (story s06).",
+   "region": "Alentejo",
+   "town": "evora",
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-a-agua-como-fator-estrategico-para-a-resiliencia-e-competitividade-do-alentejo-no-encerramento-da-jornada-i-rewater/",
+     "date": "2026-11-18",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "CCDR Alentejo's president called water a strategic factor for the region's resilience and competitiveness at the close of the I-ReWater day"
+    },
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destacou-o-papel-do-alentejo-na-concretizacao-da-estrategia-nacional-para-a-agua-nas-xvii-jornadas-fenareg/",
+     "date": "2026-11-21",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "At the 17th FENAREG conference, CCDR Alentejo's president set out the Alentejo's role in the national water strategy"
+    },
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/iniciativa-conhecer-para-decidir-reforca-conhecimento-tecnico-sobre-agua-inovacao-e-investimento-no-regadio/",
+     "date": "2026-11-26",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "The 'Conhecer para Decidir' initiative strengthens technical knowledge on water, innovation and investment in irrigation"
+    }
+   ],
+   "keys": {
+    "orgs": [],
+    "places": [
+     "evora",
      "faro"
     ],
     "datasets": []
    },
+   "connects": "water across the south: the Alentejo meetings here and the Algarve water-digitalisation conference in s06",
    "page": null,
    "status": "ready"
   },
@@ -634,6 +722,44 @@
    "connects": "two layers from one publisher that answer one question together: where cycling and buses meet",
    "page": null,
    "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+  },
+  {
+   "id": "s26",
+   "headline": "Coimbra Polytechnic opens its six schools to science, and its students win in Europe",
+   "standfirst": "Two notices from the Polytechnic University of Coimbra.",
+   "body": "The Polytechnic University of Coimbra (UPCoimbra) reported on 19 November that it opened its doors to science with activities in its six schools, and on 30 October that its students stood out at UNIgreen with international prizes and election to the student leadership.",
+   "region": "Centro",
+   "town": "coimbra",
+   "date": "2026-11-19",
+   "sources": [
+    {
+     "name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/upcoimbra-abre-as-portas-a-ciencia-com-atividades-nas-seis-escolas/",
+     "date": "2026-11-19",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "UPCoimbra opened its doors to science with activities in its six schools"
+    },
+    {
+     "name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/estudantes-da-upcoimbra-distinguidos-unigreen/",
+     "date": "2026-10-30",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "UPCoimbra students stood out at UNIgreen with international prizes and election to the student leadership"
+    }
+   ],
+   "keys": {
+    "orgs": [],
+    "places": [
+     "coimbra"
+    ],
+    "datasets": []
+   },
+   "page": null,
+   "status": "ready"
   },
   {
    "id": "s11",
@@ -754,6 +880,122 @@
    "connects": "two publishers, one island: the regional land surveys and the national model of the sea",
    "page": null,
    "status": "HELD: dados.gov.pt API, whose robots.txt answered 500 (treated as disallow until readable) (cl-6.rights 1f8e715, 3 Dec); waits on Dinis"
+  },
+  {
+   "id": "s23",
+   "headline": "An Ecobus in Reguengos and European partners in Serpa: the Alentejo's green transition",
+   "standfirst": "CCDR Alentejo marked the first run of the Reguengos Ecobus and hosted a European project at the Serpa innovation hub.",
+   "body": "On 13 November CCDR Alentejo marked the inaugural run of the 'Reguengos Ecobus', presenting it as green transition and territorial cohesion. On 30 October it hosted the European partners of the GRACE project at the Polo de Inovação de Serpa. Two small towns, two steps in the same direction, both reported by the regional body.",
+   "region": "Alentejo",
+   "town": "evora",
+   "date": "2026-11-13",
+   "sources": [
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-destaca-transicao-verde-e-coesao-territorial-na-volta-inaugural-do-reguengos-ecobus/",
+     "date": "2026-11-13",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "CCDR Alentejo highlighted the green transition and territorial cohesion at the inaugural run of the 'Reguengos Ecobus'"
+    },
+    {
+     "name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebe-parceiros-europeus-do-projeto-grace-no-polo-de-inovacao-de-serpa/",
+     "date": "2026-10-30",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "CCDR Alentejo received the European partners of the GRACE project at the Polo de Inovação de Serpa"
+    }
+   ],
+   "keys": {
+    "orgs": [],
+    "places": [
+     "evora"
+    ],
+    "datasets": []
+   },
+   "connects": "two Alentejo towns, one regional body, the same theme",
+   "page": null,
+   "status": "ready"
+  },
+  {
+   "id": "s25",
+   "headline": "Lisbon region turns to biowaste and circular food",
+   "standfirst": "CCDR LVT has been meeting the metropolitan area and the Oeste on waste, and held a webinar on circular food systems.",
+   "body": "CCDR LVT, the Lisbon and Tagus Valley regional body, reported on 12 November a cycle of meetings with the Lisbon Metropolitan Area (AML) and the Oeste intermunicipal community (CIM Oeste) on managing waste and biowaste, and on 3 November a webinar on circular food systems in the metropolitan area for AKIS Day.",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "date": "2026-11-12",
+   "sources": [
+    {
+     "name": "CCDR LVT",
+     "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-promove-ciclo-de-reunioes-com-aml-e-cim-oeste-sobre-gestao-de-residuos-e-biorresiduos/",
+     "date": "2026-11-12",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "CCDR LVT runs a cycle of meetings with AML and CIM Oeste on waste and biowaste management"
+    },
+    {
+     "name": "CCDR LVT",
+     "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-assinala-dia-akis-com-webinar-sobre-sistemas-alimentares-circulares-na-aml/",
+     "date": "2026-11-03",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B",
+     "claim": "CCDR LVT marked AKIS Day with a webinar on circular food systems in the AML"
+    }
+   ],
+   "keys": {
+    "orgs": [],
+    "places": [
+     "lisboa"
+    ],
+    "datasets": []
+   },
+   "page": null,
+   "status": "ready"
+  },
+  {
+   "id": "s22",
+   "headline": "University of Lisbon: a climate-security centre and a stage for academic start-ups",
+   "standfirst": "Two announcements from the University of Lisbon on 11 November.",
+   "body": "The University of Lisbon reported on 11 November that its Faculty of Sciences (CIÊNCIAS) has launched a centre dedicated to climate security and resilience, and that UniVerse 2026 gave a stage to talent and innovation from the academic world. Both are the university's own announcements. Source: www.ulisboa.pt.",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "name": "Universidade de Lisboa",
+     "url": "https://www.ulisboa.pt/noticia/ciencias-lanca-centro-dedicado-seguranca-climatica-e-resiliencia",
+     "date": "2026-11-11",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B+",
+     "claim": "CIÊNCIAS (Faculty of Sciences, University of Lisbon) launched a centre dedicated to climate security and resilience"
+    },
+    {
+     "name": "Universidade de Lisboa",
+     "url": "https://www.ulisboa.pt/noticia/universe-2026-deu-palco-ao-talento-e-inovacao-de-base-academica",
+     "date": "2026-11-11",
+     "date_kind": "feed_pubdate",
+     "date_read": "2026-12-02",
+     "rights": "B+",
+     "claim": "UniVerse 2026 gave a stage to talent and innovation from the academic world"
+    }
+   ],
+   "keys": {
+    "orgs": [],
+    "places": [
+     "lisboa"
+    ],
+    "datasets": []
+   },
+   "credit": "Source: www.ulisboa.pt",
+   "page": null,
+   "status": "ready"
   },
   {
    "id": "s13",

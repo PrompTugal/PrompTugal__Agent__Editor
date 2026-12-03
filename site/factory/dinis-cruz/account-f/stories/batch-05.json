@@ -1,0 +1,176 @@
+{
+ "about": "Batch 5: stories from cleared sources only (official sites read inside robots, cl-6.rights class B and B+), after Dinis on 3 Dec: drop everything without a clear legal route. Facts as the titles state them; nothing beyond is claimed.",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "written": "2026-12-03T01:15Z",
+ "batch": 5,
+ "stories": [
+  {
+   "id": "s21",
+   "region": "Alentejo",
+   "town": "evora",
+   "headline": "Water tops the Alentejo agenda: three meetings in nine days",
+   "dek": "The Alentejo's regional body spent the second half of November on water: resilience, irrigation and the national water strategy.",
+   "body": "CCDR Alentejo reported three water meetings in nine days. On 18 November its president closed the I-ReWater day, calling water a strategic factor for the region's resilience and competitiveness. On 21 November, at the 17th FENAREG conference, he set out the Alentejo's part in the national water strategy. On 26 November the 'Conhecer para Decidir' (know in order to decide) initiative brought together technical knowledge on water, innovation and investment in irrigation. In the Algarve, the regional body announced a conference on digitalising the water cycle in the same month (story s06).",
+   "facts": [
+    {
+     "claim": "CCDR Alentejo's president called water a strategic factor for the region's resilience and competitiveness at the close of the I-ReWater day",
+     "source_name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destaca-a-agua-como-fator-estrategico-para-a-resiliencia-e-competitividade-do-alentejo-no-encerramento-da-jornada-i-rewater/",
+     "date": "2026-11-18",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.ccdr-a.gov.pt): facts and the title as a pointer, source named and linked"
+    },
+    {
+     "claim": "At the 17th FENAREG conference, CCDR Alentejo's president set out the Alentejo's role in the national water strategy",
+     "source_name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ricardo-pinheiro-destacou-o-papel-do-alentejo-na-concretizacao-da-estrategia-nacional-para-a-agua-nas-xvii-jornadas-fenareg/",
+     "date": "2026-11-21",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.ccdr-a.gov.pt): facts and the title as a pointer, source named and linked"
+    },
+    {
+     "claim": "The 'Conhecer para Decidir' initiative strengthens technical knowledge on water, innovation and investment in irrigation",
+     "source_name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/iniciativa-conhecer-para-decidir-reforca-conhecimento-tecnico-sobre-agua-inovacao-e-investimento-no-regadio/",
+     "date": "2026-11-26",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.ccdr-a.gov.pt): facts and the title as a pointer, source named and linked"
+    }
+   ],
+   "connects": "water across the south: the Alentejo meetings here and the Algarve water-digitalisation conference in s06"
+  },
+  {
+   "id": "s22",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "headline": "University of Lisbon: a climate-security centre and a stage for academic start-ups",
+   "dek": "Two announcements from the University of Lisbon on 11 November.",
+   "body": "The University of Lisbon reported on 11 November that its Faculty of Sciences (CIÊNCIAS) has launched a centre dedicated to climate security and resilience, and that UniVerse 2026 gave a stage to talent and innovation from the academic world. Both are the university's own announcements. Source: www.ulisboa.pt.",
+   "facts": [
+    {
+     "claim": "CIÊNCIAS (Faculty of Sciences, University of Lisbon) launched a centre dedicated to climate security and resilience",
+     "source_name": "Universidade de Lisboa",
+     "url": "https://www.ulisboa.pt/noticia/ciencias-lanca-centro-dedicado-seguranca-climatica-e-resiliencia",
+     "date": "2026-11-11",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B+ (www.ulisboa.pt): journalistic use, credit \"Source: www.ulisboa.pt\""
+    },
+    {
+     "claim": "UniVerse 2026 gave a stage to talent and innovation from the academic world",
+     "source_name": "Universidade de Lisboa",
+     "url": "https://www.ulisboa.pt/noticia/universe-2026-deu-palco-ao-talento-e-inovacao-de-base-academica",
+     "date": "2026-11-11",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B+ (www.ulisboa.pt): journalistic use, credit \"Source: www.ulisboa.pt\""
+    }
+   ],
+   "credit": "Source: www.ulisboa.pt"
+  },
+  {
+   "id": "s23",
+   "region": "Alentejo",
+   "town": "evora",
+   "headline": "An Ecobus in Reguengos and European partners in Serpa: the Alentejo's green transition",
+   "dek": "CCDR Alentejo marked the first run of the Reguengos Ecobus and hosted a European project at the Serpa innovation hub.",
+   "body": "On 13 November CCDR Alentejo marked the inaugural run of the 'Reguengos Ecobus', presenting it as green transition and territorial cohesion. On 30 October it hosted the European partners of the GRACE project at the Polo de Inovação de Serpa. Two small towns, two steps in the same direction, both reported by the regional body.",
+   "facts": [
+    {
+     "claim": "CCDR Alentejo highlighted the green transition and territorial cohesion at the inaugural run of the 'Reguengos Ecobus'",
+     "source_name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-destaca-transicao-verde-e-coesao-territorial-na-volta-inaugural-do-reguengos-ecobus/",
+     "date": "2026-11-13",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.ccdr-a.gov.pt): facts and the title as a pointer, source named and linked"
+    },
+    {
+     "claim": "CCDR Alentejo received the European partners of the GRACE project at the Polo de Inovação de Serpa",
+     "source_name": "CCDR Alentejo",
+     "url": "https://www.ccdr-a.gov.pt/ccdr-alentejo-recebe-parceiros-europeus-do-projeto-grace-no-polo-de-inovacao-de-serpa/",
+     "date": "2026-10-30",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.ccdr-a.gov.pt): facts and the title as a pointer, source named and linked"
+    }
+   ],
+   "connects": "two Alentejo towns, one regional body, the same theme"
+  },
+  {
+   "id": "s24",
+   "region": "Norte",
+   "town": "braga",
+   "headline": "Braga plants a micro-forest, and its teaching farm is named among the best in the country",
+   "dek": "Two November notices from Braga council on nature in the city.",
+   "body": "Braga council reported on 23 November that it marked the World Day of the Native Forest with a new micro-forest, and on 26 November that the Quinta Pedagógica de Braga, its teaching farm, was recognised among the best national practices in environmental education. Source: cm-braga.pt.",
+   "facts": [
+    {
+     "claim": "Braga marked the World Day of the Native Forest with a new micro-forest",
+     "source_name": "Câmara Municipal de Braga",
+     "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23651",
+     "date": "2026-11-23",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.cm-braga.pt): pointers and facts with credit \"Source: cm-braga.pt\""
+    },
+    {
+     "claim": "The Quinta Pedagógica de Braga was distinguished among the best national practices in environmental education",
+     "source_name": "Câmara Municipal de Braga",
+     "url": "https://www.cm-braga.pt/pt/0201/comunicacao/noticias/item/item-1-23676",
+     "date": "2026-11-26",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.cm-braga.pt): pointers and facts with credit \"Source: cm-braga.pt\""
+    }
+   ],
+   "credit": "Source: cm-braga.pt"
+  },
+  {
+   "id": "s25",
+   "region": "Lisboa e Vale do Tejo",
+   "town": "lisboa",
+   "headline": "Lisbon region turns to biowaste and circular food",
+   "dek": "CCDR LVT has been meeting the metropolitan area and the Oeste on waste, and held a webinar on circular food systems.",
+   "body": "CCDR LVT, the Lisbon and Tagus Valley regional body, reported on 12 November a cycle of meetings with the Lisbon Metropolitan Area (AML) and the Oeste intermunicipal community (CIM Oeste) on managing waste and biowaste, and on 3 November a webinar on circular food systems in the metropolitan area for AKIS Day.",
+   "facts": [
+    {
+     "claim": "CCDR LVT runs a cycle of meetings with AML and CIM Oeste on waste and biowaste management",
+     "source_name": "CCDR LVT",
+     "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-promove-ciclo-de-reunioes-com-aml-e-cim-oeste-sobre-gestao-de-residuos-e-biorresiduos/",
+     "date": "2026-11-12",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.ccdr-lvt.pt): facts and the title as a pointer, source named and linked"
+    },
+    {
+     "claim": "CCDR LVT marked AKIS Day with a webinar on circular food systems in the AML",
+     "source_name": "CCDR LVT",
+     "url": "https://www.ccdr-lvt.pt/2026/11/ccdr-lvt-assinala-dia-akis-com-webinar-sobre-sistemas-alimentares-circulares-na-aml/",
+     "date": "2026-11-03",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.ccdr-lvt.pt): facts and the title as a pointer, source named and linked"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "region": "Centro",
+   "town": "coimbra",
+   "headline": "Coimbra Polytechnic opens its six schools to science, and its students win in Europe",
+   "dek": "Two notices from the Polytechnic University of Coimbra.",
+   "body": "The Polytechnic University of Coimbra (UPCoimbra) reported on 19 November that it opened its doors to science with activities in its six schools, and on 30 October that its students stood out at UNIgreen with international prizes and election to the student leadership.",
+   "facts": [
+    {
+     "claim": "UPCoimbra opened its doors to science with activities in its six schools",
+     "source_name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/upcoimbra-abre-as-portas-a-ciencia-com-atividades-nas-seis-escolas/",
+     "date": "2026-11-19",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.ipc.pt): facts and the title as a pointer, source named and linked"
+    },
+    {
+     "claim": "UPCoimbra students stood out at UNIgreen with international prizes and election to the student leadership",
+     "source_name": "Politécnico de Coimbra",
+     "url": "https://www.ipc.pt/artigos/estudantes-da-upcoimbra-distinguidos-unigreen/",
+     "date": "2026-10-30",
+     "date_kind": "feed_pubdate",
+     "licence": "cl-6.rights class B (www.ipc.pt): facts and the title as a pointer, source named and linked"
+    }
+   ]
+  }
+ ]
+}
