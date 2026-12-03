@@ -51,7 +51,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: facts in our own words with a link from www.ccdr-alg.pt (Dinis, 3 Dec)",
    "publish": true,
-   "town_name": "Faro"
+   "town_name": "Faro",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s07",
@@ -100,7 +102,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: facts in our own words with a link from www.ccdr-a.gov.pt, www.ccdr-alg.pt (Dinis, 3 Dec)",
    "publish": true,
-   "town_name": "Faro"
+   "town_name": "Faro",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s24",
@@ -140,7 +144,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: facts in our own words with a link from www.cm-braga.pt (Dinis, 3 Dec)",
    "publish": true,
-   "town_name": "Braga"
+   "town_name": "Braga",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s21",
@@ -189,7 +195,11 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: facts in our own words with a link from www.ccdr-a.gov.pt (Dinis, 3 Dec)",
    "publish": true,
-   "town_name": "Évora"
+   "town_name": "Évora",
+   "connects_ids": [
+    "s06"
+   ],
+   "connects_ids_not_published": []
   },
   {
    "id": "s18",
@@ -229,7 +239,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: all reference hosts stay (d77e0f4)",
    "publish": true,
-   "town_name": "Lisboa"
+   "town_name": "Lisboa",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s26",
@@ -269,7 +281,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: facts in our own words with a link from www.ipc.pt (Dinis, 3 Dec)",
    "publish": true,
-   "town_name": "Coimbra"
+   "town_name": "Coimbra",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s11",
@@ -300,7 +314,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: facts in our own words with a link from www.cm-evora.pt (Dinis, 3 Dec)",
    "publish": true,
-   "town_name": "Évora"
+   "town_name": "Évora",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s10",
@@ -340,7 +356,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: facts in our own words with a link from www.ipc.pt (Dinis, 3 Dec)",
    "publish": true,
-   "town_name": "Coimbra"
+   "town_name": "Coimbra",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s23",
@@ -380,7 +398,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: facts in our own words with a link from www.ccdr-a.gov.pt (Dinis, 3 Dec)",
    "publish": true,
-   "town_name": "Évora"
+   "town_name": "Évora",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s25",
@@ -420,7 +440,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: facts in our own words with a link from www.ccdr-lvt.pt (Dinis, 3 Dec)",
    "publish": true,
-   "town_name": "Lisboa"
+   "town_name": "Lisboa",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s22",
@@ -460,7 +482,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: all reference hosts stay (d77e0f4)",
    "publish": true,
-   "town_name": "Lisboa"
+   "town_name": "Lisboa",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s27",
@@ -500,7 +524,9 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: batch 6 (Dinis 3 Dec: keep building)",
    "publish": true,
-   "town_name": "Évora"
+   "town_name": "Évora",
+   "connects_ids": [],
+   "connects_ids_not_published": []
   },
   {
    "id": "s28",
@@ -532,7 +558,11 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: batch 6 (Dinis 3 Dec: keep building)",
    "publish": true,
-   "town_name": "Lisboa"
+   "town_name": "Lisboa",
+   "connects_ids": [
+    "s18"
+   ],
+   "connects_ids_not_published": []
   },
   {
    "id": "s29",
@@ -581,7 +611,11 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: batch 6 (Dinis 3 Dec: keep building)",
    "publish": true,
-   "town_name": "Braga"
+   "town_name": "Braga",
+   "connects_ids": [
+    "s24"
+   ],
+   "connects_ids_not_published": []
   },
   {
    "id": "s30",
@@ -621,7 +655,12 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: batch 6 (Dinis 3 Dec: keep building)",
    "publish": true,
-   "town_name": "Coimbra"
+   "town_name": "Coimbra",
+   "connects_ids": [
+    "s10",
+    "s26"
+   ],
+   "connects_ids_not_published": []
   },
   {
    "id": "s31",
@@ -670,11 +709,14 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: batch 6 (Dinis 3 Dec: keep building)",
    "publish": true,
-   "town_name": "Lisboa"
+   "town_name": "Lisboa",
+   "connects_ids": [
+    "s25"
+   ],
+   "connects_ids_not_published": []
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
- "held_since": "2026-12-03T01:33:56Z",
  "rights_ruling": "cl-6.rights d77e0f4",
  "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json.",
  "home": {
@@ -698,5 +740,8 @@
    "s22"
   ],
   "note": "Newest first (by latest source date), s27 leads as the newest hard news. Set by the Editor."
+ },
+ "lead": {
+  "id": "s27"
  }
 }
