@@ -179,6 +179,11 @@
    "name": null,
    "region": null,
    "note": "Not a town: the story covers its regions (the article regions field) as a whole. Label by region; no town page."
+  },
+  "international": {
+   "name": null,
+   "region": "International",
+   "note": "Not a town: outside Portugal. No town page, no map dot, no region page."
   }
  },
  "codes_source": "code_dicofre and osm_relation taken from cl-6.collection sources/municipalities.json at AgileCell__Data__PrompTugal-Collection bfef692 (see its code_source), matched by municipality name."

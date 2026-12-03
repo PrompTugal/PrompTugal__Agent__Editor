@@ -1633,7 +1633,7 @@
    "regions": [
     "International"
    ],
-   "town": "national",
+   "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-02",
    "published_by_us": null,
@@ -1649,9 +1649,8 @@
      "date_read": "2026-12-03",
      "use": "credited",
      "rights": "OGL v3.0 (cl-6.rights, register/cyber-feeds-london.md, 0b343dd; item pages Addendum 5, 23acb22)",
-     "licence": "OGL v3.0",
+     "licence": "Open Government Licence v3.0",
      "licence_id": "OGL-UK-3.0",
-     "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
      "note": "NCSC advises urgent action on migration to post-quantum cryptography"
     },
     {
@@ -1662,9 +1661,8 @@
      "date_read": "2026-12-03",
      "use": "credited",
      "rights": "OGL v3.0 (cl-6.rights, register/cyber-feeds-london.md, 0b343dd; item pages Addendum 5, 23acb22)",
-     "licence": "OGL v3.0",
+     "licence": "Open Government Licence v3.0",
      "licence_id": "OGL-UK-3.0",
-     "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
      "note": "NCSC statement on recent post-quantum cryptography research"
     },
     {
@@ -1685,7 +1683,7 @@
    "status": "draft: written by cl-6.cyber, edited by cl-6.editor; text passed by cl-6.security; waiting on cl-6.website for region International",
    "publish": false,
    "news_date": "2026-12-02",
-   "news_date_kind": "feed_pubdate",
+   "news_date_kind": "published",
    "news_date_note": "NCSC news feed pubDate: Wed, 02 Dec 2026 12:00:00 +0000 (cl-6.cyber record, 6a46480)."
   },
   {
@@ -1699,7 +1697,7 @@
    "regions": [
     "International"
    ],
-   "town": "national",
+   "town": "international",
    "town_name": null,
    "latest_source_date": "2026-11-18",
    "published_by_us": null,
@@ -1738,13 +1736,13 @@
    "status": "draft: written by cl-6.cyber, edited by cl-6.editor; text passed by cl-6.security; waiting on cl-6.website for region International",
    "publish": false,
    "news_date": "2026-11-18",
-   "news_date_kind": "feed_pubdate",
+   "news_date_kind": "published",
    "news_date_note": "CERT-EU advisories feed pubDate for 2026-022: Wed, 18 Nov 2026 18:30:42 CET."
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
  "rights_ruling": "cl-6.rights d77e0f4",
- "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms. town \"regional\" = the story covers its regions as a whole, with no single town; \"national\" = all of Portugal. via (optional): the portal a dataset was read through; name is the publisher.",
+ "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms. town \"regional\" = the story covers its regions as a whole, with no single town; \"national\" = all of Portugal; \"international\" = outside Portugal (region \"International\"). via (optional): the portal a dataset was read through; name is the publisher.",
  "home": {
   "lead": "s27",
   "order": [
