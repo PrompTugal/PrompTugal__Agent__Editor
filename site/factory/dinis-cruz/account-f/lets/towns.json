@@ -4,59 +4,87 @@
  "towns": {
   "braga": {
    "name": "Braga",
-   "region": "Norte"
+   "region": "Norte",
+   "code_dicofre": "0303",
+   "osm_relation": 4115866
   },
   "porto": {
    "name": "Porto",
-   "region": "Norte"
+   "region": "Norte",
+   "code_dicofre": "1312",
+   "osm_relation": 3372453
   },
   "aveiro": {
    "name": "Aveiro",
-   "region": "Centro"
+   "region": "Centro",
+   "code_dicofre": "0105",
+   "osm_relation": 5325138
   },
   "coimbra": {
    "name": "Coimbra",
-   "region": "Centro"
+   "region": "Centro",
+   "code_dicofre": "0603",
+   "osm_relation": 5379538
   },
   "evora": {
    "name": "Évora",
-   "region": "Alentejo"
+   "region": "Alentejo",
+   "code_dicofre": "0705",
+   "osm_relation": 5402589
   },
   "faro": {
    "name": "Faro",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0805",
+   "osm_relation": 5404220
   },
   "loule": {
    "name": "Loulé",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0808",
+   "osm_relation": 5404221
   },
   "lisboa": {
    "name": "Lisboa",
-   "region": "Lisboa e Vale do Tejo"
+   "region": "Lisboa e Vale do Tejo",
+   "code_dicofre": "1106",
+   "osm_relation": 5400890
   },
   "covilha": {
    "name": "Covilhã",
-   "region": "Centro"
+   "region": "Centro",
+   "code_dicofre": "0503",
+   "osm_relation": 5384331
   },
   "funchal": {
    "name": "Funchal",
-   "region": "Madeira"
+   "region": "Madeira",
+   "code_dicofre": "3103",
+   "osm_relation": 8421413
   },
   "leiria": {
    "name": "Leiria",
-   "region": "Centro"
+   "region": "Centro",
+   "code_dicofre": "1009",
+   "osm_relation": 5399202
   },
   "ponta-delgada": {
    "name": "Ponta Delgada",
-   "region": "Açores"
+   "region": "Açores",
+   "code_dicofre": "4203",
+   "osm_relation": 7540361
   },
   "vila-real": {
    "name": "Vila Real",
-   "region": "Norte"
+   "region": "Norte",
+   "code_dicofre": "1714",
+   "osm_relation": 4202166
   },
   "viseu": {
    "name": "Viseu",
-   "region": "Centro"
+   "region": "Centro",
+   "code_dicofre": "1823",
+   "osm_relation": 5330332
   },
   "national": {
    "name": "Portugal",
@@ -65,64 +93,93 @@
   },
   "albufeira": {
    "name": "Albufeira",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0801",
+   "osm_relation": 5404101
   },
   "alcoutim": {
    "name": "Alcoutim",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0802",
+   "osm_relation": 5404218
   },
   "aljezur": {
    "name": "Aljezur",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0803",
+   "osm_relation": 5404102
   },
   "castro-marim": {
    "name": "Castro Marim",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0804",
+   "osm_relation": 5404219
   },
   "lagoa": {
    "name": "Lagoa",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0806",
+   "osm_relation": 5404103
   },
   "lagos": {
    "name": "Lagos",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0807",
+   "osm_relation": 5404104
   },
   "monchique": {
    "name": "Monchique",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0809",
+   "osm_relation": 5404105
   },
   "olhao": {
    "name": "Olhão",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0810",
+   "osm_relation": 5404222
   },
   "portimao": {
    "name": "Portimão",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0811",
+   "osm_relation": 5404106
   },
   "sao-bras-de-alportel": {
    "name": "São Brás de Alportel",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0812",
+   "osm_relation": 5404223
   },
   "silves": {
    "name": "Silves",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0813",
+   "osm_relation": 5404107
   },
   "tavira": {
    "name": "Tavira",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0814",
+   "osm_relation": 5404224
   },
   "vila-do-bispo": {
    "name": "Vila do Bispo",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0815",
+   "osm_relation": 5404108
   },
   "vila-real-de-santo-antonio": {
    "name": "Vila Real de Santo António",
-   "region": "Algarve"
+   "region": "Algarve",
+   "code_dicofre": "0816",
+   "osm_relation": 5404225
   },
   "regional": {
    "name": null,
    "region": null,
    "note": "Not a town: the story covers its regions (the article regions field) as a whole. Label by region; no town page."
   }
- }
+ },
+ "codes_source": "code_dicofre and osm_relation taken from cl-6.collection sources/municipalities.json at AgileCell__Data__PrompTugal-Collection bfef692 (see its code_source), matched by municipality name."
 }
