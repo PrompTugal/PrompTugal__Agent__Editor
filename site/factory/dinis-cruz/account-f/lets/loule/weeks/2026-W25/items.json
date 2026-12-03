@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "38cfbc509d74b676",
-   "title": "CONCURSO INOVA ALGARVE + DIVERSIFICAR JÁ TEM VENCEDOR NA CATEGORIA TURISMO & MEDRONHO",
    "url": "https://nera.pt/noticias/concurso-inova-algarve-diversificar-ja-tem-vencedor-na-categoria-turismo-medronho",
    "date": "2026-06-18T17:30:45.000Z",
    "date_kind": "feed_pubdate",
@@ -22,7 +21,8 @@
     "education",
     "economy"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

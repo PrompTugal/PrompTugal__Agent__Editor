@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "c9cdcdca2a9aee9c",
-   "title": "DISTINÇÃO COM MEDALHA DE MÉRITO TURÍSTICO",
    "url": "https://nera.pt/noticias/distincao-com-medalha-de-merito-turistico-grau-ouro-para-vitor-neto",
    "date": "2026-09-30T10:28:11.000Z",
    "date_kind": "feed_pubdate",
@@ -19,7 +18,8 @@
     "Notícias"
    ],
    "topics": [],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "e40d8669388353d3",
-   "title": "INTREPIDA PRO VAI CAPACITAR E CONECTAR EMPRESÁRIAS",
    "url": "https://nera.pt/noticias/intrepida-pro-chega-ao-algarve-para-capacitar-e-conectar-empresarias",
    "date": "2026-10-08T10:37:51.000Z",
    "date_kind": "feed_pubdate",
@@ -19,11 +18,11 @@
     "Notícias"
    ],
    "topics": [],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
    "id": "18cc5f65bf3360bd",
-   "title": "INTERNACIONALIZAR + ALGARVE 3.0 LANÇA SESSÃO DEDICADA AO TURISMO DE NATUREZA E NÁUTICO",
    "url": "https://nera.pt/noticias/internacionalizar-algarve-3-0-lanca-sessao-dedicada-ao-turismo-de-natureza-e-nautico",
    "date": "2026-10-09T14:08:24.000Z",
    "date_kind": "feed_pubdate",
@@ -37,7 +36,8 @@
    "topics": [
     "economy"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

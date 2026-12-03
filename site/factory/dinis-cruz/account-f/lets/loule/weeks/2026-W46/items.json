@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "e6aec608a02dbae5",
-   "title": "NATURE & NAUTIC SESSIONS ENCERRA CICLO DEDICADO À INTERNACIONALIZAÇÃO",
    "url": "https://nera.pt/noticias/nature-nautic-sessions-encerra-ciclo-dedicado-a-internacionalizacao",
    "date": "2026-11-09T13:34:31.000Z",
    "date_kind": "feed_pubdate",
@@ -19,11 +18,11 @@
     "Notícias"
    ],
    "topics": [],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
    "id": "1fba3f8ca6fcba6c",
-   "title": "NERA ENCERRA INSTALAÇÕES A 11 DE NOVEMBRO DEVIDO ÀS CONDIÇÕES METEOROLÓGICAS",
    "url": "https://nera.pt/noticias/nera-encerra-instalacoes-a-11-de-novembro-devido-as-condicoes-meteorologicas",
    "date": "2026-11-10T16:32:28.000Z",
    "date_kind": "feed_pubdate",
@@ -35,11 +34,11 @@
     "Notícias"
    ],
    "topics": [],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
    "id": "92b172f81b9c9916",
-   "title": "INTREPIDA PRO PROMOVEU LUNCH & LEARN SOBRE FERRAMENTAS DE IA",
    "url": "https://nera.pt/noticias/intrepida-pro-promoveu-lunch-learn-sobre-ferramentas-de-ia",
    "date": "2026-11-11T09:49:57.000Z",
    "date_kind": "feed_pubdate",
@@ -53,11 +52,11 @@
    "topics": [
     "tech"
    ],
-   "tech": true
+   "tech": true,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
    "id": "df46227f550a6cc0",
-   "title": "PROJETO AGROBOTICS-DITWINS DISPONIBILIZA CATÁLOGO DE LIVING LABS",
    "url": "https://nera.pt/noticias/agrobotics-ditwins-disponibiliza-catalogo-de-living-labs",
    "date": "2026-11-11T14:03:53.000Z",
    "date_kind": "feed_pubdate",
@@ -71,11 +70,11 @@
    "topics": [
     "tech"
    ],
-   "tech": true
+   "tech": true,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
    "id": "11997c91fa993759",
-   "title": "CONCURSO INOVA ALGARVE + DIVERSIFICAR JÁ TEM VENCEDOR NA CATEGORIA ECONOMIA DO MAR",
    "url": "https://nera.pt/noticias/concurso-inova-algarve-diversificar-ja-tem-vencedor-na-categoria-economia-do-mar",
    "date": "2026-11-13T17:51:20.000Z",
    "date_kind": "feed_pubdate",
@@ -90,7 +89,8 @@
     "education",
     "economy"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

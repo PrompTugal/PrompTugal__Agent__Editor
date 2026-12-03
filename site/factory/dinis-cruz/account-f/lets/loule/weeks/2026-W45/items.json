@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "78cc02f8248d2b0a",
-   "title": "FÓRUM DESCARBONIZAR + ALGARVE REÚNE EMPRESAS E ESPECIALISTAS",
    "url": "https://nera.pt/noticias/forum-descarbonizar-algarve-reune-empresas-e-especialistas",
    "date": "2026-11-03T11:19:39.000Z",
    "date_kind": "feed_pubdate",
@@ -21,11 +20,11 @@
    "topics": [
     "economy"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
    "id": "28cead2f3b118d4c",
-   "title": "Roteiro Domínio Digital: O essencial para uma presença online profissional",
    "url": "https://nera.pt/noticias/roteiro-dominio-digital-o-essencial-para-uma-presenca-online-profissional",
    "date": "2026-11-03T15:47:03.000Z",
    "date_kind": "feed_pubdate",
@@ -39,11 +38,11 @@
    "topics": [
     "tech"
    ],
-   "tech": true
+   "tech": true,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
    "id": "16306c5cfec45f79",
-   "title": "CONCURSO INOVA ALGARVE + DIVERSIFICAR JÁ TEM VENCEDOR NA CATEGORIA CITRINOS",
    "url": "https://nera.pt/noticias/concurso-inova-algarve-diversificar-ja-tem-vencedor-na-categoria-citrinos",
    "date": "2026-11-05T17:22:54.000Z",
    "date_kind": "feed_pubdate",
@@ -57,7 +56,8 @@
    "topics": [
     "education"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "6111a3b283f659a4",
-   "title": "NERA LEVA EMPRESÁRIAS AO FÓRUM INTREPIDA PRO EM SEVILHA",
    "url": "https://nera.pt/noticias/nera-leva-empresarias-algarvias-ao-forum-intrepida-pro-em-sevilha",
    "date": "2026-10-29T15:16:51.000Z",
    "date_kind": "feed_pubdate",
@@ -19,7 +18,8 @@
     "Notícias"
    ],
    "topics": [],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

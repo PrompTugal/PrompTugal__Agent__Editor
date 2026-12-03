@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "ee9bac298ebd4cee",
-   "title": "CONCURSO INOVA ALGARVE + DIVERSIFICAR JÁ TEM VENCEDOR NA CATEGORIA PLANTAS E FLORES",
    "url": "https://nera.pt/noticias/concurso-inova-algarve-diversificar-ja-tem-vencedor-na-categoria-plantas-e-flores",
    "date": "2026-11-18T14:58:50.000Z",
    "date_kind": "feed_pubdate",
@@ -21,7 +20,8 @@
    "topics": [
     "education"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

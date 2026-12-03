@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "977983381796eeee",
-   "title": "PROJETO DIBEST DEIXA LEGADO DE INOVAÇÃO, DIGITALIZAÇÃO E COOPERAÇÃO NO ALGARVE",
    "url": "https://nera.pt/noticias/projeto-dibest-deixa-legado-de-inovacao-digitalizacao-e-cooperacao-no-algarve",
    "date": "2026-07-02T16:34:42.000Z",
    "date_kind": "feed_pubdate",
@@ -22,7 +21,8 @@
     "tech",
     "innovation"
    ],
-   "tech": true
+   "tech": true,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "ef102501c9ff970c",
-   "title": "VÍTOR NETO DISTINGUIDO COM O TÍTULO DE DOUTOR HONORIS CAUSA PELA UNIVERSIDADE DO ALGARVE",
    "url": "https://nera.pt/noticias/doutorhonoriscausa",
    "date": "2026-09-25T19:00:32.000Z",
    "date_kind": "feed_pubdate",
@@ -21,7 +20,8 @@
    "topics": [
     "education"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

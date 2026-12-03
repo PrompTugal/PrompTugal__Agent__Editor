@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "d22eac116c7b430b",
-   "title": "CONCURSO INOVA ALGARVE + DIVERSIFICAR JÁ TEM VENCEDOR NA CATEGORIA RECURSOS GEOLÓGICOS",
    "url": "https://nera.pt/noticias/concurso-inova-algarve-diversificar-ja-tem-vencedor-na-categoria-recursos-geologicos",
    "date": "2026-10-20T17:00:28.000Z",
    "date_kind": "feed_pubdate",
@@ -21,11 +20,11 @@
    "topics": [
     "education"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   },
   {
    "id": "d87b982901be0086",
-   "title": "COOPERAÇÃO EM REDE NO TURISMO NÁUTICO EM DESTAQUE NO ALGARVE",
    "url": "https://nera.pt/noticias/internacionalizar-algarve-3-0-lanca-sessao-dedicada-ao-turismonautico",
    "date": "2026-10-22T15:35:55.000Z",
    "date_kind": "feed_pubdate",
@@ -39,7 +38,8 @@
    "topics": [
     "economy"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }

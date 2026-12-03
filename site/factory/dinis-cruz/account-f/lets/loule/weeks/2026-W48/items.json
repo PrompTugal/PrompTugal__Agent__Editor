@@ -7,7 +7,6 @@
  "items": [
   {
    "id": "99aa54da355050be",
-   "title": "FÓRUM DESCARBONIZAR + ALGARVE: DOIS DIAS DE SUCESSO PELA SUSTENTABILIDADE",
    "url": "https://nera.pt/noticias/forum-descarbonizar-algarve-dois-dias-de-sucesso-pela-sustentabilidade",
    "date": "2026-11-26T11:54:52.000Z",
    "date_kind": "feed_pubdate",
@@ -21,7 +20,8 @@
    "topics": [
     "environment"
    ],
-   "tech": false
+   "tech": false,
+   "title_held": "outlet-style source (cl-6.rights, 3 Dec): link, date and source name only"
   }
  ]
 }
