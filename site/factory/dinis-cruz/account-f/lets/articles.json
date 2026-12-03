@@ -53,7 +53,10 @@
    "publish": true,
    "town_name": "Faro",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Algarve"
+   ]
   },
   {
    "id": "s07",
@@ -104,7 +107,15 @@
    "publish": true,
    "town_name": "Faro",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Algarve",
+    "Alentejo"
+   ],
+   "towns": [
+    "faro",
+    "evora"
+   ]
   },
   {
    "id": "s24",
@@ -146,7 +157,10 @@
    "publish": true,
    "town_name": "Braga",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Norte"
+   ]
   },
   {
    "id": "s21",
@@ -199,7 +213,10 @@
    "connects_ids": [
     "s06"
    ],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Alentejo"
+   ]
   },
   {
    "id": "s18",
@@ -241,7 +258,10 @@
    "publish": true,
    "town_name": "Lisboa",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Lisboa e Vale do Tejo"
+   ]
   },
   {
    "id": "s26",
@@ -283,7 +303,10 @@
    "publish": true,
    "town_name": "Coimbra",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Centro"
+   ]
   },
   {
    "id": "s11",
@@ -316,7 +339,10 @@
    "publish": true,
    "town_name": "Évora",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Alentejo"
+   ]
   },
   {
    "id": "s10",
@@ -358,7 +384,10 @@
    "publish": true,
    "town_name": "Coimbra",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Centro"
+   ]
   },
   {
    "id": "s23",
@@ -400,7 +429,10 @@
    "publish": true,
    "town_name": "Évora",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Alentejo"
+   ]
   },
   {
    "id": "s25",
@@ -442,7 +474,10 @@
    "publish": true,
    "town_name": "Lisboa",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Lisboa e Vale do Tejo"
+   ]
   },
   {
    "id": "s22",
@@ -484,7 +519,10 @@
    "publish": true,
    "town_name": "Lisboa",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Lisboa e Vale do Tejo"
+   ]
   },
   {
    "id": "s27",
@@ -526,7 +564,10 @@
    "publish": true,
    "town_name": "Évora",
    "connects_ids": [],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Alentejo"
+   ]
   },
   {
    "id": "s28",
@@ -562,7 +603,10 @@
    "connects_ids": [
     "s18"
    ],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Lisboa e Vale do Tejo"
+   ]
   },
   {
    "id": "s29",
@@ -615,7 +659,10 @@
    "connects_ids": [
     "s24"
    ],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Norte"
+   ]
   },
   {
    "id": "s30",
@@ -660,7 +707,10 @@
     "s10",
     "s26"
    ],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Centro"
+   ]
   },
   {
    "id": "s31",
@@ -713,12 +763,15 @@
    "connects_ids": [
     "s25"
    ],
-   "connects_ids_not_published": []
+   "connects_ids_not_published": [],
+   "regions": [
+    "Lisboa e Vale do Tejo"
+   ]
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
  "rights_ruling": "cl-6.rights d77e0f4",
- "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json.",
+ "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms.",
  "home": {
   "lead": "s27",
   "order": [
