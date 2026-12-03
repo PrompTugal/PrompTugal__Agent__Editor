@@ -894,10 +894,7 @@
     }
    ],
    "method": "Values as published by Eurostat (unit NR, nights). Changes: percentages only, computed by PrompTugal.news.",
-   "connects_ids": [
-    "s06",
-    "s07"
-   ],
+   "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "held: robots record for the Eurostat route (ec.europa.eu API path) to be confirmed by cl-6.data and security",
