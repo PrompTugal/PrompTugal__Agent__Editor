@@ -676,5 +676,27 @@
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
  "held_since": "2026-12-03T01:33:56Z",
  "rights_ruling": "cl-6.rights d77e0f4",
- "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json."
+ "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json.",
+ "home": {
+  "lead": "s27",
+  "order": [
+   "s27",
+   "s31",
+   "s07",
+   "s06",
+   "s30",
+   "s29",
+   "s24",
+   "s21",
+   "s18",
+   "s28",
+   "s26",
+   "s11",
+   "s10",
+   "s23",
+   "s25",
+   "s22"
+  ],
+  "note": "Newest first (by latest source date), s27 leads as the newest hard news. Set by the Editor."
+ }
 }
