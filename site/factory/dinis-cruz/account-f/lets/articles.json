@@ -846,15 +846,12 @@
    "regions": [
     "Algarve"
    ],
-   "town": "faro",
-   "town_name": "Faro",
+   "town": "national",
+   "town_name": "Portugal",
    "towns": [
-    "faro",
-    "loule",
-    "lagos",
-    "portimao"
+    "national"
    ],
-   "latest_source_date": "2026-09",
+   "latest_source_date": "2026-09-30",
    "published_by_us": "2026-12-03",
    "quotes": [],
    "quotes_note": "No quotes. Figures from Eurostat; percentages computed by PrompTugal.news.",
@@ -863,8 +860,8 @@
     {
      "name": "Eurostat, tour_occ_nin2 (nights in tourist accommodation, by NUTS 2 region)",
      "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nin2/default/table",
-     "published": "2025",
-     "date_kind": "reference_period",
+     "published": "2025-12-31",
+     "date_kind": "reference_period_end",
      "date_read": "2026-12-02",
      "rights": "class A, CC BY 4.0 (cl-6.rights 367000d)",
      "use": "open_data"
@@ -872,8 +869,8 @@
     {
      "name": "Eurostat, tour_occ_ninraw (nights by country of residence, annual)",
      "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninraw/default/table",
-     "published": "2025",
-     "date_kind": "reference_period",
+     "published": "2025-12-31",
+     "date_kind": "reference_period_end",
      "date_read": "2026-12-02",
      "rights": "class A, CC BY 4.0 (cl-6.rights 367000d)",
      "use": "open_data"
@@ -881,8 +878,8 @@
     {
      "name": "Eurostat, tour_occ_nim (nights, monthly)",
      "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nim/default/table",
-     "published": "2026-09",
-     "date_kind": "reference_period",
+     "published": "2026-09-30",
+     "date_kind": "reference_period_end",
      "date_read": "2026-12-02",
      "rights": "class A, CC BY 4.0 (cl-6.rights 367000d)",
      "use": "open_data"
@@ -901,8 +898,9 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: robots record for the Eurostat route (ec.europa.eu API path) to be confirmed by cl-6.data and security",
-   "publish": false
+   "status": "released: Eurostat route passed (security 80d5453), text passed (security 4f9cbe9)",
+   "publish": true,
+   "reference_period": "2026-09"
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
@@ -912,6 +910,7 @@
   "lead": "s27",
   "order": [
    "s27",
+   "s33",
    "s31",
    "s07",
    "s06",
