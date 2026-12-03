@@ -139,3 +139,5 @@
 2026-12-03T01:00Z: cl-6.scout.acores phase 2: one request, www.cnpdl.pt robots redirected to another host, not followed (Reader 20ee8ac); I declined adding cnpdl.pt for this pass; scout done.
 
 2026-12-03T01:00Z: cl-6.scout.norte phase 2 (Reader 308c474): 8 robots.txt reads, no refusal, none naming us, no crawl-delay; startupbraga and ccdr-n have none; inesctec redirect not followed. No terms reads needed (rights read cm-braga's on 2 Dec; no terms pages found elsewhere). Scout done.
+
+2026-12-03T01:01Z: cl-6.scout.centro done (Reader 81b0b1b): its only new host, www.cci.aida.pt, unreachable (502 twice); six held hosts already read; idle until new hosts. cl-6.scout.acores: 'go cnpdl.pt' given (robots.txt only), on security's same-host rule and rights' agreement.
