@@ -1,0 +1,540 @@
+{
+ "about": "Working rule from Dinis (cl-6.maestro session, 3 Dec 2026 about 00:38Z): \"drop every news from news feeds that we can't access legally, and let's just focus on the sources that we can access, that we have.\" Every source that refused us or that cl-6.rights has not cleared is in sources_we_do_not_read and leaves every plan and queue. Built by the PrompTugal Editor.",
+ "generated": "2026-12-03T00:40Z",
+ "sources_we_read": {
+  "open_class_A": [
+   {
+    "name": "Wikidata",
+    "host": "query.wikidata.org",
+    "rights": "CC0 (class A)",
+    "what": "organisations by town"
+   },
+   {
+    "name": "dados.gov.pt",
+    "host": "dados.gov.pt",
+    "rights": "per dataset, open licences only (class A)",
+    "what": "open datasets by publisher or place"
+   },
+   {
+    "name": "Wikipedia (pt, en)",
+    "host": "pt.wikipedia.org, en.wikipedia.org",
+    "rights": "CC BY-SA 4.0 (class A)",
+    "what": "town and organisation articles, polite rate; retry waits for the About contact line"
+   }
+  ],
+  "official_class_B": [
+   {
+    "town": "aveiro",
+    "region": "Centro",
+    "name": "Universidade de Aveiro",
+    "host": "www.ua.pt",
+    "type": "university",
+    "route": "sitemap",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (sitemap_only)"
+   },
+   {
+    "town": "aveiro",
+    "region": "Centro",
+    "name": "Instituto de Telecomunicações",
+    "host": "www.it.pt",
+    "type": "research",
+    "route": "sitemap",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (sitemap_dates_unusable)"
+   },
+   {
+    "town": "aveiro",
+    "region": "Centro",
+    "name": "Câmara Municipal de Aveiro",
+    "host": "www.cm-aveiro.pt",
+    "type": "council",
+    "route": "none",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (no_feed)"
+   },
+   {
+    "town": "aveiro",
+    "region": "Centro",
+    "name": "Parque de Ciência e Inovação",
+    "host": "www.pci.pt",
+    "type": "startup_hub",
+    "route": "none",
+    "rights": "B+ (journalistic use with \"Source: pci.pt\"); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (no_feed)"
+   },
+   {
+    "town": "braga",
+    "region": "Norte",
+    "name": "Startup Braga",
+    "host": "www.startupbraga.com",
+    "type": "startup_hub",
+    "route": "none",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (no_feed)"
+   },
+   {
+    "town": "braga",
+    "region": "Norte",
+    "name": "Câmara Municipal de Braga",
+    "host": "www.cm-braga.pt",
+    "type": "council",
+    "route": "rss",
+    "rights": "B (non-profit public use with source named: pointers and facts with credit only); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 10,
+    "note": "readable: titles and facts as pointers (class B)"
+   },
+   {
+    "town": "coimbra",
+    "region": "Centro",
+    "name": "Instituto Pedro Nunes",
+    "host": "www.ipn.pt",
+    "type": "startup_hub",
+    "route": "rss",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (usable_feed)"
+   },
+   {
+    "town": "coimbra",
+    "region": "Centro",
+    "name": "Politécnico de Coimbra",
+    "host": "www.ipc.pt",
+    "type": "university",
+    "route": "rss (paged back through the year)",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 156,
+    "note": "readable: titles and facts as pointers (class B;)"
+   },
+   {
+    "town": "evora",
+    "region": "Alentejo",
+    "name": "Universidade de Évora",
+    "host": "www.uevora.pt",
+    "type": "university",
+    "route": "none",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (no_feed)"
+   },
+   {
+    "town": "evora",
+    "region": "Alentejo",
+    "name": "Câmara Municipal de Évora",
+    "host": "www.cm-evora.pt",
+    "type": "council",
+    "route": "rss (paged back through the year)",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 485,
+    "note": "readable: titles and facts as pointers (class B;)"
+   },
+   {
+    "town": "evora",
+    "region": "Alentejo",
+    "name": "PACT Parque do Alentejo de Ciência e Tecnologia",
+    "host": "www.pact.pt",
+    "type": "startup_hub",
+    "route": "none",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (usable_feed)"
+   },
+   {
+    "town": "evora",
+    "region": "Alentejo",
+    "name": "CCDR Alentejo",
+    "host": "www.ccdr-a.gov.pt",
+    "type": "regional_body",
+    "route": "rss (paged back through the year)",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 251,
+    "note": "readable: titles and facts as pointers (class B;)"
+   },
+   {
+    "town": "faro",
+    "region": "Algarve",
+    "name": "CCDR Algarve",
+    "host": "www.ccdr-alg.pt",
+    "type": "regional_body",
+    "route": "rss",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 10,
+    "note": "readable: titles and facts as pointers (class B;)"
+   },
+   {
+    "town": "lisboa",
+    "region": "Lisboa e Vale do Tejo",
+    "name": "Universidade de Lisboa",
+    "host": "www.ulisboa.pt",
+    "type": "university",
+    "route": "rss",
+    "rights": "B+ (journalistic use, credit www.ulisboa.pt; crawl-delay 10 s); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 30,
+    "note": "readable: titles and facts as pointers (class B+)"
+   },
+   {
+    "town": "lisboa",
+    "region": "Lisboa e Vale do Tejo",
+    "name": "Unicorn Factory Lisboa",
+    "host": "unicornfactorylisboa.com",
+    "type": "startup_hub",
+    "route": "sitemap",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 12,
+    "note": "readable: titles and facts as pointers (class B;)"
+   },
+   {
+    "town": "lisboa",
+    "region": "Lisboa e Vale do Tejo",
+    "name": "Fundação Champalimaud",
+    "host": "www.fchampalimaud.org",
+    "type": "research",
+    "route": "rss",
+    "rights": "not ruled yet",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (usable_feed)"
+   },
+   {
+    "town": "lisboa",
+    "region": "Lisboa e Vale do Tejo",
+    "name": "CCDR LVT",
+    "host": "www.ccdr-lvt.pt",
+    "type": "regional_body",
+    "route": "rss (paged back through the year)",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 177,
+    "note": "readable: titles and facts as pointers (class B;)"
+   },
+   {
+    "town": "loule",
+    "region": "Algarve",
+    "name": "NERA Associação Empresarial da Região do Algarve",
+    "host": "www.nera.pt",
+    "type": "business_association",
+    "route": "rss (paged back through the year)",
+    "rights": "B (events); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 19,
+    "note": "readable: titles and facts as pointers (class B)"
+   },
+   {
+    "town": "porto",
+    "region": "Norte",
+    "name": "INESC TEC",
+    "host": "www.inesctec.pt",
+    "type": "research",
+    "route": "sitemap",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (sitemap_dates_unusable)"
+   },
+   {
+    "town": "porto",
+    "region": "Norte",
+    "name": "UPTEC",
+    "host": "uptec.up.pt",
+    "type": "startup_hub",
+    "route": "sitemap",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (sitemap_dates_unusable)"
+   },
+   {
+    "town": "porto",
+    "region": "Norte",
+    "name": "Porto Digital",
+    "host": "portodigital.pt",
+    "type": "agency",
+    "route": "sitemap",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (sitemap_only)"
+   },
+   {
+    "town": "porto",
+    "region": "Norte",
+    "name": "Câmara Municipal do Porto",
+    "host": "www.porto.pt",
+    "type": "council",
+    "route": "sitemap",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 2157,
+    "note": "readable: titles and facts as pointers (class B;)"
+   },
+   {
+    "town": "porto",
+    "region": "Norte",
+    "name": "Fraunhofer Portugal AICOS",
+    "host": "www.fraunhofer.pt",
+    "type": "research",
+    "route": "none",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (no_feed)"
+   },
+   {
+    "town": "porto",
+    "region": "Norte",
+    "name": "CCDR Norte",
+    "host": "www.ccdr-n.pt",
+    "type": "regional_body",
+    "route": "none",
+    "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "items_2026": 0,
+    "note": "readable, but no route to items yet (no_feed)"
+   }
+  ]
+ },
+ "sources_we_do_not_read": {
+  "official": [
+   {
+    "town": "aveiro",
+    "region": "Centro",
+    "name": "Aveiro Tech City Living Lab",
+    "host": "www.aveirotechcity.pt",
+    "type": "agency",
+    "why": "curl_52",
+    "rights": "fault (server error): retry later; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "braga",
+    "region": "Norte",
+    "name": "Universidade do Minho",
+    "host": "www.uminho.pt",
+    "type": "university",
+    "why": "refused us: home page read; no RSS or Atom feed found, no sitemap in robots.txt",
+    "rights": "D (connection reset: a refusal; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "braga",
+    "region": "Norte",
+    "name": "INL International Iberian Nanotechnology Laboratory",
+    "host": "inl.int",
+    "type": "research",
+    "why": "refused us: robots.txt disallows AI crawlers by name (claudebot, claude-web, anthropic-ai); what was read is not used and was deleted",
+    "rights": "D (robots.txt bars Claude and Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "braga",
+    "region": "Norte",
+    "name": "Braga Municipal Investment / InvestBraga",
+    "host": "www.investbraga.com",
+    "type": "agency",
+    "why": "rights class C: link only, no extraction",
+    "rights": "C (link only; terms bar commercial reproduction); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "coimbra",
+    "region": "Centro",
+    "name": "Universidade de Coimbra",
+    "host": "www.uc.pt",
+    "type": "university",
+    "why": "refused us: HTTP 403 to our requests",
+    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "coimbra",
+    "region": "Centro",
+    "name": "Câmara Municipal de Coimbra",
+    "host": "www.cm-coimbra.pt",
+    "type": "council",
+    "why": "refused us: HTTP 403 to our requests",
+    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "coimbra",
+    "region": "Centro",
+    "name": "CCDR Centro",
+    "host": "www.ccdrc.pt",
+    "type": "regional_body",
+    "why": "refused us: bot challenge page",
+    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "faro",
+    "region": "Algarve",
+    "name": "Universidade do Algarve",
+    "host": "www.ualg.pt",
+    "type": "university",
+    "why": "refused us: robots.txt disallows AI crawlers by name (anthropic-ai); what was read is not used and was deleted",
+    "rights": "D (robots.txt bars Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "faro",
+    "region": "Algarve",
+    "name": "Câmara Municipal de Faro",
+    "host": "www.cm-faro.pt",
+    "type": "council",
+    "why": "tls_reset_or_handshake_fail",
+    "rights": "not ruled yet"
+   },
+   {
+    "town": "faro",
+    "region": "Algarve",
+    "name": "Região de Turismo do Algarve",
+    "host": "www.turismodoalgarve.pt",
+    "type": "agency",
+    "why": "tls_reset_or_handshake_fail",
+    "rights": "not ruled yet"
+   },
+   {
+    "town": "lisboa",
+    "region": "Lisboa e Vale do Tejo",
+    "name": "Instituto Superior Técnico",
+    "host": "tecnico.ulisboa.pt",
+    "type": "university",
+    "why": "rights class C: link only, no extraction",
+    "rights": "C (link only; written request needed); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "lisboa",
+    "region": "Lisboa e Vale do Tejo",
+    "name": "Universidade NOVA de Lisboa",
+    "host": "www.unl.pt",
+    "type": "university",
+    "why": "tls_chain_incomplete",
+    "rights": "not ruled yet"
+   },
+   {
+    "town": "lisboa",
+    "region": "Lisboa e Vale do Tejo",
+    "name": "INESC-ID",
+    "host": "www.inesc-id.pt",
+    "type": "research",
+    "why": "tls_reset_or_handshake_fail",
+    "rights": "not ruled yet"
+   },
+   {
+    "town": "lisboa",
+    "region": "Lisboa e Vale do Tejo",
+    "name": "Câmara Municipal de Lisboa",
+    "host": "www.lisboa.pt",
+    "type": "council",
+    "why": "refused us: robots.txt disallows AI crawlers by name (claudebot, anthropic-ai, claude-web); what was read is not used and was deleted",
+    "rights": "D (robots.txt bars Claude and Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "lisboa",
+    "region": "Lisboa e Vale do Tejo",
+    "name": "ISCTE",
+    "host": "www.iscte-iul.pt",
+    "type": "university",
+    "why": "refused us: bot challenge page",
+    "rights": "not ruled yet"
+   },
+   {
+    "town": "loule",
+    "region": "Algarve",
+    "name": "Câmara Municipal de Loulé",
+    "host": "www.cm-loule.pt",
+    "type": "council",
+    "why": "tls_reset_or_handshake_fail",
+    "rights": "not ruled yet"
+   },
+   {
+    "town": "loule",
+    "region": "Algarve",
+    "name": "Loulé Business / Loulé Concelho Global",
+    "host": "www.louleconcelhoglobal.pt",
+    "type": "agency",
+    "why": "recv_reset",
+    "rights": "not ruled yet"
+   },
+   {
+    "town": "porto",
+    "region": "Norte",
+    "name": "Universidade do Porto",
+    "host": "www.up.pt",
+    "type": "university",
+    "why": "refused us: robots.txt disallows AI crawlers by name (claudebot, anthropic-ai, claude-web, claude-user); what was read is not used and was deleted",
+    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "porto",
+    "region": "Norte",
+    "name": "Notícias U.Porto",
+    "host": "noticias.up.pt",
+    "type": "university",
+    "why": "refused us: robots.txt disallows AI crawlers by name (claudebot, anthropic-ai, claude-web, claude-user); what was read is not used and was deleted",
+    "rights": "D (robots.txt disallows ClaudeBot, anthropic-ai, Claude-Web; do not use what was read); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   },
+   {
+    "town": "porto",
+    "region": "Norte",
+    "name": "Instituto Politécnico do Porto",
+    "host": "www.ipp.pt",
+    "type": "university",
+    "why": "tls_chain_incomplete",
+    "rights": "fault (incomplete TLS chain): retry later with the honest agent, never ignoring the TLS error; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+   }
+  ],
+  "open": [
+   {
+    "name": "CORDIS",
+    "host": "cordis.europa.eu",
+    "why": "robots.txt disallows /data/ for every crawler"
+   },
+   {
+    "name": "University repositories: Porto, UBI, UMa, UAc, IPV",
+    "host": "various",
+    "why": "robots.txt bars Claude or Anthropic by name (class D)"
+   },
+   {
+    "name": "University repositories: UMinho, UA, Algarve, Lisboa, NOVA",
+    "host": "various",
+    "why": "connection reset (a refusal)"
+   },
+   {
+    "name": "University repositories: Évora, UTAD",
+    "host": "dspace.uevora.pt, repositorio.utad.pt",
+    "why": "TLS not verifiable"
+   },
+   {
+    "name": "University repositories: Coimbra, Leiria",
+    "host": "estudogeral.uc.pt, iconline.ipleiria.pt",
+    "why": "redirect to another host"
+   },
+   {
+    "name": "Kohesio",
+    "host": "kohesio.ec.europa.eu",
+    "why": "data page is script-only; no data without a browser"
+   },
+   {
+    "name": "Diário da República",
+    "host": "diariodarepublica.pt",
+    "why": "robots.txt redirects; terms not read by a person"
+   },
+   {
+    "name": "OpenStreetMap via Overpass",
+    "host": "overpass-api.de",
+    "why": "not cleared: usage policy and robots.txt not yet read"
+   }
+  ],
+  "news_organisations_named_by_the_maestro": [
+   {
+    "name": "Sul Informação",
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+   },
+   {
+    "name": "Público",
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+   },
+   {
+    "name": "SIC",
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+   },
+   {
+    "name": "Jornal do Algarve",
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+   },
+   {
+    "name": "ANA",
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+   }
+  ]
+ }
+}

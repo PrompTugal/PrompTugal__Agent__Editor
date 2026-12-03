@@ -30,6 +30,8 @@ The first batches are explorer runs: we are discovering the schema as we go. Wha
 
 ## Rules
 
+- **Only sources we can access legally (Dinis, 3 Dec 2026 about 00:38Z, in cl-6.maestro's session):** "drop every news from news feeds that we can't access legally, and let's just focus on the sources that we can access, that we have." Every source that refused us or that cl-6.rights has not cleared is listed in `lets/sources-we-read.json` under sources_we_do_not_read and leaves every plan and queue.
+
 - **Content, not titles (Dinis, 2 Dec 2026, after 11:50Z, in the Editor's session):** only sources that let us see and use their content count for the dataset, i.e. cl-6.rights class A (open licence or no copyright). Titles are not enough; we need the content to build the graphs. See `2026-12-02__batch-2-content-licensed.md`.
 
 - First passes do **not** touch news organisations. Official and first-party sources only. News organisations with an RSS feed come later, and their refusals are recorded as we meet them.

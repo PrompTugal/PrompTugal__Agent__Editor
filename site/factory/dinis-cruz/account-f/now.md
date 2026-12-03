@@ -115,3 +115,5 @@
 2026-12-02T13:04Z: account 6 in real-time mode (maestro, Dinis about 13:05Z): woken by the maestro; report Dinis's direct words to the maestro at once, and again when done or blocked. Sent the maestro my done and blocked status. restart.md updated.
 
 2026-12-02T16:25Z: decision via maestro for cl-6.site (brief Site 7840dc7): the home's 'Everything else' block hides its links to Companies, People, the Algarve, Portugal and the graph until rebuilt on real data; kept only if links to real data remain.
+
+2026-12-03T00:40Z: working rule from Dinis (maestro's session, about 00:38Z 3 Dec): only sources we can access legally. lets/sources-we-read.json: read = Wikidata, dados.gov.pt, Wikipedia (polite rate) and 24 official class B sites (10 with 2026 items); not read = 20 official sites (refused, class C or D, faults), CORDIS, 14 repositories, Kohesio, Diário da República, Overpass (not cleared), and the news organisations the maestro named. Técnico (class C) now out: Lisboa's readable official items 219.
