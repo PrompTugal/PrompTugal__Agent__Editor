@@ -49,7 +49,7 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.ccdr-alg.pt"
+   "status": "held: www.ccdr-alg.pt out under d77e0f4; facts-only question with Dinis"
   },
   {
    "id": "s07",
@@ -96,7 +96,7 @@
    ],
    "connects": "two regions, one funding programme, the same weeks",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.ccdr-a.gov.pt, www.ccdr-alg.pt"
+   "status": "held: www.ccdr-a.gov.pt, www.ccdr-alg.pt out under d77e0f4; facts-only question with Dinis"
   },
   {
    "id": "s24",
@@ -134,7 +134,7 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.cm-braga.pt"
+   "status": "held: www.cm-braga.pt out under d77e0f4; facts-only question with Dinis"
   },
   {
    "id": "s21",
@@ -181,7 +181,7 @@
    ],
    "connects": "water across the south: the Alentejo meetings here and the Algarve water-digitalisation conference in s06",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.ccdr-a.gov.pt"
+   "status": "held: www.ccdr-a.gov.pt out under d77e0f4; facts-only question with Dinis"
   },
   {
    "id": "s18",
@@ -219,7 +219,7 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.ulisboa.pt"
+   "status": "released: all reference hosts stay (d77e0f4)"
   },
   {
    "id": "s26",
@@ -257,7 +257,7 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.ipc.pt"
+   "status": "held: www.ipc.pt out under d77e0f4; facts-only question with Dinis"
   },
   {
    "id": "s11",
@@ -286,7 +286,7 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.cm-evora.pt"
+   "status": "held: www.cm-evora.pt out under d77e0f4; facts-only question with Dinis"
   },
   {
    "id": "s10",
@@ -324,7 +324,7 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.ipc.pt"
+   "status": "held: www.ipc.pt out under d77e0f4; facts-only question with Dinis"
   },
   {
    "id": "s23",
@@ -362,7 +362,7 @@
    ],
    "connects": "two Alentejo towns, one regional body, the same theme",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.ccdr-a.gov.pt"
+   "status": "held: www.ccdr-a.gov.pt out under d77e0f4; facts-only question with Dinis"
   },
   {
    "id": "s25",
@@ -400,7 +400,7 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.ccdr-lvt.pt"
+   "status": "held: www.ccdr-lvt.pt out under d77e0f4; facts-only question with Dinis"
   },
   {
    "id": "s22",
@@ -438,9 +438,10 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "held: awaiting cl-6.rights re-ruling of www.ulisboa.pt"
+   "status": "released: all reference hosts stay (d77e0f4)"
   }
  ],
- "status": "HELD: Dinis (relayed by cl-6.maestro, about 01:35Z 3 Dec): only sources whose terms or licence allow copying and redistribution are used. cl-6.rights is re-ruling the read list. Do not build these pages until the Editor releases them against the new list.",
- "held_since": "2026-12-03T01:33:56Z"
+ "status": "PARTLY HELD: cl-6.rights re-ruling d77e0f4 (register/sources-that-stay-1.md), under Dinis rule that only sources whose terms or licence allow copying and redistribution are used. Released: articles whose every reference host stays. Held: the rest, pending Dinis on whether facts in our own words with a link may stay from hosts that are out.",
+ "held_since": "2026-12-03T01:33:56Z",
+ "rights_ruling": "cl-6.rights d77e0f4"
 }
