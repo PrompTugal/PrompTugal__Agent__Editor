@@ -49,7 +49,9 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: facts in our own words with a link from www.ccdr-alg.pt (Dinis, 3 Dec)"
+   "status": "released: facts in our own words with a link from www.ccdr-alg.pt (Dinis, 3 Dec)",
+   "publish": true,
+   "town_name": "Faro"
   },
   {
    "id": "s07",
@@ -96,7 +98,9 @@
    ],
    "connects": "two regions, one funding programme, the same weeks",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: facts in our own words with a link from www.ccdr-a.gov.pt, www.ccdr-alg.pt (Dinis, 3 Dec)"
+   "status": "released: facts in our own words with a link from www.ccdr-a.gov.pt, www.ccdr-alg.pt (Dinis, 3 Dec)",
+   "publish": true,
+   "town_name": "Faro"
   },
   {
    "id": "s24",
@@ -134,7 +138,9 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: facts in our own words with a link from www.cm-braga.pt (Dinis, 3 Dec)"
+   "status": "released: facts in our own words with a link from www.cm-braga.pt (Dinis, 3 Dec)",
+   "publish": true,
+   "town_name": "Braga"
   },
   {
    "id": "s21",
@@ -181,7 +187,9 @@
    ],
    "connects": "water across the south: the Alentejo meetings here and the Algarve water-digitalisation conference in s06",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: facts in our own words with a link from www.ccdr-a.gov.pt (Dinis, 3 Dec)"
+   "status": "released: facts in our own words with a link from www.ccdr-a.gov.pt (Dinis, 3 Dec)",
+   "publish": true,
+   "town_name": "Évora"
   },
   {
    "id": "s18",
@@ -219,7 +227,9 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: all reference hosts stay (d77e0f4)"
+   "status": "released: all reference hosts stay (d77e0f4)",
+   "publish": true,
+   "town_name": "Lisboa"
   },
   {
    "id": "s26",
@@ -257,7 +267,9 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: facts in our own words with a link from www.ipc.pt (Dinis, 3 Dec)"
+   "status": "released: facts in our own words with a link from www.ipc.pt (Dinis, 3 Dec)",
+   "publish": true,
+   "town_name": "Coimbra"
   },
   {
    "id": "s11",
@@ -286,7 +298,9 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: facts in our own words with a link from www.cm-evora.pt (Dinis, 3 Dec)"
+   "status": "released: facts in our own words with a link from www.cm-evora.pt (Dinis, 3 Dec)",
+   "publish": true,
+   "town_name": "Évora"
   },
   {
    "id": "s10",
@@ -324,7 +338,9 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: facts in our own words with a link from www.ipc.pt (Dinis, 3 Dec)"
+   "status": "released: facts in our own words with a link from www.ipc.pt (Dinis, 3 Dec)",
+   "publish": true,
+   "town_name": "Coimbra"
   },
   {
    "id": "s23",
@@ -362,7 +378,9 @@
    ],
    "connects": "two Alentejo towns, one regional body, the same theme",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: facts in our own words with a link from www.ccdr-a.gov.pt (Dinis, 3 Dec)"
+   "status": "released: facts in our own words with a link from www.ccdr-a.gov.pt (Dinis, 3 Dec)",
+   "publish": true,
+   "town_name": "Évora"
   },
   {
    "id": "s25",
@@ -400,7 +418,9 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: facts in our own words with a link from www.ccdr-lvt.pt (Dinis, 3 Dec)"
+   "status": "released: facts in our own words with a link from www.ccdr-lvt.pt (Dinis, 3 Dec)",
+   "publish": true,
+   "town_name": "Lisboa"
   },
   {
    "id": "s22",
@@ -438,7 +458,9 @@
    ],
    "connects": null,
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: all reference hosts stay (d77e0f4)"
+   "status": "released: all reference hosts stay (d77e0f4)",
+   "publish": true,
+   "town_name": "Lisboa"
   },
   {
    "id": "s27",
@@ -476,7 +498,9 @@
    ],
    "connects": "the same council, the same week: a budget vote and an anniversary",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)",
+   "publish": true,
+   "town_name": "Évora"
   },
   {
    "id": "s28",
@@ -506,7 +530,9 @@
    ],
    "connects": "s18: the same university, the same theme of academic start-ups",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)",
+   "publish": true,
+   "town_name": "Lisboa"
   },
   {
    "id": "s29",
@@ -553,7 +579,9 @@
    ],
    "connects": "s24: Braga council on soil, forest and environmental education",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)",
+   "publish": true,
+   "town_name": "Braga"
   },
   {
    "id": "s30",
@@ -591,7 +619,9 @@
    ],
    "connects": "s10 (Brazil) and s26 (UNIgreen): the same polytechnic, two running threads",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)",
+   "publish": true,
+   "town_name": "Coimbra"
   },
   {
    "id": "s31",
@@ -638,10 +668,13 @@
    ],
    "connects": "s25: the same regional body, from waste and food to climate and planning",
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: batch 6 (Dinis 3 Dec: keep building)"
+   "status": "released: batch 6 (Dinis 3 Dec: keep building)",
+   "publish": true,
+   "town_name": "Lisboa"
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
  "held_since": "2026-12-03T01:33:56Z",
- "rights_ruling": "cl-6.rights d77e0f4"
+ "rights_ruling": "cl-6.rights d77e0f4",
+ "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json."
 }

@@ -1,0 +1,66 @@
+{
+ "about": "Town ids used in lets/ (index.json, stories.json, articles.json) with display names (accents kept) and region.",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "towns": {
+  "braga": {
+   "name": "Braga",
+   "region": "Norte"
+  },
+  "porto": {
+   "name": "Porto",
+   "region": "Norte"
+  },
+  "aveiro": {
+   "name": "Aveiro",
+   "region": "Centro"
+  },
+  "coimbra": {
+   "name": "Coimbra",
+   "region": "Centro"
+  },
+  "evora": {
+   "name": "Évora",
+   "region": "Alentejo"
+  },
+  "faro": {
+   "name": "Faro",
+   "region": "Algarve"
+  },
+  "loule": {
+   "name": "Loulé",
+   "region": "Algarve"
+  },
+  "lisboa": {
+   "name": "Lisboa",
+   "region": "Lisboa e Vale do Tejo"
+  },
+  "covilha": {
+   "name": "Covilhã",
+   "region": "Centro"
+  },
+  "funchal": {
+   "name": "Funchal",
+   "region": "Madeira"
+  },
+  "leiria": {
+   "name": "Leiria",
+   "region": "Centro"
+  },
+  "ponta-delgada": {
+   "name": "Ponta Delgada",
+   "region": "Açores"
+  },
+  "vila-real": {
+   "name": "Vila Real",
+   "region": "Norte"
+  },
+  "viseu": {
+   "name": "Viseu",
+   "region": "Centro"
+  },
+  "national": {
+   "name": "Portugal",
+   "region": "National"
+  }
+ }
+}
