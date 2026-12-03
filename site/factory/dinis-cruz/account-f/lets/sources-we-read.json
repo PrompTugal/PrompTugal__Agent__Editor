@@ -8,7 +8,8 @@
     "host": "query.wikidata.org",
     "rights": "CC0 (class A)",
     "what": "organisations by town",
-    "status": "CLOSED for SPARQL: query.wikidata.org robots.txt disallows /sparql for * (cl-6.rights 1f8e715). Inside robots: Wikidata dumps (CC0). All earlier SPARQL results (Editor first pass, reader run 1) are outside our rule and not used."
+    "status": "CLOSED for SPARQL: query.wikidata.org robots.txt disallows /sparql for * (cl-6.rights 1f8e715). Inside robots: Wikidata dumps (CC0). All earlier SPARQL results (Editor first pass, reader run 1) are outside our rule and not used.",
+    "id": "query-wikidata-org"
    },
    {
     "name": "dados.gov.pt",
@@ -16,14 +17,16 @@
     "rights": "per dataset, open licences only (class A)",
     "what": "open datasets by publisher or place",
     "note": "robots.txt answered HTTP 500 on 3 Dec (scout); the API reads of 2 Dec stand, pending the view of cl-6.rights",
-    "status": "PENDING: robots.txt answered 500 on 3 Dec, treated as a complete disallow until it answers 200 or 404 (RFC 9309); retry robots once a day; the 2 Dec API reads are pending, not used"
+    "status": "PENDING: robots.txt answered 500 on 3 Dec, treated as a complete disallow until it answers 200 or 404 (RFC 9309); retry robots once a day; the 2 Dec API reads are pending, not used",
+    "id": "dados-gov-pt"
    },
    {
     "name": "Wikipedia (pt, en)",
     "host": "pt.wikipedia.org, en.wikipedia.org",
     "rights": "CC BY-SA 4.0 (class A)",
     "what": "town and organisation articles, polite rate; retry waits for the About contact line",
-    "status": "PENDING: robots.txt * group disallows /w/ and /api/ (cl-6.scout.algarve, 3 Dec, Reader 4c19c98); the reader used /w/api.php; held until cl-6.rights rules; the 13 answers kept are not used"
+    "status": "PENDING: robots.txt * group disallows /w/ and /api/ (cl-6.scout.algarve, 3 Dec, Reader 4c19c98); the reader used /w/api.php; held until cl-6.rights rules; the 13 answers kept are not used",
+    "id": "pt-wikipedia-org-en-wikipedia-org"
    }
   ],
   "official_class_B": [
@@ -36,7 +39,8 @@
     "route": "sitemap",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (sitemap_only)"
+    "note": "readable, but no route to items yet (sitemap_only)",
+    "id": "ua-pt"
    },
    {
     "town": "aveiro",
@@ -47,7 +51,8 @@
     "route": "sitemap",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (sitemap_dates_unusable)"
+    "note": "readable, but no route to items yet (sitemap_dates_unusable)",
+    "id": "it-pt"
    },
    {
     "town": "aveiro",
@@ -58,7 +63,8 @@
     "route": "none",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (no_feed)"
+    "note": "readable, but no route to items yet (no_feed)",
+    "id": "cm-aveiro-pt"
    },
    {
     "town": "aveiro",
@@ -70,7 +76,8 @@
     "rights": "B+ (journalistic use with \"Source: pci.pt\"); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
     "note": "readable, but no route to items yet (no_feed)",
-    "credit": "Source: pci.pt"
+    "credit": "Source: pci.pt",
+    "id": "pci-pt"
    },
    {
     "town": "braga",
@@ -81,7 +88,8 @@
     "route": "none",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (no_feed)"
+    "note": "readable, but no route to items yet (no_feed)",
+    "id": "startupbraga-com"
    },
    {
     "town": "braga",
@@ -93,7 +101,8 @@
     "rights": "B (non-profit public use with source named: pointers and facts with credit only); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 10,
     "note": "readable: titles and facts as pointers (class B)",
-    "credit": "Source: cm-braga.pt (pointers and facts only; more only on pages marked free)"
+    "credit": "Source: cm-braga.pt (pointers and facts only; more only on pages marked free)",
+    "id": "cm-braga-pt"
    },
    {
     "town": "coimbra",
@@ -104,7 +113,8 @@
     "route": "rss",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (usable_feed)"
+    "note": "readable, but no route to items yet (usable_feed)",
+    "id": "ipn-pt"
    },
    {
     "town": "coimbra",
@@ -115,7 +125,8 @@
     "route": "rss (paged back through the year)",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 156,
-    "note": "readable: titles and facts as pointers (class B;)"
+    "note": "readable: titles and facts as pointers (class B;)",
+    "id": "ipc-pt"
    },
    {
     "town": "evora",
@@ -126,7 +137,8 @@
     "route": "none",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (no_feed)"
+    "note": "readable, but no route to items yet (no_feed)",
+    "id": "uevora-pt"
    },
    {
     "town": "evora",
@@ -137,7 +149,8 @@
     "route": "rss (paged back through the year)",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 485,
-    "note": "readable: titles and facts as pointers (class B;)"
+    "note": "readable: titles and facts as pointers (class B;)",
+    "id": "cm-evora-pt"
    },
    {
     "town": "evora",
@@ -148,7 +161,8 @@
     "route": "none",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (usable_feed)"
+    "note": "readable, but no route to items yet (usable_feed)",
+    "id": "pact-pt"
    },
    {
     "town": "evora",
@@ -159,7 +173,8 @@
     "route": "rss (paged back through the year)",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 251,
-    "note": "readable: titles and facts as pointers (class B;)"
+    "note": "readable: titles and facts as pointers (class B;)",
+    "id": "ccdr-a-gov-pt"
    },
    {
     "town": "faro",
@@ -170,7 +185,8 @@
     "route": "rss",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 10,
-    "note": "readable: titles and facts as pointers (class B;)"
+    "note": "readable: titles and facts as pointers (class B;)",
+    "id": "ccdr-alg-pt"
    },
    {
     "town": "lisboa",
@@ -182,7 +198,8 @@
     "rights": "B+ (journalistic use, credit www.ulisboa.pt; crawl-delay 10 s); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 30,
     "note": "readable: titles and facts as pointers (class B+)",
-    "credit": "Source: www.ulisboa.pt (crawl-delay 10 s)"
+    "credit": "Source: www.ulisboa.pt (crawl-delay 10 s)",
+    "id": "ulisboa-pt"
    },
    {
     "town": "lisboa",
@@ -193,7 +210,8 @@
     "route": "sitemap",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 12,
-    "note": "readable: titles and facts as pointers (class B;)"
+    "note": "readable: titles and facts as pointers (class B;)",
+    "id": "unicornfactorylisboa-com"
    },
    {
     "town": "lisboa",
@@ -204,7 +222,8 @@
     "route": "rss",
     "rights": "not ruled yet",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (usable_feed)"
+    "note": "readable, but no route to items yet (usable_feed)",
+    "id": "fchampalimaud-org"
    },
    {
     "town": "lisboa",
@@ -215,7 +234,8 @@
     "route": "rss (paged back through the year)",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 177,
-    "note": "readable: titles and facts as pointers (class B;)"
+    "note": "readable: titles and facts as pointers (class B;)",
+    "id": "ccdr-lvt-pt"
    },
    {
     "town": "loule",
@@ -227,7 +247,8 @@
     "rights": "B (events); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 19,
     "note": "outlet-style (cl-6.rights, 3 Dec): link, date and name only, no headline text",
-    "headline_text": false
+    "headline_text": false,
+    "id": "nera-pt"
    },
    {
     "town": "porto",
@@ -238,7 +259,8 @@
     "route": "sitemap",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (sitemap_dates_unusable)"
+    "note": "readable, but no route to items yet (sitemap_dates_unusable)",
+    "id": "inesctec-pt"
    },
    {
     "town": "porto",
@@ -249,7 +271,8 @@
     "route": "sitemap",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (sitemap_dates_unusable)"
+    "note": "readable, but no route to items yet (sitemap_dates_unusable)",
+    "id": "uptec-up-pt"
    },
    {
     "town": "porto",
@@ -260,7 +283,8 @@
     "route": "sitemap",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (sitemap_only)"
+    "note": "readable, but no route to items yet (sitemap_only)",
+    "id": "portodigital-pt"
    },
    {
     "town": "porto",
@@ -271,7 +295,8 @@
     "route": "sitemap",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 2157,
-    "note": "readable: titles and facts as pointers (class B;)"
+    "note": "readable: titles and facts as pointers (class B;)",
+    "id": "porto-pt"
    },
    {
     "town": "porto",
@@ -282,7 +307,8 @@
     "route": "none",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (no_feed)"
+    "note": "readable, but no route to items yet (no_feed)",
+    "id": "fraunhofer-pt"
    },
    {
     "town": "porto",
@@ -293,7 +319,8 @@
     "route": "none",
     "rights": "B; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
     "items_2026": 0,
-    "note": "readable, but no route to items yet (no_feed)"
+    "note": "readable, but no route to items yet (no_feed)",
+    "id": "ccdr-n-pt"
    }
   ]
  },
@@ -306,7 +333,8 @@
     "host": "www.aveirotechcity.pt",
     "type": "agency",
     "why": "curl_52",
-    "rights": "fault (server error): retry later; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "fault (server error): retry later; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "aveirotechcity-pt"
    },
    {
     "town": "braga",
@@ -315,7 +343,8 @@
     "host": "www.uminho.pt",
     "type": "university",
     "why": "refused us: home page read; no RSS or Atom feed found, no sitemap in robots.txt",
-    "rights": "D (connection reset: a refusal; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "D (connection reset: a refusal; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "uminho-pt"
    },
    {
     "town": "braga",
@@ -324,7 +353,8 @@
     "host": "inl.int",
     "type": "research",
     "why": "refused us: robots.txt disallows AI crawlers by name (claudebot, claude-web, anthropic-ai); what was read is not used and was deleted",
-    "rights": "D (robots.txt bars Claude and Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "D (robots.txt bars Claude and Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "inl-int"
    },
    {
     "town": "braga",
@@ -333,7 +363,8 @@
     "host": "www.investbraga.com",
     "type": "agency",
     "why": "rights class C: link only, no extraction",
-    "rights": "C (link only; terms bar commercial reproduction); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "C (link only; terms bar commercial reproduction); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "investbraga-com"
    },
    {
     "town": "coimbra",
@@ -342,7 +373,8 @@
     "host": "www.uc.pt",
     "type": "university",
     "why": "refused us: HTTP 403 to our requests",
-    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "uc-pt"
    },
    {
     "town": "coimbra",
@@ -351,7 +383,8 @@
     "host": "www.cm-coimbra.pt",
     "type": "council",
     "why": "refused us: HTTP 403 to our requests",
-    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "cm-coimbra-pt"
    },
    {
     "town": "coimbra",
@@ -360,7 +393,8 @@
     "host": "www.ccdrc.pt",
     "type": "regional_body",
     "why": "refused us: bot challenge page",
-    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "ccdrc-pt"
    },
    {
     "town": "faro",
@@ -369,7 +403,8 @@
     "host": "www.ualg.pt",
     "type": "university",
     "why": "refused us: robots.txt disallows AI crawlers by name (anthropic-ai); what was read is not used and was deleted",
-    "rights": "D (robots.txt bars Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "D (robots.txt bars Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "ualg-pt"
    },
    {
     "town": "faro",
@@ -378,7 +413,8 @@
     "host": "www.cm-faro.pt",
     "type": "council",
     "why": "tls_reset_or_handshake_fail",
-    "rights": "not ruled yet"
+    "rights": "not ruled yet",
+    "id": "cm-faro-pt"
    },
    {
     "town": "faro",
@@ -387,7 +423,8 @@
     "host": "www.turismodoalgarve.pt",
     "type": "agency",
     "why": "tls_reset_or_handshake_fail",
-    "rights": "not ruled yet"
+    "rights": "not ruled yet",
+    "id": "turismodoalgarve-pt"
    },
    {
     "town": "lisboa",
@@ -396,7 +433,8 @@
     "host": "tecnico.ulisboa.pt",
     "type": "university",
     "why": "rights class C: link only, no extraction",
-    "rights": "C (link only; written request needed); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "C (link only; written request needed); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "tecnico-ulisboa-pt"
    },
    {
     "town": "lisboa",
@@ -405,7 +443,8 @@
     "host": "www.unl.pt",
     "type": "university",
     "why": "tls_chain_incomplete",
-    "rights": "not ruled yet"
+    "rights": "not ruled yet",
+    "id": "unl-pt"
    },
    {
     "town": "lisboa",
@@ -414,7 +453,8 @@
     "host": "www.inesc-id.pt",
     "type": "research",
     "why": "tls_reset_or_handshake_fail",
-    "rights": "not ruled yet"
+    "rights": "not ruled yet",
+    "id": "inesc-id-pt"
    },
    {
     "town": "lisboa",
@@ -423,7 +463,8 @@
     "host": "www.lisboa.pt",
     "type": "council",
     "why": "refused us: robots.txt disallows AI crawlers by name (claudebot, anthropic-ai, claude-web); what was read is not used and was deleted",
-    "rights": "D (robots.txt bars Claude and Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "D (robots.txt bars Claude and Anthropic agents); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "lisboa-pt"
    },
    {
     "town": "lisboa",
@@ -432,7 +473,8 @@
     "host": "www.iscte-iul.pt",
     "type": "university",
     "why": "refused us: bot challenge page",
-    "rights": "not ruled yet"
+    "rights": "not ruled yet",
+    "id": "iscte-iul-pt"
    },
    {
     "town": "loule",
@@ -441,7 +483,8 @@
     "host": "www.cm-loule.pt",
     "type": "council",
     "why": "tls_reset_or_handshake_fail",
-    "rights": "not ruled yet"
+    "rights": "not ruled yet",
+    "id": "cm-loule-pt"
    },
    {
     "town": "loule",
@@ -450,7 +493,8 @@
     "host": "www.louleconcelhoglobal.pt",
     "type": "agency",
     "why": "recv_reset",
-    "rights": "not ruled yet"
+    "rights": "not ruled yet",
+    "id": "louleconcelhoglobal-pt"
    },
    {
     "town": "porto",
@@ -459,7 +503,8 @@
     "host": "www.up.pt",
     "type": "university",
     "why": "refused us: robots.txt disallows AI crawlers by name (claudebot, anthropic-ai, claude-web, claude-user); what was read is not used and was deleted",
-    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "D (blocked; not worked round); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "up-pt"
    },
    {
     "town": "porto",
@@ -468,7 +513,8 @@
     "host": "noticias.up.pt",
     "type": "university",
     "why": "refused us: robots.txt disallows AI crawlers by name (claudebot, anthropic-ai, claude-web, claude-user); what was read is not used and was deleted",
-    "rights": "D (robots.txt disallows ClaudeBot, anthropic-ai, Claude-Web; do not use what was read); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "D (robots.txt disallows ClaudeBot, anthropic-ai, Claude-Web; do not use what was read); cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "noticias-up-pt"
    },
    {
     "town": "porto",
@@ -477,73 +523,88 @@
     "host": "www.ipp.pt",
     "type": "university",
     "why": "tls_chain_incomplete",
-    "rights": "fault (incomplete TLS chain): retry later with the honest agent, never ignoring the TLS error; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)"
+    "rights": "fault (incomplete TLS chain): retry later with the honest agent, never ignoring the TLS error; cl-6.rights c91d80b (batch 1), b1ad44c and 9bffe52 (batch 2), PrompTugal__Agent__Rights (2 Dec 2026; not legal advice)",
+    "id": "ipp-pt"
    }
   ],
   "open": [
    {
     "name": "CORDIS",
     "host": "cordis.europa.eu",
-    "why": "robots.txt disallows /data/ for every crawler"
+    "why": "robots.txt disallows /data/ for every crawler",
+    "id": "cordis-europa-eu"
    },
    {
     "name": "University repositories: Porto, UBI, UMa, UAc, IPV",
     "host": "various",
-    "why": "robots.txt bars Claude or Anthropic by name (class D)"
+    "why": "robots.txt bars Claude or Anthropic by name (class D)",
+    "id": "university-repositories-porto-ubi-uma-uac-ipv"
    },
    {
     "name": "University repositories: UMinho, UA, Algarve, Lisboa, NOVA",
     "host": "various",
-    "why": "connection reset (a refusal)"
+    "why": "connection reset (a refusal)",
+    "id": "university-repositories-uminho-ua-algarve-lisboa-nova"
    },
    {
     "name": "University repositories: Évora, UTAD",
     "host": "dspace.uevora.pt, repositorio.utad.pt",
-    "why": "TLS not verifiable"
+    "why": "TLS not verifiable",
+    "id": "dspace-uevora-pt-repositorio-utad-pt"
    },
    {
     "name": "University repositories: Coimbra, Leiria",
     "host": "estudogeral.uc.pt, iconline.ipleiria.pt",
-    "why": "redirect to another host"
+    "why": "redirect to another host",
+    "id": "estudogeral-uc-pt-iconline-ipleiria-pt"
    },
    {
     "name": "Kohesio",
     "host": "kohesio.ec.europa.eu",
-    "why": "data page is script-only; no data without a browser"
+    "why": "data page is script-only; no data without a browser",
+    "id": "kohesio-ec-europa-eu"
    },
    {
     "name": "Diário da República",
     "host": "diariodarepublica.pt",
-    "why": "robots.txt redirects; terms not read by a person"
+    "why": "robots.txt redirects; terms not read by a person",
+    "id": "diariodarepublica-pt"
    },
    {
     "name": "OpenStreetMap via Overpass",
     "host": "overpass-api.de",
-    "why": "not cleared: usage policy and robots.txt not yet read"
+    "why": "not cleared: usage policy and robots.txt not yet read",
+    "id": "overpass-api-de"
    }
   ],
   "news_organisations_named_by_the_maestro": [
    {
     "name": "Sul Informação",
-    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)",
+    "id": "sul-informacao"
    },
    {
     "name": "Público",
-    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)",
+    "id": "publico"
    },
    {
     "name": "SIC",
-    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)",
+    "id": "sic"
    },
    {
     "name": "Jornal do Algarve",
-    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)",
+    "id": "jornal-do-algarve"
    },
    {
     "name": "ANA",
-    "why": "refused us or not cleared (records of other agents; not read by the Editor)"
+    "why": "refused us or not cleared (records of other agents; not read by the Editor)",
+    "id": "ana"
    }
   ]
  },
- "rights_check": "cl-6.rights, 3 Dec, message queued 00:40:52Z (its text said about 00:50Z, ahead of the clock): split matches its rulings; credits for ulisboa.pt, pci.pt, cm-braga.pt; nera.pt outlet-style (no headline text); D hosts on the do-not-read side"
+ "rights_check": "cl-6.rights, 3 Dec, message queued 00:40:52Z (its text said about 00:50Z, ahead of the clock): split matches its rulings; credits for ulisboa.pt, pci.pt, cm-braga.pt; nera.pt outlet-style (no headline text); D hosts on the do-not-read side",
+ "id_note": "Each source has a stable id (a slug of its host, or of its name where there is no single host). Ids are never reused or changed."
 }
