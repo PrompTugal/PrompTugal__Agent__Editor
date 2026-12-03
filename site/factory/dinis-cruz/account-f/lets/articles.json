@@ -816,16 +816,8 @@
     "Lisboa e Vale do Tejo",
     "Algarve"
    ],
-   "town": "lisboa",
-   "town_name": "Lisboa",
-   "towns": [
-    "lisboa",
-    "faro",
-    "loule",
-    "lagos",
-    "portimao",
-    "lagoa"
-   ],
+   "town": "regional",
+   "town_name": null,
    "latest_source_date": "2026-11-27",
    "published_by_us": "2026-12-03",
    "quotes": [],
