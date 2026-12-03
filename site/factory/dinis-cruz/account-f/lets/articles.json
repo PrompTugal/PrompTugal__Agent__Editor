@@ -56,7 +56,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Algarve"
-   ]
+   ],
+   "news_date": "2026-11-30",
+   "news_date_kind": "published"
   },
   {
    "id": "s07",
@@ -115,7 +117,9 @@
    "towns": [
     "faro",
     "evora"
-   ]
+   ],
+   "news_date": "2026-11-30",
+   "news_date_kind": "published"
   },
   {
    "id": "s24",
@@ -160,7 +164,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Norte"
-   ]
+   ],
+   "news_date": "2026-11-26",
+   "news_date_kind": "published"
   },
   {
    "id": "s21",
@@ -216,7 +222,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Alentejo"
-   ]
+   ],
+   "news_date": "2026-11-26",
+   "news_date_kind": "published"
   },
   {
    "id": "s18",
@@ -263,7 +271,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Lisboa e Vale do Tejo"
-   ]
+   ],
+   "news_date": "2026-11-25",
+   "news_date_kind": "published"
   },
   {
    "id": "s26",
@@ -308,7 +318,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Centro"
-   ]
+   ],
+   "news_date": "2026-11-19",
+   "news_date_kind": "published"
   },
   {
    "id": "s11",
@@ -344,7 +356,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Alentejo"
-   ]
+   ],
+   "news_date": "2026-11-19",
+   "news_date_kind": "published"
   },
   {
    "id": "s10",
@@ -389,7 +403,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Centro"
-   ]
+   ],
+   "news_date": "2026-11-17",
+   "news_date_kind": "published"
   },
   {
    "id": "s23",
@@ -434,7 +450,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Alentejo"
-   ]
+   ],
+   "news_date": "2026-11-13",
+   "news_date_kind": "published"
   },
   {
    "id": "s25",
@@ -479,7 +497,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Lisboa e Vale do Tejo"
-   ]
+   ],
+   "news_date": "2026-11-12",
+   "news_date_kind": "published"
   },
   {
    "id": "s22",
@@ -526,7 +546,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Lisboa e Vale do Tejo"
-   ]
+   ],
+   "news_date": "2026-11-11",
+   "news_date_kind": "published"
   },
   {
    "id": "s27",
@@ -571,7 +593,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Alentejo"
-   ]
+   ],
+   "news_date": "2026-11-30",
+   "news_date_kind": "published"
   },
   {
    "id": "s28",
@@ -610,7 +634,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Lisboa e Vale do Tejo"
-   ]
+   ],
+   "news_date": "2026-11-20",
+   "news_date_kind": "published"
   },
   {
    "id": "s29",
@@ -666,7 +692,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Norte"
-   ]
+   ],
+   "news_date": "2026-11-27",
+   "news_date_kind": "published"
   },
   {
    "id": "s30",
@@ -714,7 +742,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Centro"
-   ]
+   ],
+   "news_date": "2026-11-29",
+   "news_date_kind": "published"
   },
   {
    "id": "s31",
@@ -770,7 +800,9 @@
    "connects_ids_not_published": [],
    "regions": [
     "Lisboa e Vale do Tejo"
-   ]
+   ],
+   "news_date": "2026-12-01",
+   "news_date_kind": "published"
   },
   {
    "id": "s32",
@@ -833,7 +865,10 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: route cleared by Dinis ruling on dados.gov.pt (security a5e2222), text passed (security b958708)",
-   "publish": true
+   "publish": true,
+   "news_date": "2026-11-29",
+   "news_date_kind": "dataset updated",
+   "news_date_note": "IMPIC last updated the Portal BASE dataset on 29 November (cl-6.data card)."
   },
   {
    "id": "s33",
@@ -897,7 +932,10 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: Eurostat route passed (security 80d5453), text passed (security 4f9cbe9)",
    "publish": true,
-   "reference_period": "2026-09"
+   "reference_period": "2026-09",
+   "news_date": "2026-12-02",
+   "news_date_kind": "first read",
+   "news_date_note": "Eurostat release date not recorded in our copy; this is the date we first read the figures. To be replaced by the release date when cl-6.data records it."
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
