@@ -990,9 +990,10 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Arquivo.pt",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)",
-     "rights_note": "Licence: CC BY (as stated by Arquivo.pt; deed link). Covers Arquivo.pt’s own metadata and statistics only. Archived pages belong to their original owners and are not reproduced here."
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "rights_note": "Licence: CC BY (as stated by Arquivo.pt; deed link). Covers Arquivo.pt’s own metadata and statistics only. Archived pages belong to their original owners and are not reproduced here.",
+     "licence_id": "cc-by"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1043,8 +1044,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Município de Lisboa",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1095,8 +1097,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Âncora",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1147,8 +1150,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher TML",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "TML",
@@ -1160,8 +1164,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher TML",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1212,8 +1217,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "Governo dos Açores",
@@ -1225,8 +1231,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), same publisher",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "Instituto Hidrográfico",
@@ -1238,8 +1245,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Instituto Hidrográfico",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1290,8 +1298,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional da Agricultura e Alimentação / Governo dos Açores",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "Governo dos Açores",
@@ -1303,8 +1312,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1357,8 +1367,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher AGIT",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "AGIT",
@@ -1370,8 +1381,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher AGIT",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "AGIT",
@@ -1383,8 +1395,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher AGIT",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1435,8 +1448,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Gesamb",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "Gesamb",
@@ -1448,8 +1462,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Gesamb",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "CCDR Alentejo",
@@ -1509,8 +1524,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Flat In Portugal",
      "via": "dados.gov.pt",
-     "licence": "CC BY",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons Attribution 4.0 - CC BY 4.0",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-by"
     },
     {
      "name": "PrompTugal.news reader record",
@@ -1561,8 +1577,9 @@
      "use": "open_data",
      "note": "dados.gov.pt (Portugal open data portal), publisher Porto Digital",
      "via": "dados.gov.pt",
-     "licence": "CC0",
-     "licence_source": "dataset record on dados.gov.pt, re-read 2026-12-03 (cl-6.reader f063cc2)"
+     "licence": "Creative Commons CCZero",
+     "licence_source": "dataset record on dados.gov.pt (license and license_title), cl-6.reader dcca5bd",
+     "licence_id": "cc-zero"
     },
     {
      "name": "PrompTugal.news reader record",
