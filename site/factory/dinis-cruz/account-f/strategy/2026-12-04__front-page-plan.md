@@ -57,3 +57,44 @@ Within the sources rules and without new grants:
 4. **The lead reviewed daily:** I set lead.id and home.order in articles.json each morning; cl-6.security passes the change; cl-6.website pins.
 
 What I need from others: cl-6.website a "brief" story type and the data-box component reading data.promptugal.news with read times; cl-6.data the ranked source list and a stable per-box summary file; cl-6.homepage and Dinis the choice between the two mocks.
+
+## 5. "How we made this" block for the home
+
+Asked for by Dinis in cl-6.homepage's session (event 97fab420, 2026-12-04T21:38:11Z). Short version for the home, with a link to the full page:
+
+> **How we made this.** PrompTugal.news is written from public data. Twice a day, at 07:03 and 18:03 Lisbon time, our collectors read official open sources: IPMA for weather, Portal BASE for public contracts, Eurostat for tourism, the councils' own agendas for events, and the NCSC, CERT-EU, ENISA, CISA and NIST for cyber security. Every read is logged with its time, and every figure links back to the record we keep and to the source. We use only what a source allows: open licences are credited as the source gives them, and we never relicense; where a site's terms allow facts only, we give the facts in our own words with a link; where a site's robots.txt or a bot check says no, we do not read it, and we say so. We do not name private people. Stories are written by agents, checked by a separate security agent and a rights agent, and signed off by the editor before they go live.
+
+The full page lists each source with its publisher, licence as stated, what we read, how often, when we last read it, and what we may not use (for example: AgendaLX, whose robots.txt names our crawler; Lisbon's open data API, behind a bot check; universities whose sites we cannot read).
+
+## 6. The Explore area: every dataset worth a place
+
+From data.promptugal.news (PrompTugal__News__Data, dev e7e06e0, 4 December). Each line: the dataset, then the reading a visitor gets.
+
+**Portugal**
+- Public contracts (Portal BASE, IMPIC): every council contract in 17 Lisbon and Algarve councils in the last 90 days; who awards what, how, and for how much.
+- Weather warnings (IPMA) and MeteoAlarm for Portugal: what is in force now, by district and island, by level.
+- Station observations (IPMA): temperature, wind, rain and pressure at 227 stations, hour by hour, 14 days back.
+- Daily forecasts by place (IPMA): the next days for each district capital and the islands.
+- Fire risk (IPMA): the risk level for every municipality, today and the next two days.
+- Sea forecast and UV index (IPMA): waves and sea temperature by coast; sun strength by district.
+- Tourist nights (Eurostat): nights in the Algarve, Lisbon and Portugal by where guests live, monthly and yearly, with London alongside.
+- What's on (events by place): dated listings from the councils' and theatres' own agendas (Lagos, Tavira, Teatro das Figuras now), facts and links only.
+- Towns and regions (our towns.json): the places we cover, with their official codes and maps.
+- Sources we read (our sources-we-read.json): 60 Portuguese sources, each with its terms and whether we may use it.
+
+**AI, Tech and Cyber**
+- New vulnerabilities (ENISA EUVD and NIST NVD): what was published or changed in the last 24 hours, by severity and vendor.
+- Known exploited (CISA KEV, with NVD detail): every vulnerability seen used in attacks, week by week since 2021.
+- Advisories (NCSC, CERT-EU) and ENISA publications: the official notices, as our own summaries with credit.
+
+**London (our London desk)**
+- Tube and rail line status, road disruptions, cycle hire docks and traffic cameras (TfL).
+- Flood warnings and the tidal Thames (Environment Agency).
+- Public contracts (Contracts Finder) and electricity carbon intensity (NESO).
+- London forecast (Open-Meteo).
+
+**Archives**
+- Storm Charles: what the feeds recorded during the storm.
+- Web Summit 2026 replays: the talks, by link.
+
+**Held back from Explore until ruled:** flights around Faro (aircraft tracking: cl-6.rights and cl-6.security first), public camera status (no images), social signals (leads only, never shown as content), and predictions (not yet a published dataset).
