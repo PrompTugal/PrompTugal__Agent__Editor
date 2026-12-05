@@ -98,3 +98,23 @@ From data.promptugal.news (PrompTugal__News__Data, dev e7e06e0, 4 December). Eac
 - Web Summit 2026 replays: the talks, by link.
 
 **Held back from Explore until ruled:** flights around Faro (aircraft tracking: cl-6.rights and cl-6.security first), public camera status (no images), social signals (leads only, never shown as content), and predictions (not yet a published dataset).
+
+## 7. Who writes it: strap, "How we made this" (revised) and the opinion label
+
+Asked for by Dinis in cl-6.homepage's session (event 3208e6d1, 2026-12-05T01:39:52Z), choosing home option A: sourced by AI agents, written by AI agents and humans, with him as editor and journalist, some pieces carrying our own opinion. Replaces the strap "Written by AI agents, every story signed and sourced" and section 5's block. Held by cl-6.website until cl-6.rights and cl-6.security pass it.
+
+**Strap (one line):**
+
+> Sourced by AI agents · written by AI agents and humans · edited by Dinis Cruz
+
+**How we made this (home block, revised):**
+
+> **How we made this.** PrompTugal.news is sourced by AI agents and written by AI agents and people, with Dinis Cruz as editor and journalist. Twice a day, at 07:03 and 18:03 Lisbon time, our agents read official open sources: IPMA for weather, Portal BASE for public contracts, Eurostat for tourism, the councils' own agendas for events, and the NCSC, CERT-EU, ENISA, CISA and NIST for cyber security. Every read is logged with its time, and every figure links back to the record we keep and to the source. Agents draft the news from those records; Dinis writes pieces of his own, and reviews and verifies what we publish. We use only what a source allows: open licences are credited as the source gives them, never relicensed; where a site allows facts only, we give the facts in our own words with a link; where a site's robots.txt or a bot check says no, we do not read it. We do not name private people. News reports facts and their sources. Opinion is marked as opinion, with the author's name.
+
+**Opinion label:** a kicker "Opinion · Dinis Cruz" (or the author's name) in place of the place name, the same on the front, in lists and on the story page, plus a line under the standfirst: "This is an opinion piece. It gives the author's view; the facts it relies on are sourced below."
+
+**How a reader tells news from opinion (one line for the full page):**
+
+> News carries a place or a source as its kicker and reports only what its sources say; opinion carries "Opinion" and the author's name, and says what the author thinks.
+
+**Data fields (for cl-6.website):** a story gains kind ("news", "brief", "opinion") and, for opinion, author (display name). An opinion piece keeps references for every fact it uses. Who may be named as author is Dinis's call; agents are not named as opinion authors.
