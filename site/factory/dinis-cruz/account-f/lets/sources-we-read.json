@@ -607,5 +607,9 @@
   ]
  },
  "rights_check": "cl-6.rights, 3 Dec, message queued 00:40:52Z (its text said about 00:50Z, ahead of the clock): split matches its rulings; credits for ulisboa.pt, pci.pt, cm-braga.pt; nera.pt outlet-style (no headline text); D hosts on the do-not-read side Explore pass: cl-6.rights, 5 Dec 2026 (register/storm-charles-archive.md, last section): say \"we read\", never \"may use\", \"licensed\" or \"partner\"; class B is facts and links only; the sources we do not read and Overpass stay out of Explore; Wikidata SPARQL stays closed; a host that later blocks or names Claude moves to not read at once.",
- "id_note": "Each source has a stable id (a slug of its host, or of its name where there is no single host). Ids are never reused or changed."
+ "id_note": "Each source has a stable id (a slug of its host, or of its name where there is no single host). Ids are never reused or changed.",
+ "reader_text": {
+  "robots_exceptions": "We stop at any bot check and follow each site's robots.txt, with two exceptions decided by Dinis Cruz: the dados.gov.pt open-data programme interface (from 4 December 2026) and Wikipedia's programme interface (from 3 December 2026). Both are read at a polite rate, and each dataset or article we use is credited with its own licence.",
+  "note": "Reader-facing; rendered exactly by cl-6.website on /sources/. Every other field in this file is internal."
+ }
 }
