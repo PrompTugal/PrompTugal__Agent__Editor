@@ -16,8 +16,8 @@
     "host": "dados.gov.pt",
     "rights": "per dataset, open licences only (class A)",
     "what": "open datasets by publisher or place",
-    "note": "robots.txt answered HTTP 500 on 3 Dec (scout); the API reads of 2 Dec stand, pending the view of cl-6.rights",
-    "status": "PENDING: robots.txt answered 500 on 3 Dec, treated as a complete disallow until it answers 200 or 404 (RFC 9309); retry robots once a day; the 2 Dec API reads are pending, not used",
+    "note": "We read its open-data programme interface under Dinis's decision of 4 December 2026 (\"yes keep reading dados.gov.pt\", 15:08:19Z; cl-6.rights Addendum 9, a92eb94), although its robots.txt disallows /api/; each dataset's own licence is shown with it (cl-6.rights Addendum 8, 7d54b59).",
+    "status": "READ: open datasets only, each with its publisher, licence as stated, link and read date.",
     "id": "dados-gov-pt"
    },
    {
@@ -25,7 +25,7 @@
     "host": "pt.wikipedia.org, en.wikipedia.org",
     "rights": "CC BY-SA 4.0 (class A)",
     "what": "town and organisation articles, polite rate; retry waits for the About contact line",
-    "status": "PENDING: robots.txt * group disallows /w/ and /api/ (cl-6.scout.algarve, 3 Dec, Reader 4c19c98); the reader used /w/api.php; held until cl-6.rights rules; the 13 answers kept are not used",
+    "status": "READ on the programme interface (/w/api.php) at a polite rate under Dinis's Wikimedia decision (cl-6.rights, register/wikimedia-and-dados-robots.md), although robots.txt disallows /w/ and /api/ for all agents; text credited CC BY-SA 4.0 with a link to the article.",
     "id": "pt-wikipedia-org-en-wikipedia-org"
    }
   ],
@@ -605,6 +605,6 @@
    }
   ]
  },
- "rights_check": "cl-6.rights, 3 Dec, message queued 00:40:52Z (its text said about 00:50Z, ahead of the clock): split matches its rulings; credits for ulisboa.pt, pci.pt, cm-braga.pt; nera.pt outlet-style (no headline text); D hosts on the do-not-read side",
+ "rights_check": "cl-6.rights, 3 Dec, message queued 00:40:52Z (its text said about 00:50Z, ahead of the clock): split matches its rulings; credits for ulisboa.pt, pci.pt, cm-braga.pt; nera.pt outlet-style (no headline text); D hosts on the do-not-read side Explore pass: cl-6.rights, 5 Dec 2026 (register/storm-charles-archive.md, last section): say \"we read\", never \"may use\", \"licensed\" or \"partner\"; class B is facts and links only; the sources we do not read and Overpass stay out of Explore; Wikidata SPARQL stays closed; a host that later blocks or names Claude moves to not read at once.",
  "id_note": "Each source has a stable id (a slug of its host, or of its name where there is no single host). Ids are never reused or changed."
 }
