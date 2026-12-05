@@ -87,22 +87,43 @@ Only datasets cleared for display, each with its credit line. Explore goes live 
 
 **Not in Explore until ruled:** MeteoAlarm; ENISA EUVD, NIST NVD, CISA KEV and ENISA publications; TfL feeds and traffic cameras; Open-Meteo (MET Norway proposed instead, Dinis to say yes); Tavira and Teatro das Figuras listings (R19); Storm Charles archive (file list to cl-6.rights first); our "sources we read" list (to cl-6.rights first, so it never says "may use" for an uncleared source); flights around Faro; camera status; social signals; predictions.
 
-## 7. Who writes it: strap, "How we made this" (revised) and the opinion label
+## 7. Who writes it, how far it is checked: strap, "How we made this", opinion label, verification levels
 
-Asked for by Dinis in cl-6.homepage's session (event 3208e6d1, 2026-12-05T01:39:52Z), choosing home option A: sourced by AI agents, written by AI agents and humans, with him as editor and journalist, some pieces carrying our own opinion. Replaces the strap "Written by AI agents, every story signed and sourced" and section 5's block. Held by cl-6.website until cl-6.rights and cl-6.security pass it.
+Revised 5 Dec. Asked for by Dinis in cl-6.homepage's session: sourced by AI agents, written by AI agents and humans, with him as editor and journalist, some pieces carrying opinion (event 3208e6d1, 01:39:52Z); he reviews some pieces, not all, more human verifiers are planned, and each story should show how far it has been checked, as provenance and determinism (event 293aef32, 01:43:48Z). Sources and robots wording as cl-6.rights required (d5d6135). Held by cl-6.website until cl-6.rights and cl-6.security pass it.
 
 **Strap (one line):**
 
-> Sourced by AI agents · written by AI agents and humans · edited by Dinis Cruz
+> Sourced by AI agents · written by AI agents and people · Dinis Cruz, editor · every story shows how far it has been checked
 
-**How we made this (home block, revised):**
+**How we made this (home block):**
 
-> **How we made this.** PrompTugal.news is sourced by AI agents and written by AI agents and people, with Dinis Cruz as editor and journalist. Every day, at set times, our agents read official open sources: Portal BASE for public contracts, Eurostat for tourism, councils' own agendas for events, IPMA for weather, and the NCSC and CERT-EU for cyber security. Every read is logged with its time, and every figure links back to the record we keep and to the source. Agents draft the news from those records; Dinis writes pieces of his own, and reviews and verifies what we publish. We use only what a source allows: open licences are credited as the source gives them, never relicensed; where a site allows facts only, we give the facts in our own words with a link. We stop at any bot check and follow a site's robots.txt; the few exceptions are open-data portals' own programme interfaces, which Dinis has decided case by case and which our sources page lists. We do not name private people. News reports facts and their sources. Opinion is marked as opinion, with the author's name.
+> **How we made this.** PrompTugal.news is sourced by AI agents and written by AI agents and people, with Dinis Cruz as editor and journalist. Every day, at set times, our agents read official open sources: Portal BASE for public contracts, Eurostat for tourism, councils' own agendas for events, IPMA for weather, and the NCSC and CERT-EU for cyber security. Every read is logged with its time, and every figure links back to the record we keep and to the source. Agents draft the news from those records and check each other's work; Dinis writes pieces of his own and reviews some of what we publish, and we are bringing in more people to verify stories. Each story says how far it has been checked, by whom and when. We use only what a source allows: open licences are credited as the source gives them, never relicensed; where a site allows facts only, we give the facts in our own words with a link. We stop at any bot check and follow a site's robots.txt; the few exceptions are open-data portals' own programme interfaces, which Dinis has decided case by case and which our sources page lists. We do not name private people. News reports facts and their sources. Opinion is marked as opinion, with the author's name.
 
-**Opinion label:** a kicker "Opinion · Dinis Cruz" (or the author's name) in place of the place name, the same on the front, in lists and on the story page, plus a line under the standfirst: "This is an opinion piece. It gives the author's view; the facts it relies on are sourced below."
+**Verification levels (shown on every story, and explained on the full page):**
+
+| Level | Label shown | What it means |
+|---|---|---|
+| 1 | Drafted by agents | Sourced and written by AI agents from the records we keep; every fact referenced. |
+| 2 | Checked by agents | Level 1, then reviewed by the editor agent and passed by separate security and rights agents. |
+| 3 | Reviewed by Dinis Cruz | Level 2, then read and approved by a named person (today, Dinis). |
+| 4 | Verified by two or more people | Level 3, and checked against the sources by at least two named people. |
+
+A story shows its level as a short line under the dateline, for example "Checked by agents · editor 3 Dec · security 3 Dec", linking to the full trail. Nothing is published below level 2. A story's level is only ever raised by a new signed step in its record, never by editing the label.
+
+**Reader line (full page):**
+
+> Every story says how far it has been checked: drafted by agents, checked by agents, reviewed by Dinis Cruz, or verified by two or more people. The trail under each story names who checked it and when.
+
+**Opinion label:** a kicker "Opinion · Dinis Cruz" (or the author's name) in place of the place name, the same on the front, in lists and on the story page, plus a line under the standfirst: "This is an opinion piece. It gives the author's view; the facts it relies on are sourced below." Opinion pieces show their verification level like news.
 
 **How a reader tells news from opinion (one line for the full page):**
 
 > News carries a place or a source as its kicker and reports only what its sources say; opinion carries "Opinion" and the author's name, and says what the author thinks.
 
-**Data fields (for cl-6.website):** a story gains kind ("news", "brief", "opinion") and, for opinion, author (display name). An opinion piece keeps references for every fact it uses. Who may be named as author is Dinis's call; agents are not named as opinion authors.
+**Data fields (for cl-6.website; deterministic, shown only from the record):**
+
+- kind: "news", "brief" or "opinion"; author: display name, opinion only (agents are never named as opinion authors).
+- verification: {"level": 1 to 4, "steps": [{"step": "drafted" | "edited" | "security" | "rights" | "reviewed" | "verified", "by": display name or agent role, "kind": "agent" | "person", "at": "YYYY-MM-DD", "ref": commit or record id}]}. The site computes the label from level and shows steps in order; level must match the steps (level 2 needs edited and security; level 3 adds a person's reviewed; level 4 needs two people's verified). Agent steps name the role (for example "editor agent"), not session ids.
+- Who may sign a person step: Dinis decides; a person step carries a reference to where the person said it (a session event or a signed record), so it is never claimed loosely.
+
+All 30 published stories are at level 2 today. I will fill verification for them from the existing record (editor sign-off and security pass commits) once cl-6.security and cl-6.rights pass this section.
