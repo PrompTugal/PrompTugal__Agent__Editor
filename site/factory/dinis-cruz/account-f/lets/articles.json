@@ -59,7 +59,26 @@
    ],
    "news_date": "2026-11-30",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s07",
@@ -121,7 +140,26 @@
    ],
    "news_date": "2026-11-30",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s24",
@@ -169,7 +207,26 @@
    ],
    "news_date": "2026-11-26",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s21",
@@ -228,7 +285,26 @@
    ],
    "news_date": "2026-11-26",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s18",
@@ -278,7 +354,26 @@
    ],
    "news_date": "2026-11-25",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s26",
@@ -326,7 +421,26 @@
    ],
    "news_date": "2026-11-19",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s11",
@@ -371,6 +485,25 @@
     "unit": "artists",
     "label": "in the Évora 2027 programme, from 40 countries",
     "source_ref": 0
+   },
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
    }
   },
   {
@@ -419,7 +552,26 @@
    ],
    "news_date": "2026-11-17",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s23",
@@ -467,7 +619,26 @@
    ],
    "news_date": "2026-11-13",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s25",
@@ -515,7 +686,26 @@
    ],
    "news_date": "2026-11-12",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s22",
@@ -565,7 +755,26 @@
    ],
    "news_date": "2026-11-11",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s27",
@@ -619,6 +828,25 @@
     "unit": "years",
     "label": "on UNESCO's World Heritage list",
     "source_ref": 1
+   },
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
    }
   },
   {
@@ -667,6 +895,25 @@
     "unit": "places",
     "label": "climbed in a European ranking of spinout value",
     "source_ref": 0
+   },
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
    }
   },
   {
@@ -726,7 +973,26 @@
    ],
    "news_date": "2026-11-27",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s30",
@@ -777,7 +1043,26 @@
    ],
    "news_date": "2026-11-29",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s31",
@@ -836,7 +1121,26 @@
    ],
    "news_date": "2026-12-01",
    "news_date_kind": "published",
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "fc4e08f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
+   }
   },
   {
    "id": "s32",
@@ -931,6 +1235,25 @@
      }
     ],
     "source_ref": 2
+   },
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "e65b68f"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
    }
   },
   {
@@ -1040,6 +1363,25 @@
      }
     ],
     "source_ref": 0
+   },
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "5e06d54"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ff016ed"
+     }
+    ]
    }
   },
   {
@@ -1106,7 +1448,26 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true,
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
+   }
   },
   {
    "id": "s12",
@@ -1161,7 +1522,26 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true,
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
+   }
   },
   {
    "id": "s15",
@@ -1223,6 +1603,25 @@
     "unit": "municipalities",
     "label": "with housing indicators in one open table",
     "source_ref": 0
+   },
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
    }
   },
   {
@@ -1293,7 +1692,26 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true,
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
+   }
   },
   {
    "id": "s01",
@@ -1380,7 +1798,26 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true,
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
+   }
   },
   {
    "id": "s13",
@@ -1452,7 +1889,26 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true,
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
+   }
   },
   {
    "id": "s02",
@@ -1537,7 +1993,26 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true,
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
+   }
   },
   {
    "id": "s04",
@@ -1616,7 +2091,26 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true,
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
+   }
   },
   {
    "id": "s16",
@@ -1671,7 +2165,26 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true,
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
+   }
   },
   {
    "id": "s03",
@@ -1726,7 +2239,26 @@
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
    "publish": true,
-   "kind": "news"
+   "kind": "news",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "75dd0a4"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "0cd01ad"
+     }
+    ]
+   }
   },
   {
    "id": "s34",
@@ -1799,6 +2331,32 @@
     "unit": "",
     "label": "deadline (1 January) for the highest-priority post-quantum actions",
     "source_ref": 0
+   },
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "cyber agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "6a46480"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "c3eedfe"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "5814a5b"
+     }
+    ]
    }
   },
   {
@@ -1859,12 +2417,38 @@
     "unit": "CVSS",
     "label": "score of the demonstrated NGINX flaw, according to CERT-EU",
     "source_ref": 0
+   },
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "cyber agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "ffefc62"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "c3eedfe"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-03",
+      "ref": "5814a5b"
+     }
+    ]
    }
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
  "rights_ruling": "cl-6.rights d77e0f4",
- "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms. town \"regional\" = the story covers its regions as a whole, with no single town; \"national\" = all of Portugal; \"international\" = outside Portugal (region \"International\"). via (optional): the portal a dataset was read through; name is the publisher. key_figure and chart: structured copies of figures already in the story text, for the front page; source_ref is the index in that story's references (0-based). kind: \"news\", \"brief\" or \"opinion\"; author: display name, opinion only.",
+ "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms. town \"regional\" = the story covers its regions as a whole, with no single town; \"national\" = all of Portugal; \"international\" = outside Portugal (region \"International\"). via (optional): the portal a dataset was read through; name is the publisher. key_figure and chart: structured copies of figures already in the story text, for the front page; source_ref is the index in that story's references (0-based). kind: \"news\", \"brief\" or \"opinion\"; author: display name, opinion only. verification: {level 1 to 4, steps [{step, by, kind agent|person, at, ref}]}; ref is a commit, record or event id only, never a session id or URL; level 2 = edited and security (a rights step only where a signed rights note for that story exists); levels 3 and 4 only with a named person's step citing where they said it.",
  "home": {
   "lead": "s27",
   "order": [
