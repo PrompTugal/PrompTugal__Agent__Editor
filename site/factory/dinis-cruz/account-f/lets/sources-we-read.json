@@ -25,8 +25,9 @@
     "host": "pt.wikipedia.org, en.wikipedia.org",
     "rights": "CC BY-SA 4.0 (class A)",
     "what": "town and organisation articles, polite rate; retry waits for the About contact line",
-    "status": "READ on the programme interface (/w/api.php) at a polite rate under Dinis's Wikimedia decision (cl-6.rights, register/wikimedia-and-dados-robots.md), although robots.txt disallows /w/ and /api/ for all agents; text credited CC BY-SA 4.0 with a link to the article.",
-    "id": "pt-wikipedia-org-en-wikipedia-org"
+    "status": "READ on the programme interface (/w/api.php) at a polite rate under Dinis's Wikimedia decision (3 December 2026, 03:00:20Z; cl-6.rights, register/wikimedia-and-dados-robots.md, 9e0d4e1), although robots.txt disallows /w/ and /api/ for all agents; text credited CC BY-SA 4.0 with a link to the article.",
+    "id": "pt-wikipedia-org-en-wikipedia-org",
+    "internal_note": "Dinis's Wikimedia decision is polite rate, updates only (for Wikipedia and Wikidata); keep \"updates only\" out of reader text."
    }
   ],
   "official_class_B": [
