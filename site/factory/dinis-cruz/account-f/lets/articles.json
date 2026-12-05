@@ -58,7 +58,8 @@
     "Algarve"
    ],
    "news_date": "2026-11-30",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s07",
@@ -119,7 +120,8 @@
     "evora"
    ],
    "news_date": "2026-11-30",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s24",
@@ -166,7 +168,8 @@
     "Norte"
    ],
    "news_date": "2026-11-26",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s21",
@@ -224,7 +227,8 @@
     "Alentejo"
    ],
    "news_date": "2026-11-26",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s18",
@@ -273,7 +277,8 @@
     "Lisboa e Vale do Tejo"
    ],
    "news_date": "2026-11-25",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s26",
@@ -320,7 +325,8 @@
     "Centro"
    ],
    "news_date": "2026-11-19",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s11",
@@ -358,7 +364,14 @@
     "Alentejo"
    ],
    "news_date": "2026-11-19",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news",
+   "key_figure": {
+    "value": 858,
+    "unit": "artists",
+    "label": "in the Évora 2027 programme, from 40 countries",
+    "source_ref": 0
+   }
   },
   {
    "id": "s10",
@@ -405,7 +418,8 @@
     "Centro"
    ],
    "news_date": "2026-11-17",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s23",
@@ -452,7 +466,8 @@
     "Alentejo"
    ],
    "news_date": "2026-11-13",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s25",
@@ -499,7 +514,8 @@
     "Lisboa e Vale do Tejo"
    ],
    "news_date": "2026-11-12",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s22",
@@ -548,7 +564,8 @@
     "Lisboa e Vale do Tejo"
    ],
    "news_date": "2026-11-11",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s27",
@@ -595,7 +612,14 @@
     "Alentejo"
    ],
    "news_date": "2026-11-30",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news",
+   "key_figure": {
+    "value": 40,
+    "unit": "years",
+    "label": "on UNESCO's World Heritage list",
+    "source_ref": 1
+   }
   },
   {
    "id": "s28",
@@ -636,7 +660,14 @@
     "Lisboa e Vale do Tejo"
    ],
    "news_date": "2026-11-20",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news",
+   "key_figure": {
+    "value": 8,
+    "unit": "places",
+    "label": "climbed in a European ranking of spinout value",
+    "source_ref": 0
+   }
   },
   {
    "id": "s29",
@@ -694,7 +725,8 @@
     "Norte"
    ],
    "news_date": "2026-11-27",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s30",
@@ -744,7 +776,8 @@
     "Centro"
    ],
    "news_date": "2026-11-29",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s31",
@@ -802,7 +835,8 @@
     "Lisboa e Vale do Tejo"
    ],
    "news_date": "2026-12-01",
-   "news_date_kind": "published"
+   "news_date_kind": "published",
+   "kind": "news"
   },
   {
    "id": "s32",
@@ -867,7 +901,37 @@
    "publish": true,
    "news_date": "2026-11-29",
    "news_date_kind": "dataset updated",
-   "news_date_note": "IMPIC last updated the Portal BASE dataset on 29 November (cl-6.data card)."
+   "news_date_note": "IMPIC last updated the Portal BASE dataset on 29 November (cl-6.data card).",
+   "kind": "news",
+   "key_figure": {
+    "value": 18.5,
+    "unit": "%",
+    "label": "of the money went to direct awards, though they were 53% of contracts",
+    "source_ref": 2
+   },
+   "chart": {
+    "label": "Direct awards as a share of contracts, by number and by value",
+    "unit": "%",
+    "points": [
+     {
+      "x": "Lisbon, by number",
+      "y": 69
+     },
+     {
+      "x": "Lisbon, by value",
+      "y": 25
+     },
+     {
+      "x": "Algarve, by number",
+      "y": 48
+     },
+     {
+      "x": "Algarve, by value",
+      "y": 16
+     }
+    ],
+    "source_ref": 2
+   }
   },
   {
    "id": "s33",
@@ -950,7 +1014,33 @@
    "reference_period": "2026-09",
    "news_date": "2026-11-30",
    "news_date_kind": "dataset updated",
-   "news_date_note": "Eurostat last updated tour_occ_nim (monthly) on 30 November 2026, Luxembourg time; tour_occ_nin2 on 20 October and tour_occ_ninraw on 12 October (cl-6.data, datasets[].updated)."
+   "news_date_note": "Eurostat last updated tour_occ_nim (monthly) on 30 November 2026, Luxembourg time; tour_occ_nin2 on 20 October and tour_occ_ninraw on 12 October (cl-6.data, datasets[].updated).",
+   "kind": "news",
+   "key_figure": {
+    "value": 22.9,
+    "unit": "million nights",
+    "label": "in Algarve tourist accommodation in 2025",
+    "source_ref": 0
+   },
+   "chart": {
+    "label": "Algarve, nights in tourist accommodation",
+    "unit": "nights",
+    "points": [
+     {
+      "x": "2019",
+      "y": 22992874
+     },
+     {
+      "x": "2024",
+      "y": 22983590
+     },
+     {
+      "x": "2025",
+      "y": 22941654
+     }
+    ],
+    "source_ref": 0
+   }
   },
   {
    "id": "s17",
@@ -1015,7 +1105,8 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news"
   },
   {
    "id": "s12",
@@ -1069,7 +1160,8 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news"
   },
   {
    "id": "s15",
@@ -1124,7 +1216,14 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news",
+   "key_figure": {
+    "value": 308,
+    "unit": "municipalities",
+    "label": "with housing indicators in one open table",
+    "source_ref": 0
+   }
   },
   {
    "id": "s05",
@@ -1193,7 +1292,8 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news"
   },
   {
    "id": "s01",
@@ -1279,7 +1379,8 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news"
   },
   {
    "id": "s13",
@@ -1350,7 +1451,8 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news"
   },
   {
    "id": "s02",
@@ -1434,7 +1536,8 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news"
   },
   {
    "id": "s04",
@@ -1512,7 +1615,8 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news"
   },
   {
    "id": "s16",
@@ -1566,7 +1670,8 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news"
   },
   {
    "id": "s03",
@@ -1620,7 +1725,8 @@
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "released: dados.gov.pt records re-read under P49 (cl-6.reader f063cc2), no change in licence, publisher or date",
-   "publish": true
+   "publish": true,
+   "kind": "news"
   },
   {
    "id": "s34",
@@ -1686,7 +1792,14 @@
    "publish": true,
    "news_date": "2026-12-02",
    "news_date_kind": "published",
-   "news_date_note": "NCSC news feed pubDate: Wed, 02 Dec 2026 12:00:00 +0000 (cl-6.cyber record, 6a46480)."
+   "news_date_note": "NCSC news feed pubDate: Wed, 02 Dec 2026 12:00:00 +0000 (cl-6.cyber record, 6a46480).",
+   "kind": "news",
+   "key_figure": {
+    "value": 2031,
+    "unit": "",
+    "label": "deadline (1 January) for the highest-priority post-quantum actions",
+    "source_ref": 0
+   }
   },
   {
    "id": "s35",
@@ -1739,12 +1852,19 @@
    "publish": true,
    "news_date": "2026-11-18",
    "news_date_kind": "published",
-   "news_date_note": "CERT-EU advisories feed pubDate for 2026-022: Wed, 18 Nov 2026 18:30:42 CET."
+   "news_date_note": "CERT-EU advisories feed pubDate for 2026-022: Wed, 18 Nov 2026 18:30:42 CET.",
+   "kind": "news",
+   "key_figure": {
+    "value": 8.1,
+    "unit": "CVSS",
+    "label": "score of the demonstrated NGINX flaw, according to CERT-EU",
+    "source_ref": 0
+   }
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
  "rights_ruling": "cl-6.rights d77e0f4",
- "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms. town \"regional\" = the story covers its regions as a whole, with no single town; \"national\" = all of Portugal; \"international\" = outside Portugal (region \"International\"). via (optional): the portal a dataset was read through; name is the publisher.",
+ "fields_note": "publish (boolean) is the machine field for whether a page may be built; status is prose for people. town names and regions: lets/towns.json. regions: every region the story covers (region is the first). Labels use the Portuguese names; English headlines may use English forms. town \"regional\" = the story covers its regions as a whole, with no single town; \"national\" = all of Portugal; \"international\" = outside Portugal (region \"International\"). via (optional): the portal a dataset was read through; name is the publisher. key_figure and chart: structured copies of figures already in the story text, for the front page; source_ref is the index in that story's references (0-based). kind: \"news\", \"brief\" or \"opinion\"; author: display name, opinion only.",
  "home": {
   "lead": "s27",
   "order": [
