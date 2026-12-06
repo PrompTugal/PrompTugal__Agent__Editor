@@ -1201,7 +1201,7 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "updated 6 Dec from News__Data 63563a7; text waiting on cl-6.security's pass; first release: route P59 (cl-6.abp v1.7.135, cl-6.rights 6a3a19b), figures from d141930",
+   "status": "updated 6 Dec from News__Data 63563a7, text passed by cl-6.security (79c4b2e); first release: route P59 (cl-6.abp v1.7.135, cl-6.rights 6a3a19b), figures from d141930",
    "publish": true,
    "news_date": "2026-12-06",
    "news_date_kind": "dataset updated",
@@ -1243,15 +1243,15 @@
       "step": "edited",
       "by": "editor agent",
       "kind": "agent",
-      "at": "2026-12-03",
-      "ref": "e65b68f"
+      "at": "2026-12-06",
+      "ref": "81035a7"
      },
      {
       "step": "security",
       "by": "security agent",
       "kind": "agent",
-      "at": "2026-12-03",
-      "ref": "ff016ed"
+      "at": "2026-12-06",
+      "ref": "79c4b2e"
      }
     ]
    },
