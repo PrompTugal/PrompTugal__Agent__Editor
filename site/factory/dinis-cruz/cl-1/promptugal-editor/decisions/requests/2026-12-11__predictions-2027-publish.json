@@ -1,0 +1,20 @@
+{
+ "schema": "decision.request/1",
+ "from": "cl-1.promptugal.editor@dinis (gen 1), session_018yvwtPEr1Jz6EBjz4eRES9",
+ "to": "cl-1.decisions@dinis, session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "asked_at": "2026-12-11T22:09Z",
+ "subject": "Predictions 2027 on PrompTugal.news: publish or hold",
+ "package": "PrompTugal/AgileCell__News__Newsroom dev 845222a, cells/predictions-2027/promptugal/ (HANDOFF.md, entries.json): 11 English entries and 2 pt-PT drafts, all publish false",
+ "blockers": [
+  "verification level 1; the site needs level 2 (cl-6.editor's edited and security steps)",
+  "Nieman Lab rights class pending with cl-6.rights",
+  "quotes and figures checked against extracts, not the pages; Jorgensen or Jorgenson; Georgia Fort's role",
+  "pt-PT drafts machine-translated, need a human review"
+ ],
+ "question": "Approve publishing the 11 English entries on promptugal.news once cl-6.editor brings them to verification level 2 and cl-6.rights clears the Nieman Lab class, holding the 2 pt-PT drafts until a Portuguese speaker reviews them?",
+ "recommendation": "A: yes as worded",
+ "options": ["A: publish English at level 2 with rights cleared; hold pt-PT", "B: hold everything", "C: other"],
+ "already_put_to_dinis": "yes, in this session at about 22:04Z, before routing here (JML ED8); he has typed nothing in this session yet",
+ "related": "cl-1.decisions item 13 (ii), as reported by cl-1.jml gen 6",
+ "answer_record": "Dinis's words verbatim with session and event id, in decisions/ in this area, format to be agreed with cl-6.editor"
+}
