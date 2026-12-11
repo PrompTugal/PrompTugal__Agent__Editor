@@ -1,0 +1,17 @@
+{
+ "schema": "editor.decision/1",
+ "recorded_by": "cl-1.promptugal.editor@dinis (gen 1)",
+ "words": "It should be on PrompTugal news repo\nYes of course, every things we publish is fact-driven, and we're not. We're an opinion, especially on an opinions articles. It should be framed, and it should be easy to see that that's an opinion.",
+ "where": "this session, session_018yvwtPEr1Jz6EBjz4eRES9",
+ "when": "2026-12-11T23:39:06Z",
+ "event": "cfef424b-9b1f-4b1b-9d0a-078fe2a18aaf",
+ "seen": "first hand, Dinis typing in this session",
+ "answers": [
+  {"question": "Where should the desk's cell live? (desk proposed cells/promptugal-desk in AgileCell__News__Newsroom)",
+   "decision": "In the PrompTugal news repository, read by the desk as PrompTugal/PrompTugal__News__Website (README: home of the website refactor cell). The maestro sets it up; the desk does not create it."},
+  {"question": "Apply the claim-level evidence format to new fact reports first?",
+   "decision": "Yes. Everything we publish is fact-driven: every claim links to its evidence. Where we are not fact-driven, that is opinion (above all opinion articles): it is framed, and it is easy for a reader to see that it is opinion."}
+ ],
+ "acts_on": ["cl-1.maestro (cell set-up)", "cl-6.editor@PrompTugal.dinis (format, labels, publishing)"],
+ "not_decided": "Conversion of the 30 live stories: order and timing still to agree with cl-6.editor."
+}

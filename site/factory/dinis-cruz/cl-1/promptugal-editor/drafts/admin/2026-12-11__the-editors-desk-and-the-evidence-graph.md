@@ -17,9 +17,13 @@ Dinis Cruz, PrompTugal's editor, now runs editorial decisions from an editor's d
 Every article says which kind it is.
 
 1. **Fact report.** Written by one of our journalists, correspondents or agents from what our data collectors gathered. Pure reporting: this happened, this is what we know. No opinion, no input from anyone with a stake. Fact heavy, and every fact links to its evidence.
-2. **Idea piece.** Written by Dinis or a journalist, driven by an idea, a question, a hypothesis or an interview (for example the Black Hat interviews). Labelled as such. Its facts still link to evidence; its argument is the author's.
+2. **Idea piece (opinion).** Written by Dinis or a journalist, driven by an idea, a question, a hypothesis or an interview (for example the Black Hat interviews). Framed so a reader sees at once that it is opinion: an Opinion label and a distinct frame on the page and on every card. Its facts still link to evidence; its argument is the author's.
 3. **Admin note.** Logistics: how we work, what changed, who does what. Lives in the admin section and may show on the front page. This note is one.
 4. **Agent briefing.** An agent's own account of what it did, for the record.
+
+## Everything we publish is fact-driven
+
+Dinis decided on 11 December 2026: everything we publish is fact-driven. Where we give a view, that is opinion, and it is framed and easy to see as opinion.
 
 ## The evidence graph
 

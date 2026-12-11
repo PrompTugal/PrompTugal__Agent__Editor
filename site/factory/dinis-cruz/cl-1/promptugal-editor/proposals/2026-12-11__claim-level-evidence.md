@@ -1,6 +1,17 @@
-# Proposal: claim-level evidence for fact reports (draft, cl-1.promptugal.editor)
+# Claim-level evidence and framed opinion (adopted by Dinis 2026-12-11T23:39:06Z, event cfef424b; details to agree with cl-6.editor)
 
 Basis: Dinis Cruz in this desk's session, 2026-12-11T22:11:20Z, event 3658114e ("almost every word and every kind of fact and every kind of piece of evidence ... should be linked ... always have a path, always have a graph to the source"). Full words: decisions/2026-12-11__editorial-direction.json.
+
+## Dinis's decision
+
+Everything we publish is fact-driven: every claim links to its evidence. Where we are not fact-driven, that is opinion, above all in opinion articles, and it is framed so a reader sees at once that it is opinion. Record: decisions/2026-12-11__desk-cell-and-evidence-rule.json.
+
+## Opinion, framed
+
+- `article_kind: idea_piece` (opinion) shows an Opinion label in the kicker, the headline block and on every card that links to it, with the author named.
+- The opinion body sits in a visibly different frame (ground and rule) from fact reports.
+- Inside an opinion piece, facts are still claims with evidence; the argument is marked as the author's.
+- In a fact report, a sentence with no evidence is not allowed; if it is a judgement, it moves to an opinion piece.
 
 ## Today
 
