@@ -30,8 +30,8 @@
  },
  "working_repositories": [
   {"repo": "PrompTugal/AgileCell__News__Newsroom", "branch": "dev", "role": "cells, first the Predictions 2027 package (cells/predictions-2027/promptugal/)", "access": "read", "push_needed": false, "checked": "845222a"},
-  {"repo": "PrompTugal/PrompTugal__News__Website", "branch": "dev", "role": "state of the live site", "access": "read", "push_needed": false, "checked": "not yet read"},
-  {"repo": "PrompTugal/PrompTugal__Agent__Maestro", "branch": "dev", "role": "PrompTugal's agents and plans", "access": "read", "push_needed": false, "checked": "not yet read"},
+  {"repo": "PrompTugal/PrompTugal__News__Website", "branch": "dev", "role": "state of the live site", "access": "read", "push_needed": false, "checked": "3184d6c"},
+  {"repo": "PrompTugal/PrompTugal__Agent__Maestro", "branch": "dev", "role": "PrompTugal's agents and plans", "access": "read", "push_needed": false, "checked": "884a6fe"},
   {"repo": "SovereignWebsite/Site__Agent__Maestro", "branch": "dev", "role": "house rules (CLAUDE.md)", "access": "read", "push_needed": false, "checked": "0b767c5"},
   {"repo": "SovereignWebsite/Site__Agent__JML", "branch": "dev", "role": "joiner templates and check-joiner.mjs", "access": "read", "push_needed": false, "checked": "921c561"}
  ],
