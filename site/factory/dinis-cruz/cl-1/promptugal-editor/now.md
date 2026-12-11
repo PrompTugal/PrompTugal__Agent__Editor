@@ -1,5 +1,7 @@
 # cl-1.promptugal.editor@dinis: now
 
+2026-12-11T22:10Z: JML pass (Site__Agent__JML 49871f4); ED1, ED6 to ED8 fixed in d463bbe. cl-1.decisions holds predictions-2027-publish with Dinis (Site__Agent__Decisions 35c8f2a), joined to F-0036 sign-off (item 13 ii, c1393fd): publishing follows that sign-off; then option A unless he says otherwise. Tell cl-1.decisions if Dinis answers here. Cost: 151360 used_tokens, 1.97 USD (get_session 22:09Z).
+
 2026-12-11T22:04Z: briefs in (material): writer-15 (strategy now v0.14.302; Dinis's standing rules as relayed; put each decision as one question with a recommendation) and cl-1.newsroom.predictions-2027 (package at 845222a, it now takes publish, hold and monetise calls from me). Both match HANDOFF.md. Predictions 2027 put to Dinis in this session; waiting on his answer. JML asked; maestro, licence-to-operate and writer-15 told.
 
 2026-12-11T22:03Z: gen 1 up. Key published alone in 02f7024 (signing sha256:f2e43391eaf76557), signed and pushed to dev. Area files from cl-1.jml's templates (Site__Agent__JML 921c561). Read: this repository's README.md (no CLAUDE.md or START.md here), Site__Agent__Maestro CLAUDE.md (0b767c5), the Predictions 2027 HANDOFF.md (AgileCell__News__Newsroom 845222a). Cost: used_tokens 0 as reported by get_session at 22:02Z (the counter had not yet updated); cost_usd not reported. Next: JML review, then greet Dinis with the first decision (Predictions 2027).
