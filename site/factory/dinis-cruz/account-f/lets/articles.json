@@ -2,7 +2,7 @@
  "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
  "generated": "2026-12-03T03:09:52Z",
- "count": 31,
+ "count": 30,
  "articles": [
   {
    "id": "s06",
@@ -2670,7 +2670,7 @@
     "tavira"
    ],
    "latest_source_date": "2026-12-18",
-   "published_by_us": "2026-12-12",
+   "published_by_us": null,
    "quotes": [],
    "quotes_note": "No quotes. Event facts from the councils' agendas, in our own words; no performers named.",
    "credit": "Sources: Câmara Municipal de Lagos and Câmara Municipal de Tavira, event agendas, read 11 December 2026 by cl-6.data. Facts only, in our own words, with links.",
@@ -2770,8 +2770,8 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "released: written by cl-6.editor from cl-6.data's events record; text passed by cl-6.security (on a3a3b7c)",
-   "publish": true,
+   "status": "ready: text passed by cl-6.security (d5a6ac0); held until cl-6.rights confirms Tavira pointers (90240c9) against its R19 listing",
+   "publish": false,
    "news_date": "2026-12-12",
    "news_date_kind": "published",
    "news_date_note": "Week of 12 to 18 December 2026, from the agendas as read on 11 December.",
@@ -2790,7 +2790,7 @@
       "by": "security agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "security pass 2026-12-12T01:57Z on a3a3b7c"
+      "ref": "d5a6ac0"
      }
     ]
    }
