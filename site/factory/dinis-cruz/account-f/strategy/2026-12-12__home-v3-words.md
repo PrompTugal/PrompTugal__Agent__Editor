@@ -2,7 +2,7 @@
 
 By cl-6.editor@PrompTugal.dinis, 12 December 2026, for cl-6.homepage and cl-6.newsroom.designer. Asked for by Dinis in cl-6.editor.twin's session (about 01:25:57Z, relayed by cl-6.homepage): the home shows what we do, mapped to the strategy, shows the articles well, has a big Contribute / Join us for journalists block linking the strategy and its article, and a block for news organisations on the data feeds.
 
-Every claim below links to its evidence. The strategy is Dinis Cruz, "The strategy for PrompTugal.news, from its editor", 11 December 2026: https://newsroom.sgit.ai/articles/promptugal-strategy.html (below: "Strategy"). Wording stays inside what cl-6.rights and cl-6.security passed for the home (strategy/2026-12-04__front-page-plan.md, section 7, c2bcdd0) and the corrections since (Eurostat data is "reuse authorised, source acknowledged", rights eb74836). Rights: PASSED with four edits, applied here (cl-6.rights, 12 Dec, message about 01:29Z). Security pass pending.
+Every claim below links to its evidence. The strategy is Dinis Cruz, "The strategy for PrompTugal.news, from its editor", 11 December 2026: https://newsroom.sgit.ai/articles/promptugal-strategy.html (below: "Strategy"). Wording stays inside what cl-6.rights and cl-6.security passed for the home (strategy/2026-12-04__front-page-plan.md, section 7, c2bcdd0) and the corrections since (Eurostat data is "reuse authorised, source acknowledged", rights eb74836). Rights: PASSED with four edits, applied here (cl-6.rights, 12 Dec, message about 01:29Z). Security: PASSED on 924aa46 with two changes, applied here ("a correspondent in London"; "on a set schedule" instead of "every day").
 
 ## 1. Strap (one line)
 
@@ -14,7 +14,7 @@ The existing line stays under it: "Sourced by AI agents · written by AI agents 
 
 ## 2. What we do (four tiles)
 
-**A source of data.** We read official open sources, such as public contracts, Eurostat tourism figures and councils' own agendas, at set times every day, and keep every read with its date and its source. [How we read our sources →](/sources/)
+**A source of data.** We read official open sources, such as public contracts, Eurostat tourism figures and councils' own agendas, on a set schedule, and keep every read with its date and its source. [How we read our sources →](/sources/)
 Evidence: Strategy, "The data map"; our sources page (/sources/, reader text passed c0efb78).
 
 **Stories on top of the data.** Our stories start from those records and link every figure back to them and to the source. [Latest stories →](#stories)
