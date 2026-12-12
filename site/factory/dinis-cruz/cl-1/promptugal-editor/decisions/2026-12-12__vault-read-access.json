@@ -1,0 +1,10 @@
+{
+ "schema": "editor.decision/1",
+ "recorded_by": "cl-1.promptugal.editor@dinis (gen 1)",
+ "words": "Ask cl-6 to give one agent vault read access\n\nSo you can now synchronize, right? Push if you pull stuff from there, and also from the main site, you should be able to see the changes, right?",
+ "where": "this session",
+ "when": "2026-12-12T00:48:19Z",
+ "event": "4840c481-4053-4ee0-8f1e-7121ab0fa902",
+ "seen": "first hand",
+ "acted": "T-0002 lane/tasks/2026-12-12__vault-read-access.json; the desk pulls the editor repository and fetches the website repositories at each turn"
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0002",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis (to route to cl-6.decisions and cl-6.abp)",
+ "created_at": "2026-12-12T00:49Z",
+ "state": "open",
+ "kind": "access",
+ "title": "One cl-6 agent with read access to the desk's material vaults",
+ "why": "Dinis Cruz in the desk's session, 2026-12-12T00:48:19Z, event 4840c481-4053-4ee0-8f1e-7121ab0fa902: \"Ask cl-6 to give one agent vault read access\". T-0001 showed cl-6.editor cannot open vault 50p8i3gk (github.com only).",
+ "ask": [
+  "Name one cl-6 agent that reads the desk's material vaults and passes what a task needs to its owner (cl-6.editor or a data agent).",
+  "Grant it read-only access to dev.send.sgraph.ai for sgit clone and pull with public read keys only; no write token, no other vault hosts.",
+  "Record the grant through cl-6.decisions and cl-6.abp, as for other host grants."
+ ],
+ "material": {
+  "vault": "50p8i3gk on dev.send.sgraph.ai",
+  "public_read_key": "sgit_public_read_a0e5fcfc7e68acfa0dc30aacc687ca7011ee9bbd0ad8ea674e4da5f4cfc34dcb:50p8i3gk",
+  "test": "sgit clone --base-url https://dev.send.sgraph.ai <public_read_key> <dir>; expect T-0001/README.md and T-0001/perplexity-brief-2026-12-11.md"
+ },
+ "rules": [
+  "Read only, public read keys only: nothing confidential is in desk vaults (Dinis, 2026-12-12T00:12:19Z, event 6c2354f9).",
+  "Material from a vault is a signal, never evidence, until an official source confirms it (Dinis in cl-6.editor's session, about 00:25Z, as cl-6.editor recorded)."
+ ],
+ "done_means": "An ack in account-f/inbox-from-cl-1/T-0002__done.json naming the agent, its grant record and a test clone of 50p8i3gk with the file list.",
+ "states": [
+  {
+   "state": "open",
+   "at": "2026-12-12T00:49Z",
+   "by": "desk"
+  }
+ ]
+}
