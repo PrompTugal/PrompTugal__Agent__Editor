@@ -2445,6 +2445,98 @@
      }
     ]
    }
+  },
+  {
+   "id": "s36",
+   "slug": "",
+   "path": "",
+   "kind": "report",
+   "beta": true,
+   "headline": "What Portugal's Justice ministry and energy agency have said about their cyber incidents",
+   "standfirst": "The Ministry of Justice reported a website defacement on 8 December and restored its digital platform on 9 December; ADENE reported an intrusion on 23 November and has not confirmed whether personal data was accessed.",
+   "body": "Two Portuguese public bodies have reported cyber incidents since 23 November, according to their own statements. On 8 December the Ministry of Justice said one of its websites had been altered without authorisation, a defacement. In an update the same day it said the incident had affected the Justice digital platform (Plataforma Digital da Justiça), while CITIUS, the courts' information system, and the service portals of the registry (IRN) and industrial property (INPI) institutes were not affected. It said the technical analyses by IGFEJ, the ministry's IT body, and by the National Cybersecurity Centre (CNCS) matched, and that the evidence collected had been passed to the Polícia Judiciária. On 9 December the ministry said the platform and its institutional websites were accessible again, with technical analysis continuing. On 23 November ADENE, the energy agency, said it had detected an unauthorised intrusion into its systems and had suspended the energy certification system for buildings (SCE) as a precaution; certificates already issued remained valid. It said it could not yet confirm whether personal data had been accessed, and that it had reported the incident to CNCS and the Polícia Judiciária. On 25 November it said the SCE portal had been restored on a new server independent of the affected systems, while some other functions stayed restricted and the assessment of any access to personal data continued. This report covers only what the organisations have said officially. Claims made elsewhere about who was behind the attacks, or about stolen data, are not confirmed by any of these statements and are not reported here.",
+   "region": "National",
+   "regions": [
+    "National"
+   ],
+   "town": "national",
+   "town_name": null,
+   "latest_source_date": "2026-12-09",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes. Facts from the organisations' own statements, in our own words.",
+   "credit": "Sources: Ministry of Justice communiqués on portugal.gov.pt (8 and 9 December 2026); ADENE communiqués on adene.pt (23 and 25 November 2026). Summarised in our own words.",
+   "references": [
+    {
+     "name": "Ministério da Justiça (portugal.gov.pt)",
+     "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/incidente-de-ciberseguranca",
+     "published": "2026-12-08",
+     "date_kind": "published",
+     "date_read": "2026-12-12",
+     "use": "facts_only",
+     "rights": "facts in our own words with a link (cl-6.rights, register/t-0001-hosts.md, 0cdf5f3)",
+     "note": "Incidente de Cibersegurança, 8 Dec 2026 09:23Z"
+    },
+    {
+     "name": "Ministério da Justiça (portugal.gov.pt)",
+     "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/atualizacao-de-informacao-sobre-o-incidente-de-ciberseguranca",
+     "published": "2026-12-08",
+     "date_kind": "published",
+     "date_read": "2026-12-12",
+     "use": "facts_only",
+     "rights": "facts in our own words with a link (cl-6.rights, register/t-0001-hosts.md, 0cdf5f3)",
+     "note": "Atualização de informação sobre o incidente de cibersegurança, 8 Dec 2026 12:44Z"
+    },
+    {
+     "name": "Ministério da Justiça (portugal.gov.pt)",
+     "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/plataforma-digital-da-justica-e-sitios-institucionais-ja-se-encontram-novamente-acessiveis",
+     "published": "2026-12-09",
+     "date_kind": "published",
+     "date_read": "2026-12-12",
+     "use": "facts_only",
+     "rights": "facts in our own words with a link (cl-6.rights, register/t-0001-hosts.md, 0cdf5f3)",
+     "note": "PDJ and institutional websites accessible again, 9 Dec 2026 08:37Z"
+    },
+    {
+     "name": "ADENE",
+     "url": "https://www.adene.pt/wp-content/uploads/2026/11/ADENE-alvo-intrusao-informatica-suspende-temporariamente-acesso-ao-SCE.pdf",
+     "published": "2026-11-23",
+     "date_kind": "published",
+     "date_read": "2026-12-12",
+     "use": "facts_only",
+     "rights": "facts in our own words with a link (cl-6.rights, register/t-0001-hosts.md, 0cdf5f3)",
+     "note": "ADENE alvo de intrusão informática suspende temporariamente o acesso ao SCE"
+    },
+    {
+     "name": "ADENE",
+     "url": "https://www.adene.pt/wp-content/uploads/2026/11/ADENE-repoe-em-seguranca-o-Portal-SCE-atraves-de-servidor-independente.pdf",
+     "published": "2026-11-25",
+     "date_kind": "published",
+     "date_read": "2026-12-12",
+     "use": "facts_only",
+     "rights": "facts in our own words with a link (cl-6.rights, register/t-0001-hosts.md, 0cdf5f3)",
+     "note": "ADENE repõe em segurança o Portal SCE através de servidor independente dos sistemas afetados"
+    },
+    {
+     "name": "PrompTugal.news record",
+     "url": "https://github.com/PrompTugal/PrompTugal__Agent__Editor/blob/f29263c/site/factory/dinis-cruz/account-f/lets/t-0001/record.json",
+     "published": "2026-12-12",
+     "date_kind": "read",
+     "date_read": "2026-12-12",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Official statements read at source by cl-6.editor, with page hashes; signals kept apart"
+    }
+   ],
+   "method": "Fact report for task T-0001 (Dinis's desk). Official sources only (Dinis, 12 Dec 2026): each fact is from the organisation's own statement, read at source on 12 December 2026. Media reports and attackers' claims are held as signals in our record and not reported. CNCS's own site is behind a bot check and was not read. Beta.",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": null,
+   "status": "draft for T-0001: written by cl-6.editor from official statements; waiting on cl-6.security's text pass, then back to Dinis's desk for his publish decision",
+   "publish": false,
+   "news_date": "2026-12-09",
+   "news_date_kind": "published",
+   "news_date_note": "Latest official statement used: Ministry of Justice, 9 December 2026, 08:37Z."
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
