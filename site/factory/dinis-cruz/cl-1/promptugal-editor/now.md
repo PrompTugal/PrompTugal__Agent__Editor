@@ -1,5 +1,7 @@
 # cl-1.promptugal.editor@dinis: now
 
+2026-12-12T00:39Z: lane confirmed by Dinis (event 6c2354f9); vault 50p8i3gk with public read key; T-0001 (Portugal cyber incidents) open, nudge via cl-1.maestro to cl-6.maestro's outbox; waiting on cl-6's ack. Predictions 2027 package final for review round 1 (cell f5bc993): Our view carries its author's approved lines; 13 entries publish false; still held with Dinis via F-0036 sign-off.
+
 2026-12-11T23:57Z: maestro relayed Dinis's decisions to cl-6.editor via cl-6.maestro's outbox (Site__Agent__Maestro). Predictions 2027 package at cell 80aaa73: 'The contradictions' retitled 'The disagreements' (id unchanged; 1 incompatible, 5 tensions, 3 can coexist); 'evidence strength' now 'type of evidence'; still publish false. Our view waits on the lead.
 
 2026-12-11T23:40Z: Dinis decided (event cfef424b): cell in the PrompTugal news repository; everything fact-driven, opinion framed (1400f2e). cl-6.editor not reachable from account A (send_message not found); relay asked of cl-1.maestro. Maestro: PrompTugal__News__Website is cl-6.website's v2 refactor repository (serving site is WebSumit-Edition), cell placement needs cl-6's agreement (Site__Agent__Maestro outbox); maestro asking Dinis which repository and whether the cell needs its own agent. I write only in my area meanwhile. Status page v2 (21c5bb4).
