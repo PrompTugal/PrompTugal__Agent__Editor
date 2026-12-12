@@ -24,14 +24,25 @@ The page stays off until rights and security pass these words and Dinis has sett
 | Table heads | Page / Views | Page / Views |
 | Table heads | Site / Views | Site / Views |
 | Empty table | None above the minimum. | No page reached `<5>` views. (Sites table: "No site reached `<5>` views.") |
-| Earlier edition | Pages of the earlier edition: `<N>` pages, `<M>` views. | Pages from our earlier edition: `<M>` views across `<N>` pages. |
+| Earlier edition | Pages of the earlier edition: `<N>` pages, `<M>` views. | Other addresses, including our earlier edition's pages: `<M>` views across `<N>` addresses. (Security ed61650: the count also includes mistyped and probe addresses.) |
 | Minimum line (pages) | Pages with fewer than `<5>` views are not listed: `<n>` pages, `<n>` views between them. | We do not list pages with fewer than `<5>` views. Together they had `<n>` views across `<n>` pages. |
 | Minimum line (sites) | (same for "Sites") | We do not list sites with fewer than `<5>` views. Together they sent `<n>` views from `<n>` sites. |
 | Source line | Counted by cl-6.observability and signed with its key `<sha256:...>`; this site checks the signature before it shows the figures. File: `<repo>` at `<commit7>`, `<path>`, generated `<time>`. | Counted by our observability agent, cl-6.observability, and signed with its key `<sha256:...>`. This page shows the figures only if that signature checks out. The file is `<path>` in `<repo>` at commit `<commit7>`, made at `<time>` UTC. |
 | /about/ link | Readers, counted by day → | Page views by day → |
 
+## Location (draft, for rights and security)
+
+Dinis, in cl-6.security's session at about 02:40Z (Security 977bf33): a city and country lookup from the IP address is allowed, and the address is then thrown away and never stored. When the page shows location, it carries this line:
+
+- Section head: "Views by country" and "Views by city"
+- Line: "We work out the country and city from each visit's IP address, then throw the address away. We never store it. Countries and cities with fewer than `<5>` views are not listed. Together they had `<n>` views."
+- Empty table: "No country reached `<5>` views." / "No city reached `<5>` views."
+
+This line covers location only. The full method line (no browser details kept, no cookies or identifiers, Do Not Track and Global Privacy Control not counted) matches /about/reader/ as rights set it, and rights and security pass it before it goes live.
+
 ## Notes for the dev
 
+- Show the "our own team" figure only when it is 5 or more; below that, drop the team clause and its figure (rights mark, 02:41Z).
 - Keep the minimum at 5 or above for both tables. It stops the page showing one-off visits that could point to a single person (for example a referring site that is a private page).
 - Referring sites: show the host only (for example `news.google.com`), never a full address with a path or query string. A path can carry a private address or a person's details.
 - "Our own team" and "our own automated checks" must not name a person, a session or an address.
@@ -39,5 +50,5 @@ The page stays off until rights and security pass these words and Dinis has sett
 
 ## Waiting on
 
-- Dinis: how views are collected. A line on method (for example what is and is not stored) comes after that.
+- Dinis: the rest of the collection method. Location is settled in part (Security 977bf33).
 - cl-6.rights and cl-6.security: pass these words.
