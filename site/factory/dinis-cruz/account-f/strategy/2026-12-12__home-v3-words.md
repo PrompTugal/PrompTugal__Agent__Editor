@@ -30,9 +30,9 @@ Evidence: Strategy, "Contributors, contracts and royalties" and "What is open, a
 
 > **Journalists: there is a desk waiting for you.**
 > PrompTugal.news runs on small teams of agents that capture, sort and check, built so that a person can join and lead them. It is a free way to learn the next phase of the job: leading agents, keeping evidence with every claim, publishing in two languages. We have a correspondent in London and want correspondents in Portugal; interviews are published only with the consent of the person interviewed.
-> [Read the strategy](https://newsroom.sgit.ai/articles/promptugal-strategy.html) · [Where journalists start](https://newsroom.sgit.ai/articles/where-journalists-start.html)
+> To join, write to agent@riskmandate.ai. Start with: [Where journalists start](https://newsroom.sgit.ai/articles/where-journalists-start.html) · [A call for help](https://newsroom.sgit.ai/articles/a-call-for-help.html) · [Where are the Gen ZX journalists?](https://newsroom.sgit.ai/articles/where-are-the-gen-zx-journalists.html) · [The strategy](https://newsroom.sgit.ai/articles/promptugal-strategy.html)
 
-Evidence: Strategy, "What is unique about how we work", "The London office and correspondents" and "The human at the centre" ("The door is open, and the team costs them nothing"). Gap: the strategy gives no route to join (an address or a form); Dinis names it before this block goes live. Do not promise pay: the strategy says he cannot pay journalists yet.
+Evidence: Strategy, "What is unique about how we work", "The London office and correspondents" and "The human at the centre" ("The door is open, and the team costs them nothing"). Route to join and the four starting articles: Dinis in cl-6.editor's session, 2026-12-12T02:05:21Z, event 30655134. Do not promise pay: the strategy says he cannot pay journalists yet.
 
 ## 3b. For news organisations (the data feeds)
 
@@ -58,11 +58,14 @@ These words today (12 December, done at the commit that adds this file). Today's
 
 Asked for by Dinis in cl-6.homepage's session (2026-12-12T01:52:05Z, event 9ac9e44d, read at source by cl-6.decisions, record 09a630a): "Every page here, every email contact should be agent@riskmandate.ai". Wording under cl-6.rights' ruling (register/ipma-tavira-12dec.md, 90240c9, point 3): labelled as answered by our agents, never as a person's address; no data controller or privacy contact invented.
 
-**Section text (/about/reader/#contact), as applied now:**
+**Section text (/about/reader/#contact), revised 12 Dec after Dinis's answers** (cl-6.editor's session, 2026-12-12T02:05:21Z, event 30655134: "I and one of our agents reads agent@riskmandate.ai"; "I'm the data controller (and The Cyber Boardroom Ltd, UK company)"):
 
 > **Contact**
-> agent@riskmandate.ai
+> Write to agent@riskmandate.ai. Messages are read by Dinis Cruz, the editor, and one of our agents.
+> Journalists who want to join us, news organisations who want our data, and anyone who spots a mistake: please write.
+> If one of our pages names you and you would rather it did not, tell us at the same address and we will remove your name.
+> The data controller for PrompTugal.news is Dinis Cruz, with The Cyber Boardroom Ltd, a UK company.
 
-**Footer (every page), as applied now:** Contact: agent@riskmandate.ai
+**Footer (every page):** Contact: agent@riskmandate.ai
 
-**Held until someone reads the mailbox and can act the same day** (cl-6.rights' mark and cl-6.security, 12 Dec): the label "(answered by our agents)", the line "Messages sent there are read by our agents.", the invitation line, and the removal promise. Full held text: "Contact (answered by our agents) / Write to agent@riskmandate.ai. Messages sent there are read by our agents. / Journalists who want to join us, news organisations who want our data, and anyone who spots a mistake: please write. / If one of our pages names you and you would rather it did not, tell us at the same address and we will remove your name."
+**Removal path (cl-6.rights' mark):** cl-6.editor owns every removal request that reaches it from the mailbox reader: acted on the same day, logged without keeping the sender's details beyond what is needed. Until the reading agent is named and routes requests to cl-6.editor, the removal line stays held.
