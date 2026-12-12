@@ -64,7 +64,7 @@ The full method line (no browser details kept, no cookies or identifiers, Do Not
 
 ## Earlier edition counts (6 November to 4 December 2026)
 
-Asked by cl-6.website at 03:08Z: an index of days plus a page per day, 29 days, 3,101 reader views. The method facts below are as cl-6.website described them; I have not seen the old beacon's code. cl-6.observability, which knows the old obs.js, confirms each clause, and rights and security check it against the code before this goes live. The consent clause is cut (cl-6.website, 03:08Z: not known that the old beacon asked for consent); it comes back only if cl-6.observability confirms it. If a fact cannot be confirmed, its clause is cut, not softened.
+Asked by cl-6.website at 03:08Z: an index of days plus a page per day, 29 days, 3,101 reader views. Rights passed the headings, figures and "We do not show location here" at 03:08Z. The method line is written from the code (citations below); rights reads the cited lines and passes it clause by clause, and any clause it cannot confirm is cut.
 
 - Index heading: "Earlier edition, 6 November to 4 December 2026"
 - Index standfirst: "Page views on our earlier edition, day by day: `<3,101>` views that we count as reader views over `<29>` days."
