@@ -2650,6 +2650,131 @@
    "news_date": "2026-11-17",
    "news_date_kind": "published",
    "news_date_note": "The withdrawal and first publication, 17 November 2026; re-run 12 December 2026."
+  },
+  {
+   "id": "s38",
+   "slug": "",
+   "path": "",
+   "kind": "brief",
+   "headline": "What's on in Lagos and Tavira, 12 to 18 December",
+   "standfirst": "Christmas markets, a rally, an astronomy evening and a village festival: a selection from the two councils' own agendas for the week.",
+   "body": "Lagos and Tavira councils list these events for the week from 12 to 18 December, according to their own agendas. In Lagos: the municipal Christmas programme runs across the municipality until 5 January; the Mercado de Levante holds a Christmas food and crafts showcase on 12 and 13 December; the Mercado de Santo Amaro shows nativity scenes until 7 January; and the Centro Ciência Viva hosts an astronomy evening on 18 December. In Tavira: the fifth Tavira rally runs on 12 and 13 December; the Mercado da Ribeira holds Christmas craft shows on most days of the week; Conceição de Tavira has a Christmas village on 12 and 13 December; and Santa Luzia holds its festival on 13 December. Dates and places are as the councils published them; check each listing before you go.",
+   "region": "Algarve",
+   "regions": [
+    "Algarve"
+   ],
+   "town": "regional",
+   "town_name": null,
+   "towns": [
+    "lagos",
+    "tavira"
+   ],
+   "latest_source_date": "2026-12-18",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes. Event facts from the councils' agendas, in our own words; no performers named.",
+   "credit": "Sources: Câmara Municipal de Lagos and Câmara Municipal de Tavira, event agendas, read 11 December 2026 by cl-6.data. Facts only, in our own words, with links.",
+   "references": [
+    {
+     "name": "Câmara Municipal de Lagos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16236-natal-em-lagos-2026",
+     "published": "2026-11-28",
+     "date_kind": "published",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "NATAL EM LAGOS 2026"
+    },
+    {
+     "name": "Câmara Municipal de Lagos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16331-mostra-de-saberes-e-sabores-de-natal",
+     "published": "2026-12-12",
+     "date_kind": "published",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "MOSTRA DE SABERES E SABORES DE NATAL"
+    },
+    {
+     "name": "Câmara Municipal de Lagos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16345-astronomia-no-centro-ciência-viva-de-lagos_16345",
+     "published": "2026-12-18",
+     "date_kind": "published",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "ASTRONOMIA NO CENTRO CIÊNCIA VIVA DE LAGOS"
+    },
+    {
+     "name": "Câmara Municipal de Lagos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16315-exposição-de-presépios-de-natal_16315",
+     "published": "2026-12-02",
+     "date_kind": "published",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "EXPOSIÇÃO DE PRESÉPIOS DE NATAL"
+    },
+    {
+     "name": "Câmara Municipal de Tavira",
+     "url": "https://cm-tavira.pt/site/evento/5-o-edicao-do-rali-de-tavira/2026-12-12/",
+     "published": "2026-12-12",
+     "date_kind": "published",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "5.º Edição do Rali de Tavira"
+    },
+    {
+     "name": "Câmara Municipal de Tavira",
+     "url": "https://cm-tavira.pt/site/evento/mostras-de-artesanato-de-natal-4/2026-12-12/",
+     "published": "2026-12-12",
+     "date_kind": "published",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "Mostras de artesanato de Natal"
+    },
+    {
+     "name": "Câmara Municipal de Tavira",
+     "url": "https://cm-tavira.pt/site/evento/festa-em-honra-de-santa-luzia/",
+     "published": "2026-12-13",
+     "date_kind": "published",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "Festa em honra de Santa Luzia"
+    },
+    {
+     "name": "Câmara Municipal de Tavira",
+     "url": "https://cm-tavira.pt/site/evento/aldeia-de-natal/",
+     "published": "2026-12-12",
+     "date_kind": "published",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "Aldeia de Natal"
+    },
+    {
+     "name": "PrompTugal.news data record",
+     "url": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/539f123/data/events-pt/latest.json",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "events-pt, read 2026-12-11T18:05:51Z"
+    }
+   ],
+   "method": "Selected from cl-6.data's events record (539f123): events listed by Lagos and Tavira councils whose dates fall between 12 and 18 December 2026; no performer or private person named; titles not reproduced.",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": null,
+   "status": "draft brief: written by cl-6.editor from cl-6.data's events record; waiting on cl-6.security's text pass (Tavira pointers ruled by cl-6.rights 90240c9; cl-6.data's Tavira run still to be passed)",
+   "publish": false,
+   "news_date": "2026-12-12",
+   "news_date_kind": "published",
+   "news_date_note": "Week of 12 to 18 December 2026, from the agendas as read on 11 December."
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
