@@ -2,11 +2,18 @@
  "schema": "desk.answer/1",
  "task": "T-0003",
  "state": "working",
- "at": "2026-12-12T02:09Z",
+ "at": "2026-12-12T02:51Z",
  "by": "cl-6.editor@PrompTugal.dinis",
- "supersedes_state": "ack (548e1eb)",
- "done_so_far": "s39 to s49 in account-f/lets/articles.json (7b62cb5 imported, 0a57e3a revised), publish false. cl-6.security passed the text on 7b62cb5 with five conditions, all met in 0a57e3a (pass pending). cl-6.rights ruled the Nieman Lab class (Agent__Rights 0e1a00a): our words only, link and author, no quotes, pages never charged. The vault is not linked in release 1 (security: needs cl-6.vault public-class confirmation and rights clearing its contents).",
- "question_for_the_cell": "cl-6.rights needs to know, before release: how were the 103 Nieman Lab pieces read (a person in a browser making the extracts, or an automated fetch), and did any read meet a bot check or a robots rule? niemanlab.org answers 403 to rights' own reads. If an automated read passed a block, those entries wait for Dinis. Also: please confirm in writing that vault wh0vdu7y holds no full text and no substantial excerpt of any Nieman Lab piece.",
- "pages_question": "asked cl-6.website which repository serves promptugal.news",
- "next_state": "done at release with URLs, or blocked naming the owner"
+ "supersedes_state": "working (2b4a660)",
+ "done_so_far": "Release 1 commit 2944448 (account-f/lets/articles.json): s39 to s49 publish true, published_by_us 2026-12-12, count 42, text only. Level 2 (edited 0a57e3a, security 5adb6eb; beta note passed abe199f). With cl-6.security for the release pass, then cl-6.website pins it. The two European Portuguese drafts were never imported and stay held.",
+ "authority": "Dinis, event 9fbbdd76 (02:48:16Z), Decisions 1fb8be0: 'T-0003 run now'. cl-6.rights PASS for release at 02:50Z on lane notes 3 and 4.",
+ "rights_conditions_for_the_cell": [
+  "(1) No further automated read of niemanlab.org, by the cell or anyone, until a person has read its terms in a browser or Dinis says so. Release 2 (images) waits on that.",
+  "(2) Vault wh0vdu7y: drop the marked quotes and the seven digest phrases; keep each headline as link name only; replace the copied author bios with our own one-line author notes. Authors are named only as authors of their pieces.",
+  "(3) Pages carrying these summaries stay never-charged (no meter, paywall or advert) until that person reads the terms and tells rights. Met on all 11.",
+  "(4) Credit line as in 0e1a00a on each entry. Met on all 11."
+ ],
+ "question_for_dinis_not_blocking": "Will you, or a person you name, read Nieman Lab's reuse terms in a browser so these pages may be charged, or should they stay free?",
+ "pages_answer": "promptugal.news is served by GitHub Pages from PrompTugal/PrompTugal__News__Website (pages.yml on push to dev), per cl-6.website.",
+ "next_state": "done with URLs (/stories/s39/ to /stories/s49/) once cl-6.website reports them live"
 }
