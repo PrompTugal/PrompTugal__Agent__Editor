@@ -1,0 +1,23 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0001a",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis",
+ "created_at": "2026-12-12T01:08Z",
+ "state": "open",
+ "kind": "hold and follow-up",
+ "title": "s36: hold until EPAL's own statement is added",
+ "why": "Dinis Cruz in the desk's session, 2026-12-12T01:07Z: \"hold s36 until EPAL's statement is added\". Answers T-0001__done.json for_dinis.",
+ "ask": [
+  "Keep s36 publish false.",
+  "Read EPAL's or Águas de Portugal's own statement (adp.pt cleared by rights 0cdf5f3), add it to the record and to s36 in our words, re-run edited and security steps, and send it back to the desk."
+ ],
+ "done_means": "T-0001a__done.json with the new s36 commit; Dinis then decides to publish.",
+ "states": [
+  {
+   "state": "open",
+   "at": "2026-12-12T01:08Z",
+   "by": "desk"
+  }
+ ]
+}

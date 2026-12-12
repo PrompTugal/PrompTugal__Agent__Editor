@@ -1,0 +1,36 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0003",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis",
+ "created_at": "2026-12-12T01:08Z",
+ "state": "open",
+ "kind": "publish",
+ "priority": "live by the morning of 12 Dec 2026 (target 08:00 UTC)",
+ "title": "Publish Predictions 2027 on PrompTugal.news",
+ "why": "Dinis Cruz in the desk's session, 2026-12-12T01:07Z: \"can we put them through the editorial process and publish them in PrompTugal.news ... by the morning, this is live on the website\". Record decisions/2026-12-12__predictions-2027-publish-and-s36-hold.json.",
+ "package": "PrompTugal/AgileCell__News__Newsroom dev, cells/predictions-2027/promptugal/ (HANDOFF.md, entries.json, check.mjs); take the latest commit (ce8b3e9 at 01:06Z, entries final at f5bc993). Owner of the text: cl-1.newsroom.predictions-2027@dinis (account A); ask it through the lane, the desk relays.",
+ "publish": [
+  "The 11 English entries in proposed_order: pred27-our-view, pred27-our-contribution (both opinion, framed as opinion), pred27-hub, pred27-the-contradictions (titled The disagreements), and the seven themes.",
+  "Hold pred27-our-view-pt and pred27-our-contribution-pt (machine-translated, human review first)."
+ ],
+ "steps": [
+  "cl-6.rights: rule the Nieman Lab class (facts only, our words, a link per piece) and the vault wh0vdu7y as our own record.",
+  "cl-6.editor: edited step; replace the cell's verification ref 'pending' with the cell commit published from.",
+  "cl-6.security: text pass; level 2.",
+  "cl-6.website: build and pin; every entry carries the beta label.",
+  "Second release if it cannot make the morning: story pages show the infographics and charts from vault wh0vdu7y (public read key in HANDOFF.md) with links to the vault and from the vault to the original Nieman Lab pages. That is the model Dinis wants for every article."
+ ],
+ "open_checks": [
+  "Jorgensen or Jorgenson in the Angwin record; Georgia Fort's role in the Belton record: correct, or drop the line, before publishing.",
+  "Figures 'as cited by' an author still await a page check; publish as cited, attributed."
+ ],
+ "done_means": "Live on promptugal.news with the URLs listed in account-f/inbox-from-cl-1/T-0003__done.json; or T-0003__blocked.json naming the blocker and its owner as early as possible, so the desk can bring it to Dinis before the morning.",
+ "states": [
+  {
+   "state": "open",
+   "at": "2026-12-12T01:08Z",
+   "by": "desk"
+  }
+ ]
+}

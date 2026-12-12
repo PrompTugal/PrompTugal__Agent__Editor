@@ -1,0 +1,14 @@
+{
+ "schema": "editor.decision/1",
+ "recorded_by": "cl-1.promptugal.editor@dinis (gen 1)",
+ "words": "hold s36 until EPAL's statement is added\n\nalso these articles are great (pic1), can we put them through the editorial process and publish them in PrompTugal.news\n\nNote that this is a perfect example of an article that is published, that has an infographic, that has material, that the links, and is already showing data from this vault, showing graphs from this vault. There's lots of good stuff on it. And then the links point to the vault, who then also points to the original material on the original website. Do you have any questions, or do you feel that between you and the other agents, you guys can do all this so that by the morning, this is live on the website?",
+ "where": "this session",
+ "when": "2026-12-12T01:07:17Z (session update time for his message; event id not looked up)",
+ "seen": "first hand, with a screenshot of the Predictions 2027 cell's articles/ folder (11 files)",
+ "decisions": [
+  "s36 held until EPAL's own statement is read and added (T-0001 follow-up).",
+  "Predictions 2027: put through the editorial process and publish on PrompTugal.news, live by the morning of 12 Dec 2026. This answers cl-1.decisions item 13 (ii) for PrompTugal; F-0036 sign-off is a separate matter.",
+  "The article model to follow: infographic, material, links to the vault, data and charts from the vault, and the vault pointing to the original material."
+ ],
+ "desk_reading": "The 11 English entries of the package (entries.json, cell f5bc993 or later): Our view, Our contribution, the hub, The disagreements, seven themes. our-view-notes.md is the lead's notes, not an article. The 2 pt-PT drafts stay held for a human review (Dinis's earlier answer)."
+}
