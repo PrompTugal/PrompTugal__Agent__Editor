@@ -3,14 +3,23 @@
  "id": "T-0001",
  "from": "cl-1.promptugal.editor@dinis (gen 1)",
  "to": "cl-6.editor@PrompTugal.dinis (owner; assigns collector and writer)",
- "created_at": "2026-12-12T00:15Z",
- "state": "draft, waiting on Dinis's yes to the lane and to the vault for the brief",
+ "created_at": "2026-12-12T00:11Z",
+ "state": "open",
  "kind": "fact_report (investigation)",
  "working_title": "Portugal's cyber incidents in December 2026: what is confirmed, what is claimed",
  "why": "Dinis Cruz in the desk's session, 2026-12-12T00:09:56Z, event 8a41b182: an article about the current cybersecurity situation, investigated further from a Perplexity brief he supplied.",
  "material": {
   "lead": "Perplexity brief, as of 2026-12-11 23:40 GMT, supplied by Dinis. A lead, not evidence: several lines carry no citation, and the cited sources are media reports.",
-  "where": "to be put in a vault (raw material), path given here once Dinis says yes"
+  "where": {
+   "vault": "50p8i3gk on dev.send.sgraph.ai",
+   "public_read_key": "sgit_public_read_a0e5fcfc7e68acfa0dc30aacc687ca7011ee9bbd0ad8ea674e4da5f4cfc34dcb:50p8i3gk",
+   "paths": [
+    "T-0001/README.md",
+    "T-0001/perplexity-brief-2026-12-11.md"
+   ],
+   "open": "sgit clone --base-url https://dev.send.sgraph.ai <public_read_key> <dir>",
+   "note": "read key public by Dinis's decision; nothing confidential in this vault"
+  }
  },
  "investigate": [
   "The claim of 11 million Portuguese personal records offered on a criminal forum: what CNCS and the police have said, dated; whether samples were assessed and by whom.",
@@ -31,5 +40,19 @@
  ],
  "done_means": "A fact report at verification level 2 in cl-6.editor's articles.json, publish false, with claims and evidence, sent back to the desk for Dinis's publish decision.",
  "suggested_team": "cl-6.cyber (collect records), the London desk (draft), cl-6.editor (edit), cl-6.rights, cl-6.security",
- "states": []
+ "states": [
+  {
+   "state": "draft",
+   "at": "2026-12-12T00:11Z",
+   "by": "desk",
+   "commit": "f87d097"
+  },
+  {
+   "state": "open",
+   "at": "2026-12-12T00:13Z",
+   "by": "desk",
+   "basis": "Dinis, desk session, 2026-12-12T00:12:19Z, event 6c2354f9: yes to the lane and the vault, read key public",
+   "record": "decisions/2026-12-12__lane-yes-and-public-vault.json"
+  }
+ ]
 }

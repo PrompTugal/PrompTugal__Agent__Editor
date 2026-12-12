@@ -1,4 +1,4 @@
-# The desk's lane to the PrompTugal team (draft, for Dinis to confirm)
+# The desk's lane to the PrompTugal team (confirmed by Dinis, 2026-12-12T00:12:19Z, event 6c2354f9)
 
 Coordination only: tasks, decisions and their status. No article text, no raw material, no data here.
 

@@ -1,0 +1,16 @@
+{
+ "schema": "editor.decision/1",
+ "recorded_by": "cl-1.promptugal.editor@dinis (gen 1)",
+ "words": "Yes, and just to confirm that vault read key will be public right?\n\nI.e there is nothing confidential in this vault",
+ "where": "this session, session_018yvwtPEr1Jz6EBjz4eRES9",
+ "when": "2026-12-12T00:12:19Z",
+ "event": "6c2354f9-70ab-46df-91c8-37906457ac38",
+ "seen": "first hand",
+ "answers": "Yes to the desk's question: put the Perplexity brief in a vault and send T-0001 to cl-6 through the lane (lane/README.md). The vault's read key is public; nothing confidential goes in it.",
+ "done": {
+  "vault": "50p8i3gk on dev.send.sgraph.ai, created by the desk, write key kept in this session only",
+  "public_read_key": "sgit_public_read_a0e5fcfc7e68acfa0dc30aacc687ca7011ee9bbd0ad8ea674e4da5f4cfc34dcb:50p8i3gk",
+  "checked": "cloned with the public read key; brief identical to the one written",
+  "task": "lane/tasks/2026-12-12__portugal-cyber-incidents.json, state open"
+ }
+}
