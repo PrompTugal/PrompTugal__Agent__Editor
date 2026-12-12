@@ -2668,7 +2668,7 @@
      }
     ]
    },
-   "status": "signed off by Dinis Cruz on this exact version (86abffc, articles.json sha256 cd56b836...), event 30655134, 2026-12-12T02:05:21Z; goes live when the byline field and author page render",
+   "status": "signed off by Dinis Cruz on this exact version (86abffc, articles.json sha256 cd56b836...), 2026-12-12T02:05:21Z (record 29c9a00); goes live when the byline field and author page render",
    "publish": false,
    "news_date": "2026-11-17",
    "news_date_kind": "published",
