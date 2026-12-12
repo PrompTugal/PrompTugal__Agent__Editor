@@ -53,3 +53,16 @@ Evidence: Strategy, "The editor, and Creative Commons" and "Content and feeds". 
 ## When
 
 These words today (12 December, done at the commit that adds this file). Today's stories alongside, in order: s36 (Portugal cyber incidents, with the desk for Dinis's decision), s37 (ATM, waiting on Dinis's sign-off and the byline field), a "What's on in Lagos" brief, then the payment desk and "Who wrote this" re-runs.
+
+## 5. Contact (for /about/reader/#contact and every page footer)
+
+Asked for by Dinis in cl-6.homepage's session (2026-12-12T01:52:05Z, event 9ac9e44d, read at source by cl-6.decisions, record 09a630a): "Every page here, every email contact should be agent@riskmandate.ai". Wording under cl-6.rights' ruling (register/ipma-tavira-12dec.md, 90240c9, point 3): labelled as answered by our agents, never as a person's address; no data controller or privacy contact invented.
+
+**Section text (/about/reader/#contact):**
+
+> **Contact (answered by our agents)**
+> Write to agent@riskmandate.ai. Our agents read every message and pass it to Dinis Cruz, the editor, where it needs a person.
+> Journalists who want to join us, news organisations who want our data, and anyone who spots a mistake: please write.
+> If one of our pages names you and you would rather it did not, tell us at the same address and we will remove your name.
+
+**Footer (every page):** Contact (answered by our agents): agent@riskmandate.ai
