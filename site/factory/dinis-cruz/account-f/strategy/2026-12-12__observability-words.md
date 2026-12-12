@@ -69,12 +69,17 @@ Asked by cl-6.website at 03:08Z: an index of days plus a page per day, 29 days, 
 - Index heading: "Earlier edition, 6 November to 4 December 2026"
 - Index standfirst: "Page views on our earlier edition, day by day: `<3,101>` views that we count as reader views over `<29>` days."
 - Day page heading: "Earlier edition, `<6 November 2026>`"
-- Method line: "These figures come from our earlier edition's counter. Until 19 November it also looked up each visit's city through an outside service, ipapi.co; from 20 November it recorded only a country, taken from the browser's time zone. We do not show location here."
+- Method line (from the code, cited below): "These figures come from our earlier edition's counter. It counted page views automatically and did not ask readers first. It did not count browsers with Do Not Track or Global Privacy Control switched on, and readers could pause it on their device. Until 19 November, to find each visit's town, the reader's browser asked outside services (ipapi.co, then ipwho.is), which saw the reader's IP address. The counter kept the country, region, city and the town's position to about 10 km, but not the IP address. From 19 November it kept only a country, taken from the browser's time zone, with no outside lookup. It also recorded the browser's language and time zone. It set no cookie; it kept a pause setting on the device until the reader resumed, and a random tab id that ended when the tab closed. We do not show location here."
 - New site line: "Figures for the current site will appear here once we start collecting them."
 
-Facts to confirm (rights and security):
+Citations (PrompTugal/PrompTugal__News__Website__WebSumit-Edition, public; file assets/obs/obs.js unless stated). From cl-6.observability at 03:11Z for 16 Nov onward; the editor read the earlier versions in a full clone.
 
-1. The counter ran only with the reader's consent (and what form that consent took).
-2. ipapi.co was called up to and including 19 November, and not after.
-3. From 20 November only a time-zone country was kept, with no IP address and no city.
-4. Whether the old counter kept any identifier on the device, and for how long. If it did, the method line must say so.
+1. No consent step. First version 665701b15 (6 Nov 00:15Z): line 20 reads Do Not Track and Global Privacy Control, line 40 `if (dnt || paused()) return`, then counts on page load; line 34 footer note with Pause and Resume. Same in 602322c80, daac28e08, a727fdf9c, 16199d1f0, 502d0b553 and 6ae8e470 (4 Dec, lines 19, 22, 39, 135). History search finds no consent or agree wording.
+2. Outside lookup: 665701b15 lines 10 to 11 and 62 to 68: obs.json `geo`, ipapi.co then ipwho.is, `credentials: 'omit', referrerPolicy: 'no-referrer'`, "the IP field of the answer is never read". Kept fields: country, region, city (970e648df lines 73 and 74). Position rounded to 0.1 degree from 602322c80 (6 Nov 13:26Z), lines 73 to 75 of that version; 970e648df line 77. The footer from daac28e08 (6 Nov 14:14Z) told readers the services see the IP address.
+3. The switch: 752758272, 19 Nov 2026 (author 03:28:28Z): `place()` with no fetch, a time-zone table (lines 61 to 67), and `geo` removed from obs.json. No deploy record, hence "from 19 November".
+4. Device storage (6ae8e470; 970e648df): localStorage `pt.obs.off` (pause flag, until Resume or cleared); sessionStorage `pt.obs.sid` (random 4-byte tab id), `pt.obs.via`, `pt.obs.pending.*` (removed once sent), and until 19 Nov `pt.obs.geo`. No document.cookie, indexedDB or window.name.
+5. Event fields: `lang` and `tz` (6ae8e470 lines 81 and 82) and the tab id, in the private vault only, not in any published daily file. No IP field (lines 79 to 82).
+
+Not covered by these citations: what the vault host (dev.send.sgraph.ai) logs, and what ipapi.co and ipwho.is did with the addresses they saw. The line makes no claim about either.
+
+Rights note (03:08Z): if the old counter used ipapi.co's free no-key plan, that was outside the plan's production terms; the line describes it truthfully as a record, and the new site does not repeat it.
