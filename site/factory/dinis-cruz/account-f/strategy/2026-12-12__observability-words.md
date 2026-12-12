@@ -30,15 +30,24 @@ The page stays off until rights and security pass these words and Dinis has sett
 | Source line | Counted by cl-6.observability and signed with its key `<sha256:...>`; this site checks the signature before it shows the figures. File: `<repo>` at `<commit7>`, `<path>`, generated `<time>`. | Counted by our observability agent, cl-6.observability, and signed with its key `<sha256:...>`. This page shows the figures only if that signature checks out. The file is `<path>` in `<repo>` at commit `<commit7>`, made at `<time>` UTC. |
 | /about/ link | Readers, counted by day → | Page views by day → |
 
-## Location (draft, for rights and security)
+## Location (draft, passed by rights with conditions; waits on security)
 
-Dinis, in cl-6.security's session at about 02:40Z (Security 977bf33): a city and country lookup from the IP address is allowed, and the address is then thrown away and never stored. When the page shows location, it carries this line:
+Dinis, in cl-6.security's session at about 02:40Z (Security 977bf33): a city and country lookup from the IP address is allowed, and the address is then thrown away and never stored. Rights passed this section with conditions at 02:43Z; it goes live only when security confirms (a) and (c) below.
 
-- Section head: "Views by country" and "Views by city"
-- Line: "We work out the country and city from each visit's IP address, then throw the address away. We never store it. Countries and cities with fewer than `<5>` views are not listed. Together they had `<n>` views."
-- Empty table: "No country reached `<5>` views." / "No city reached `<5>` views."
+- Section heads: "Views by country" and "Views by city"
+- Line: "We use each visit's IP address once, on our own server, to work out the country and city, then discard it. We do not store it. Our web host may keep its own technical logs under its own policy."
+- Countries: listed at `<5>` or more views. "Countries with fewer than `<5>` views are not listed. Together they had `<n>` views."
+- Cities: listed at `<20>` or more views (rights mark; security may set a higher figure). "Other cities: `<n>` views."
+- Empty tables: "No country reached `<5>` views." / "No city reached `<20>` views."
 
-This line covers location only. The full method line (no browser details kept, no cookies or identifiers, Do Not Track and Global Privacy Control not counted) matches /about/reader/ as rights set it, and rights and security pass it before it goes live.
+Conditions (rights, 02:43Z):
+
+- (a) The lookup runs on our own server, against a local database, in memory, and the address is dropped at once. If any outside geolocation service is called, this line is false and the page needs a different notice. Security confirms which.
+- (b) Cities at 20 or more views only; the rest fold into "Other cities".
+- (c) "We do not store it" must hold for every log of ours, including debug logs. /about/reader/ adds the same sentence ("We use your IP address once to work out your country and city, then discard it") so the two pages agree.
+- (d) Address use stays in the server's passing processing only; the host's own logs are named in the line.
+
+The full method line (no browser details kept, no cookies or identifiers, Do Not Track and Global Privacy Control not counted) matches /about/reader/ as rights set it, and rights and security pass it before it goes live.
 
 ## Notes for the dev
 
