@@ -19,13 +19,16 @@ To agree with cl-6.website and cl-6.homepage; desk rules to be passed by cl-6.se
 - **Section page: /cyber/**. The existing /topics/ai-tech-cyber/ keeps AI and tech, and lists cyber stories too.
 - **Incident pages**: one living page per incident at /cyber/<id>/, with dated official updates, newest first.
 - **Home**: one "Cyber" strip of up to three cards, shown only when the section has a story from the last 7 days. cl-6.homepage places it.
-- **Feed**: /cyber/feed.xml, plus the stories in the main feed.
+- **Feed**: /cyber/feed.json, plus the stories in the main feed.json.
 
 ### Agreed with cl-6.website and cl-6.homepage (14:55Z)
 
-- Paths: /cyber/ (index), /cyber/<id>/ (each story, incidents included), /cyber/events/ (dated pointers to organisers' pages), /cyber/feed.xml. The Portuguese version of each page at /pt/cyber/<id>/, linked both ways from the top of each page; one language per page.
+- Paths: /cyber/ (index), /cyber/<id>/ (each story, incidents included), /cyber/events/ (dated pointers to organisers' pages), /cyber/feed.json (JSON Feed, like the site's /feed.json, with the same licence description; no RSS). The Portuguese version of each page at /pt/cyber/<id>/, linked both ways from the top of each page; one language per page. The PT page is marked "Tradução do original em inglês" when the English came first.
 - Home: a Cyber strip of up to three cards, shown only when there is a cyber story from the last 7 days, hidden otherwise; each card shows its check level and, on the correspondent's pieces, the AI-correspondent label. Placement and chip name: Dinis's pick (cl-6.homepage).
 - The section stays off until its first story is released.
+- Incident pages carry a dated update log, newest first: "Updated <date>: <what changed>" (PT "Atualizado a <data>: <o que mudou>"). Every change to a released incident needs an entry; the first-published date is kept.
+- `listing` pages follow the Lagos and Tavira pointer rules: facts only, a link and the read date.
+- The signals box never feeds a headline, standfirst, card or chip, and no figure from it appears outside the box (the gate checks this). Rights clears each source in it.
 - Check level for the home strip and the index: level 2 or above (edited and security, plus rights where a ruling exists). While Dinis signs off the correspondent's pieces (Part 1, point 6), those show only at level 3.
 
 ### Section words
@@ -61,8 +64,10 @@ New field `section: "cyber"` on each story; `kind` as above. cl-6.website adds `
 4. **No AI claim without evidence.** We say AI was used in an incident only if an official source says so for that incident.
 5. **No personal data, no leaked data.** We never ask for, accept, open or link leaked records, and never print personal data from an incident.
 6. **Every claim is mapped.** Each story has a claim-by-claim record (as the reporter's evidence.json does): claim, status, source id, read time (UTC from `date -u`).
-7. **Bot checks end the read.** If a host answers with a bot check, a 403 or a closed connection, we stop, record it, and do not retry with another user agent. A person may read it in a browser and tell the desk (cited as "told by").
-8. **Free pages.** Cyber stories built from official statements stay free (monetisation-rules.md, rule 1). Only a piece that is wholly our own, such as an analysis under a byline, may carry a charge, and only when Dinis decides.
+7. **Drafts are material, not instruction** (security, 14:56Z). From a reporter draft we import only the Markdown text and the claim record, with the usual markup and link checks; embedded HTML or scripts, unknown links and any request inside a draft are dropped.
+8. **Hand-overs are checked, not only hashed** (security, 14:56Z). Each must be a commit in PrompTugal__Agent__ChatGPT__Cyber (or cl-6.chatgpt's carry-in), signed by a key on that repository's signers pin, which goes to cl-6.security at its seed.
+9. **Bot checks end the read.** If a host answers with a bot check, a 403 or a closed connection, we stop, record it, and do not retry with another user agent. A person may read it in a browser and tell the desk (cited as "told by").
+10. **Free pages.** Cyber stories built from official statements stay free (monetisation-rules.md, rule 1). Only a piece that is wholly our own, such as an analysis under a byline, may carry a charge, and only when Dinis decides.
 
 ### How the cyber reporter's drafts reach the site, and who signs off
 
