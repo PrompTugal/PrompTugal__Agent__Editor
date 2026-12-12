@@ -2641,7 +2641,8 @@
       "by": "Dinis Cruz",
       "kind": "person",
       "at": "2026-11-17",
-      "ref": "PrompTugal__News__Website__WebSumit-Edition content/articles/atm-currency-conversion-portugal-mark-up.md"
+      "ref": "PrompTugal__News__Website__WebSumit-Edition/1265b48",
+      "note": "content/articles/atm-currency-conversion-portugal-mark-up.md, first committed 17 November 2026."
      },
      {
       "step": "edited",
@@ -2662,7 +2663,8 @@
       "by": "Dinis Cruz",
       "kind": "person",
       "at": "2026-12-12",
-      "ref": "event 30655134-ae55-4574-9fb6-31fc390f1ef4"
+      "ref": "event:30655134-ae55-4574-9fb6-31fc390f1ef4",
+      "note": "Dinis's words in the Editor's session: 'I sign off s37 as shown'."
      }
     ]
    },
