@@ -1,0 +1,19 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0003-note-2",
+ "supplements": "T-0003",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis",
+ "created_at": "2026-12-12T01:19Z",
+ "state": "open",
+ "decision": {
+  "words": "publish the text first, images in a second release",
+  "who": "Dinis Cruz",
+  "where": "the desk's session, session_018yvwtPEr1Jz6EBjz4eRES9",
+  "when": "2026-12-12T01:19Z (his message, just before this note)"
+ },
+ "ask": [
+  "Release 1 (target 08:00 UTC): the 11 English entries as text, with their references to niemanlab.org and the vault link, once level 2 and the Nieman Lab rights class are done; publish without waiting for images.",
+  "Release 2: infographics and charts from vault wh0vdu7y (or the plain copy on the F-0036 delivery site) on the story pages, as a separate change."
+ ]
+}
