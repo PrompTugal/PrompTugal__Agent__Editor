@@ -2632,9 +2632,9 @@
    "method": "200 × 0.8345 = 166.90 pounds at the ECB rate; 0.94840 / 0.8345 − 1 = 13.6%; 189.68 − 167.12 = 22.56 pounds; 167.12 / 166.90 − 1 = 0.13%. ECB rate for 16 November, the latest published before the 17 November withdrawal. Our calculation. Secondary claims in the first version (consumer surveys, the network operator) are left out until checked at source.",
    "connects_ids": [],
    "connects_ids_not_published": [],
-   "signed_off_by": null,
+   "signed_off_by": "Dinis Cruz",
    "verification": {
-    "level": 1,
+    "level": 3,
     "steps": [
      {
       "step": "written",
@@ -2642,10 +2642,31 @@
       "kind": "person",
       "at": "2026-11-17",
       "ref": "PrompTugal__News__Website__WebSumit-Edition content/articles/atm-currency-conversion-portugal-mark-up.md"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "86abffc"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "security pass on 86abffc, 2026-12-12T00:55Z"
+     },
+     {
+      "step": "signed",
+      "by": "Dinis Cruz",
+      "kind": "person",
+      "at": "2026-12-12",
+      "ref": "event 30655134-ae55-4574-9fb6-31fc390f1ef4"
      }
     ]
    },
-   "status": "draft re-run under the correspondent workflow (Dinis's yes, 12 Dec): facts re-checked at source; waiting on cl-6.security's text pass, Dinis's sign-off of this exact version, and the byline field on the site",
+   "status": "signed off by Dinis Cruz on this exact version (86abffc, articles.json sha256 cd56b836...), event 30655134, 2026-12-12T02:05:21Z; goes live when the byline field and author page render",
    "publish": false,
    "news_date": "2026-11-17",
    "news_date_kind": "published",
