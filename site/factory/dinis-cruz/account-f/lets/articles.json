@@ -1383,7 +1383,13 @@
       "ref": "ff016ed"
      }
     ]
-   }
+   },
+   "corrections": [
+    {
+     "at": "2026-12-12",
+     "text": "Correction, 12 December 2026: an earlier version labelled the Eurostat data CC BY 4.0. Eurostat's statistical data may be reused with the source acknowledged; CC BY 4.0 covers only its editorial content."
+    }
+   ]
   },
   {
    "id": "s17",
