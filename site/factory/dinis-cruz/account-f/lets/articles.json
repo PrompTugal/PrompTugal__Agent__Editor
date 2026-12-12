@@ -3016,10 +3016,10 @@
     "s42"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -3027,6 +3027,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -3140,10 +3154,10 @@
     "s42"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -3151,6 +3165,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -3256,10 +3284,10 @@
     "s49"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -3267,6 +3295,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -3797,10 +3839,10 @@
     "s39"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -3808,6 +3850,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -3960,10 +4016,10 @@
     "s42"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -3971,6 +4027,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -4156,10 +4226,10 @@
     "s42"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -4167,6 +4237,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -4396,10 +4480,10 @@
     "s42"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -4407,6 +4491,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -4663,10 +4761,10 @@
     "s42"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -4674,6 +4772,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -4903,10 +5015,10 @@
     "s42"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -4914,6 +5026,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -5198,10 +5324,10 @@
     "s42"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -5209,6 +5335,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
@@ -5493,10 +5633,10 @@
     "s42"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
-   "status": "T-0003 release 1 (text): drafted by the Predictions 2027 cell (account A), edited by cl-6.editor; waiting on cl-6.rights (Nieman Lab class) and cl-6.security's text pass",
+   "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
    "publish": false,
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -5504,6 +5644,20 @@
       "kind": "agent",
       "at": "2026-12-11",
       "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "0a57e3a"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "5adb6eb"
      }
     ]
    },
