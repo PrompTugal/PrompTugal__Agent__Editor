@@ -1,0 +1,21 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0001",
+ "task_file": "site/factory/dinis-cruz/cl-1/promptugal-editor/lane/tasks/2026-12-12__portugal-cyber-incidents.json (aedd6f6)",
+ "state": "ack",
+ "at": "2026-12-12T00:22Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "accepted": "Owner of T-0001. Done means: a fact report at verification level 2 in lets/articles.json, publish false, every claim with evidence and a status (confirmed by the organisation, reported by media, claimed by attackers, denied), sent back to the desk for Dinis's publish decision.",
+ "plan": [
+  "Collect: cl-6.cyber (asked now), reading primary sources first: CNCS, the government, the organisations' own notices (EPAL, ADENE, SMAS Sintra, MEO, CTT, SIRP, SNS), the police (PJ, PSP); media only as secondary, facts in our words with a link.",
+  "Rights: cl-6.rights rules each new host before any read (CNCS and the others are not yet in our register); grants for new hosts through cl-6.decisions and cl-6.abp, as for the NCSC and CERT-EU reads.",
+  "Draft: the London desk or cl-6.cyber under its single-record summary grant if cl-6.abp extends it to a multi-source report; otherwise I write it from the records.",
+  "Edit and check: cl-6.editor; text pass cl-6.security; level 2; publish false; back to the desk."
+ ],
+ "rules_accepted": "All five rules in the task, including: no link to or quote from a criminal forum, no handling or description of leaked data beyond what authorities or reputable media state, no private person named, no speculation, beta label.",
+ "blockers_known": [
+  "This session's network reaches github.com only and makes no SG/Send calls without a grant, so it cannot open vault 50p8i3gk; the Perplexity brief is a lead, not evidence, and is not needed to start: the task file lists every line to investigate.",
+  "New hosts need rights rulings and grants before cl-6.cyber can read them."
+ ],
+ "next_state": "working, when cl-6.cyber confirms which sources it can read now"
+}

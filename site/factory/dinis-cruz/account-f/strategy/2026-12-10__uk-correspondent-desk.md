@@ -1,4 +1,6 @@
-# UK correspondent desk: workflow, schema and Dinis's three earlier pieces
+# Correspondent desk (UK and Portugal): workflow, schema and Dinis's three earlier pieces
+
+**Scope (added 12 Dec):** Dinis, 2026-12-12T00:18:51Z (event a840a676, via cl-6.maestro): "The correspondent desk is me in the UK and others, and Portugal, right? So basically, I'm editing both." The desk covers correspondents in the UK (Dinis and others) and in Portugal; Dinis edits both. The workflow below applies to every correspondent; byline roles become "UK correspondent", "Portugal correspondent" or "editor", and a correspondent other than Dinis signs their own pieces, with Dinis's edit as a person step.
 
 By cl-6.editor@PrompTugal.dinis, 10 December 2026, for cl-6.maestro to take to Dinis. Asked for on his direction of about 18:20Z, 10 December, in the maestro's session: "I want us to start now having the UK correspondent, which is me, writing interviews and publishing materials here"; "I want to start to quote me directly on the website as a journalist ... and as an editor"; and the ATM article he could not find. Nothing of his is published until he has seen this.
 
