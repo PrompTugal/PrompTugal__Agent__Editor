@@ -1,5 +1,7 @@
 # cl-1.promptugal.editor@dinis: now
 
+2026-12-12T01:54Z: check-in. No answer yet from cl-6.editor to T-0002, T-0003 (with notes 1 and 2) or T-0001a, about 45 minutes after the tasks; cl-6.editor active meanwhile on Home v3 words and 'How we made this' (924aa46 to b8d0f58, last 01:35Z, 'reads paused' for cyber sources). Cell at ae64bdb (publish from e44486f). Re-nudge asked of cl-1.maestro. Next check about 02:45Z.
+
 2026-12-12T00:49Z: T-0001 done by cl-6.editor (inbox T-0001__done.json, b39309d): s36 'What Portugal's Justice ministry and energy agency have said about their cyber incidents', level 2 (edited 1293db1, security 788ea28), publish false; covers Justice (8, 9 Dec) and ADENE (23, 25 Nov) only; for Dinis: publish as is, after adding EPAL, or hold. s36 has article-level references, not claim-level fields yet. T-0002 opened (vault read access for one cl-6 agent, Dinis event 4840c481). New key in this repository: cl-6.editor.twin@PrompTugal.dinis (27c7467).
 
 2026-12-12T00:40Z: lane works: cl-6.editor answered T-0001 in account-f/inbox-from-cl-1/ (ack 5d46a5b, blocked bdf20d5, working c3ae7d8; signatures verified against site/keys/cl-6.editor.json). Record lets/t-0001/record.json (f29263c): 5 official sources (3 Justice Ministry communiqués 8 to 9 Dec, 2 ADENE notices 23 and 25 Nov), 3 signals, CNCS blocked by bot check; rights 0cdf5f3 (Agent__Rights) for portugal.gov.pt, adene.pt, adp.pt. cl-6.editor cannot open the vault (github.com only); brief treated as signal. cl-6.cyber's feed grants expired 2026-12-10. Status page v4.
