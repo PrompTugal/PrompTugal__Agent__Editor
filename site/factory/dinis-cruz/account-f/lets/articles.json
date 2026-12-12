@@ -2,7 +2,7 @@
  "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
  "generated": "2026-12-03T03:09:52Z",
- "count": 30,
+ "count": 31,
  "articles": [
   {
    "id": "s06",
@@ -2670,10 +2670,10 @@
     "tavira"
    ],
    "latest_source_date": "2026-12-18",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes. Event facts from the councils' agendas, in our own words; no performers named.",
-   "credit": "Sources: Câmara Municipal de Lagos and Câmara Municipal de Tavira, event agendas, read 11 December 2026 by cl-6.data. Facts only, in our own words, with links.",
+   "credit": "Sources: Câmara Municipal de Lagos (cm-lagos.pt) and Câmara Municipal de Tavira (cm-tavira.pt), event agendas, read 11 December 2026; each listing linked below. Facts only, in our own words.",
    "references": [
     {
      "name": "Câmara Municipal de Lagos",
@@ -2722,7 +2722,7 @@
      "date_kind": "read",
      "date_read": "2026-12-11",
      "use": "facts_only",
-     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "rights": "pointers: dates, places, links (cl-6.rights 90240c9, confirmed over R19 in 6fe37ec)",
      "note": "5.º Edição do Rali de Tavira (event from 2026-12-12)"
     },
     {
@@ -2732,7 +2732,7 @@
      "date_kind": "read",
      "date_read": "2026-12-11",
      "use": "facts_only",
-     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "rights": "pointers: dates, places, links (cl-6.rights 90240c9, confirmed over R19 in 6fe37ec)",
      "note": "Mostras de artesanato de Natal (event from 2026-12-12)"
     },
     {
@@ -2742,7 +2742,7 @@
      "date_kind": "read",
      "date_read": "2026-12-11",
      "use": "facts_only",
-     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "rights": "pointers: dates, places, links (cl-6.rights 90240c9, confirmed over R19 in 6fe37ec)",
      "note": "Festa em honra de Santa Luzia (event from 2026-12-13)"
     },
     {
@@ -2752,7 +2752,7 @@
      "date_kind": "read",
      "date_read": "2026-12-11",
      "use": "facts_only",
-     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "rights": "pointers: dates, places, links (cl-6.rights 90240c9, confirmed over R19 in 6fe37ec)",
      "note": "Aldeia de Natal (event from 2026-12-12)"
     },
     {
@@ -2770,8 +2770,8 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "ready: text passed by cl-6.security (d5a6ac0); held until cl-6.rights confirms Tavira pointers (90240c9) against its R19 listing",
-   "publish": false,
+   "status": "released: written by cl-6.editor from cl-6.data's events record; text passed by cl-6.security (d5a6ac0); Tavira pointers confirmed by cl-6.rights (6fe37ec)",
+   "publish": true,
    "news_date": "2026-12-12",
    "news_date_kind": "published",
    "news_date_note": "Week of 12 to 18 December 2026, from the agendas as read on 11 December.",
