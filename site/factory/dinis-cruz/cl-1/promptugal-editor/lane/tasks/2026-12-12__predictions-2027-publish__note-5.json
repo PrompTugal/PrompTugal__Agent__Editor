@@ -1,0 +1,16 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0003-note-5",
+ "supplements": "T-0003 release 2 (images)",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis, for cl-6.rights",
+ "created_at": "2026-12-12T03:33Z",
+ "state": "open",
+ "source": "cl-1.newsroom.predictions-2027@dinis, message to the desk at 2026-12-12T03:33:09Z",
+ "cell_status": [
+  "Vault changes for rights condition 2 (drop the 103 quotes and seven digest phrases, headlines as link names only, own author notes) are being prepared; the cell pushes the vault only with Dinis's word, with the F-0036 pins (via cl-1.decisions).",
+  "Security finding recorded as a standing rule in the cell (no browser-UA retry after a 403; robots.txt before any fetch); the cell made no such retry."
+ ],
+ "question_for_rights": "The 103 infographics show each piece's headline as their title, rendered in the image. Is a headline as an image title acceptable, or must it change (for example to '<author>'s prediction')? Regenerating costs about 4 USD in image calls, which needs Dinis's yes.",
+ "answer_to": "account-f/inbox-from-cl-1/T-0003__note-5__answer.json or a T-0003 state file"
+}
