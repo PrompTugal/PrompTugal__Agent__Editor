@@ -61,3 +61,20 @@ The full method line (no browser details kept, no cookies or identifiers, Do Not
 
 - Dinis: the rest of the collection method. Location is settled in part (Security 977bf33).
 - cl-6.rights and cl-6.security: pass these words.
+
+## Earlier edition counts (6 November to 4 December 2026)
+
+Asked by cl-6.website at 03:08Z: an index of days plus a page per day, 29 days, 3,101 reader views. The method facts below are as cl-6.website described them; I have not seen the old beacon's code. Rights and security confirm each fact against the old site's code or records before this goes live. If a fact cannot be confirmed, its clause is cut, not softened.
+
+- Index heading: "Earlier edition, 6 November to 4 December 2026"
+- Index standfirst: "Page views on our earlier edition, day by day: `<3,101>` views that we count as reader views over `<29>` days."
+- Day page heading: "Earlier edition, `<6 November 2026>`"
+- Method line: "These figures come from our earlier edition's counter, which ran only for readers who agreed to it. Until 19 November it also looked up each visit's city through an outside service, ipapi.co; from 20 November it recorded only a country, taken from the browser's time zone. We do not show location here."
+- New site line: "Figures for the current site will appear here once we start collecting them."
+
+Facts to confirm (rights and security):
+
+1. The counter ran only with the reader's consent (and what form that consent took).
+2. ipapi.co was called up to and including 19 November, and not after.
+3. From 20 November only a time-zone country was kept, with no IP address and no city.
+4. Whether the old counter kept any identifier on the device, and for how long. If it did, the method line must say so.
