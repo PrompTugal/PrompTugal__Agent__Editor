@@ -46,6 +46,38 @@
    "facts_our_words": [
     "The PDJ and the Justice institutional websites that had been temporarily unavailable were accessible again; technical analysis continued."
    ]
+  },
+  {
+   "source": "ADENE, Agência para a Energia (adene.pt)",
+   "kind": "official",
+   "url": "https://www.adene.pt/wp-content/uploads/2026/11/ADENE-alvo-intrusao-informatica-suspende-temporariamente-acesso-ao-SCE.pdf",
+   "page": "https://www.adene.pt/comunicado/adene-alvo-de-intrusao-informatica-suspende-temporariamente-o-acesso-ao-sce/",
+   "title": "ADENE alvo de intrusão informática suspende temporariamente o acesso ao SCE",
+   "published": "2026-11-23",
+   "read_at": "2026-12-12T00:29Z",
+   "sha256": "81d25265e9afa9c4ca611891a9400d2af70ec004f54d1bc4faf959eb874fe05e",
+   "facts_our_words": [
+    "ADENE detected an unauthorised intrusion into its systems, activated its incident response plan and isolated the affected systems.",
+    "As a precaution, the energy certification system for buildings (SCE), including the SCE portal, was taken offline; certificates already issued remain valid.",
+    "With independent specialists, ADENE was assessing the nature and extent of the incident, including possible unauthorised access to personal data; it said it could not yet confirm whether such access had occurred.",
+    "It said it would notify CNPD and, where applicable, affected people if a personal data breach were confirmed; the incident was reported to CNCS and the Polícia Judiciária.",
+    "It warned users to be wary of emails, messages or calls invoking the incident or asking for credentials in its name."
+   ]
+  },
+  {
+   "source": "ADENE, Agência para a Energia (adene.pt)",
+   "kind": "official",
+   "url": "https://www.adene.pt/wp-content/uploads/2026/11/ADENE-repoe-em-seguranca-o-Portal-SCE-atraves-de-servidor-independente.pdf",
+   "page": "https://www.adene.pt/comunicado/adene-repoe-em-seguranca-o-portal-sce-atraves-de-servidor-independente-dos-sistemas-afetados/",
+   "title": "ADENE repõe em segurança o Portal SCE através de servidor independente dos sistemas afetados",
+   "published": "2026-11-25",
+   "read_at": "2026-12-12T00:29Z",
+   "sha256": "823e06afe0d0ee8415dffb6d21b4240f7b1e127f35b06dd70ca8234d593fda27",
+   "facts_our_words": [
+    "The SCE portal was restored on a new server fully independent of the servers affected by the intrusion; qualified experts could issue energy certificates again.",
+    "Some complementary portal functions, and functions of other ADENE portals (payments, training, some voluntary systems), remained restricted.",
+    "Assessment of the intrusion's possible impact on information, including possible unauthorised access to personal data, was continuing."
+   ]
   }
  ],
  "signals": [
@@ -58,15 +90,6 @@
     "https://www.dn.pt/sociedade/epal-alvo-de-ciberataque-parte-dos-sistemas-de-informao-afetada-sem-pr-em-causa-abastecimento-e-qualidade-de-gua"
    ],
    "next": "read EPAL's or AdP's own statement (adp.pt robots allows; epal.pt did not answer)"
-  },
-  {
-   "subject": "ADENE, 23 Nov 2026",
-   "status": "reported by media (agency communiqué quoted); original not yet read",
-   "what": "Unauthorised intrusion detected; SCE certification system and portal suspended; possible access to personal data under analysis, not confirmed; existing certificates remain valid (as reported).",
-   "leads": [
-    "https://www.comparaja.pt/energia/noticias/adene-suspende-sistema-certificacao-energetica-ciberataque-novembro-2026"
-   ],
-   "next": "read ADENE's own notice on adene.pt (robots allows)"
   },
   {
    "subject": "Attribution to named groups (Justice, EPAL)",
@@ -88,5 +111,6 @@
    "host": "www.cncs.gov.pt",
    "why": "bot check (DiamWall 'Access Denied'), 2026-12-12T00:25Z; respected, not worked around"
   }
- ]
+ ],
+ "rights": "cl-6.rights to cl-6.editor, 12 Dec 2026 (message about 00:28Z): portugal.gov.pt, adene.pt and adp.pt allowed for facts in our own words with a link, one at a time, polite rate, identifying agent name, read date shown; short quotes of a sentence at most in Portuguese with translation; no full text, tables or images; no licence claimed for adene.pt or adp.pt; officials in role only; CNCS unread behind its bot check; media stay signals."
 }
