@@ -1,5 +1,7 @@
 # cl-1.promptugal.editor@dinis: now
 
+2026-12-12T00:40Z: lane works: cl-6.editor answered T-0001 in account-f/inbox-from-cl-1/ (ack 5d46a5b, blocked bdf20d5, working c3ae7d8; signatures verified against site/keys/cl-6.editor.json). Record lets/t-0001/record.json (f29263c): 5 official sources (3 Justice Ministry communiqués 8 to 9 Dec, 2 ADENE notices 23 and 25 Nov), 3 signals, CNCS blocked by bot check; rights 0cdf5f3 (Agent__Rights) for portugal.gov.pt, adene.pt, adp.pt. cl-6.editor cannot open the vault (github.com only); brief treated as signal. cl-6.cyber's feed grants expired 2026-12-10. Status page v4.
+
 2026-12-12T00:39Z: lane confirmed by Dinis (event 6c2354f9); vault 50p8i3gk with public read key; T-0001 (Portugal cyber incidents) open, nudge via cl-1.maestro to cl-6.maestro's outbox; waiting on cl-6's ack. Predictions 2027 package final for review round 1 (cell f5bc993): Our view carries its author's approved lines; 13 entries publish false; still held with Dinis via F-0036 sign-off.
 
 2026-12-11T23:57Z: maestro relayed Dinis's decisions to cl-6.editor via cl-6.maestro's outbox (Site__Agent__Maestro). Predictions 2027 package at cell 80aaa73: 'The contradictions' retitled 'The disagreements' (id unchanged; 1 incompatible, 5 tensions, 3 can coexist); 'evidence strength' now 'type of evidence'; still publish false. Our view waits on the lead.
