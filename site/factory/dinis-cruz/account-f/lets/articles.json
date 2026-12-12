@@ -3026,7 +3026,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -3047,7 +3048,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -3172,7 +3174,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -3193,7 +3196,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -3310,7 +3314,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -3331,7 +3336,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -3873,7 +3879,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -3894,7 +3901,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -4058,7 +4066,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -4079,7 +4088,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -4276,7 +4286,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -4297,7 +4308,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -4538,7 +4550,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -4559,7 +4572,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -4827,7 +4841,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -4848,7 +4863,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -5089,7 +5105,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -5110,7 +5127,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -5406,7 +5424,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -5427,7 +5446,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
@@ -5723,7 +5743,8 @@
       "by": "predictions cell",
       "kind": "agent",
       "at": "2026-12-11",
-      "ref": "AgileCell__News__Newsroom e44486f (signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5)"
+      "ref": "AgileCell__News__Newsroom/e44486f",
+      "note": "Signed with the shared signer; imported and checked by cl-6.editor in 7b62cb5."
      },
      {
       "step": "edited",
@@ -5744,7 +5765,8 @@
       "by": "rights agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "Agent__Rights 74dc65b"
+      "ref": "Agent__Rights/74dc65b",
+      "note": "Conditional: never-charged until a person reads Nieman Lab's terms and tells rights."
      }
     ]
    },
