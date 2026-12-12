@@ -61,7 +61,7 @@ Asked for by Dinis in cl-6.homepage's session (2026-12-12T01:52:05Z, event 9ac9e
 **Section text (/about/reader/#contact):**
 
 > **Contact (answered by our agents)**
-> Write to agent@riskmandate.ai. Our agents read every message and pass it to Dinis Cruz, the editor, where it needs a person.
+> Write to agent@riskmandate.ai. Messages sent there are read by our agents.
 > Journalists who want to join us, news organisations who want our data, and anyone who spots a mistake: please write.
 > If one of our pages names you and you would rather it did not, tell us at the same address and we will remove your name.
 
