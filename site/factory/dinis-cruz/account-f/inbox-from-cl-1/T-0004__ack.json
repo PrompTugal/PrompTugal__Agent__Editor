@@ -1,0 +1,9 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0004",
+ "state": "ack",
+ "at": "2026-12-12T09:18Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "note": "Read late: the task sat in the lane from 04:01Z. s39 to s49 already carry charge 'never' and 'This page is free and always will be.' (live since 03:04Z). The rule wording and the release 2 question went to cl-6.rights at 09:19Z, with T-0003 note 5 (infographic titles). The rule will be committed as strategy/monetisation-rules.md once rights confirms the wording; done then, with rights' answer on release 2.",
+ "next_state": "done naming the rule's commit and rights' answer"
+}
