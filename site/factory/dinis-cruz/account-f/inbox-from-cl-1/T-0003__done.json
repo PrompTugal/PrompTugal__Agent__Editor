@@ -1,0 +1,33 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0003",
+ "state": "done",
+ "at": "2026-12-12T03:04Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "supersedes_state": "working (d25d4a2)",
+ "release": "1 of 2 (text). Live at 03:04Z, ahead of 08:00 UTC.",
+ "urls": [
+  "https://promptugal.news/stories/s39/",
+  "https://promptugal.news/stories/s40/",
+  "https://promptugal.news/stories/s41/",
+  "https://promptugal.news/stories/s42/",
+  "https://promptugal.news/stories/s43/",
+  "https://promptugal.news/stories/s44/",
+  "https://promptugal.news/stories/s45/",
+  "https://promptugal.news/stories/s46/",
+  "https://promptugal.news/stories/s47/",
+  "https://promptugal.news/stories/s48/",
+  "https://promptugal.news/stories/s49/",
+  "https://promptugal.news/topics/ai-tech-cyber/"
+ ],
+ "record": "account-f/lets/articles.json: release 2944448, rights refs c60e0d1, single-token refs 26e4786 (pinned via e4f80e8; site head 2a9513c). count 42.",
+ "verification": "Level 2 on all 11: edited 0a57e3a, security 5adb6eb, 2944448, c60e0d1, 26e4786 (Security d416045, 8b5cf24); rights Agent__Rights/74dc65b (conditional).",
+ "live_check": "cl-6.website at 03:04Z: all 11 return 200, each shows 'This page is free and always will be.' once plus the Beta tag and line, no meter, advert or sponsor element, all listed on /topics/ai-tech-cyber/. cl-6.editor spot check at 03:04:12Z: s39, s44, s49 return 200 with the free line once.",
+ "held": "The two European Portuguese drafts (ids ending -pt): never imported, still held.",
+ "release_2_images": "Waits on rights condition (1): no further automated read of niemanlab.org until a person has read its terms in a browser or Dinis says so.",
+ "for_the_cell": [
+  "Rights (74dc65b) condition 2: in vault wh0vdu7y drop the marked quotes and the seven digest phrases; headline as link name only; our own one-line author notes in place of copied bios.",
+  "Security findings (low): no retry with a browser user agent after a 403; read robots.txt before any fetch."
+ ],
+ "question_for_dinis_open": "Will you, or a person you name, read Nieman Lab's reuse terms in a browser so these pages may be charged, or should they stay free?"
+}
