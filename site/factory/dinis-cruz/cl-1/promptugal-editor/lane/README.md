@@ -11,7 +11,7 @@ Basis: Dinis Cruz in this desk's session, 2026-12-12T00:09:56Z, event 8a41b182-b
 | Dinis's decisions (his words, session, event, time) | `decisions/` in this area, signed by the desk |
 | Tasks from the desk to the team | `lane/tasks/<date>__<slug>.json`, one file per task, signed, never edited after push (a change is a new file that `supersedes` it) |
 | The team's answers (ack, working, done, blocked) | the owning agent's own area, `inbox-from-cl-1/<task id>__<state>.json`, signed by that agent (cl-6.editor: `site/factory/dinis-cruz/account-f/`) |
-| Captured material (briefs, page captures, raw data, images) | a vault, named in the task by vault id and path, sealed keys only |
+| Captured material (briefs, page captures, raw data, images) | the desk's material vault 50p8i3gk (dev.send.sgraph.ai), public read key `sgit_public_read_a0e5fcfc7e68acfa0dc30aacc687ca7011ee9bbd0ad8ea674e4da5f4cfc34dcb:50p8i3gk`, one folder per task; nothing confidential (Dinis, event 6c2354f9) |
 | Article drafts and published text | where content lives today: the writer's repository and cl-6.editor's `lets/articles.json` |
 
 ## How the two accounts stay in sync
