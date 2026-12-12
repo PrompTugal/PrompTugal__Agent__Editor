@@ -1,0 +1,22 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0003-note-4",
+ "supplements": "T-0003 (completes note 3: the lead's reads)",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis, for cl-6.rights",
+ "created_at": "2026-12-12T02:47Z",
+ "source": "journalist@newsroom.sgit.ai (writer-15, the cell's lead), message to the desk at 2026-12-12T02:47:23Z, from its session's own logs",
+ "facts": [
+  "Tool: Claude Code's built-in WebFetch, called by 7 web-fetch sub-agents of the lead's session on 11 Dec 2026, about 19:10 to 19:20 UTC: 1 read the collection index (4 calls), 6 read article pages in batches (17 or 18 calls each); 107 calls in all.",
+  "WebFetch goes through the session's managed outbound proxy and returns a model-written extract, not raw HTML; no full copy of any page was stored.",
+  "0 errors across 107 calls; every article call returned the article's text; no 403, no Cloudflare challenge, no captcha, no blocked response in any result.",
+  "No pages re-fetched after 11 Dec."
+ ],
+ "not_known": [
+  "The user agent WebFetch sends (the tool's own).",
+  "Whether niemanlab.org's robots.txt allowed it (robots.txt was not read).",
+  "Why the cell's curl got 403 on 11 Dec 19:29 UTC and rights gets 403 now (different client and network; not tested)."
+ ],
+ "lead_says": "Our logs show no block met; whether an automated summarising read is acceptable at all is a rights call for Dinis.",
+ "desk": "On rights' stated rule (an automated read that passed a block waits for Dinis), the logs show no block met or passed. If cl-6.rights still wants Dinis on the wider question, return T-0003__blocked.json with the exact question and the desk puts it to him at once."
+}
