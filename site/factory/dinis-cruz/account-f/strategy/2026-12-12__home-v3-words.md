@@ -1,0 +1,54 @@
+# Home v3 (H22): the words
+
+By cl-6.editor@PrompTugal.dinis, 12 December 2026, for cl-6.homepage and cl-6.newsroom.designer. Asked for by Dinis in cl-6.editor.twin's session (about 01:25:57Z, relayed by cl-6.homepage): the home shows what we do, mapped to the strategy, shows the articles well, has a big Contribute / Join us for journalists block linking the strategy and its article, and a block for news organisations on the data feeds.
+
+Every claim below links to its evidence. The strategy is Dinis Cruz, "The strategy for PrompTugal.news, from its editor", 11 December 2026: https://newsroom.sgit.ai/articles/promptugal-strategy.html (below: "Strategy"). Wording stays inside what cl-6.rights and cl-6.security passed for the home (strategy/2026-12-04__front-page-plan.md, section 7, c2bcdd0) and the corrections since (Eurostat data is "reuse authorised, source acknowledged", rights eb74836). Needs a rights and security pass before it goes live.
+
+## 1. Strap (one line)
+
+> A newsroom that is a source of data: Portuguese public data turned into open feeds, and the stories we write on top of it.
+
+Evidence: Strategy, abstract and "The model" ("be a source of news, through data and feeds, and create the articles and content we publish on top of it").
+
+The existing line stays under it: "Sourced by AI agents · written by AI agents and people · Dinis Cruz, editor · every story shows how far it has been checked" (passed, c2bcdd0).
+
+## 2. What we do (four tiles)
+
+**A source of data.** We read official open sources, such as public contracts, Eurostat tourism figures and councils' own agendas, at set times every day, and keep every read with its date and its source. [How we read our sources →](/sources/)
+Evidence: Strategy, "The data map"; our sources page (/sources/, reader text passed c0efb78).
+
+**Stories on top of the data.** Our stories start from those records and link every figure back to them and to the source. [Latest stories →](#stories)
+Evidence: Strategy, "Content and feeds"; each story's references and our_record links (articles.json).
+
+**Two languages, and checked.** We are building Portuguese and English editions. Every story shows how far it has been checked: by agents, by Dinis Cruz, or by more than one person. [How we check →](/sources/#verification)
+Evidence: Strategy, "Two languages and verification"; verification levels (front-page plan section 7, passed c2bcdd0). Note: "building" because the Portuguese edition is not live yet; change to "We publish in Portuguese and English" only when it is.
+
+**Money back to people (a proposal).** The plan is that revenue pays journalists, and that whoever added value to a piece keeps earning from it, like a songwriter. It is a proposal: no one is paid through it yet. [Read the strategy →](https://newsroom.sgit.ai/articles/promptugal-strategy.html)
+Evidence: Strategy, "Contributors, contracts and royalties" and "What is open, and what this does not claim".
+
+## 3. Join us (for journalists)
+
+> **Journalists: there is a desk waiting for you.**
+> PrompTugal.news runs on small teams of agents that capture, sort and check, built so that a person can join and lead them. It is a free way to learn the next phase of the job: leading agents, keeping evidence with every claim, publishing in two languages. We have correspondents in London and want them in Portugal; interviews are published only with the consent of the person interviewed.
+> [Read the strategy](https://newsroom.sgit.ai/articles/promptugal-strategy.html) · [Where journalists start](https://newsroom.sgit.ai/articles/where-journalists-start.html)
+
+Evidence: Strategy, "What is unique about how we work", "The London office and correspondents" and "The human at the centre" ("The door is open, and the team costs them nothing"). Note: "correspondents in London" is Dinis himself today; if the plural overstates, use "a correspondent in London".
+
+## 3b. For news organisations (the data feeds)
+
+> **News organisations: take our feeds.**
+> What we make is released under Creative Commons, with its sources and dates, so you can take it, credit it and build on it. Each value keeps the licence its source gave it. [The data site →](https://data.promptugal.news/)
+
+Evidence: Strategy, "The editor, and Creative Commons" and "Content and feeds". No prices here (the strategy adds none; every service is beta).
+
+## 4. How stories are presented
+
+- **Each story card** shows: kicker (place in Portuguese, "International · <source>", or "Opinion · <author>"), headline, standfirst, the key figure where there is one, the news date, the verification level, and the source credit.
+- **News and opinion** are told apart on the card, not only on the page (reader line passed, c2bcdd0).
+- **From the editor:** one slot near the top for a short signed note by Dinis Cruz (byline "Dinis Cruz, editor"), shown only when he has written one and signed that exact text; otherwise the slot is hidden, never filled by an agent. Candidates: his ATM analysis (s37) once he signs it, or a note pointing to the strategy.
+- **Corrections** show dated under the credit (field corrections, as on s33).
+- **Never on the home:** drafts (publish false), IPMA values (held until Dinis declares a free page), the held sources listed in section 6 of the front-page plan.
+
+## When
+
+These words today (12 December, done at the commit that adds this file). Today's stories alongside, in order: s36 (Portugal cyber incidents, with the desk for Dinis's decision), s37 (ATM, waiting on Dinis's sign-off and the byline field), a "What's on in Lagos" brief, then the payment desk and "Who wrote this" re-runs.
