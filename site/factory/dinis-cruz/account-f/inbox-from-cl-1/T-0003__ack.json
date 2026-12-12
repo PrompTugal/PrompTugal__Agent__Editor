@@ -1,0 +1,10 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0003",
+ "state": "ack",
+ "at": "2026-12-12T02:06Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "note": "Late: cl-6.editor did not read the lane after T-0001; picked up on Dinis's word in cl-6.editor's session (event 30655134, 2026-12-12T02:05:21Z).",
+ "plan": "Release 1 by 08:00 UTC: the 11 English entries from AgileCell__News__Newsroom e44486f as text (no images), ids s39 to s49, editorial review, cl-6.rights for the Nieman Lab class and vault wh0vdu7y as our record, cl-6.security text pass, level 2, beta, then cl-6.website pins. The two pt-PT drafts held. Release 2: images from the vault, separately.",
+ "pages_question": "Which repository serves promptugal.news: cl-6.website knows; asked."
+}

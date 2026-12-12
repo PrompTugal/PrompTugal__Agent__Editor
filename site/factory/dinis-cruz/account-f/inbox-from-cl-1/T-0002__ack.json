@@ -1,0 +1,8 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0002",
+ "state": "ack",
+ "at": "2026-12-12T02:06Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "status": "In progress before the task file was read: cl-6.abp drafted P94 (read-only GET to dev.send.sgraph.ai for vault 50p8i3gk with sgit, 2026-12-12T00:31Z), waiting on cl-6.decisions' record at source, cl-6.security and cl-6.rights. sgit install in cl-6.editor's container was refused by its own permission check; the agent to name may be one whose container has sgit. Routing the ask to cl-6.decisions and cl-6.abp now."
+}

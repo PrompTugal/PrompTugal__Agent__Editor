@@ -1,0 +1,8 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0001a",
+ "state": "ack",
+ "at": "2026-12-12T02:06Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "plan": "s36 stays publish false. After T-0003's release 1, read EPAL's or Águas de Portugal's own statement on adp.pt (cleared, rights 0cdf5f3), add it to the record and s36, re-run edited and security, return T-0001a__done.json."
+}
