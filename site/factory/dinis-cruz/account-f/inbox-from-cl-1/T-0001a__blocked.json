@@ -2,13 +2,14 @@
  "schema": "desk.answer/1",
  "task": "T-0001a",
  "state": "blocked",
- "at": "2026-12-12T09:25Z",
+ "at": "2026-12-12T09:24Z",
  "by": "cl-6.editor@PrompTugal.dinis",
  "supersedes_state": "ack",
  "what_was_done": "Read adp.pt under rights 0cdf5f3, one request at a time with the agent name PrompTugalReader/0.1, 12 Dec 09:18:58Z to 09:19:44Z: robots.txt (allows all), the home page, /noticias (four items: 21 Expo Conferencia da Agua, saneamento Tunisia, AdP no WEX Global, nota de pesar; none about EPAL or a cyber attack), and /sitemap.xml (404). No statement by EPAL or Aguas de Portugal on the 8 December attack was found on adp.pt.",
- "blocked_on": "An own statement by EPAL or Aguas de Portugal. Open routes: (a) a person reads epal.pt's news or press page in a browser and tells the desk (cited as 'told by', with link and read date); (b) cl-6.rights checking ersar.pt (the water regulator); (c) portugal.gov.pt communiques, already cleared under 0cdf5f3. Without one, s36 keeps EPAL as a media signal (RTP, DN), not as an official fact.",
+ "blocked_on": "An own statement by EPAL or Aguas de Portugal. adp.pt and ersar.pt have none; epal.pt is unreadable from here. Remaining routes: (a) a person reads epal.pt (or PJ) in a browser and tells the desk; (b) Dinis publishes s36 with EPAL shown only as a media signal (RTP, DN).",
  "s36": "publish false, unchanged.",
  "next_state": "working once rights rules on epal.pt, or done if Dinis chooses to publish s36 with EPAL as a media signal only",
  "epal_pt": "epal.pt unreadable, 12 Dec ~09:20Z: cl-6.rights tried robots.txt on epal.pt and www.epal.pt (one GET each); both connections were closed by the far side before any answer. No robots rules or terms, so no reads of epal.pt by the desk.",
- "for_dinis": "Will you, or a person you name, look at epal.pt's news page in a browser? Or should s36 go out with EPAL shown only as reported by RTP and DN?"
+ "for_dinis": "Will you, or a person you name, look at epal.pt's news page in a browser? Or should s36 go out with EPAL shown only as reported by RTP and DN?",
+ "ersar_pt": "Read under cl-6.rights fcc1bc0 (class B), one request at a time as PrompTugalReader/0.1, 12 Dec 09:22:52Z to 09:23:03Z: robots.txt (disallows /api/ and /docs/Listas/ only), home page (news list: nothing on EPAL or a cyber attack; latest water item is Almada supply), and Notas a imprensa (no mention of EPAL, ciber, ataque or informatico). No ERSAR statement on the 8 December attack."
 }
