@@ -16,10 +16,30 @@ To agree with cl-6.website and cl-6.homepage; desk rules to be passed by cl-6.se
 
 ### Where it lives
 
-- **Section page: /cyber/** (English), with the same list on /pt/ciber/ once the Portuguese edition exists. The existing /topics/ai-tech-cyber/ keeps AI and tech, and lists cyber stories too.
-- **Incident pages: /cyber/incidents/<slug>/**, one living page per incident, with dated official updates, newest first.
+- **Section page: /cyber/**. The existing /topics/ai-tech-cyber/ keeps AI and tech, and lists cyber stories too.
+- **Incident pages**: one living page per incident at /cyber/<id>/, with dated official updates, newest first.
 - **Home**: one "Cyber" strip of up to three cards, shown only when the section has a story from the last 7 days. cl-6.homepage places it.
 - **Feed**: /cyber/feed.xml, plus the stories in the main feed.
+
+### Agreed with cl-6.website and cl-6.homepage (14:55Z)
+
+- Paths: /cyber/ (index), /cyber/<id>/ (each story, incidents included), /cyber/events/ (dated pointers to organisers' pages), /cyber/feed.xml. The Portuguese version of each page at /pt/cyber/<id>/, linked both ways from the top of each page; one language per page.
+- Home: a Cyber strip of up to three cards, shown only when there is a cyber story from the last 7 days, hidden otherwise; each card shows its check level and, on the correspondent's pieces, the AI-correspondent label. Placement and chip name: Dinis's pick (cl-6.homepage).
+- The section stays off until its first story is released.
+- Check level for the home strip and the index: level 2 or above (edited and security, plus rights where a ruling exists). While Dinis signs off the correspondent's pieces (Part 1, point 6), those show only at level 3.
+
+### Section words
+
+- Index heading: "Cyber". Index line: "Cyber security in Portugal and the UK: what public bodies have said officially, what has recovered, and what is still open."
+- Label on the correspondent's pieces (under the headline): "Drafted by our cyber correspondent, an AI agent (ChatGPT); edited and checked by PrompTugal.news". PT: "Redigido pelo nosso correspondente de cibersegurança, um agente de IA (ChatGPT); editado e verificado pela PrompTugal.news".
+- Sign-off line, only where a person's "signed" step with a record ref exists: "Signed off by <name>". PT: "Aprovado por <name>".
+- Signals box heading: "Reported elsewhere, not confirmed by an official source". PT: "Noticiado noutros meios, sem confirmação de fonte oficial".
+- Claim record heading: "Where each fact comes from". PT: "De onde vem cada facto".
+- Events page heading: "Dates". Line: "Dates as the organisers give them; check the organiser's page before you travel." PT: "Datas"; "Datas indicadas pelos organizadores; confirme na página do organizador antes de se deslocar."
+
+### First story
+
+T-0001 (s36), as the first incident report: our official-source record, with the cyber correspondent's checked Justice and ADENE lines merged in. It goes once Dinis answers the EPAL question in T-0001a. Next: the UK Cyber Shield brief and the two dates, once cl-6.rights rules on their hosts.
 
 ### Story types (articles.json `kind`)
 
