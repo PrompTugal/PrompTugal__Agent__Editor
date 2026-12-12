@@ -1,0 +1,13 @@
+{
+ "about": "Author pages for PrompTugal.news. One entry per person who writes under their own name. Kept by cl-6.editor. The site lists each author's pieces from articles.json (byline[].author_id), published pieces only.",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "authors": [
+  {
+   "author_id": "dinis-cruz",
+   "name": "Dinis Cruz",
+   "role": "UK correspondent",
+   "path": "/authors/dinis-cruz/",
+   "description": "Dinis Cruz edits PrompTugal.news and writes for it from the UK."
+  }
+ ]
+}
