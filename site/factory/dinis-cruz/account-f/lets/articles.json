@@ -2556,6 +2556,94 @@
      }
     ]
    }
+  },
+  {
+   "id": "s37",
+   "slug": "",
+   "path": "",
+   "kind": "analysis",
+   "byline": [
+    {
+     "name": "Dinis Cruz",
+     "role": "UK correspondent",
+     "author_id": "dinis-cruz"
+    }
+   ],
+   "provenance": {
+    "origin": "briefed",
+    "research": "directed",
+    "note": "Dinis Cruz's own withdrawal, photographs and argument (first published 17 Nov 2026 in the Web Summit edition); re-run on 12 Dec 2026 with the ECB rate and the regulation re-checked at source by cl-6.editor."
+   },
+   "headline": "A Portuguese cash machine offered a 13.6% mark-up, twice, with a flag",
+   "standfirst": "Withdrawing 200 euros with a UK card, Dinis Cruz was offered a \"guaranteed\" rate that would have cost 22.56 pounds more than his bank charged; EU law says the mark-up must be shown as a percentage before you confirm.",
+   "body": "On 17 November 2026 I took 200 euros from a cash machine in Portugal with a UK card. The machine offered to charge me in pounds at a \"fixed exchange rate guaranteed\" of 0.94840 pounds per euro: 189.68 pounds. I refused, and a second screen asked the same question again. I refused again. My bank charged 167.12 pounds. The European Central Bank's latest reference rate at the time, for 16 November, was 0.8345 pounds per euro, which makes the same 200 euros 166.90 pounds. By our calculation, the machine's rate was 13.6% above the ECB rate, and saying yes would have cost 22.56 pounds more than my bank did. My bank's own conversion was within 0.1% of the ECB rate. This is dynamic currency conversion, and it is legal in the EU. Since 19 April 2020, Regulation (EU) 2019/518, which added Article 3a to the EU's cross-border payments regulation, has required anyone offering currency conversion at a cash machine or a till to express the total charge as a percentage mark-up over the latest available ECB reference rate, and to show it before the payment starts. Since 19 April 2021, card issuers must also send their customers a message with that mark-up after such a payment. The two screens I photographed show a rate and a total in pounds, but no percentage mark-up. I did not see whether an earlier screen showed one. If none did, the display does not appear to meet Article 3a. The design does the persuading. \"Fixed exchange rate guaranteed\" sits against \"determined by your bank\", which turns a charge into insurance against a risk that barely exists for a cash withdrawal. The pound option carries a flag and a total; the euro option shows no total to compare. And the question comes twice. The rule for readers is simple: at a cash machine or a card terminal abroad, always choose the local currency. Where the mark-up is not shown, you can complain to the bank, in Portugal's official complaints book (Livro de Reclamações) and to Banco de Portugal.",
+   "region": "National",
+   "regions": [
+    "National"
+   ],
+   "town": "national",
+   "town_name": null,
+   "latest_source_date": "2026-11-17",
+   "published_by_us": null,
+   "first_published": "2026-11-17",
+   "quotes": [],
+   "quotes_note": "First person by the author. Screen wording quoted as it appeared (in English on the machine). No other quotes.",
+   "credit": "By Dinis Cruz. Photographs: Dinis Cruz. ECB euro reference rate (16 November 2026), mark-up our calculation; Regulation (EU) 2019/518 (EUR-Lex; only the Official Journal text is authentic). This rate is available free of charge on the ECB website.",
+   "references": [
+    {
+     "name": "Dinis Cruz, photographs of the ATM screens and the bank's record",
+     "url": null,
+     "published": "2026-11-17",
+     "date_kind": "published",
+     "date_read": "2026-12-12",
+     "use": "credited",
+     "rights": "the author's own (cl-6.rights 38875e2)",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "note": "Card and account details not shown"
+    },
+    {
+     "name": "European Central Bank, euro foreign exchange reference rates",
+     "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+     "published": "2026-11-16",
+     "date_kind": "published",
+     "date_read": "2026-12-12",
+     "use": "facts_only",
+     "rights": "facts and figures in our own words with a link; mark-up stated as our calculation (cl-6.rights, register/atm-rerun-hosts.md, 38875e2)",
+     "note": "GBP 0.8345 on 16 Nov 2026"
+    },
+    {
+     "name": "EUR-Lex, Regulation (EU) 2019/518",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0518",
+     "published": "2019-03-29",
+     "date_kind": "published",
+     "date_read": "2026-12-12",
+     "use": "facts_only",
+     "rights": "EU legal documents re-usable (Decision 2011/833/EU); only the Official Journal text is authentic (cl-6.rights 38875e2)",
+     "note": "Article 3a; application dates in Article 2 (19 April 2020 and 19 April 2021)"
+    }
+   ],
+   "method": "200 × 0.8345 = 166.90 pounds at the ECB rate; 0.94840 / 0.8345 − 1 = 13.6%; 189.68 − 167.12 = 22.56 pounds; 167.12 / 166.90 − 1 = 0.1%. ECB rate for 16 November, the latest published before the 17 November withdrawal. Our calculation. Secondary claims in the first version (consumer surveys, the network operator) are left out until checked at source.",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": null,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "written",
+      "by": "Dinis Cruz",
+      "kind": "person",
+      "at": "2026-11-17",
+      "ref": "PrompTugal__News__Website__WebSumit-Edition content/articles/atm-currency-conversion-portugal-mark-up.md"
+     }
+    ]
+   },
+   "status": "draft re-run under the correspondent workflow (Dinis's yes, 12 Dec): facts re-checked at source; waiting on cl-6.security's text pass, Dinis's sign-off of this exact version, and the byline field on the site",
+   "publish": false,
+   "news_date": "2026-11-17",
+   "news_date_kind": "published",
+   "news_date_note": "The withdrawal and first publication, 17 November 2026; re-run 12 December 2026."
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
