@@ -2655,7 +2655,7 @@
       "by": "security agent",
       "kind": "agent",
       "at": "2026-12-12",
-      "ref": "security pass on 86abffc, 2026-12-12T00:55Z"
+      "ref": "5d5e184"
      },
      {
       "step": "signed",
