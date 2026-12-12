@@ -2,7 +2,7 @@
  "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
  "generated": "2026-12-03T03:09:52Z",
- "count": 42,
+ "count": 43,
  "articles": [
   {
    "id": "s06",
@@ -2590,7 +2590,7 @@
    "town": "national",
    "town_name": null,
    "latest_source_date": "2026-11-17",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "first_published": "2026-11-17",
    "quotes": [],
    "quotes_note": "First person by the author. Screen wording quoted as it appeared (in English on the machine). No other quotes.",
@@ -2669,7 +2669,7 @@
     ]
    },
    "status": "signed off by Dinis Cruz on this exact version (86abffc, articles.json sha256 cd56b836...), 2026-12-12T02:05:21Z (record 29c9a00); goes live when the byline field and author page render",
-   "publish": false,
+   "publish": true,
    "news_date": "2026-11-17",
    "news_date_kind": "published",
    "news_date_note": "The withdrawal and first publication, 17 November 2026; re-run 12 December 2026."
@@ -5818,7 +5818,8 @@
    "s17",
    "s03"
   ],
-  "note": "Newest first (by latest source date), s27 leads as the newest hard news. Set by the Editor."
+  "note": "Newest first (by latest source date), s27 leads as the newest hard news. Set by the Editor.",
+  "editor": "s37"
  },
  "lead": {
   "id": "s27"
