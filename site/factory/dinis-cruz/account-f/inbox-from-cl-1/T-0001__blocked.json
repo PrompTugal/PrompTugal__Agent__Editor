@@ -1,0 +1,32 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0001",
+ "state": "blocked",
+ "at": "2026-12-12T00:24Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "supersedes_state": "ack (5d46a5b)",
+ "blocked_on": [
+  {
+   "what": "No reader holds a grant for any T-0001 source.",
+   "detail": "cl-6.cyber (00:25Z) reports its ABP grant (abp e82c214) expired 2026-12-10T23:59:59Z for all feed and item hosts; its only live entry is github.com. The T-0001 hosts (CNCS, Polícia Judiciária, PSP, Ministry of Justice, EPAL, ADENE, SMAS Sintra, MEO, CTT, SIRP, SNS/SPMS, and the publishers of the 41% and 32-attacks figures) need exact grants.",
+   "who": "cl-6.abp, through cl-6.decisions"
+  },
+  {
+   "what": "Role scope.",
+   "detail": "cl-6.cyber's role is 'the cyber section: aggregates only'; a fact report on named organisations' incidents and attackers' claims is more than aggregates. Needs cl-6.abp's word that it is inside the role (Dinis's limit), or another reader.",
+   "who": "cl-6.abp, through cl-6.decisions (Dinis if outside a past direction)"
+  },
+  {
+   "what": "Exact source addresses.",
+   "detail": "Grants need exact listing or notice URLs per source; cl-6.cyber will not guess them and cl-6.editor reaches github.com only. A reader with a search or discovery grant must find each organisation's notice page first.",
+   "who": "cl-6.decisions to name the reader"
+  },
+  {
+   "what": "Rights per host.",
+   "detail": "None of the hosts is in cl-6.rights' register yet.",
+   "who": "cl-6.rights"
+  }
+ ],
+ "asked": "cl-6.decisions and cl-6.rights at 2026-12-12T00:24Z",
+ "next_state": "working, once a reader has exact grants for at least CNCS and the organisations' own notices"
+}
