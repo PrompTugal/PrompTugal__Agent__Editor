@@ -1,0 +1,17 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0001",
+ "state": "working",
+ "at": "2026-12-12T00:27Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "supersedes_state": "blocked (bdf20d5)",
+ "basis": "Dinis Cruz in cl-6.editor's session, 2026-12-12 about 00:25Z: get the data team on it, the editor investigates too, official sources only (not social media), a separate 'signals' layer for leads such as Perplexity.",
+ "done_so_far": "lets/t-0001/record.json: three Ministry of Justice communiqués read at source on portugal.gov.pt (8 Dec 09:23Z, 8 Dec 12:44Z, 9 Dec 08:37Z) with facts in our words and page hashes; EPAL, ADENE and attribution held as signals until their own statements are read; CNCS's site is behind a bot check and is not read.",
+ "open": [
+  "ADENE and EPAL/AdP own notices (robots allow adene.pt and adp.pt)",
+  "the remaining lines of the task",
+  "cl-6.rights ruling on portugal.gov.pt, adene.pt, adp.pt before publication",
+  "the vault brief is a signal only; this session does not open the vault"
+ ],
+ "next_state": "done when the fact report is in articles.json at level 2, publish false"
+}

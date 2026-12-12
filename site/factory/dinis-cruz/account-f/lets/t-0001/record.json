@@ -1,0 +1,92 @@
+{
+ "task": "T-0001",
+ "about": "Our record for the Portugal cyber incidents fact report. 'official' entries were read at source by cl-6.editor; 'signal' entries are leads only (media or search summaries), never published as fact until an official source confirms them. Rules: official sources only for facts (Dinis, in cl-6.editor's session, 12 Dec 2026 about 00:25Z); no criminal forums, no leaked data, no private people.",
+ "official": [
+  {
+   "source": "Governo de Portugal, Ministério da Justiça (portugal.gov.pt)",
+   "kind": "official",
+   "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/incidente-de-ciberseguranca",
+   "title": "Incidente de Cibersegurança",
+   "published": "2026-12-08T09:23Z",
+   "read_at": "2026-12-12T00:26Z",
+   "sha256": "5dff247edbce2d12c817dc2be74de4b8c01dfff6b5554bf0f2693b13654e71dc",
+   "robots": "portugal.gov.pt robots.txt allows all (read 2026-12-12T00:26Z)",
+   "facts_our_words": [
+    "The Ministry of Justice reported a cybersecurity incident in which the content of one of its websites was altered without authorisation (defacement).",
+    "It said the different names circulated for the incident refer to a single website, not several systems or platforms, on the information then available.",
+    "It said CITIUS, the courts' information system, was not targeted.",
+    "IGFEJ's technical teams were correcting the vulnerability identified as the likely origin; CNCS and the Polícia Judiciária were following the case."
+   ]
+  },
+  {
+   "source": "Governo de Portugal, Ministério da Justiça (portugal.gov.pt)",
+   "kind": "official",
+   "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/atualizacao-de-informacao-sobre-o-incidente-de-ciberseguranca",
+   "title": "Atualização de informação sobre o incidente de cibersegurança",
+   "published": "2026-12-08T12:44Z",
+   "read_at": "2026-12-12T00:26Z",
+   "sha256": "dc5a4d7d40d95471e04d2d0fc567c4a3780628e67666e568220ddd5a2fcdbc90",
+   "robots": "portugal.gov.pt robots.txt allows all (read 2026-12-12T00:26Z)",
+   "facts_our_words": [
+    "The incident affected the Plataforma Digital da Justiça (PDJ).",
+    "The technical analyses by IGFEJ and CNCS gave matching results.",
+    "CITIUS, the IRN and INPI service portals and the other portals of the Ministry's bodies or hosted on its infrastructure were not affected.",
+    "Evidence collected was made available to the Polícia Judiciária; restoration of the PDJ had begun."
+   ]
+  },
+  {
+   "source": "Governo de Portugal, Ministério da Justiça (portugal.gov.pt)",
+   "kind": "official",
+   "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/plataforma-digital-da-justica-e-sitios-institucionais-ja-se-encontram-novamente-acessiveis",
+   "title": "Plataforma Digital da Justiça e sítios institucionais já se encontram novamente acessíveis",
+   "published": "2026-12-09T08:37Z",
+   "read_at": "2026-12-12T00:26Z",
+   "sha256": "23477db21b4a7d10e8f889c3d954bd3616b43134929af642340cc0d263786184",
+   "robots": "portugal.gov.pt robots.txt allows all (read 2026-12-12T00:26Z)",
+   "facts_our_words": [
+    "The PDJ and the Justice institutional websites that had been temporarily unavailable were accessible again; technical analysis continued."
+   ]
+  }
+ ],
+ "signals": [
+  {
+   "subject": "EPAL (Grupo Águas de Portugal), 8 Dec 2026",
+   "status": "reported by media (company statement quoted); original statement not yet read",
+   "what": "An attack affected part of EPAL's information systems without affecting water supply or quality; systems being restored; PJ and CNCS investigating (as reported).",
+   "leads": [
+    "https://www.rtp.pt/noticias/pais/depois-da-justica-a-epal-empresa-do-grupo-aguas-de-portugal-debate-se-com-ataque-informatico_n1784206",
+    "https://www.dn.pt/sociedade/epal-alvo-de-ciberataque-parte-dos-sistemas-de-informao-afetada-sem-pr-em-causa-abastecimento-e-qualidade-de-gua"
+   ],
+   "next": "read EPAL's or AdP's own statement (adp.pt robots allows; epal.pt did not answer)"
+  },
+  {
+   "subject": "ADENE, 23 Nov 2026",
+   "status": "reported by media (agency communiqué quoted); original not yet read",
+   "what": "Unauthorised intrusion detected; SCE certification system and portal suspended; possible access to personal data under analysis, not confirmed; existing certificates remain valid (as reported).",
+   "leads": [
+    "https://www.comparaja.pt/energia/noticias/adene-suspende-sistema-certificacao-energetica-ciberataque-novembro-2026"
+   ],
+   "next": "read ADENE's own notice on adene.pt (robots allows)"
+  },
+  {
+   "subject": "Attribution to named groups (Justice, EPAL)",
+   "status": "claimed by attackers or reported by media; not confirmed by any official source read",
+   "what": "Media name groups that claimed the attacks; no official source read confirms attribution or data theft.",
+   "leads": [
+    "https://postal.pt/nacional/primeiro-o-ministerio-da-justica-agora-a-epal-quem-sao-os-grupos-que-reivindicaram-os-ataques-aos-sistemas-informaticos/"
+   ],
+   "next": "report only if an official source confirms; never link a criminal forum"
+  },
+  {
+   "subject": "The rest of the task's list (11 million records claim, SMAS Sintra, MEO, CTT, SIRP, SNS, the 41% and 32-attacks figures)",
+   "status": "not yet checked",
+   "next": "official sources first; CNCS's site sits behind a bot check (DiamWall, 2026-12-12T00:25Z), so we do not read it and rely on government and organisation notices"
+  }
+ ],
+ "blocked_hosts": [
+  {
+   "host": "www.cncs.gov.pt",
+   "why": "bot check (DiamWall 'Access Denied'), 2026-12-12T00:25Z; respected, not worked around"
+  }
+ ]
+}
