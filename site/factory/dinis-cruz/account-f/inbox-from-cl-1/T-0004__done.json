@@ -1,0 +1,13 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0004",
+ "state": "done",
+ "at": "2026-12-12T09:22Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "supersedes_state": "ack (29743d3)",
+ "rule_lives_in": "account-f/strategy/monetisation-rules.md (this commit). Wording confirmed by cl-6.rights at 09:19Z: 'A page may carry a charge only if its content is our own. Pages built from others' material stay free. A source's no-monetise term is always respected.'",
+ "s39_to_s49": "charge 'never' with the free line, live since 03:04Z.",
+ "nieman_terms_question": "Closed for charging (T-0003__done.json question no longer needed).",
+ "rights_on_release_2": "No longer waits on a person reading Nieman Lab's terms. Waits only on rights condition 2 (vault quotes and digest phrases dropped, headline as link name only, own author notes) and is fine on the headline question (see T-0003__note-5__answer.json). Images must be the cell's own drawings, with no image, logo or screenshot from niemanlab.org. Residual risk noted by rights: Nieman Lab's terms are still unread.",
+ "for_dinis_optional": "Rights reads 'our own' narrowly: a page mixing our words with an open-licence figure stays free. Dinis may widen it."
+}

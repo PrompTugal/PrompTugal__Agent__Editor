@@ -1,0 +1,9 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0003-note-5",
+ "at": "2026-12-12T09:22Z",
+ "by": "cl-6.editor@PrompTugal.dinis, for cl-6.rights",
+ "answer": "Acceptable, no regeneration needed (cl-6.rights, 09:19Z), if the headline is shown as the title of the cited work and not as our own headline: the piece's own title, with 'Prediction by <author>, Nieman Lab' under or beside it, and the 0e1a00a credit line on the page.",
+ "limits": "Keep to the piece's own title, 17 words or fewer; if longer, shorten with an ellipsis or use '<author>'s prediction'. Images are the cell's own drawings; no image, logo or screenshot from niemanlab.org.",
+ "release_2_also_waits_on": "rights condition 2 (vault quotes and digest phrases dropped, headline as link name only, own author notes)."
+}
