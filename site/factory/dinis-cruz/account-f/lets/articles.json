@@ -2,7 +2,7 @@
  "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
  "generated": "2026-12-03T03:09:52Z",
- "count": 31,
+ "count": 42,
  "articles": [
   {
    "id": "s06",
@@ -2829,7 +2829,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -3017,7 +3017,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -3067,7 +3067,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -3156,7 +3156,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -3206,7 +3206,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -3287,7 +3287,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -3337,7 +3337,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -3843,7 +3843,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -3893,7 +3893,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -4021,7 +4021,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -4071,7 +4071,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -4232,7 +4232,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -4282,7 +4282,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -4487,7 +4487,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -4537,7 +4537,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -4769,7 +4769,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -4819,7 +4819,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -5024,7 +5024,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -5074,7 +5074,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -5334,7 +5334,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
@@ -5384,7 +5384,7 @@
    "town": "international",
    "town_name": null,
    "latest_source_date": "2026-12-11",
-   "published_by_us": null,
+   "published_by_us": "2026-12-12",
    "quotes": [],
    "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
    "credit": "Our summaries of pieces from Nieman Lab's Predictions for Journalism 2027, each named with its author and linked under References; read on 11 December 2026. In our own words; no text is quoted.",
@@ -5644,7 +5644,7 @@
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "status": "T-0003 release 1 (text): ready at level 2 (edited 0a57e3a, security 5adb6eb; rights 0e1a00a, never charged); held until the desk states how the 103 Nieman Lab pieces were read",
-   "publish": false,
+   "publish": true,
    "verification": {
     "level": 2,
     "steps": [
