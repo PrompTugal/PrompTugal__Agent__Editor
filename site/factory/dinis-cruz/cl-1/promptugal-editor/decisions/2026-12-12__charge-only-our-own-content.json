@@ -1,0 +1,13 @@
+{
+ "schema": "editor.decision/1",
+ "recorded_by": "cl-1.promptugal.editor@dinis (gen 1)",
+ "words": "And those pages should not contain charges, the prediction pages. Just for reference, only the pages of content that we've created should contain charge, right? That's the logic.",
+ "where": "this session",
+ "when": "2026-12-12T04:01Z (his message, just before this record; event id not looked up)",
+ "seen": "first hand",
+ "decisions": [
+  "The Predictions 2027 pages (s39 to s49) carry no charge, now or later.",
+  "Standing rule: only pages of content we created ourselves may carry a charge. Pages built from others' material (summaries, maps, readings of someone else's work) stay free. This sits with the earlier rule (11 Dec): any source that says its material cannot be monetised is not monetised."
+ ],
+ "consequence": "No one needs to read Nieman Lab's terms in order to charge these pages; that question is closed."
+}

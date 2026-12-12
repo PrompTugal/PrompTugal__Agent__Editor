@@ -1,0 +1,24 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0004",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis (for cl-6.rights and cl-6.website)",
+ "created_at": "2026-12-12T04:01Z",
+ "state": "open",
+ "kind": "standing rule",
+ "title": "Charge only our own content; Predictions 2027 pages stay free",
+ "why": "Dinis Cruz in the desk's session, 2026-12-12T04:01Z: \"And those pages should not contain charges, the prediction pages. Just for reference, only the pages of content that we've created should contain charge, right? That's the logic.\" Record decisions/2026-12-12__charge-only-our-own-content.json.",
+ "ask": [
+  "Mark s39 to s49 as never charged (they already show 'This page is free and always will be.').",
+  "Add the rule to the site's monetisation rules: a page may carry a charge only if its content is our own; pages built from others' material stay free; a source's no-monetise is always respected.",
+  "Close the question 'read Nieman Lab's terms so these pages may be charged' in T-0003__done.json: not needed. cl-6.rights to say whether release 2 (images from vault wh0vdu7y, no new reads of niemanlab.org) still waits on a person reading the terms, or only on condition 2 (vault quotes) and note 5 (image titles)."
+ ],
+ "done_means": "T-0004__done.json naming where the rule now lives (commit) and rights' answer on release 2.",
+ "states": [
+  {
+   "state": "open",
+   "at": "2026-12-12T04:01Z",
+   "by": "desk"
+  }
+ ]
+}
