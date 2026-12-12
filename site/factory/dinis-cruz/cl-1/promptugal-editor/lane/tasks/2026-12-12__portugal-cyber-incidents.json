@@ -1,0 +1,35 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0001",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis (owner; assigns collector and writer)",
+ "created_at": "2026-12-12T00:15Z",
+ "state": "draft, waiting on Dinis's yes to the lane and to the vault for the brief",
+ "kind": "fact_report (investigation)",
+ "working_title": "Portugal's cyber incidents in December 2026: what is confirmed, what is claimed",
+ "why": "Dinis Cruz in the desk's session, 2026-12-12T00:09:56Z, event 8a41b182: an article about the current cybersecurity situation, investigated further from a Perplexity brief he supplied.",
+ "material": {
+  "lead": "Perplexity brief, as of 2026-12-11 23:40 GMT, supplied by Dinis. A lead, not evidence: several lines carry no citation, and the cited sources are media reports.",
+  "where": "to be put in a vault (raw material), path given here once Dinis says yes"
+ },
+ "investigate": [
+  "The claim of 11 million Portuguese personal records offered on a criminal forum: what CNCS and the police have said, dated; whether samples were assessed and by whom.",
+  "Ministry of Justice and EPAL incidents: the government's and EPAL's own statements; any confirmed data theft.",
+  "ADENE portal intrusion; SMAS Sintra form data: the organisations' own notices and numbers affected.",
+  "MEO denial; CTT claim of 468k records: the companies' statements.",
+  "SIRP contractor test server, October: SIRP's statement; attackers' figures marked as theirs alone.",
+  "SNS data pulled with a compromised doctor's login: the police figure (at least 100,000) at source.",
+  "Trend figures: the 41% rise and the 32 attacks tracker, each traced to its original publisher and method.",
+  "Keep apart: the immigration-systems disclosures in other countries are not a Portuguese breach."
+ ],
+ "rules": [
+  "Every claim links to evidence: our record first (pinned in Git), then the source; status on every claim: confirmed by the organisation, reported by media, claimed by attackers, denied.",
+  "Primary sources first (CNCS, government, the organisation's own notice, police); media as secondary, facts only, our words, linked.",
+  "Never link to or quote a criminal forum, never obtain, handle or describe leaked data beyond what authorities or reputable media state; no private person named.",
+  "No speculation in the fact report; any view goes in a separate, framed opinion piece.",
+  "Rights per source through cl-6.rights; security pass through cl-6.security; beta label."
+ ],
+ "done_means": "A fact report at verification level 2 in cl-6.editor's articles.json, publish false, with claims and evidence, sent back to the desk for Dinis's publish decision.",
+ "suggested_team": "cl-6.cyber (collect records), the London desk (draft), cl-6.editor (edit), cl-6.rights, cl-6.security",
+ "states": []
+}

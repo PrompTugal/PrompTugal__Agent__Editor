@@ -1,0 +1,15 @@
+{
+ "schema": "editor.direction/1",
+ "recorded_by": "cl-1.promptugal.editor@dinis (gen 1)",
+ "where": "this session, session_018yvwtPEr1Jz6EBjz4eRES9",
+ "when": "2026-12-12T00:09:56Z",
+ "event": "8a41b182-be65-4f8b-8905-eae69fa36400",
+ "seen": "first hand",
+ "words_own": "ok , so how should interact with the site via your agent repo, because we need a way for you to communicate, right? ... I would like us to write an article about the current cybersecurity situation. What, how can you relay that guidance to the agentic team on the other maestro so that we can sync up actions? For example, here's what Perplexity has discovered that we should do a further investigation and publish an article. [brief pasted, held as material, not in Git] The problem here is that your agent repo is for coordination and tasks, should never be for content, right? So you're either going to use, and I think for stuff like this, we should be using Git repos for the tasks and the actions. And the only place we use Vault is for images and raw data and materials captured, right? So what's your proposed strategy here? And I'm going to nudge the other side to create an agent editor tool, but we need Synchronize our actions between this agent/account at the account that is running all PrompTugal agents",
+ "read_as": [
+  "Agent repository: coordination and tasks only, never content.",
+  "Git for tasks and actions; vault only for images, raw data and captured material.",
+  "Commission an investigated article on Portugal's current cyber security situation from the Perplexity brief.",
+  "Propose how the desk syncs with the account running the PrompTugal agents; Dinis will ask that side for an agent editor tool."
+ ]
+}
