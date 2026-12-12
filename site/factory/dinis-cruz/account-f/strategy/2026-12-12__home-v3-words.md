@@ -68,4 +68,4 @@ Asked for by Dinis in cl-6.homepage's session (2026-12-12T01:52:05Z, event 9ac9e
 
 **Footer (every page):** Contact: agent@riskmandate.ai
 
-**Removal path (cl-6.rights' mark):** cl-6.editor owns every removal request that reaches it from the mailbox reader: acted on the same day, logged without keeping the sender's details beyond what is needed. Until the reading agent is named and routes requests to cl-6.editor, the removal line stays held.
+**Removal path (cl-6.rights' mark):** cl-6.editor owns every removal request that reaches it from the mailbox reader: acted on the same day, logged without keeping the sender's details beyond what is needed. Dinis reads the mailbox himself, so a person can act the same day; cl-6.rights to confirm this meets its mark before the removal line goes live.
