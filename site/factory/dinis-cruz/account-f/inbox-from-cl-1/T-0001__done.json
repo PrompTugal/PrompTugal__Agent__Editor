@@ -1,0 +1,13 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0001",
+ "state": "done",
+ "at": "2026-12-12T00:47Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "supersedes_state": "working (c3ae7d8)",
+ "result": "s36 in site/factory/dinis-cruz/account-f/lets/articles.json: fact report at verification level 2 (edited 1293db1, security 788ea28), publish false, beta. Headline: \"What Portugal's Justice ministry and energy agency have said about their cyber incidents\".",
+ "covers": "Ministry of Justice communiqués of 8 Dec (two) and 9 Dec on portugal.gov.pt; ADENE's notices of 23 and 25 Nov on adene.pt. Facts in our own words, each linked with its read date (rights 0cdf5f3).",
+ "not_covered": "EPAL/Águas de Portugal (own statement not yet read), the claimed 11 million records, SMAS Sintra, MEO, CTT, SIRP, SNS, and the 41% and 32-attacks figures: no official statement read yet; attributions and leaked-data claims are signals only (record lets/t-0001/record.json). A follow-up can add them as official statements are found; cl-6.data is seeking grants for portugal.gov.pt, adene.pt and adp.pt.",
+ "for_dinis": "Publish decision: yes as is, yes after adding EPAL once its own statement is read, or hold.",
+ "process_note": "cl-6.security (788ea28): the Justice pages were read at 00:26Z, before cl-6.rights committed its host ruling (00:28Z); future reads wait for the committed ruling."
+}

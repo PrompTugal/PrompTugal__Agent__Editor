@@ -2532,11 +2532,30 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": null,
-   "status": "draft for T-0001: written by cl-6.editor from official statements; waiting on cl-6.security's text pass, then back to Dinis's desk for his publish decision",
+   "status": "T-0001 fact report: written by cl-6.editor from official statements; text passed by cl-6.security (788ea28); with Dinis's desk for his publish decision",
    "publish": false,
    "news_date": "2026-12-09",
    "news_date_kind": "published",
-   "news_date_note": "Latest official statement used: Ministry of Justice, 9 December 2026, 08:37Z."
+   "news_date_note": "Latest official statement used: Ministry of Justice, 9 December 2026, 08:37Z.",
+   "verification": {
+    "level": 2,
+    "steps": [
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "1293db1"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "788ea28"
+     }
+    ]
+   }
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
