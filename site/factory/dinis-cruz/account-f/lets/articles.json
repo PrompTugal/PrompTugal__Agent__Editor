@@ -5781,6 +5781,94 @@
    "charge": "never",
    "never_charged_note": "This page is free and always will be.",
    "beta_note": "Beta: this piece was made with tools we are still testing. If you spot a mistake, tell us at agent@riskmandate.ai."
+  },
+  {
+   "id": "s50",
+   "slug": "",
+   "path": "",
+   "kind": "opinion",
+   "byline": [
+    {
+     "name": "Dinis Cruz",
+     "role": "UK correspondent",
+     "author_id": "dinis-cruz"
+    }
+   ],
+   "author": "Dinis Cruz",
+   "provenance": {
+    "origin": "dictated",
+    "research": "author",
+    "note": "Dinis Cruz's own account and argument, dictated and first published on 17 Nov 2026 in the Web Summit edition; re-run in the first person on 13 Dec 2026 by cl-6.editor, close to his words, without the company's name or the earlier illustration. Waiting for his sign-off."
+   },
+   "headline": "The payment desk that could not take payment",
+   "standfirst": "Paying a utility bill in Portugal took two clerks, two systems and a card network that accepts only one kind of card. AI's real value in business is in finding small failures like these and driving the change to fix them, while the payment itself stays plain, auditable code.",
+   "body": "On 17 November 2026 I went to a service desk in Portugal to pay a utility bill. It took two clerks. The first found the bill, but her system could not take the payment. The second typed the same number in again, and her system was \"kind of working\". The desk took only Multibanco cards: no Visa, no Mastercard, nothing from outside the Portuguese network.\n\nThis is not about one company or one country. The same small failures happen in England, and everywhere else. When people talk about AI and business, they talk about replacing people and whole systems. I think the real gains are in the little things: the desk that fails, the hand-over nobody records, the card nobody can use.\n\nThe invoice already carries everything needed to pay it: who is owed, how much, and a reference. In Portugal a bill like this can usually also be paid at any Multibanco terminal or in home banking, with an entity number, a reference and the amount. Taking that payment is one of the most fundamental things a system at that desk should be able to do.\n\nHardware fails, and things break. The question is what happens next: who is recording it? A machine that works if you shake it, a screen that fails every few days, a hand-over between two desks: each one is a signal, and a source of data, if anyone records it.\n\nMultibanco itself is a quietly impressive system. The same network lets you pay bills, pay the State and top up a phone from a cash machine, almost like a small website, which the UK does not have. But refusing every other card is technical debt, or a cost decision, and either way it is bad service for anyone with a foreign card.\n\nIf most people who walk into that office come to pay an invoice, taking that payment is the one job that must keep working even with the rest of the system on fire. Read the invoice number, take the money, reconcile later if the link is down. Everything else can wait; that cannot. This is the idea of a minimum viable company, or a minimum viable system: know the few things that must never fail, and make sure they never fail.\n\nI am clear about where AI does not belong. For mission-critical work like this you want code that is reliable, auditable, and that we can check and verify. You should not be using AI for that.\n\nWhere AI belongs is everything around it: noticing that a desk fails every week, mapping who has to agree to fix it, what it costs and what it breaks, and following it up until it is done. Driving change in an organisation is hard, and it should be, because there are many moving parts. That is exactly why it is a good place for AI: it maps the parts.\n\nNor do I accept that people will never trust agents with money. We will give agents money, and wallets, as soon as we trust them. An agent with a budget of 10, 50 or 100 pounds, able to create a single-use card for one payment, would be far more secure than what I have now. The payment underneath is still just code; what the agent removes is the friction around it.\n\nThis newsroom is built the same way: one small problem at a time, each fixed, recorded and checked. The interesting work is not the grand replacement. It is the queue at the desk, the second clerk, and the card that does not work.",
+   "region": "National",
+   "regions": [
+    "National"
+   ],
+   "town": "national",
+   "town_name": null,
+   "latest_source_date": "2026-11-17",
+   "published_by_us": null,
+   "first_published": "2026-11-17",
+   "quotes": [],
+   "quotes_note": "First person by the author, close to his own dictated words. No quotes from others.",
+   "credit": "By Dinis Cruz. Multibanco bill payment by entity, reference and amount: Santander Portugal; the Multibanco network's services: SIBS. Facts only, in our words.",
+   "references": [
+    {
+     "name": "Dinis Cruz's account of paying a utility bill at a service desk in Portugal",
+     "url": null,
+     "published": "2026-11-17",
+     "date_kind": "published",
+     "date_read": "2026-12-13",
+     "use": "credited",
+     "rights": "the author's own",
+     "note": "Not online; the company is not named."
+    },
+    {
+     "name": "Santander Portugal, paying services by Multibanco (entity, reference and amount)",
+     "url": "https://www.santander.pt/empresas/tesouraria/pagamentos-cobrancas/pagamento-servicos",
+     "published": null,
+     "date_kind": "read",
+     "date_read": null,
+     "use": "facts_only",
+     "rights": "pending cl-6.rights ruling on www.santander.pt; not yet re-read by us",
+     "note": "Read on 17 Nov 2026 for the first edition"
+    },
+    {
+     "name": "SIBS, MULTIBANCO API Market (2019)",
+     "url": "https://www.sibs.com/wp-content/uploads/sites/13/2019/11/2019-11-22_API-Market_MULTIBANCO.pdf",
+     "published": "2019-11-22",
+     "date_kind": "published",
+     "date_read": null,
+     "use": "facts_only",
+     "rights": "pending cl-6.rights ruling on www.sibs.com; not yet re-read by us",
+     "note": "What the Multibanco network does, from service payments to payments to the State"
+    }
+   ],
+   "connects_ids": [
+    "s37"
+   ],
+   "connects_ids_not_published": [],
+   "news_date": "2026-11-17",
+   "news_date_kind": "published",
+   "news_date_note": "The visit to the desk and first publication, 17 November 2026; re-run 13 December 2026.",
+   "status": "draft for Dinis's sign-off; sources to be re-read after rights rules on santander.pt and sibs.com",
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "written",
+      "by": "Dinis Cruz",
+      "kind": "person",
+      "at": "2026-11-17",
+      "ref": "PrompTugal__News__Website__WebSumit-Edition/bed0d4c",
+      "note": "content/articles/the-payment-desk-that-could-not-take-payment.md, first committed 17 November 2026."
+     }
+    ]
+   },
+   "publish": false
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
