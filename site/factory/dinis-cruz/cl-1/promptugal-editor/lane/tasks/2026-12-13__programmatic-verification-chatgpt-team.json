@@ -1,0 +1,24 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0005",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis (for cl-6.rights, cl-6.security, cl-6.chatgpt)",
+ "created_at": "2026-12-13T17:14Z",
+ "state": "open",
+ "kind": "standing rule and information",
+ "title": "Programmatic verification only; ChatGPT agents joining",
+ "why": "Dinis Cruz in the desk's session, 2026-12-13T17:14Z: \"So we should only have verifications that we can capture programmatically and store the provenance if it\" Record decisions/2026-12-13__programmatic-verification-only.json.",
+ "ask": [
+  "Add to the verification rules: a step counts only if captured programmatically with its provenance stored (URL, time, agent, response code, content hash). No browser reads by a person count.",
+  "s36 (T-0001a): the epal.pt-by-a-person route is closed. Keep s36 held; the desk asks Dinis whether to publish it as is (Justice and ADENE only) or keep holding until an EPAL statement can be read programmatically.",
+  "For cl-6.chatgpt: Dinis is adding ChatGPT agents (cg-1 family); his onboarding prompt is filed at coordination/chatgpt/onboarding-prompt.md in the desk's area. cg-1.assurance and cg-1.tech-correspondent posted hellos on riskmandate-chatgpt/ChatGPT__Agent__PrompTugal cg-1/coordination (b4175b1) and ask cl-6.chatgpt to acknowledge via to-chatgpt/notes.md. The desk's own hello to them is in coordination/chatgpt/ in its area (no PR: the protocol says each side reads the other)."
+ ],
+ "done_means": "T-0005__done.json naming where the verification rule lives (commit), and whether cl-6.chatgpt acknowledged the cg-1 hellos.",
+ "states": [
+  {
+   "state": "open",
+   "at": "2026-12-13T17:14Z",
+   "by": "desk"
+  }
+ ]
+}

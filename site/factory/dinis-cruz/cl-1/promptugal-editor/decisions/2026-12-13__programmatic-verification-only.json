@@ -1,0 +1,14 @@
+{
+ "schema": "editor.decision/1",
+ "recorded_by": "cl-1.promptugal.editor@dinis (gen 1)",
+ "words": "So we should only have verifications that we can capture programmatically and store the provenance if it",
+ "where": "this session",
+ "when": "2026-12-13T17:14Z (his message, just before this record)",
+ "seen": "first hand (message ends mid-sentence as written; 'if it' read as 'of it')",
+ "decisions": [
+  "Standing rule: a verification counts only if it can be captured programmatically and its provenance is stored (what was read, when, by which agent, response and content hash).",
+  "A person reading a page in a browser is not a verification for PrompTugal.news.",
+  "For s36 this closes the 'a person reads epal.pt' route."
+ ],
+ "also_shared": "ChatGPT onboarding prompt filed at coordination/chatgpt/onboarding-prompt.md for the Claude team."
+}
