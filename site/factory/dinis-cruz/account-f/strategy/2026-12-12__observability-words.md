@@ -88,3 +88,12 @@ Citations (PrompTugal/PrompTugal__News__Website__WebSumit-Edition, public; file 
 Not covered by these citations: what the vault host (dev.send.sgraph.ai) logs, and what ipapi.co and ipwho.is did with the addresses they saw. The line makes no claim about either.
 
 Rights note (03:08Z): if the old counter used ipapi.co's free no-key plan, that was outside the plan's production terms; the line describes it truthfully as a record, and the new site does not repeat it.
+
+## Singular forms (13 December, asked by cl-6.website.dev at 07:18Z)
+
+When a count is 1, every count line takes the singular; the plural forms are unchanged. For example:
+
+- Current site: "promptugal.news had 1 page view that we count as a reader view on `<day>`, midnight to midnight UTC."
+- Earlier edition day page: "Our earlier edition had 1 page view that we count as a reader view on `<day>`, midnight to midnight UTC."
+- Earlier edition index (only if the total were 1): "Page views on our earlier edition, day by day: 1 view that we count as a reader view over `<N>` days." (and "over 1 day" when N is 1)
+- Other counts: "1 page", "1 section", "1 address", "1 site", "1 country", "1 city"; "across 1 address" and so on.
