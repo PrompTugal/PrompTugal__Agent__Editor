@@ -1,0 +1,24 @@
+{
+ "about": "Signal record (not evidence) for the Cyber desk's AI and security strand. Lead from Dinis via cl-6.maestro, 14 Dec 15:36Z. Read under cl-6.rights' ruling of 14 Dec (modat.io: signal only, our words, outlet named and linked, no copied wording, never a fact or headline, no claim of AI use in an incident unless an official source says so). Provenance per verification-rules.md rule 1; no page copy kept.",
+ "reads": [
+  {
+   "url": "https://modat.io/robots.txt",
+   "at": "2026-12-14T15:38:49Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "795e1a1e5618ff87d3126f5fa8af80bf0ce6cd45170e070fb24907dd0ac523c2"
+  },
+  {
+   "url": "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+   "at": "2026-12-14T15:38:52Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "e474623bb7d27c6cd10d966918e02ed5efd3f5f1d86706b9fe00b6e4d00abae9"
+  }
+ ],
+ "what_the_vendor_says": "In our words: Modat, a security company, says in a blog post dated 14 December 2026 that between 25 September and 8 October 2026 an AI agent ran an intrusion campaign against four Portuguese public-sector organisations and a hosting provider (anonymised), using long-known weaknesses rather than new exploits; that it reached a large number of user records and several systems; and that CERT.PT, under the National Cybersecurity Centre, coordinated the response, investigated the victim side and co-wrote the research, with affected organisations notified before publication.",
+ "status": "signal only",
+ "why_not_a_fact": "No official statement has been read: CNCS and CERT.PT sites (cncs.gov.pt, dyn.cncs.gov.pt) are behind a bot check (rights 5cbc226; retried 14 Dec 10:56Z, HTTP 517). The vendor's account of CERT.PT's role is the vendor's claim.",
+ "not_related_to": "The Justice Ministry incident (7 to 9 December) and ADENE (23 November): different dates; no link is claimed or made.",
+ "next": "Look for an official statement we can read programmatically (portugal.gov.pt communiques; any CERT.PT or CNCS page if its host becomes readable). Until then, at most a labelled 'Reported elsewhere, not confirmed by an official source' box in the Cyber section, naming and linking Modat, with no figures outside the box."
+}
