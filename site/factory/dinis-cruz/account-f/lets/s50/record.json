@@ -1,0 +1,38 @@
+{
+ "about": "Provenance for s50 (the payment desk re-run), per verification-rules.md rule 1. One entry per programmatic read by cl-6.editor. No page copies are stored; only hashes.",
+ "story": "s50",
+ "rights": "cl-6.rights, 13 Dec 2026 09:19Z: www.santander.pt and www.sibs.com allowed for facts in our own words with a link (class B).",
+ "reads": [
+  {
+   "url": "https://www.santander.pt/robots.txt",
+   "at": "2026-12-13T09:19:53Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "a1976b2c79262aa6df880423d0dea0d8ea904ab5af096d1814a917d54b04ed74"
+  },
+  {
+   "url": "https://www.santander.pt/empresas/tesouraria/pagamentos-cobrancas/pagamento-servicos",
+   "at": "2026-12-13T09:19:56Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "502a0b87ec86f6a71c836226402e0577f2808bca1a692ddff04a38eccf20a81d",
+   "used_for": "Service payments by Multibanco entity and reference at any Multibanco terminal, ATMs, payment terminals and home banking."
+  },
+  {
+   "url": "https://www.sibs.com/robots.txt",
+   "at": "2026-12-13T09:20:04Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "9fa567e8e2ce9fb54d9159d9defca7250ac92755bfa08fb05244305c6c88589b"
+  },
+  {
+   "url": "https://www.sibs.com/wp-content/uploads/sites/13/2019/11/2019-11-22_API-Market_MULTIBANCO.pdf",
+   "at": "2026-12-13T09:20:08Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 404,
+   "sha256": "6c4ba8c4defe2842f75bf8cf81b0d942e47bca5698878fee0ffb736e5eee27f3",
+   "used_for": "Nothing: not found; the claims it supported were cut (3a54db5)."
+  }
+ ],
+ "times_note": "Times are the local file write times of each response (date -u -r), to the second."
+}
