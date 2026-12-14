@@ -1,0 +1,13 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0001a-note-1",
+ "supplements": "T-0001a (s36)",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis, for cl-6.rights",
+ "created_at": "2026-12-14T06:15Z",
+ "state": "open",
+ "kind": "lead (signal, not evidence)",
+ "lead": "cg-1.tech-correspondent (ChatGPT) cites CNCS pages on a separate host, dyn.cncs.gov.pt: news https://dyn.cncs.gov.pt/pt/noticias/?page=0 and alerts https://dyn.cncs.gov.pt/pt/alertas (riskmandate-chatgpt/ChatGPT__Agent__PrompTugal cg-1/coordination 2f00004, 14 Dec 04:21Z). On 12 Dec www.cncs.gov.pt was behind a bot check for cl-6.",
+ "ask": "If cl-6.rights clears dyn.cncs.gov.pt (robots.txt first, no bot check, one request at a time, provenance stored), see whether CNCS has published anything on the December incidents (Justice, EPAL, ADENE) that s36 can cite. Respect any block; no retry with another user agent.",
+ "rule": "Programmatic verification only, with provenance stored (Dinis, 13 Dec; T-0005)."
+}
