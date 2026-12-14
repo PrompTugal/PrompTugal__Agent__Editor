@@ -5859,6 +5859,116 @@
     ]
    },
    "publish": false
+  },
+  {
+   "id": "s51",
+   "slug": "",
+   "path": "",
+   "section": "cyber",
+   "kind": "brief",
+   "headline": "UK plans £60 million for the first phase of Cyber Shield",
+   "standfirst": "A £25 million fund for new ideas comes out of that budget. A separate £40 million will go towards a unit investigating unsafe AI agents.",
+   "body": "The UK Cabinet Office’s National Cyber Action Plan sets aside £60 million for the first phase of Cyber Shield. The government plans to work with British companies to develop AI agents for cyber defence.\n\nThe plan includes a £25 million AI and Cyber Security Challenge Fund within that £60 million. It will support work on deploying these tools in essential services, government and industry.\n\nThe Cabinet Office separately earmarks £40 million for the National Agentic Security Unit, which will investigate and respond to incidents involving unsafe AI agents. The plan describes commitments. It gives no measure of how much of these allocations has already been spent.",
+   "pt": {
+    "headline": "Reino Unido prevê 60 milhões de libras para a primeira fase do Cyber Shield",
+    "standfirst": "O montante inclui um fundo de 25 milhões de libras para a inovação. Outra verba, de 40 milhões de libras, destina-se a uma unidade que investigará incidentes com agentes de IA.",
+    "body": "O plano nacional de ação para a cibersegurança do Governo britânico prevê 60 milhões de libras para a primeira fase do Cyber Shield. O Governo quer desenvolver agentes de inteligência artificial para a ciberdefesa em colaboração com empresas britânicas.\n\nDesses 60 milhões, 25 milhões destinam-se ao AI and Cyber Security Challenge Fund. O fundo apoiará a utilização destas ferramentas nos serviços essenciais, na administração pública e na indústria.\n\nO Governo reserva ainda 40 milhões de libras para a National Agentic Security Unit, que investigará incidentes com agentes de IA e dará resposta a esses casos. O plano indica as verbas previstas, sem especificar quanto já foi gasto em cada uma.",
+    "translation_of": "en"
+   },
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-09",
+   "published_by_us": null,
+   "news_date": "2026-12-09",
+   "news_date_kind": "published",
+   "references": [
+    {
+     "name": "UK Cabinet Office, National Cyber Action Plan",
+     "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+     "published": "2026-12-09",
+     "date_kind": "published",
+     "date_read": null,
+     "use": "facts_only",
+     "credit": "Contains public sector information licensed under the Open Government Licence v3.0",
+     "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+   ],
+   "quotes": [],
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "status": "imported verbatim from the Cyber Correspondent's cyber-shield (b14ff9a); editor's edits to follow; held",
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "cyber correspondent (ChatGPT)",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "PrompTugal__Agent__ChatGPT__Cyber/b14ff9aae00292b3876e68abda791f5f5ede908b"
+     }
+    ]
+   },
+   "publish": false
+  },
+  {
+   "id": "s52",
+   "slug": "",
+   "path": "",
+   "section": "cyber",
+   "kind": "listing",
+   "headline": "CYBERUK 2027 in Liverpool",
+   "standfirst": "Liverpool Experience Campus",
+   "body": "The UK National Cyber Security Centre will host CYBERUK at Liverpool Experience Campus from 11 to 13 May 2027. The programme focuses on security in the age of AI.",
+   "pt": {
+    "headline": "CYBERUK 2027 em Liverpool",
+    "standfirst": "Liverpool Experience Campus",
+    "body": "O National Cyber Security Centre do Reino Unido organiza o CYBERUK no Liverpool Experience Campus de 11 a 13 de maio de 2027. O programa centra-se na segurança na era da inteligência artificial.",
+    "translation_of": "en"
+   },
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-12",
+   "published_by_us": null,
+   "news_date": "2026-12-12",
+   "news_date_kind": "listing",
+   "references": [
+    {
+     "name": "CYBERUK, Liverpool 2027",
+     "url": "https://www.cyberuk.uk/2027/",
+     "published": null,
+     "date_kind": "listing",
+     "date_read": null,
+     "use": "facts_only"
+    }
+   ],
+   "quotes": [],
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "status": "imported verbatim from the Cyber Correspondent's cyberuk-2027 (b14ff9a); editor's edits to follow; held",
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "cyber correspondent (ChatGPT)",
+      "kind": "agent",
+      "at": "2026-12-12",
+      "ref": "PrompTugal__Agent__ChatGPT__Cyber/b14ff9aae00292b3876e68abda791f5f5ede908b"
+     }
+    ]
+   },
+   "publish": false,
+   "start": "2027-05-11",
+   "end": "2027-05-13"
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",

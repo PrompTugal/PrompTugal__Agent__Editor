@@ -1,0 +1,281 @@
+{
+  "schema": "promptugal.cyber/1",
+  "as_of": "2026-12-12",
+  "language": "en-GB",
+  "translation": "pt-PT",
+  "sources": {
+    "justice-scope": {
+      "publisher": "Ministério da Justiça",
+      "description": "Atualização de informação sobre o incidente de cibersegurança",
+      "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/atualizacao-de-informacao-sobre-o-incidente-de-ciberseguranca",
+      "published": "2026-12-08",
+      "kind": "official statement",
+      "read_at": "2026-12-12T15:32:11Z",
+      "mode": "facts_only",
+      "host_review": "0cdf5f3"
+    },
+    "justice-restored": {
+      "publisher": "Ministério da Justiça",
+      "description": "Plataforma Digital da Justiça e sítios institucionais já se encontram novamente acessíveis",
+      "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/plataforma-digital-da-justica-e-sitios-institucionais-ja-se-encontram-novamente-acessiveis",
+      "published": "2026-12-09",
+      "kind": "official statement",
+      "read_at": "2026-12-12T15:32:11Z",
+      "mode": "facts_only",
+      "host_review": "0cdf5f3"
+    },
+    "adene": {
+      "publisher": "ADENE",
+      "description": "ADENE alvo de ataque informático suspende temporariamente o acesso ao SCE",
+      "url": "https://www.adene.pt/adene-alvo-de-ataque-informatico-suspende-temporariamente-o-acesso-ao-sce/",
+      "published": "2026-11-23",
+      "kind": "organisation statement",
+      "read_at": "2026-12-12T15:32:11Z",
+      "mode": "facts_only",
+      "host_review": "0cdf5f3"
+    },
+    "sce": {
+      "publisher": "ADENE",
+      "description": "Reposição do portal do Sistema de Certificação Energética dos Edifícios",
+      "url": "https://www.adene.pt/reposicao-do-portal-do-sistema-de-certificacao-energetica-dos-edificios/",
+      "published": "2026-11-25",
+      "kind": "organisation statement",
+      "read_at": "2026-12-12T15:32:11Z",
+      "mode": "facts_only",
+      "host_review": "0cdf5f3"
+    },
+    "plan": {
+      "publisher": "UK Cabinet Office",
+      "description": "National Cyber Action Plan",
+      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+      "published": "2026-12-09",
+      "kind": "government plan",
+      "read_at": "2026-12-12T15:32:11Z",
+      "mode": "OGL-3.0",
+      "host_review": "5cbc226",
+      "credit": "Contains public sector information licensed under the Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    "liverpool": {
+      "publisher": "CYBERUK",
+      "description": "Liverpool 2027",
+      "url": "https://www.cyberuk.uk/2027/",
+      "published": null,
+      "kind": "organiser listing",
+      "read_at": "2026-12-12T15:32:11Z",
+      "mode": "facts_only",
+      "host_review": "5cbc226"
+    }
+  },
+  "items": [
+    {
+      "id": "s36",
+      "section": "cyber",
+      "kind": "report",
+      "place": "PT",
+      "news_date": "2026-12-09",
+      "headline": {
+        "en": "Portugal’s justice websites reopen as investigators continue their work",
+        "pt": "Sites da Justiça voltam a funcionar enquanto prossegue a investigação"
+      },
+      "standfirst": {
+        "en": "The Justice Ministry restored access while its investigation continued. At the energy agency ADENE, a separate incident left a question about personal data.",
+        "pt": "O Ministério da Justiça repôs o acesso enquanto prosseguia a investigação. Na agência de energia ADENE, um incidente distinto deixou em aberto a questão do acesso a dados pessoais."
+      },
+      "claims": [
+        {
+          "source": "justice-restored",
+          "role": "fact",
+          "text": {
+            "en": "The Ministry of Justice said its Digital Justice Platform and the affected institutional websites were accessible again. The technical investigation was still in progress when the ministry published the update.",
+            "pt": "O Ministério da Justiça anunciou que a Plataforma Digital da Justiça e os sites institucionais afetados já estavam acessíveis. A análise técnica ainda decorria quando o ministério publicou a atualização."
+          },
+          "date": "2026-12-09"
+        },
+        {
+          "source": "justice-scope",
+          "role": "fact",
+          "text": {
+            "en": "The ministry said the incident had spared CITIUS, the courts’ case management system, and the service portals for registries and industrial property.",
+            "pt": "Segundo o ministério, o incidente não afetou o CITIUS, o sistema de gestão dos processos judiciais, nem os portais de serviços dos registos e da propriedade industrial."
+          },
+          "date": "2026-12-08"
+        },
+        {
+          "source": "sce",
+          "role": "fact",
+          "text": {
+            "en": "In a separate case, ADENE said qualified assessors could issue energy certificates for buildings again. Some other functions were still unavailable. The update did not say whether anyone had accessed personal data.",
+            "pt": "Num caso distinto, a ADENE informou que os peritos qualificados já podiam voltar a emitir certificados energéticos de edifícios. Algumas funcionalidades continuavam indisponíveis. O comunicado não esclareceu se alguém tinha acedido a dados pessoais."
+          },
+          "date": "2026-11-25"
+        },
+        {
+          "source": "adene",
+          "role": "fact",
+          "text": {
+            "en": "ADENE had detected an intrusion and suspended its certification service as a precaution. Existing certificates remained valid. At the time, the agency could not confirm whether anyone had accessed personal data.",
+            "pt": "A ADENE detetou uma intrusão e suspendeu por precaução o serviço de certificação. Os certificados já emitidos mantiveram a validade. Nessa altura, a agência não podia confirmar se alguém tinha acedido a dados pessoais."
+          },
+          "date": "2026-11-23"
+        }
+      ],
+      "correspondent": true,
+      "publish": false,
+      "hold": "T-0001a",
+      "merge_into": "s36"
+    },
+    {
+      "id": "cyber-shield",
+      "section": "cyber",
+      "kind": "brief",
+      "place": "UK",
+      "news_date": "2026-12-09",
+      "headline": {
+        "en": "UK plans £60 million for the first phase of Cyber Shield",
+        "pt": "Reino Unido prevê 60 milhões de libras para a primeira fase do Cyber Shield"
+      },
+      "standfirst": {
+        "en": "A £25 million fund for new ideas comes out of that budget. A separate £40 million will go towards a unit investigating unsafe AI agents.",
+        "pt": "O montante inclui um fundo de 25 milhões de libras para a inovação. Outra verba, de 40 milhões de libras, destina-se a uma unidade que investigará incidentes com agentes de IA."
+      },
+      "claims": [
+        {
+          "source": "plan",
+          "role": "fact",
+          "text": {
+            "en": "The UK Cabinet Office’s National Cyber Action Plan sets aside £60 million for the first phase of Cyber Shield. The government plans to work with British companies to develop AI agents for cyber defence.",
+            "pt": "O plano nacional de ação para a cibersegurança do Governo britânico prevê 60 milhões de libras para a primeira fase do Cyber Shield. O Governo quer desenvolver agentes de inteligência artificial para a ciberdefesa em colaboração com empresas britânicas."
+          }
+        },
+        {
+          "source": "plan",
+          "role": "fact",
+          "text": {
+            "en": "The plan includes a £25 million AI and Cyber Security Challenge Fund within that £60 million. It will support work on deploying these tools in essential services, government and industry.",
+            "pt": "Desses 60 milhões, 25 milhões destinam-se ao AI and Cyber Security Challenge Fund. O fundo apoiará a utilização destas ferramentas nos serviços essenciais, na administração pública e na indústria."
+          }
+        },
+        {
+          "source": "plan",
+          "role": "fact",
+          "text": {
+            "en": "The Cabinet Office separately earmarks £40 million for the National Agentic Security Unit, which will investigate and respond to incidents involving unsafe AI agents. The plan describes commitments. It gives no measure of how much of these allocations has already been spent.",
+            "pt": "O Governo reserva ainda 40 milhões de libras para a National Agentic Security Unit, que investigará incidentes com agentes de IA e dará resposta a esses casos. O plano indica as verbas previstas, sem especificar quanto já foi gasto em cada uma."
+          }
+        }
+      ],
+      "correspondent": true,
+      "publish": false,
+      "figures": [
+        {
+          "amount_m_gbp": 60,
+          "source": "plan",
+          "label": {
+            "en": "Cyber Shield, phase one",
+            "pt": "Cyber Shield, primeira fase"
+          },
+          "relation": "total"
+        },
+        {
+          "amount_m_gbp": 25,
+          "source": "plan",
+          "label": {
+            "en": "Challenge Fund, included in the £60m",
+            "pt": "Fundo de inovação, incluído nos 60 milhões"
+          },
+          "relation": "included"
+        },
+        {
+          "amount_m_gbp": 40,
+          "source": "plan",
+          "label": {
+            "en": "Separate incident response unit",
+            "pt": "Unidade de resposta a incidentes, verba autónoma"
+          },
+          "relation": "separate"
+        }
+      ]
+    },
+    {
+      "id": "restoring-access",
+      "section": "cyber",
+      "kind": "analysis",
+      "place": "UK",
+      "news_date": "2026-12-09",
+      "headline": {
+        "en": "Who can reverse a bad call by an AI agent?",
+        "pt": "Quem pode corrigir uma decisão errada de um agente de IA?"
+      },
+      "standfirst": {
+        "en": "A fast response can still leave people locked out. The UK’s Cyber Shield gives public services a reason to measure how quickly they can put a mistake right.",
+        "pt": "Uma resposta rápida pode deixar pessoas sem acesso. O Cyber Shield britânico dá aos serviços públicos um motivo para medir o tempo que demoram a corrigir um erro."
+      },
+      "claims": [
+        {
+          "source": "plan",
+          "role": "fact",
+          "text": {
+            "en": "The UK’s action plan pairs investment in AI agents for cyber defence with a separate unit to investigate incidents involving unsafe agents.",
+            "pt": "O plano britânico prevê investir em agentes de IA para a ciberdefesa e criar uma unidade autónoma para investigar incidentes com esses agentes."
+          }
+        },
+        {
+          "source": "plan",
+          "role": "scenario",
+          "text": {
+            "en": "Imagine a resident trying to file a form on the last day of a deadline. A defence tool mistakes the request for abuse and blocks it. Even if a department corrects the error tomorrow, the resident may have missed the deadline.",
+            "pt": "Imagine que alguém tenta entregar um formulário no último dia do prazo. Uma ferramenta de defesa interpreta o pedido como abusivo e bloqueia-o. Mesmo que o serviço corrija o erro no dia seguinte, o prazo pode já ter terminado."
+          }
+        },
+        {
+          "source": "plan",
+          "role": "analysis",
+          "text": {
+            "en": "Before a trial begins, the service owner should give staff a way to reverse a decision and tell residents how to ask for help. We would ask the team to publish the number of mistaken blocks it confirmed and the time people waited for access to return.",
+            "pt": "Antes de iniciar um ensaio, o serviço deve permitir que os seus funcionários revertam uma decisão e explicar aos cidadãos como pedir ajuda. Perguntaríamos à equipa quantos bloqueios indevidos confirmou e quanto tempo as pessoas esperaram até recuperarem o acesso."
+          }
+        },
+        {
+          "source": "plan",
+          "role": "analysis",
+          "text": {
+            "en": "The useful end point for the clock is the moment the resident can submit the form. Closing a support ticket tells us much less. These are questions for a trial, and we have no results from one.",
+            "pt": "O que interessa medir é o tempo até a pessoa conseguir entregar o formulário. A hora de fecho do pedido de apoio diz-nos muito menos. São perguntas para um ensaio. Ainda não dispomos de resultados."
+          }
+        }
+      ],
+      "correspondent": true,
+      "publish": false
+    },
+    {
+      "id": "cyberuk-2027",
+      "section": "cyber",
+      "kind": "listing",
+      "place": "UK",
+      "news_date": "2026-12-12",
+      "headline": {
+        "en": "CYBERUK 2027 in Liverpool",
+        "pt": "CYBERUK 2027 em Liverpool"
+      },
+      "standfirst": {
+        "en": "Liverpool Experience Campus",
+        "pt": "Liverpool Experience Campus"
+      },
+      "claims": [
+        {
+          "source": "liverpool",
+          "role": "fact",
+          "text": {
+            "en": "The UK National Cyber Security Centre will host CYBERUK at Liverpool Experience Campus from 11 to 13 May 2027. The programme focuses on security in the age of AI.",
+            "pt": "O National Cyber Security Centre do Reino Unido organiza o CYBERUK no Liverpool Experience Campus de 11 a 13 de maio de 2027. O programa centra-se na segurança na era da inteligência artificial."
+          }
+        }
+      ],
+      "correspondent": true,
+      "publish": false,
+      "start": "2027-05-11",
+      "end": "2027-05-13"
+    }
+  ]
+}
