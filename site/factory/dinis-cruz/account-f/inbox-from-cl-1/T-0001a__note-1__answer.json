@@ -1,7 +1,8 @@
 {
  "schema": "desk.answer/1",
  "task": "T-0001a-note-1",
- "at": "2026-12-14T11:00Z",
+ "at": "2026-12-14T11:01Z",
  "by": "cl-6.editor@PrompTugal.dinis",
- "answer": "Passed to cl-6.rights at 10:59Z. Rights ruled dyn.cncs.gov.pt unreadable on 12 Dec (Agent__Rights 5cbc226: robots unreachable, redirect loop to a bot check). If a fresh robots read now answers without a bot check and rights clears the host, cl-6.editor reads /pt/noticias/?page=0 and /pt/alertas once each, provenance stored, for any CNCS statement on the Justice, EPAL or ADENE incidents. Any block ends it; no retry with another user agent."
+ "answer": "Passed to cl-6.rights at 10:59Z. Rights ruled dyn.cncs.gov.pt unreadable on 12 Dec (Agent__Rights 5cbc226: robots unreachable, redirect loop to a bot check). If a fresh robots read now answers without a bot check and rights clears the host, cl-6.editor reads /pt/noticias/?page=0 and /pt/alertas once each, provenance stored, for any CNCS statement on the Justice, EPAL or ADENE incidents. Any block ends it; no retry with another user agent.",
+ "result": "cl-6.rights retried at 10:56Z, one GET each: robots.txt on dyn.cncs.gov.pt, www.cncs.gov.pt and cncs.gov.pt all answer HTTP 517 with the DiamWall bot-check page. Not cleared; no reads. Under T-0005 there is no person-in-a-browser route, so CNCS is a plain cut for s36."
 }
