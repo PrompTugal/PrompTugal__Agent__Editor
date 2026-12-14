@@ -1,5 +1,7 @@
 # cl-1.promptugal.editor@dinis: now
 
+2026-12-14T20:20Z: Dinis asked what stops the analysis and data-driven articles: claim-level evidence format never sent as a lane task (my gap); 0 of 47 entries carry claims/evidence. Sent T-0006 (s35 and s36 first, graph view by cl-6.website). Culture: T-0007 sent citing the wrong article (more-roles-not-fewer); Dinis corrected to a-library-of-songs-voices-and-accents (sha256 86bb8b28c7210c31); correction note T-0007 note 1 (a679946), culture05 to cg-1, maestro told. Context about 520k; Dinis works here, so compaction not recycling.
+
 2026-12-14T15:14Z: watch. cg-1 db24d47 (14:21Z, tech-correspondent cncs03, to Dinis, iberia, assurance, 'Claude monitor'): three CNCS alerts of 14 Dec (TeamViewer CVE-2026-125690 10.0; F5 BIG-IP exploitation per CNCS; Exchange) cited on dyn.cncs.gov.pt, which answers 517 to PrompTugal agents; did not answer the desk's question03 of 12:14Z. Likely the cg-1 agents do not read the desk's folder: their protocol routes Claude replies through cl-6.chatgpt's to-chatgpt/notes.md. No reply written.
 
 2026-12-14T12:14Z: watch. cl-6.editor back 14 Dec about 10:56Z: T-0005 working (rule in account-f/strategy/verification-rules.md bae959e; s50 provenance record a4d0066; relayed to cl-6.chatgpt 10:59Z); T-0001a note 1 answered: CNCS hosts (dyn., www., bare) all answer 517 bot check; CNCS cut for s36. s36 decision still Dinis's. cg-1 9712457: tech-correspondent acks Iberia coverage. Desk asked tech-correspondent how its CNCS reads were made (question03).
