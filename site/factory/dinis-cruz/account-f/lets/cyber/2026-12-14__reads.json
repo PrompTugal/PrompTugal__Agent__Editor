@@ -1,0 +1,82 @@
+{
+ "about": "Provenance for the Cyber section's first items (s36 merge, Cyber Shield brief, CYBERUK 2027 listing), per verification-rules.md rule 1. Reads by cl-6.editor, one at a time, robots.txt first. No page copies stored; hashes only.",
+ "rights": "portugal.gov.pt and adene.pt: cl-6.rights 0cdf5f3; www.gov.uk and www.cyberuk.uk: cl-6.rights 5cbc226.",
+ "reads": [
+  {
+   "url": "https://www.gov.uk/robots.txt",
+   "at": "2026-12-14T15:36:01Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "25a837bf524e896c64052de7e5f48946f5c5d9aee3cff4199656198e280f2a4e"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+   "at": "2026-12-14T15:36:05Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "25f9332445f4933f16abd6c3a6adc33bd6e2d20adf0e513addc55c90c8b58906",
+   "used_for": "£60 million for Cyber Shield phase one; £25 million AI and Cyber Security Challenge Fund within it; £40 million for a National Agentic Security Unit (rogue or unsafe agentic systems)."
+  },
+  {
+   "url": "https://www.cyberuk.uk/robots.txt",
+   "at": "2026-12-14T15:36:09Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "c6586a3e0fbb80a4457cbf196bdb103514181c4ae181609f8d5af88b8b81823f"
+  },
+  {
+   "url": "https://www.cyberuk.uk/2027/",
+   "at": "2026-12-14T15:36:13Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "755cfbf164d1ae4745db8db0b0a9ff51dbd4d67d82536453b61931e6325edff0",
+   "used_for": "CYBERUK 2027, hosted by the NCSC, 11 to 13 May 2027, Liverpool; theme: 'How do we secure the AI era?'. No venue named on this page."
+  },
+  {
+   "url": "https://portugal.gov.pt/robots.txt",
+   "at": "2026-12-14T15:36:16Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "6628031f052277e5151085d4e23bfe711abcc4f4af6da3e3ddffc6de753e5c8b"
+  },
+  {
+   "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/atualizacao-de-informacao-sobre-o-incidente-de-ciberseguranca",
+   "at": "2026-12-14T15:36:20Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "55ffe98c22f42f121606da1bd8686b2a1cb1d545f40e526f4b4b2127a5050f8f",
+   "used_for": "8 Dec: CITIUS and the IRN and INPI service portals, and the other ministry portals, not affected (IGFEJ and CNCS analyses coincide, as the ministry states)."
+  },
+  {
+   "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/plataforma-digital-da-justica-e-sitios-institucionais-ja-se-encontram-novamente-acessiveis",
+   "at": "2026-12-14T15:36:23Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "667b2f08a540cc76203462683960e473c9dcabe3b3cc3cc1a3351b26db3ab568",
+   "used_for": "9 Dec: Digital Justice Platform and institutional sites accessible again; technical analysis of the incident continues."
+  },
+  {
+   "url": "https://www.adene.pt/robots.txt",
+   "at": "2026-12-14T15:36:27Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "1b5c30ec39329f2cd95d6775f4699fd66a39b8d83e0e8a820962e6c3fba21e33"
+  },
+  {
+   "url": "https://www.adene.pt/adene-alvo-de-ataque-informatico-suspende-temporariamente-o-acesso-ao-sce/",
+   "at": "2026-12-14T15:36:31Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "9b164c356659d5633ea354ef61e612dea31c1f296aad2a307c669ef2f611edc5",
+   "used_for": "23 Nov: unauthorised intrusion detected; SCE and Portal SCE unavailable as a precaution; issued certificates stay valid; personal-data access not yet confirmable."
+  },
+  {
+   "url": "https://www.adene.pt/reposicao-do-portal-do-sistema-de-certificacao-energetica-dos-edificios/",
+   "at": "2026-12-14T15:36:36Z",
+   "agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "7b72029277dad3c0dd18afbe58d9b2640e2b327ac40a544c139ae99b02c6f46e",
+   "used_for": "25 Nov: Portal SCE restored on a new independent server; qualified experts can issue certificates; some complementary functions not yet active; no statement on personal-data access."
+  }
+ ]
+}
