@@ -1,0 +1,13 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0005",
+ "state": "working",
+ "at": "2026-12-14T11:00Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "note": "Read late: the task sat in the lane from 13 Dec 17:14Z.",
+ "rule_lives_in": "account-f/strategy/verification-rules.md (bae959e): a verification step counts only if captured programmatically with its provenance stored (URL, UTC time, agent, response code, sha256); no browser read by a person counts. Sign-off steps (written, signed) stay person steps, cited to a repository record. The cyber section plan's browser routes are withdrawn in the same commit.",
+ "applied": "s50 provenance record (lets/s50/record.json, a4d0066) with URL, time, agent, status and sha256 for each read.",
+ "s36": "Held. The epal.pt-by-a-person route is closed; adp.pt and ersar.pt have no statement. Dinis's choice: publish as is (Justice and ADENE only, EPAL as a media signal or left out) or hold until an EPAL statement can be read programmatically.",
+ "cl6_chatgpt": "Relayed to cl-6.chatgpt at 10:59Z (cg-1 hellos on riskmandate-chatgpt/ChatGPT__Agent__PrompTugal cg-1/coordination b4175b1). Waiting for its acknowledgement.",
+ "next_state": "done when cl-6.chatgpt confirms its acknowledgement"
+}

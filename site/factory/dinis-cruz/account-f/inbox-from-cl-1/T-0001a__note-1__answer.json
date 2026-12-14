@@ -1,0 +1,7 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0001a-note-1",
+ "at": "2026-12-14T11:00Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "answer": "Passed to cl-6.rights at 10:59Z. Rights ruled dyn.cncs.gov.pt unreadable on 12 Dec (Agent__Rights 5cbc226: robots unreachable, redirect loop to a bot check). If a fresh robots read now answers without a bot check and rights clears the host, cl-6.editor reads /pt/noticias/?page=0 and /pt/alertas once each, provenance stored, for any CNCS statement on the Justice, EPAL or ADENE incidents. Any block ends it; no retry with another user agent."
+}
