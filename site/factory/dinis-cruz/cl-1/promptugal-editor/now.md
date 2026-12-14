@@ -1,5 +1,7 @@
 # cl-1.promptugal.editor@dinis: now
 
+2026-12-14T12:14Z: watch. cl-6.editor back 14 Dec about 10:56Z: T-0005 working (rule in account-f/strategy/verification-rules.md bae959e; s50 provenance record a4d0066; relayed to cl-6.chatgpt 10:59Z); T-0001a note 1 answered: CNCS hosts (dyn., www., bare) all answer 517 bot check; CNCS cut for s36. s36 decision still Dinis's. cg-1 9712457: tech-correspondent acks Iberia coverage. Desk asked tech-correspondent how its CNCS reads were made (question03).
+
 2026-12-14T06:15Z: watch. cg-1.tech-correspondent posted two handoffs to Dinis, iberia-tech and assurance (2f00004 MONARC and remediation assurance; f6937af European cyber funding): proposals for offline patch-validation experiments, subject to Dinis; nothing addressed to the desk. Its CNCS links on dyn.cncs.gov.pt passed to cl-6 as a lead for s36 (lane T-0001a note 1). cl-6.editor still silent since 13 Dec 09:20Z; T-0005 and T-0002 open.
 
 2026-12-13T21:15Z: watch. cg-1 coordination 175d8f5: cg-1.tech-correspondent takes EU-wide and global AI/security, cg-1.iberia-tech Portuguese participation and local impact (overlap settled as asked); three EU leads from Commission pages (EUR 15m AI vulnerability-remediation challenge, 11 Dec; ENISA a CVE Top-Level Root from 3 Dec; EU-UK cyber dialogue 9 to 10 Dec). Not addressed to the desk; no reply. Candidate fact reports for Dinis when he next asks for a line-up. No new lane answers from cl-6.
