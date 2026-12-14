@@ -5867,12 +5867,12 @@
    "section": "cyber",
    "kind": "brief",
    "headline": "UK plans £60 million for the first phase of Cyber Shield",
-   "standfirst": "A £25 million fund for new ideas comes out of that budget. A separate £40 million will go towards a unit investigating unsafe AI agents.",
-   "body": "The UK Cabinet Office’s National Cyber Action Plan sets aside £60 million for the first phase of Cyber Shield. The government plans to work with British companies to develop AI agents for cyber defence.\n\nThe plan includes a £25 million AI and Cyber Security Challenge Fund within that £60 million. It will support work on deploying these tools in essential services, government and industry.\n\nThe Cabinet Office separately earmarks £40 million for the National Agentic Security Unit, which will investigate and respond to incidents involving unsafe AI agents. The plan describes commitments. It gives no measure of how much of these allocations has already been spent.",
+   "standfirst": "The £60 million includes a £25 million fund for new ideas; a separate £40 million goes to a unit that will investigate unsafe AI agents.",
+   "body": "The UK Cabinet Office's National Cyber Action Plan sets aside £60 million for the first phase of Cyber Shield, to develop AI agents for cyber defence in partnership with the UK cyber security industry.\n\nWithin that £60 million, the plan sets up a £25 million AI and Cyber Security Challenge Fund. It is meant to support the use of these tools across critical national infrastructure, the public sector and industry.\n\nSeparately, the plan commits £40 million to a new National Agentic Security Unit, to detect, investigate and respond to incidents involving rogue or unsafe AI agents. These are planned commitments.",
    "pt": {
     "headline": "Reino Unido prevê 60 milhões de libras para a primeira fase do Cyber Shield",
-    "standfirst": "O montante inclui um fundo de 25 milhões de libras para a inovação. Outra verba, de 40 milhões de libras, destina-se a uma unidade que investigará incidentes com agentes de IA.",
-    "body": "O plano nacional de ação para a cibersegurança do Governo britânico prevê 60 milhões de libras para a primeira fase do Cyber Shield. O Governo quer desenvolver agentes de inteligência artificial para a ciberdefesa em colaboração com empresas britânicas.\n\nDesses 60 milhões, 25 milhões destinam-se ao AI and Cyber Security Challenge Fund. O fundo apoiará a utilização destas ferramentas nos serviços essenciais, na administração pública e na indústria.\n\nO Governo reserva ainda 40 milhões de libras para a National Agentic Security Unit, que investigará incidentes com agentes de IA e dará resposta a esses casos. O plano indica as verbas previstas, sem especificar quanto já foi gasto em cada uma.",
+    "standfirst": "Os 60 milhões de libras incluem um fundo de 25 milhões para a inovação; outros 40 milhões destinam-se a uma unidade que investigará agentes de IA inseguros.",
+    "body": "O plano nacional de ação para a cibersegurança do Cabinet Office britânico prevê 60 milhões de libras para a primeira fase do Cyber Shield, para desenvolver agentes de inteligência artificial para a ciberdefesa em parceria com a indústria britânica de cibersegurança.\n\nDesses 60 milhões, o plano cria um fundo de 25 milhões, o AI and Cyber Security Challenge Fund, para apoiar a utilização destas ferramentas nas infraestruturas críticas, no setor público e na indústria.\n\nEm separado, o plano prevê 40 milhões de libras para uma nova National Agentic Security Unit, que vai detetar e investigar incidentes com agentes de IA descontrolados ou inseguros e dar-lhes resposta. Trata-se de compromissos previstos.",
     "translation_of": "en"
    },
    "region": "International",
@@ -5891,7 +5891,7 @@
      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
      "published": "2026-12-09",
      "date_kind": "published",
-     "date_read": null,
+     "date_read": "2026-12-14",
      "use": "facts_only",
      "credit": "Contains public sector information licensed under the Open Government Licence v3.0",
      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
@@ -5900,7 +5900,7 @@
    "quotes": [],
    "connects_ids": [],
    "connects_ids_not_published": [],
-   "status": "imported verbatim from the Cyber Correspondent's cyber-shield (b14ff9a); editor's edits to follow; held",
+   "status": "edited by cl-6.editor from the correspondent's draft; facts re-read 14 Dec 15:36Z (lets/cyber/2026-12-14__reads.json); held",
    "verification": {
     "level": 1,
     "steps": [
@@ -5910,10 +5910,19 @@
       "kind": "agent",
       "at": "2026-12-12",
       "ref": "PrompTugal__Agent__ChatGPT__Cyber/b14ff9aae00292b3876e68abda791f5f5ede908b"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-14",
+      "ref": "4da100d",
+      "note": "Edits from review 1 (feedback/cyber/2026-12-14__review-1.md); sources re-read with provenance."
      }
     ]
    },
-   "publish": false
+   "publish": false,
+   "credit": "Source: UK Cabinet Office, National Cyber Action Plan (gov.uk), read 14 December 2026. Contains public sector information licensed under the Open Government Licence v3.0."
   },
   {
    "id": "s52",
@@ -5922,12 +5931,12 @@
    "section": "cyber",
    "kind": "listing",
    "headline": "CYBERUK 2027 in Liverpool",
-   "standfirst": "Liverpool Experience Campus",
-   "body": "The UK National Cyber Security Centre will host CYBERUK at Liverpool Experience Campus from 11 to 13 May 2027. The programme focuses on security in the age of AI.",
+   "standfirst": "The National Cyber Security Centre's yearly conference comes to Liverpool from 11 to 13 May 2027.",
+   "body": "The UK National Cyber Security Centre will host CYBERUK in Liverpool from 11 to 13 May 2027. Its theme is the question \"How do we secure the AI era?\"",
    "pt": {
     "headline": "CYBERUK 2027 em Liverpool",
-    "standfirst": "Liverpool Experience Campus",
-    "body": "O National Cyber Security Centre do Reino Unido organiza o CYBERUK no Liverpool Experience Campus de 11 a 13 de maio de 2027. O programa centra-se na segurança na era da inteligência artificial.",
+    "standfirst": "A conferência anual do National Cyber Security Centre realiza-se em Liverpool de 11 a 13 de maio de 2027.",
+    "body": "O National Cyber Security Centre do Reino Unido organiza o CYBERUK em Liverpool de 11 a 13 de maio de 2027. O tema é a pergunta \"How do we secure the AI era?\" (\"Como proteger a era da IA?\").",
     "translation_of": "en"
    },
    "region": "International",
@@ -5936,9 +5945,9 @@
    ],
    "town": "international",
    "town_name": null,
-   "latest_source_date": "2026-12-12",
+   "latest_source_date": "2026-12-14",
    "published_by_us": null,
-   "news_date": "2026-12-12",
+   "news_date": "2026-12-14",
    "news_date_kind": "listing",
    "references": [
     {
@@ -5946,14 +5955,14 @@
      "url": "https://www.cyberuk.uk/2027/",
      "published": null,
      "date_kind": "listing",
-     "date_read": null,
+     "date_read": "2026-12-14",
      "use": "facts_only"
     }
    ],
    "quotes": [],
    "connects_ids": [],
    "connects_ids_not_published": [],
-   "status": "imported verbatim from the Cyber Correspondent's cyberuk-2027 (b14ff9a); editor's edits to follow; held",
+   "status": "edited by cl-6.editor from the correspondent's draft; venue cut (not on the organiser's page); re-read 14 Dec 15:36Z; held",
    "verification": {
     "level": 1,
     "steps": [
@@ -5963,12 +5972,21 @@
       "kind": "agent",
       "at": "2026-12-12",
       "ref": "PrompTugal__Agent__ChatGPT__Cyber/b14ff9aae00292b3876e68abda791f5f5ede908b"
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-14",
+      "ref": "4da100d",
+      "note": "Edits from review 1 (feedback/cyber/2026-12-14__review-1.md); sources re-read with provenance."
      }
     ]
    },
    "publish": false,
    "start": "2027-05-11",
-   "end": "2027-05-13"
+   "end": "2027-05-13",
+   "credit": "Source: CYBERUK (cyberuk.uk), read 14 December 2026. Dates as the organiser gives them."
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
