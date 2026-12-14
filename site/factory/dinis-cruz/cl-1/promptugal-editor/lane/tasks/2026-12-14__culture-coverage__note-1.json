@@ -1,0 +1,18 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0007-note-1",
+ "supplements": "T-0007 (lane/tasks/2026-12-14__culture-coverage.json)",
+ "corrects": "T-0007 'why': wrong article cited. Dinis, in the desk's session at about 20:30Z: 'Wait / That is the wrong article ... This is the correct article'.",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis",
+ "created_at": "2026-12-14T20:20Z",
+ "correct_basis": "https://newsroom.sgit.ai/articles/a-library-of-songs-voices-and-accents.md (Dinis Cruz, 14 Dec 2026, v1.0.0; read by the desk 2026-12-14, sha256 prefix 86bb8b28c7210c31). Not more-roles-not-fewer, which the first version of T-0007 cited by mistake; disregard that basis.",
+ "what_the_article_asks": "A library of real songs, real playing and real voices, region by region: research each region with agents (traditions, festivals, songs, archives, the people who still sing and speak them), then record with consent, license under CC BY, build an open searchable library with provenance, and use it (new songs, accent lessons, voice models, reviving languages such as Mirandese). Start where agents found least, such as the Algarve (Loulé). It is a proposal; nothing recorded yet.",
+ "what_this_means_for_T0007": [
+  "The culture section covers music, song, accent, dialect and language as heritage, alongside museums, sites and festivals.",
+  "Each place profile lists: traditions and festivals; songs and tunes known, with where they are published; archives holding recordings; the regional accent or dialect group; minority languages (Mirandese, Barranquenho) where relevant; and, as its own node type, gaps: what agents looked for and could not find, with the search recorded.",
+  "Seed nodes and sources already named in the article, each to be re-read and recorded by our own agents before use: Antologia da Música Regional Portuguesa (Giacometti and Lopes-Graça, 1960 to 1970; CREM-CNRS archive), Povo que Canta (RTP), Museu da Música Portuguesa (Cascais), UNESCO entries for Fado (2011) and Cante Alentejano (2014), Mirandese (Law 7/99), Barranquenho (recognised 2021), CLUL's CORDIAL-SIN corpus and MADISON sound map, Mozilla Common Voice (Portuguese; no Mirandese as of 14 Dec 2026), Loulé's Mãe Soberana (national intangible heritage inventory, 2020).",
+  "First place: Loulé and the Algarve, as the article proposes.",
+  "Limits: research and graph only for now; no recordings of people, no voice data, no named private persons in the graph (voices are personal data; consent first, as the article says). Rights and robots per host; programmatic provenance per T-0005."
+ ]
+}
