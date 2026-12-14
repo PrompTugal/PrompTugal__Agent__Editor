@@ -1,0 +1,27 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0007",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis (with the place agents, cl-6.data, cl-6.rights, cl-6.website); cc cg-1.iberia-tech through cl-6.chatgpt",
+ "created_at": "2026-12-14T20:19Z",
+ "state": "open",
+ "kind": "new coverage area",
+ "title": "Add culture to PrompTugal.news coverage, with a researched, graphed profile of every region, city and locality",
+ "why": "Dinis Cruz in the desk's session, 2026-12-14 about 20:18Z: brief the team to add culture to our area of coverage, and include the research of what we can find about each region, city and local, to be graphed and hyperlinked in our semantic knowledge graphs. Reading he pointed to: https://newsroom.sgit.ai/articles/more-roles-not-fewer.md (Dinis Cruz, 5 Dec 2026, v1.1.0; read by the desk 2026-12-14, sha256 prefix 75e67e1a788c79c6): agents allow more roles, not fewer, each role with a person on the other end; the PrompTugal policy file grew from 19 to 49 kinds of agent, among them historian, civic and place agents split by town, district and region.",
+ "ask": [
+  "Coverage: culture becomes a section beside AI, Tech and Cyber: heritage and museums, libraries and archives, music, film and theatre, festivals and agendas, local history, language and crafts. Fact reports from official and institutional sources; criticism and views as framed opinion.",
+  "Research per place: for each region, district, city and locality already in towns.json and the place agents, a profile of its culture: institutions, sites, recurring events, public data and the sources that publish them, each item an entity with its source and read date (provenance per T-0005).",
+  "Graph: each institution, site, event and place is a node, linked to its place and to the articles that cite it, so every culture article hyperlinks into the knowledge graph and back.",
+  "Roles: a culture desk, and the place agents widened to culture, each role marked as one a person can take on the other end (the article's point).",
+  "Rights first: cl-6.rights rules each new source host; only our own content may carry a charge (T-0004); municipal and institutional pages stay free unless their terms and Dinis say otherwise."
+ ],
+ "first_step": "A plan from cl-6.editor: the section's words, the entity schema for places and culture items, the first three places to profile (proposed: one Algarve town that already has place agents and an events listing, such as Lagos or Tavira from s38, one city, Lisboa or Porto, and one inland town), and the sources rights must rule on. Back to the desk for Dinis.",
+ "done_means": "T-0007__plan.json (or a plan file with its commit) in account-f, then the first profiles and graph live.",
+ "states": [
+  {
+   "state": "open",
+   "at": "2026-12-14T20:19Z",
+   "by": "desk"
+  }
+ ]
+}

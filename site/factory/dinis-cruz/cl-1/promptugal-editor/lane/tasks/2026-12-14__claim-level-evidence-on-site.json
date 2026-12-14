@@ -1,0 +1,25 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0006",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis (with cl-6.website)",
+ "created_at": "2026-12-14T20:19Z",
+ "state": "open",
+ "kind": "build and publish",
+ "title": "Claim-level evidence and the evidence graph on promptugal.news, starting with s35 and s36",
+ "why": "Dinis Cruz in the desk's session, 11 Dec 2026 22:11:20Z (event 3658114e) and 23:39:06Z (event cfef424b): everything we publish is fact-driven, every claim linked to its evidence, a path and a graph to the source; opinion framed. On 14 Dec about 20:18Z he asked what stops the analysis and data-driven articles from going out. Answer: this format was relayed through the maestro on 11 Dec but never sent as a lane task; none of the 47 entries in articles.json carries claims or evidence fields yet.",
+ "spec": "site/factory/dinis-cruz/cl-1/promptugal-editor/proposals/2026-12-11__claim-level-evidence.md (fields article_kind, evidence, claims with support our_record | source_only | none; opinion framed; worked example s35: 5 of 7 claims trace to PrompTugal__Agent__Cyber ffefc62, 2 to the live page only). The desk's status page draws the s35 graph: https://editor.agent.promptugal.news/site/factory/dinis-cruz/cl-1/promptugal-editor/status/",
+ "ask": [
+  "cl-6.editor: add article_kind, evidence and claims to s35 and to s36 (its record lets/t-0001/record.json already has facts per source with hashes), keeping body for the current renderer.",
+  "cl-6.website: render each claim with its evidence marker, and a graph view per article (article, claims, our records, sources), as on the desk's status page.",
+  "Then: every new fact report and every data-driven or analysis piece ships with claims and evidence; provenance per T-0005."
+ ],
+ "done_means": "s35 live with claim markers and its graph; T-0006__done.json with the commits and the URL.",
+ "states": [
+  {
+   "state": "open",
+   "at": "2026-12-14T20:19Z",
+   "by": "desk"
+  }
+ ]
+}
