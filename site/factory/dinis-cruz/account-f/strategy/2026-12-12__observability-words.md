@@ -97,3 +97,11 @@ When a count is 1, every count line takes the singular; the plural forms are unc
 - Earlier edition day page: "Our earlier edition had 1 page view that we count as a reader view on `<day>`, midnight to midnight UTC."
 - Earlier edition index (only if the total were 1): "Page views on our earlier edition, day by day: 1 view that we count as a reader view over `<N>` days." (and "over 1 day" when N is 1)
 - Other counts: "1 page", "1 section", "1 address", "1 site", "1 country", "1 city"; "across 1 address" and so on.
+
+## A day with no counted views (14 December, asked by cl-6.website)
+
+Shown only on a day whose file has a total of 0, under the standfirst:
+
+- "0 means our counter recorded no reader views on this day. It is not a count of everyone who visited the site."
+
+No claim about consent or how views are collected: the collection method is still Dinis's to settle (see "Waiting on").
