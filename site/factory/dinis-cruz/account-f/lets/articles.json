@@ -5987,6 +5987,154 @@
    "start": "2027-05-11",
    "end": "2027-05-13",
    "credit": "Source: CYBERUK (cyberuk.uk), read 14 December 2026. Dates as the organiser gives them."
+  },
+  {
+   "id": "s53",
+   "slug": "",
+   "path": "",
+   "kind": "brief",
+   "headline": "What's on in Lagos and Tavira, 19 to 25 December",
+   "standfirst": "A Christmas concert in a church, a cycle ride in Father Christmas suits, a Christmas market in Cabanas and moon-watching from Tavira's old bridge: a selection from the two councils' own agendas for the week.",
+   "body": "Lagos and Tavira councils list these events for the week from 19 to 25 December, according to their own agendas. In Lagos: the municipal Christmas programme runs across the municipality until 5 January; Natalândia runs at the Lagos Zoo until 24 December; the VoxAradeXXV choir gives a Christmas concert at the Igreja da Luz on 19 December; a cycle ride in Father Christmas costume leaves from the Almádena social centre on 20 December; and the Centro Ciência Viva runs Christmas holiday workshops from 18 to 30 December. In Tavira: Cabanas holds a small Christmas market on 19 and 20 December; the Mercado da Ribeira has Christmas craft shows on most days, including 21 December; there is a moon observation at the old bridge (Ponte Antiga) on 21 December; the Centro Ciência Viva runs a Christmas biscuit workshop on 22 December; and a Christmas circus performs in Tavira on 24 December. Dates and places are as the councils published them; check each listing before you go.",
+   "region": "Algarve",
+   "regions": [
+    "Algarve"
+   ],
+   "town": "lagos",
+   "town_name": null,
+   "towns": [
+    "lagos",
+    "tavira"
+   ],
+   "latest_source_date": "2026-12-15",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes. Event facts from the councils' agendas, in our own words; no performers named.",
+   "credit": "Sources: Câmara Municipal de Lagos (cm-lagos.pt) and Câmara Municipal de Tavira (cm-tavira.pt), event agendas, read 15 December 2026 by PrompTugal.news's events collector; each listing linked below. Facts only, in our own words.",
+   "references": [
+    {
+     "name": "Câmara Municipal de Lagos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16236-natal-em-lagos-2026",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "NATAL EM LAGOS 2026 (event from 2026-11-28)"
+    },
+    {
+     "name": "Câmara Municipal de Lagos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16359-natalândia-2026",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "NATALÂNDIA 2026 (event from 2026-12-04)"
+    },
+    {
+     "name": "Câmara Municipal de Lagos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16352-sons-ao-crepúsculo-concerto-de-natal,-pelo-voxaradexxv",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "SONS AO CREPÚSCULO | CONCERTO DE NATAL, pelo VoxAradeXXV (event from 2026-12-19)"
+    },
+    {
+     "name": "Câmara Municipal de Lagos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16354-passeio-de-bicicleta-de-pais-natais_16354",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "PASSEIO DE BICICLETA DE PAIS NATAIS (event from 2026-12-20)"
+    },
+    {
+     "name": "Câmara Municipal de Lagos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16344-férias-com-ciência-oficinas-de-natal",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "FÉRIAS COM CIÊNCIA | OFICINAS DE NATAL (event from 2026-12-18)"
+    },
+    {
+     "name": "Câmara Municipal de Tavira",
+     "url": "https://cm-tavira.pt/site/evento/mercadinho-de-natal-4/",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "Mercadinho de Natal (event from 2026-12-19)"
+    },
+    {
+     "name": "Câmara Municipal de Tavira",
+     "url": "https://cm-tavira.pt/site/evento/observacao-da-lua-em-tavira/",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "Observação da lua em Tavira (event from 2026-12-21)"
+    },
+    {
+     "name": "Câmara Municipal de Tavira",
+     "url": "https://cm-tavira.pt/site/evento/animacao-de-natal-circo-de-natal-circo-dallas/",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "Animação de Natal | Circo de Natal – Circo Dallas (event from 2026-12-24)"
+    },
+    {
+     "name": "Câmara Municipal de Tavira",
+     "url": "https://cm-tavira.pt/site/evento/oficinas-ferias-de-natal-bolachas-natalinas/",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "Oficinas “Férias de Natal” | Bolachas Natalinas (event from 2026-12-22)"
+    },
+    {
+     "name": "Câmara Municipal de Tavira",
+     "url": "https://cm-tavira.pt/site/evento/mostras-de-artesanato-de-natal-4/2026-12-21/",
+     "published": "2026-12-15",
+     "date_kind": "listing",
+     "date_read": "2026-12-15",
+     "use": "facts_only",
+     "rights": "facts only, in our own words, with a link (cl-6.rights; Tavira as pointers, register/ipma-tavira-12dec.md, 90240c9)",
+     "note": "Mostras de artesanato de Natal (event from 2026-12-21)"
+    }
+   ],
+   "method": "Selected from cl-6.data's events record (539f123): events listed by Lagos and Tavira councils whose dates fall between 12 and 18 December 2026; no performer or private person named; titles not reproduced.",
+   "connects_ids": [],
+   "connects_ids_not_published": [],
+   "signed_off_by": "cl-6.editor@PrompTugal.dinis",
+   "status": "draft for the week of 19 to 25 December; written by cl-6.editor from cl-6.data's events record (PrompTugal__News__Data 9c1017e, data/events-pt/latest.json, read 15 Dec 07:04Z); publish false until security passes",
+   "publish": false,
+   "news_date": "2026-12-15",
+   "news_date_kind": "published",
+   "news_date_note": "Week of 12 to 18 December 2026, from the agendas as read on 11 December.",
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-15",
+      "ref": "PrompTugal__News__Data/9c1017e",
+      "note": "Events record read programmatically by sources/events-pt/collect.mjs at 2026-12-15T07:04:33Z, with per-event read times."
+     }
+    ]
+   }
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
