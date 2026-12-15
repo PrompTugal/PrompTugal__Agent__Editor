@@ -2383,14 +2383,14 @@
    "published_by_us": "2026-12-03",
    "quotes": [],
    "quotes_note": "No quotes. Facts from CERT-EU; summarised in our own words.",
-   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-022/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged.",
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-022/, read 2026-12-03 and again 2026-12-15. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged.",
    "references": [
     {
      "name": "CERT-EU",
      "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
      "published": "2026-11-18",
      "date_kind": "feed_pubdate",
-     "date_read": "2026-12-03",
+     "date_read": "2026-12-15",
      "use": "credited",
      "rights": "CC BY 4.0 (cl-6.rights Addendum 6, a94c6cf)",
      "licence": "CC BY 4.0",
@@ -2450,7 +2450,77 @@
       "ref": "5814a5b"
      }
     ]
-   }
+   },
+   "claims": [
+    {
+     "id": "c1",
+     "text": "CERT-EU published a security advisory on 18 November about five vulnerabilities in NGINX.",
+     "role": "fact",
+     "evidence": [
+      "e1"
+     ]
+    },
+    {
+     "id": "c2",
+     "text": "According to CERT-EU, F5 published fixes for flaws that could let an unauthenticated remote attacker run code with the privileges of the NGINX worker process.",
+     "role": "fact",
+     "evidence": [
+      "e1"
+     ]
+    },
+    {
+     "id": "c3",
+     "text": "Some of the flaws affect set-ups with HTTP/2 enabled, and others set-ups using HTTP/3.",
+     "role": "fact",
+     "evidence": [
+      "e1"
+     ]
+    },
+    {
+     "id": "c4",
+     "text": "CERT-EU says researchers have demonstrated one of them, CVE-2026-123007, which it rates 8.1 on the CVSS scale.",
+     "role": "figure",
+     "evidence": [
+      "e1"
+     ]
+    },
+    {
+     "id": "c5",
+     "text": "It reported no exploitation in the wild at the time of the advisory.",
+     "role": "fact",
+     "evidence": [
+      "e1"
+     ]
+    },
+    {
+     "id": "c6",
+     "text": "CERT-EU advises organisations to update NGINX swiftly, starting with internet-facing systems.",
+     "role": "fact",
+     "evidence": [
+      "e1"
+     ]
+    },
+    {
+     "id": "c7",
+     "text": "This report reflects the advisory as first published (version 1.0, 18 November), not any later update.",
+     "role": "fact",
+     "evidence": [
+      "e1"
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": "e1",
+     "ref": 0,
+     "record": "2e343bf",
+     "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+     "read_at": "2026-12-15T09:21:43Z",
+     "agent": "cl-6.editor",
+     "status": 200,
+     "sha256": "e148e782cab976927ef92d64e98b72fb8f202f31e3e939f88a9fd5a0f9ec1b60"
+    }
+   ]
   },
   {
    "id": "s36",
