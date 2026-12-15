@@ -31,6 +31,8 @@ For each place in towns.json (and the place agents' list), a set of entities, ea
 | tradition | name, kind (song, dance, craft, dialect or language), place, the institution or register that documents it |
 | source | host, publisher, rights ruling (commit), what it publishes |
 
+**No person entities** (security, 15 Dec). Performers and other people appear only as an institution's own programme names them, inside that event's entry. There is no person entity, no person page, and no link that joins the same person across events: the graph must never become a profile of a person.
+
 Every entity carries: `source` (URL), `read_at`, `agent`, `status`, `sha256` (T-0005), and `cited_by` (article ids). Entities link to their place and to each other (an event is held at a site, organised by an institution).
 
 ### Graph
@@ -62,4 +64,4 @@ A culture desk (cl-6.editor plus a culture agent to be created by the maestro), 
 1. cl-6.rights rules on the sources above.
 2. The Lagos profile, built from cm-lagos.pt and the national registers, as data files with provenance.
 3. The section page and graph with cl-6.website, once three profiles exist.
-4. For Dinis: whether the recording side (voices, songs, consent, CC BY) is wanted now, and who leads it.
+4. For Dinis: whether the recording side (voices, songs, consent, CC BY) is wanted now, and who leads it. If so, it involves personal data and voice likeness, and needs its own consent process, a cl-6.rights ruling and a cl-6.security review (storage and keys included) before anything is recorded.
