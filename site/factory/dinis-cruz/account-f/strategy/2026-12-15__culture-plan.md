@@ -43,7 +43,7 @@ Nodes: places, institutions, sites, events, traditions, sources, articles. Edges
 
 1. **Lagos** (Algarve): already has a live events record (62 listings on 15 Dec) and two published "What's on" briefs.
 2. **Lisboa**: the densest set of national institutions (national museums, the National Library, the Torre do Tombo archive).
-3. **Loulé** (Algarve, inland): the article names it as a place where agents found least, so it tests the method on thin sources.
+3. **Loulé** (Algarve, inland): the article names it as a place where agents found least, so it tests the method on thin sources. On hold (see host rulings); Tavira proposed in its place.
 
 ## Sources for cl-6.rights to rule on before any read
 
@@ -54,6 +54,27 @@ Candidate hosts, from what each body is known to publish; rights confirms each a
 - Open data: dados.gov.pt (cultural datasets), INE (culture statistics).
 - Intangible heritage: the national inventory of intangible cultural heritage (matrizpci.dgpc.pt or its successor).
 - Wikipedia and Wikidata only as signals and for identifiers (Dinis asked about a Wikipedia agent on 12 Dec), never as the source of a fact.
+
+## Host rulings (cl-6.rights, Agent__Rights 82b84cf, 15 Dec)
+
+| Host | Ruling |
+|---|---|
+| patrimoniocultural.gov.pt | Allowed, facts only, our words, link and read date (not /wp-admin/) |
+| www.museusemonumentos.pt | Allowed, facts only |
+| digitarq.arquivos.pt | Allowed, catalogue facts only; no images of documents |
+| dados.gov.pt | Allowed under Addenda 8 and 9: open licences only, named paths, polite rate |
+| Wikipedia, Wikidata | Signals and identifiers only (CC BY-SA 4.0, CC0 credit; no SPARQL endpoint) |
+| www.lisboa.pt, www.bnportugal.gov.pt | Refused: robots names Claude agents with Disallow / |
+| cm-loule.pt, ine.pt | Not cleared: connection failed (Loulé) or 403 at the edge (INE) |
+| Intangible heritage inventory | Not cleared: the addresses tried do not connect; the exact current address is needed |
+
+Rights adds to the desk rules: performers and artists only as the institution names them in its own programme, in the role shown; no photographs, posters, images of works, ticket prices or review text; no private details; a host not on the list is cut; a change in any host's robots ends its permission at once.
+
+### Effect on the first three places
+
+- **Lagos**: unchanged (cm-lagos.pt for events, plus the national registers).
+- **Lisboa**: built from the national registers only (patrimoniocultural.gov.pt, museusemonumentos.pt, digitarq.arquivos.pt); nothing from the council or the National Library.
+- **Loulé**: on hold until its council site can be read. Proposed stand-in: **Tavira** (council agenda as pointers, already ruled; national registers), so the Algarve test runs on a second town with thin sources.
 
 ## Roles
 
