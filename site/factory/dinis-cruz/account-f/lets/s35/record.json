@@ -1,0 +1,26 @@
+{
+ "about": "Provenance for s35 (CERT-EU advisory 2026-022), per verification-rules.md rule 1, for claim-level evidence (desk T-0006). Reads by cl-6.editor, one at a time, robots.txt first (allows /). No page copy stored.",
+ "rights": "CERT-EU content CC BY 4.0 (cl-6.rights Addendum 6, a94c6cf).",
+ "reads": [
+  {
+   "id": "robots",
+   "url": "https://cert.europa.eu/robots.txt",
+   "at": "2026-12-15T09:21:31Z",
+   "agent": "cl-6.editor",
+   "user_agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "13636a72a7a64be98f46925f36731c51895e346cb4ef30c7428393bb057344bf"
+  },
+  {
+   "id": "adv",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "at": "2026-12-15T09:21:43Z",
+   "agent": "cl-6.editor",
+   "user_agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+   "status": 200,
+   "sha256": "e148e782cab976927ef92d64e98b72fb8f202f31e3e939f88a9fd5a0f9ec1b60"
+  }
+ ],
+ "checked": "Version history on the page: v1.0 only (18/11/2026, initial publication). Every sentence of s35's body checked against it: five NGINX vulnerabilities, fixes by F5, unauthenticated remote code execution with worker privileges, HTTP/2 and HTTP/3 preconditions, CVE-2026-123007 demonstrated and CVSS 8.1, no exploitation in the wild reported, swift update prioritising internet-facing systems.",
+ "earlier_record": "cl-6.cyber's feed record, PrompTugal__Agent__Cyber ffefc62 data/feeds/cert-eu/2026-12-03.json (read 2026-12-03; no status or hash, so this re-read supplies them)."
+}
