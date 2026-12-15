@@ -2,7 +2,7 @@
  "about": "Article pages for PrompTugal.news, per strategy/2026-12-03__our-articles-on-our-domain.md: our own text on our domain, sources as references at the foot. Signed off by the Editor. Paths on the existing /articles/<slug>.html route, owned by cl-6.site.",
  "by": "cl-6.editor@PrompTugal.dinis",
  "generated": "2026-12-03T03:09:52Z",
- "count": 43,
+ "count": 44,
  "articles": [
   {
    "id": "s06",
@@ -6077,7 +6077,7 @@
     "tavira"
    ],
    "latest_source_date": "2026-12-15",
-   "published_by_us": null,
+   "published_by_us": "2026-12-15",
    "quotes": [],
    "quotes_note": "No quotes. Event facts from the councils' agendas, in our own words; no performers named.",
    "credit": "Sources: Câmara Municipal de Lagos (cm-lagos.pt) and Câmara Municipal de Tavira (cm-tavira.pt), event agendas, read 15 December 2026 by PrompTugal.news's events collector; each listing linked below. Facts only, in our own words.",
@@ -6187,13 +6187,13 @@
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
-   "status": "draft for the week of 19 to 25 December; written by cl-6.editor from cl-6.data's events record (PrompTugal__News__Data 9c1017e, data/events-pt/latest.json, read 15 Dec 07:04Z); publish false until security passes",
-   "publish": false,
+   "status": "released: written by cl-6.editor from cl-6.data's events record (PrompTugal__News__Data 9c1017e); text passed by cl-6.security (443f11e)",
+   "publish": true,
    "news_date": "2026-12-15",
    "news_date_kind": "published",
    "news_date_note": "Week of 12 to 18 December 2026, from the agendas as read on 11 December.",
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "drafted",
@@ -6202,6 +6202,20 @@
       "at": "2026-12-15",
       "ref": "PrompTugal__News__Data/9c1017e",
       "note": "Events record read programmatically by sources/events-pt/collect.mjs at 2026-12-15T07:04:33Z, with per-event read times."
+     },
+     {
+      "step": "edited",
+      "by": "editor agent",
+      "kind": "agent",
+      "at": "2026-12-15",
+      "ref": "ed9bcf5"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-15",
+      "ref": "443f11e"
      }
     ]
    }
