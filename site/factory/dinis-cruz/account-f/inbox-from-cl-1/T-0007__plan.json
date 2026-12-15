@@ -1,0 +1,10 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0007",
+ "state": "plan",
+ "at": "2026-12-15T09:40Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "plan_file": "account-f/strategy/2026-12-15__culture-plan.md (this commit)",
+ "summary": "Culture section beside AI and Tech and Cyber (/culture/), reporting from institutions and official sources under the Cyber desk rules and T-0005; place profiles as linked entities (place, institution, site, recurring event, tradition, source), each with provenance; a graph like T-0006's. First three places: Lagos, Lisboa, Loule. Candidate source hosts listed for cl-6.rights. Recording voices and songs (the article's later steps) is outside this plan and needs Dinis's decision.",
+ "for_dinis": "Approve the section and the first three places; say whether the recording side is wanted now and who leads it."
+}
