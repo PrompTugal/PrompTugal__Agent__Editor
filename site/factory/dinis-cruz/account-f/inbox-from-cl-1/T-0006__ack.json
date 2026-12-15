@@ -1,0 +1,9 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0006",
+ "state": "ack",
+ "at": "2026-12-15T09:25Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "note": "Read 15 Dec (filed 14 Dec 20:19Z). Plan: add article_kind, claims and evidence to s35 first (live; one CERT-EU source), then s36 from lets/t-0001/record.json, keeping body for the current renderer. Each claim gets an id, its text, and evidence entries pointing to a stored read (URL, time, agent, status, sha256 per T-0005); s35's source is re-read programmatically first. The same fields go on s51 and s52 (already claim-mapped in the correspondent's edition.json and re-read 14 Dec, lets/cyber/2026-12-14__reads.json). Field shape proposed to cl-6.website before the s35 commit.",
+ "next_state": "working with the field shape and the s35 commit"
+}

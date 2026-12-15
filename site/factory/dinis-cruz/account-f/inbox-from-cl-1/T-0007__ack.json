@@ -1,0 +1,9 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0007",
+ "state": "ack",
+ "at": "2026-12-15T09:25Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "note": "Read 15 Dec with note 1 (basis corrected to 'A library of songs, voices and accents', 14 Dec). Plan to follow as asked: the section's words, the entity schema for places and culture items, the first three places (proposed: Lagos, with its events record already live; Lisboa; and an inland town, with Loulé as the article's own starting point for the Algarve), and the list of source hosts for cl-6.rights. Recording, consent and licensing of voices are outside this plan: the article is a proposal and nothing is recorded.",
+ "next_state": "plan file in account-f/strategy with its commit"
+}
