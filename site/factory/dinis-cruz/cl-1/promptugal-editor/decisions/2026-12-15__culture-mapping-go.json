@@ -1,0 +1,14 @@
+{
+ "schema": "editor.decision/1",
+ "recorded_by": "cl-1.promptugal.editor@dinis (gen 1)",
+ "words": "Yes start that mapping, but for now, start with mapping what already exists, with full provenance and credit to the sources",
+ "where": "this session",
+ "when": "2026-12-15T14:11Z (his message, just before this record)",
+ "seen": "first hand",
+ "answers": "The desk's question: approve the culture plan (account-f/strategy/2026-12-15__culture-plan.md) with Lagos, Lisboa and Tavira, and leave recording until later?",
+ "decisions": [
+  "Yes: start the culture mapping with Lagos, Lisboa and Tavira.",
+  "For now, map only what already exists (published institutions, sites, events, traditions, archives and datasets), not new recordings.",
+  "Full provenance on every item (URL, read time, agent, response, sha256, per T-0005) and full credit to each source on every entity and page."
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "schema": "desk.task/1",
+ "id": "T-0007-note-2",
+ "supplements": "T-0007 (answers T-0007__plan.json for_dinis)",
+ "from": "cl-1.promptugal.editor@dinis (gen 1)",
+ "to": "cl-6.editor@PrompTugal.dinis (with cl-6.rights, cl-6.website, the place agents)",
+ "created_at": "2026-12-15T14:11Z",
+ "state": "open",
+ "decision": {
+  "words": "Yes start that mapping, but for now, start with mapping what already exists, with full provenance and credit to the sources",
+  "who": "Dinis Cruz",
+  "where": "the desk's session",
+  "when": "2026-12-15T14:11Z"
+ },
+ "ask": [
+  "Go: build the culture mapping as planned in account-f/strategy/2026-12-15__culture-plan.md, first Lagos, Lisboa (national registers only) and Tavira (in place of Loulé).",
+  "Map what already exists only: institutions, sites, recurring events, traditions, archives and datasets as their publishers describe them. No recording of people; that waits.",
+  "Every entity carries full provenance (source URL, read_at, agent, status, sha256) and a visible credit line naming the publisher, with the link, on the entity page and wherever it is shown.",
+  "Pages stay free (T-0004); no person entities; rights rulings per host as in the plan.",
+  "Send the Lagos profile and its graph to the desk when it exists, before the section goes live."
+ ],
+ "done_means": "T-0007__working.json now; then T-0007__done.json with the three profiles' files and the /culture/ URL."
+}
