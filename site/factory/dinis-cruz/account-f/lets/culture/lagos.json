@@ -1,0 +1,318 @@
+{
+ "about": "Culture profile of Lagos, first version, built only from data PrompTugal.news already holds (Dinis, 16 Dec: 'only use data that already exists'): the council's own events agenda as collected in our events record. Venues and sites as the council names them. No people, no images, no prices (cl-6.rights 82b84cf; cl-6.security 15 Dec). Entities from the national registers are added later, after the same rule is confirmed.",
+ "place": {
+  "id": "lagos",
+  "name": "Lagos",
+  "kind": "municipality",
+  "region": "Algarve"
+ },
+ "source": {
+  "record": "PrompTugal__News__Data/e8b697c",
+  "file": "data/events-pt/latest.json",
+  "publisher": "Câmara Municipal de Lagos",
+  "url": "https://www.cm-lagos.pt/municipio/eventos",
+  "read_at": "2026-12-15T18:04:33Z",
+  "agent": "data.b (sources/events-pt/collect.mjs)",
+  "status": 200,
+  "sha256_prefix": "68b0b9b6965c34a7",
+  "sha256_full": "in the source's vault (latest/reads-full.json), not in git"
+ },
+ "entities": [
+  {
+   "id": "lagos:biblioteca-municipal-de-lagos",
+   "type": "institution",
+   "kind": "library",
+   "name": "Biblioteca Municipal de Lagos",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "DIAGNÓSTICO SOCIAL: LIVROS QUE NOS CURAM (OU NOS INQUIETAM!), por Raquel Vareda e Juan Rachadell-filho",
+     "start": "2026-12-18",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16346-diagnóstico-social-livros-que-nos-curam-ou-nos-inquietam-,-por-raquel-vareda-e-juan-rachadell-filho"
+    },
+    {
+     "event": "ENTRE DOBRAS E PAPÉIS, OFICINA DE ORIGAMI | NATAL EM PAPEL: LUZ, ESTRELAS E ENCANTO, por Odete Azevedo",
+     "start": "2026-12-19",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16347-entre-dobras-e-papéis,-oficina-de-origami-natal-em-papel-luz,-estrelas-e-encanto,-por-odete-azevedo"
+    },
+    {
+     "event": "MINDFULNESS & CRESCIMENTO PESSOAL: AFIRMAÇÕES POSITIVAS PARA O ANO NOVO, por Sofia Loureiro",
+     "start": "2026-12-19",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16350-mindfulness-crescimento-pessoal-afirmações-positivas-para-o-ano-novo,-por-sofia-loureiro"
+    },
+    {
+     "event": "OFICINA DE ESCRITA CRIATIVA: PERSONAGEM E EMOÇÕES, por David Roque",
+     "start": "2026-12-19",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16353-oficina-de-escrita-criativa-personagem-e-emoções,-por-david-roque"
+    },
+    {
+     "event": "EMPREITARTE - DO CORAÇÃO À MÃO: A PULSEIRA, por Ana Carla",
+     "start": "2027-01-09",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16425-empreitarte-do-coração-à-mão-a-pulseira,-por-ana-carla"
+    }
+   ],
+   "events_in_record": 12
+  },
+  {
+   "id": "lagos:centro-cultural-de-lagos",
+   "type": "institution",
+   "kind": "cultural centre",
+   "name": "Centro Cultural de Lagos",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "EXPOSIÇÃO “O CRUZEIRO”, de Timo Dillner",
+     "start": "2026-10-03",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16100-exposição-“o-cruzeiro”,-de-timo-dillner"
+    },
+    {
+     "event": "PEDRA DURA | EXPOSIÇÃO CENDDA - CENTRO DE DOCUMENTAÇÃO DE DANÇA DO ALGARVE",
+     "start": "2026-11-05",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16251-pedra-dura-exposição-cendda-centro-de-documentação-de-dança-do-algarve"
+    },
+    {
+     "event": "PEDRA DURA | EXPOSIÇÃO ROOMMATES, de Ruben Bellinkx",
+     "start": "2026-11-05",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16252-pedra-dura-exposição-roommates,-de-ruben-bellinkx"
+    },
+    {
+     "event": "PRESÉPIO ANIMADO DE NATAL, de José Cortes",
+     "start": "2026-11-28",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16256-presépio-animado-de-natal,-de-josé-cortes"
+    },
+    {
+     "event": "NATAL EM MOVIMENTO, pela Associação de Dança de Lagos",
+     "start": "2026-12-15",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16342-natal-em-movimento,-pela-associação-de-dança-de-lagos"
+    }
+   ],
+   "events_in_record": 13
+  },
+  {
+   "id": "lagos:centro-ci-ncia-viva-de-lagos",
+   "type": "institution",
+   "kind": "science centre",
+   "name": "Centro Ciência Viva de Lagos",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "FÉRIAS COM CIÊNCIA | OFICINAS DE NATAL",
+     "start": "2026-12-18",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16344-férias-com-ciência-oficinas-de-natal"
+    },
+    {
+     "event": "ASTRONOMIA NO CENTRO CIÊNCIA VIVA DE LAGOS",
+     "start": "2026-12-18",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16345-astronomia-no-centro-ciência-viva-de-lagos_16345"
+    },
+    {
+     "event": "HISTÓRIAS VIVAS | O JOGO DAS LUZES, de Hervé Tullet",
+     "start": "2027-01-10",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16430-histórias-vivas-o-jogo-das-luzes,-de-hervé-tullet"
+    },
+    {
+     "event": "ASTRONOMIA NO CENTRO CIÊNCIA VIVA DE LAGOS",
+     "start": "2027-01-15",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16435-astronomia-no-centro-ciência-viva-de-lagos_16435"
+    },
+    {
+     "event": "CIÊNCIA EM FAMÍLIA | SEGREDOS VIVOS",
+     "start": "2027-01-24",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16446-ciência-em-família-segredos-vivos"
+    }
+   ],
+   "events_in_record": 6
+  },
+  {
+   "id": "lagos:lac-laborat-rio-de-actividades-criativas",
+   "type": "institution",
+   "kind": "arts centre",
+   "name": "LAC - Laboratório de Actividades Criativas",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "EXPOSIÇÃO ACERVO ROOTS 2011-2025",
+     "start": "2026-11-06",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16253-exposição-acervo-roots-2011-2025"
+    },
+    {
+     "event": "EXPOSIÇÃO ROOTS 2026 “TERRITÓRIOS ÍNTIMOS – PAISAGENS PÓS-COLONIAIS”",
+     "start": "2026-11-21",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16255-exposição-roots-2026-“territórios-íntimos-–-paisagens-pós-coloniais”"
+    },
+    {
+     "event": "WORKSHOP DE MOSAICO, por MadFildz",
+     "start": "2026-12-19",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16349-workshop-de-mosaico,-por-madfildz"
+    },
+    {
+     "event": "EXPOSIÇÃO PRALAC – Programa de Residências Artísticas do LAC",
+     "start": "2027-01-15",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16459-exposição-pralac-–-programa-de-residências-artísticas-do-lac"
+    },
+    {
+     "event": "LAC DIA ABERTO 2027",
+     "start": "2027-01-15",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16433-lac-dia-aberto-2027"
+    }
+   ],
+   "events_in_record": 5
+  },
+  {
+   "id": "lagos:clube-art-stico-lacobrigense",
+   "type": "institution",
+   "kind": "arts club",
+   "name": "Clube Artístico Lacobrigense",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "O NATAL DAS BRUXAS – UMA AVENTURA MÁGICA NA NOITE DE NATAL, pelo Clube Artístico Lacobrigense",
+     "start": "2026-12-15",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16341-o-natal-das-bruxas-–-uma-aventura-mágica-na-noite-de-natal,-pelo-clube-artístico-lacobrigense"
+    },
+    {
+     "event": "OS POETAS E OS FANTASMAS DE MIM, por Ruben Garcia",
+     "start": "2027-01-10",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16431-os-poetas-e-os-fantasmas-de-mim,-por-ruben-garcia"
+    },
+    {
+     "event": "NOITES DE JAZZ, pela Orquestra Ligeira de Lagos",
+     "start": "2027-01-30",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16457-noites-de-jazz,-pela-orquestra-ligeira-de-lagos"
+    }
+   ],
+   "events_in_record": 3
+  },
+  {
+   "id": "lagos:rancho-folcl-rico-e-etnogr-fico-de-odi-xere",
+   "type": "institution",
+   "kind": "folk group",
+   "name": "Rancho Folclórico e Etnográfico de Odiáxere",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "EXPOSIÇÃO DE PRESÉPIOS",
+     "start": "2026-12-12",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16409-exposição-de-presépios_16409"
+    }
+   ],
+   "events_in_record": 1
+  },
+  {
+   "id": "lagos:espa-o-bar-o-convida",
+   "type": "institution",
+   "kind": "community cultural space",
+   "name": "Espaço Barão ConVida",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "CANTAR DOS REIS EM BARÃO DE SÃO JOÃO, pelo Coro da Primavera",
+     "start": "2027-01-05",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16423-cantar-dos-reis-em-barão-de-são-joão,-pelo-coro-da-primavera"
+    },
+    {
+     "event": "WORKSHOP “A ALCÂNCARA E A TIBORNA NO PÁTIO”, por Isabel João",
+     "start": "2027-01-27",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16451-workshop-“a-alcâncara-e-a-tiborna-no-pátio”,-por-isabel-joão"
+    }
+   ],
+   "events_in_record": 2
+  },
+  {
+   "id": "lagos:mercado-de-santo-amaro",
+   "type": "site",
+   "kind": "market",
+   "name": "Mercado de Santo Amaro",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "EXPOSIÇÃO DE PRESÉPIOS DE NATAL",
+     "start": "2026-12-02",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16315-exposição-de-presépios-de-natal_16315"
+    }
+   ],
+   "events_in_record": 1
+  },
+  {
+   "id": "lagos:mercado-de-levante",
+   "type": "site",
+   "kind": "market",
+   "name": "Mercado de Levante",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "ANIMAÇÃO MUSICAL NO VIV’O MERCADO – DEZEMBRO",
+     "start": "2026-12-02",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16329-animação-musical-no-viv’o-mercado-–-dezembro"
+    },
+    {
+     "event": "ANIMAÇÃO MUSICAL NO VIV’O MERCADO – JANEIRO",
+     "start": "2027-01-13",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16432-animação-musical-no-viv’o-mercado-–-janeiro"
+    }
+   ],
+   "events_in_record": 2
+  },
+  {
+   "id": "lagos:igreja-de-santa-maria",
+   "type": "site",
+   "kind": "church",
+   "name": "Igreja de Santa Maria",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "CONCERTO DE NATAL SOLIDÁRIO, pela Associação Grupo Coral de Lagos",
+     "start": "2026-12-16",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16343-concerto-de-natal-solidário,-pela-associação-grupo-coral-de-lagos"
+    }
+   ],
+   "events_in_record": 1
+  },
+  {
+   "id": "lagos:igreja-da-luz",
+   "type": "site",
+   "kind": "church",
+   "name": "Igreja da Luz",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "SONS AO CREPÚSCULO | CONCERTO DE NATAL, pelo VoxAradeXXV",
+     "start": "2026-12-19",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16352-sons-ao-crepúsculo-concerto-de-natal,-pelo-voxaradexxv"
+    }
+   ],
+   "events_in_record": 1
+  },
+  {
+   "id": "lagos:igreja-de-s-o-sebasti-o",
+   "type": "site",
+   "kind": "church",
+   "name": "Igreja de São Sebastião",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "CANTAR DOS REIS",
+     "start": "2027-01-05",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16424-cantar-dos-reis_16424"
+    }
+   ],
+   "events_in_record": 1
+  },
+  {
+   "id": "lagos:igreja-de-nossa-senhora-do-carmo-igreja-das-freiras",
+   "type": "site",
+   "kind": "church",
+   "name": "Igreja de Nossa Senhora do Carmo (Igreja das Freiras)",
+   "in": "lagos",
+   "seen_in": [
+    {
+     "event": "SONS NO CONVENTO",
+     "start": "2027-01-26",
+     "url": "https://www.cm-lagos.pt/municipio/eventos/16449-sons-no-convento"
+    }
+   ],
+   "events_in_record": 1
+  }
+ ],
+ "not_included": "Performers and other people; event descriptions; images; ticket prices. Commercial venues listed by the council (for example the zoo) are left out of the culture profile."
+}
