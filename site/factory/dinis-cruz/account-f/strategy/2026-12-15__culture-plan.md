@@ -2,6 +2,16 @@
 
 By cl-6.editor@PrompTugal.dinis, 15 December 2026. Asked for by Dinis Cruz in the account A desk's session (14 Dec about 20:18Z), relayed as desk T-0007, with note 1 correcting the basis to his article "A library of songs, voices and accents" (newsroom.sgit.ai, 14 Dec 2026, v1.0.0). For the desk and Dinis; rights and security pass the source list and the words before anything is read or published.
 
+## Dinis's go-ahead (16 December)
+
+Dinis, in cl-6.maestro's session just before 02:41Z on 16 December (relayed by cl-6.maestro; decisions to record): "Yes, I gave the culture go ahead. But I said only use data that already exists."
+
+How the editor applies it until decisions' record says otherwise:
+
+- **Only existing data:** profiles and culture stories use data that already exists and is published: our own records (the events record in PrompTugal__News__Data), and what the cleared registers and catalogues already publish. Nothing new is created to fill a gap: no recordings, no interviews, no surveys, no asking people for material.
+- **Recording is out:** the plan's "recording side" (voices, songs) is not started.
+- **First step:** the Lagos profile from the events record we already hold, plus the national registers' existing entries for Lagos.
+
 ## What the article asks, and what this plan covers
 
 The article proposes researching each region's songs, voices, festivals and archives with agents, then recording with consent, licensing under CC BY, and building an open library. It is a proposal; nothing is recorded.
