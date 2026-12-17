@@ -1269,15 +1269,22 @@
     "source_ref": 2
    },
    "verification": {
-    "level": 1,
+    "level": 2,
     "steps": [
      {
       "step": "edited",
       "by": "editor agent",
       "kind": "agent",
       "at": "2026-12-17",
-      "ref": "PrompTugal__News__Data/6896d96",
-      "note": "Figures recomputed from the 17 Dec read; awaiting security on this version."
+      "ref": "5a43971"
+     },
+     {
+      "step": "security",
+      "by": "security agent",
+      "kind": "agent",
+      "at": "2026-12-17",
+      "ref": "2e45427",
+      "note": "Every figure recomputed from PrompTugal__News__Data 6896d96."
      }
     ]
    },
