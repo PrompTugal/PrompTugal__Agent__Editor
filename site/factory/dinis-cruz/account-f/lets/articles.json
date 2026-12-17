@@ -78,9 +78,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s07",
@@ -161,9 +159,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s24",
@@ -230,9 +226,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s21",
@@ -310,9 +304,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s18",
@@ -381,9 +373,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s26",
@@ -450,9 +440,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s11",
@@ -516,9 +504,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s10",
@@ -585,9 +571,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s23",
@@ -654,9 +638,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s25",
@@ -723,9 +705,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s22",
@@ -794,9 +774,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s27",
@@ -869,9 +847,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s28",
@@ -938,9 +914,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s29",
@@ -1018,9 +992,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s30",
@@ -1090,9 +1062,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s31",
@@ -1170,9 +1140,7 @@
       "ref": "ff016ed"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s32",
@@ -1288,9 +1256,7 @@
      }
     ]
    },
-   "updated_by_us": "2026-12-17",
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   "updated_by_us": "2026-12-17"
   },
   {
    "id": "s33",
@@ -1424,9 +1390,7 @@
      "at": "2026-12-12",
      "text": "Correction, 12 December 2026: an earlier version labelled the Eurostat data CC BY 4.0. Eurostat's statistical data may be reused with the source acknowledged; CC BY 4.0 covers only its editorial content."
     }
-   ],
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   ]
   },
   {
    "id": "s17",
@@ -1511,9 +1475,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s12",
@@ -1587,9 +1549,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s15",
@@ -1670,9 +1630,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s05",
@@ -1761,9 +1719,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s01",
@@ -1869,9 +1825,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s13",
@@ -1962,9 +1916,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s02",
@@ -2068,9 +2020,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s04",
@@ -2168,9 +2118,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s16",
@@ -2244,9 +2192,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s03",
@@ -2320,9 +2266,7 @@
       "ref": "0cd01ad"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s34",
@@ -2421,9 +2365,7 @@
       "ref": "5814a5b"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s35",
@@ -2579,9 +2521,7 @@
      "status": 200,
      "sha256": "e148e782cab976927ef92d64e98b72fb8f202f31e3e939f88a9fd5a0f9ec1b60"
     }
-   ],
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   ]
   },
   {
    "id": "s36",
@@ -2947,9 +2887,7 @@
       "ref": "d5a6ac0"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   },
   {
    "id": "s39",
@@ -6281,9 +6219,7 @@
       "ref": "443f11e"
      }
     ]
-   },
-   "charge": "never",
-   "never_charged_note": "This page is free and always will be."
+   }
   }
  ],
  "status": "RELEASED: all 16. Facts-only references carry use: facts_only (no titles, text, quotes or images).",
