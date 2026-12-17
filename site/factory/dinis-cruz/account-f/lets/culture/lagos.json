@@ -1,5 +1,5 @@
 {
- "about": "Culture profile of Lagos, first version, built only from data PrompTugal.news already holds (Dinis, 16 Dec: 'only use data that already exists'): the council's own events agenda as collected in our events record. Venues and sites as the council names them. No people, no images, no prices (cl-6.rights 82b84cf; cl-6.security 15 Dec). Entities from the national registers are added later, after the same rule is confirmed.",
+ "about": "Culture profile of Lagos, first version, built only from data PrompTugal.news already holds (Dinis, 16 Dec: 'only use data that already exists'): the council's own events agenda as collected in our events record. Venues and sites as the council names them. No people, no images, no prices (cl-6.rights 82b84cf; cl-6.security 15 Dec). Each entity is confirmed on the editor's own read of the agenda (evidence_read, full sha256); the example events come from our events record. Entities from the national registers are added next (Dinis, 15 Dec, T-0007 note 2: map what already exists, with full provenance and credit).",
  "place": {
   "id": "lagos",
   "name": "Lagos",
@@ -254,21 +254,6 @@
    "events_in_record": 2
   },
   {
-   "id": "lagos:igreja-de-santa-maria",
-   "type": "site",
-   "kind": "church",
-   "name": "Igreja de Santa Maria",
-   "in": "lagos",
-   "seen_in": [
-    {
-     "event": "CONCERTO DE NATAL SOLIDÁRIO, pela Associação Grupo Coral de Lagos",
-     "start": "2026-12-16",
-     "url": "https://www.cm-lagos.pt/municipio/eventos/16343-concerto-de-natal-solidário,-pela-associação-grupo-coral-de-lagos"
-    }
-   ],
-   "events_in_record": 1
-  },
-  {
    "id": "lagos:igreja-da-luz",
    "type": "site",
    "kind": "church",
@@ -314,5 +299,27 @@
    "events_in_record": 1
   }
  ],
- "not_included": "Performers and other people; event descriptions; images; ticket prices. Commercial venues listed by the council (for example the zoo) are left out of the culture profile."
+ "not_included": "Performers and other people; event descriptions; images; ticket prices. Commercial venues listed by the council (for example the zoo) are left out of the culture profile.",
+ "credit": "Source: Câmara Municipal de Lagos, event agenda (www.cm-lagos.pt/municipio/eventos), read 17 December 2026. Venues and sites as the council names them; facts only, in our own words.",
+ "evidence_read": {
+  "url": "https://www.cm-lagos.pt/municipio/eventos",
+  "read_at": "2026-12-17T07:25:43Z",
+  "agent": "cl-6.editor",
+  "user_agent": "PrompTugalReader/0.1 (cl-6.editor; PrompTugal.news)",
+  "status": 200,
+  "sha256": "c15a6378edda536026ec82c4e5685fd715a628679df7b700d05db27e1fa7e2b2",
+  "robots": {
+   "url": "https://www.cm-lagos.pt/robots.txt",
+   "read_at": "2026-12-17T07:25:38Z",
+   "status": 200,
+   "sha256": "848b423d72457bb6b59d6ad1d8efba791969f6ad7ce57d8b99d1709623f5881a"
+  },
+  "checked": "Each of the 12 entity names appears on this read of the council's agenda."
+ },
+ "dropped": [
+  {
+   "name": "Igreja de Santa Maria",
+   "why": "in the 15 Dec events record but not on the 17 Dec agenda read; back when it is evidenced again"
+  }
+ ]
 }
