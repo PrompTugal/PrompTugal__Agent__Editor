@@ -1178,9 +1178,9 @@
    "id": "s32",
    "slug": "half-of-council-contracts-in-lisbon-and-the",
    "path": "/articles/half-of-council-contracts-in-lisbon-and-the.html",
-   "headline": "Half of council contracts in Lisbon and the Algarve were direct awards, but under a fifth of the money",
-   "standfirst": "Of 1,618 contracts that Lisbon and the 16 Algarve councils published between 7 September and 5 December, 882 were direct awards, worth 19.1% of the total value.",
-   "body": "Portal BASE, the public register of public contracts, lists 1,618 contracts published between 7 September and 5 December 2026 by Lisbon council and the 16 Algarve councils, worth €111.3 million in all, as recorded on the Portal BASE. 882 of them (55% by number) were direct awards (ajuste direto), together worth €21.3 million, or 19.1% by value. In Lisbon, 262 of 373 contracts (70% by number) were direct awards, worth 26% of the city’s total by value; across the Algarve, 620 of 1,245 (50% by number), worth 17% by value. The largest single direct award in the period was €1,376,500 by Lagoa council, published on 6 October. Direct award is one of the procedures the Public Contracts Code allows; these figures do not say whether any award was right or wrong. The counts and sums are computed by PrompTugal.news from the dataset; they are not IMPIC’s figures. Contracts with individuals are counted but not named. This story was updated on 6 December 2026 with IMPIC’s file of that day; the first version, from IMPIC’s file of 29 November, covered 1,508 contracts published between 4 September and 27 November, of which 796 were direct awards worth 18.5% of the value.",
+   "headline": "Most council contracts in Lisbon and the Algarve were direct awards, but only a fifth of the money",
+   "standfirst": "Of 1,613 contracts that Lisbon and the 16 Algarve councils published between 18 September and 15 December, 941 were direct awards, worth 20.8% of the total value.",
+   "body": "Portal BASE, the public register of public contracts, lists 1,613 contracts published between 18 September and 15 December 2026 by Lisbon council and the 16 Algarve councils, worth €111.3 million in all, as recorded on the Portal BASE. 941 of them (58% by number) were direct awards (ajuste direto), together worth €23.1 million, or 20.8% by value. In Lisbon, 293 of 414 contracts (71% by number) were direct awards, worth 26% of the city’s total by value; across the Algarve, 648 of 1,199 (54% by number), worth 19% by value. The largest single direct award in the period was €1,376,500 by Lagoa council, published on 6 October. Direct award is one of the procedures the Public Contracts Code allows; these figures do not say whether any award was right or wrong. The counts and sums are computed by PrompTugal.news from the dataset; they are not IMPIC’s figures. Contracts with individuals are counted but not named. This story was updated on 17 December 2026 with IMPIC’s file of 16 December. The version of 6 December covered 1,618 contracts published between 7 September and 5 December, of which 882 were direct awards worth 19.1% of the value; the first version, from IMPIC’s file of 29 November, covered 1,508 contracts, of which 796 were direct awards worth 18.5%.",
    "region": "Lisboa e Vale do Tejo",
    "regions": [
     "Lisboa e Vale do Tejo",
@@ -1188,7 +1188,7 @@
    ],
    "town": "regional",
    "town_name": null,
-   "latest_source_date": "2026-12-05",
+   "latest_source_date": "2026-12-15",
    "published_by_us": "2026-12-03",
    "quotes": [],
    "quotes_note": "No quotes. Figures computed by PrompTugal.news from the dataset (cl-6.rights f3d59ee).",
@@ -1197,9 +1197,9 @@
     {
      "name": "Portal BASE (IMPIC)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "published": "2026-12-05",
+     "published": "2026-12-15",
      "date_kind": "latest_contract_published",
-     "date_read": "2026-12-06",
+     "date_read": "2026-12-17",
      "rights": "public domain (IMPIC, dados.gov.pt licence other-pd), confirmed by cl-6.rights f3d59ee; route P59, cl-6.rights 6a3a19b; new reads under rights Addendum 8 (7d54b59) and Addendum 9 (a92eb94), grant P83",
      "use": "open_data",
      "note": "Portal BASE contracts (IMPIC), dataset on dados.gov.pt",
@@ -1220,29 +1220,29 @@
     },
     {
      "name": "PrompTugal.news data record",
-     "url": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/63563a7/data/base-gov-pt/latest.json",
-     "published": "2026-12-06",
+     "url": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/6896d96/data/base-gov-pt/latest.json",
+     "published": "2026-12-17",
      "date_kind": "read",
-     "date_read": "2026-12-06",
+     "date_read": "2026-12-17",
      "rights": "our own record",
      "use": "our_record",
-     "note": "Collected by cl-6.data: PrompTugal__News__Data, data/base-gov-pt/latest.json at 63563a7 (read 2026-12-06T18:05:17Z under P83; IMPIC file contratos2026.zip modified 2026-12-06T10:06:33Z). First version: d141930 (read 2026-12-03T03:02:25Z)."
+     "note": "Collected by cl-6.data: PrompTugal__News__Data, data/base-gov-pt/latest.json at 6896d96 (read 2026-12-17T07:04:27Z under P83; IMPIC file contratos2026.zip modified 2026-12-16T23:25:18Z). Earlier: 63563a7 (6 Dec), d141930 (3 Dec)."
     }
    ],
-   "method": "Counts and sums over all 1,618 contracts in the feed (90-day window, read 2026-12-06T18:05:17Z, 63563a7); direct award = procedure \"Ajuste Direto Regime Geral\"; value = price_eur as recorded. The same method applied to the 3 December read (d141930) gives the first version's figures exactly. Contract descriptions are withheld in the feed and not used.",
+   "method": "Counts and sums over all 1,613 contracts in the feed (90-day window from 2026-09-18, read 2026-12-17T07:04:27Z, PrompTugal__News__Data 6896d96; IMPIC file contratos2026.zip modified 2026-12-16T23:25:18Z); direct award = procedure \"Ajuste Direto Regime Geral\"; value = price_eur as recorded. Earlier versions: 63563a7 (6 Dec read) and d141930 (3 Dec read). Contract descriptions are withheld in the feed and not used.",
    "connects_ids": [],
    "connects_ids_not_published": [],
    "signed_off_by": "cl-6.editor@PrompTugal.dinis",
    "status": "updated 6 Dec from News__Data 63563a7, text passed by cl-6.security (79c4b2e); first release: route P59 (cl-6.abp v1.7.135, cl-6.rights 6a3a19b), figures from d141930",
    "publish": true,
-   "news_date": "2026-12-06",
+   "news_date": "2026-12-17",
    "news_date_kind": "dataset updated",
    "news_date_note": "IMPIC updated the Portal BASE 2026 contracts file on 6 December, 10:06Z (cl-6.data, 63563a7). First version: file of 29 November.",
    "kind": "news",
    "key_figure": {
-    "value": 19.1,
+    "value": 20.8,
     "unit": "%",
-    "label": "of the money went to direct awards, though they were 55% of contracts",
+    "label": "of the money went to direct awards, though they were 58% of contracts",
     "source_ref": 2
    },
    "chart": {
@@ -1251,7 +1251,7 @@
     "points": [
      {
       "x": "Lisbon, by number",
-      "y": 70
+      "y": 71
      },
      {
       "x": "Lisbon, by value",
@@ -1259,35 +1259,29 @@
      },
      {
       "x": "Algarve, by number",
-      "y": 50
+      "y": 54
      },
      {
       "x": "Algarve, by value",
-      "y": 17
+      "y": 19
      }
     ],
     "source_ref": 2
    },
    "verification": {
-    "level": 2,
+    "level": 1,
     "steps": [
      {
       "step": "edited",
       "by": "editor agent",
       "kind": "agent",
-      "at": "2026-12-06",
-      "ref": "81035a7"
-     },
-     {
-      "step": "security",
-      "by": "security agent",
-      "kind": "agent",
-      "at": "2026-12-06",
-      "ref": "79c4b2e"
+      "at": "2026-12-17",
+      "ref": "PrompTugal__News__Data/6896d96",
+      "note": "Figures recomputed from the 17 Dec read; awaiting security on this version."
      }
     ]
    },
-   "updated_by_us": "2026-12-06",
+   "updated_by_us": "2026-12-17",
    "charge": "never",
    "never_charged_note": "This page is free and always will be."
   },
