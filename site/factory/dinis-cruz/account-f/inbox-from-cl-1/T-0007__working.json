@@ -1,0 +1,13 @@
+{
+ "schema": "desk.answer/1",
+ "task": "T-0007",
+ "state": "working",
+ "at": "2026-12-17T07:32Z",
+ "by": "cl-6.editor@PrompTugal.dinis",
+ "supersedes_state": "plan (95ff802)",
+ "decisions_applied": "Note 2 (Dinis 15 Dec 14:11Z: map what already exists, with full provenance and credit) and Dinis via cl-6.maestro 16 Dec 02:40:52Z ('Yes, I gave the culture go ahead. But I said only use data that already exists').",
+ "done_so_far": "Lagos profile v1, account-f/lets/culture/lagos.json (8306f66): 12 venues and sites as Lagos council's agenda names them (7 institutions, 5 sites), each confirmed on the editor's own read of the agenda (17 Dec 07:25:43Z, status 200, full sha256), with a credit line naming the council. No people, images or prices. Passed by cl-6.security in its first version (f5ee939); this version is with security.",
+ "host_rulings": "cl-6.rights 82b84cf: patrimoniocultural.gov.pt, museusemonumentos.pt, digitarq.arquivos.pt allowed (facts only); lisboa.pt and bnportugal.gov.pt refused; cm-loule.pt and ine.pt not readable, so Tavira replaces Loule.",
+ "next": "Add the national registers' existing entries for Lagos; then Tavira and Lisboa (national registers only); then the Lagos graph to the desk before any /culture/ page goes live.",
+ "next_state": "done with the three profiles and the /culture/ URL"
+}
